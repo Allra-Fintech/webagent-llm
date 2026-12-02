@@ -1,0 +1,60 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## 개요
+
+웹사이트 에이전트 툴킷. 사람이 시연 episode를 수집 → SFT 데이터셋 생성 → 4B 모델(Qwen3-4B-Instruct-2507) QLoRA 학습 → 로컬 서빙 → Playwright로 실행·평가한다. 첫 지원 스키마는 GitHub 조직의 공개 레포 목록 추출이다.
+선정산 서비스 레포들과는 무관한 독립 프로젝트다.
+
+## 명령어
+
+코어는 의존성이 없다(Python ≥3.9). ML extras는 Python 3.10–3.12 권장.
+
+```bash
+python3 -m venv .venv && source .venv/bin/activate
+pip install -e '.[browser]'                       # 학습 머신은 '.[train]' (CUDA PyTorch 먼저 설치)
+export PLAYWRIGHT_BROWSERS_PATH="$PWD/.venv/browsers"   # 브라우저 명령을 실행하는 터미널마다 필요
+playwright install chromium
+
+# 테스트 (unittest 기반, pytest도 동작). 패키지 미설치 상태면 앞에 PYTHONPATH=src
+python -m unittest discover -s tests -v
+python -m unittest tests.test_core.CoreTests.test_domain_boundary -v      # 단일 테스트
+RUN_BROWSER_TESTS=1 python -m unittest discover -s tests -p test_browser.py -v  # 실제 Chromium 테스트(기본 skip)
+
+# 설치 없이 실행
+PYTHONPATH=src python3 -m webagent.cli <command>
+
+# 파이프라인
+webagent demo                                         # 인메모리 브라우저+스크립트 정책, 배선 확인용
+webagent record --task tasks/github/allra.json --headed --output data/episodes/x.json
+webagent data validate --source data/episodes
+webagent data build --source data/episodes --output data/processed
+webagent train --config configs/train.json            # 또는 scripts/train_gpu.sh (pip freeze·machine.json 기록 후 학습)
+webagent serve --adapter artifacts/github-lora --quantize   # localhost:8080, 직렬 처리
+webagent run --task tasks/github/allra.json --output runs/x/episode.json --max-steps 30
+webagent evaluate --dataset data/processed/test.jsonl
+webagent evaluate --episode runs/x/episode.json --expected <expected 배열이 있는 task JSON>
+```
+
+lint/formatter 설정은 없다.
+
+## 아키텍처
+
+핵심 설계: **수집·학습·런타임이 같은 계약을 공유한다.** `contracts.py`의 `messages()`(프롬프트 형식)와 `validate_action()`(액션 검증)이 세 단계 모두에서 그대로 쓰이므로, 여기를 바꾸면 기존 episode·데이터셋·어댑터와의 호환이 깨진다.
+
+- **액션 루프** (`agent.run`): `browser.observe()` → `messages()` → `policy.predict()` → `validate_action()` → `browser.execute()`. 모델은 한 번에 JSON 액션 하나(`navigate/click/fill/scroll/extract/finish`)를 낸다. 검증 실패·예외는 즉시 `failed`로 종료, `blocked` 관찰은 자동 종료, `max_steps` 초과는 `budget_exhausted`. episode는 학습 데이터와 같은 형태(`steps[].observation/action/records_before`)로 저장된다.
+- **Policy 인터페이스**는 `predict(messages) -> dict` 하나다. `HTTPPolicy`(OpenAI 호환 chat completions, JSON 응답), `ScriptPolicy`(테스트), `cli.HumanPolicy`(record 모드 — 사람이 stdin으로 액션 입력).
+- **Browser 인터페이스**는 `observe()`/`execute(action)`. 실제 구현은 `browser.Browser`(Playwright), 테스트·데모용은 `demo.FixtureBrowser`. 요소 ID는 `snapshot:index` 형식이고 **한 번의 observation에서만 유효**하다(stale ID는 검증에서 거부).
+- **도메인 경계**: `allowed_url`은 정확한 hostname 일치, userinfo 금지, 포트 80/443만 허용(127.0.0.1·localhost 예외). Playwright route가 모든 navigation 요청(리다이렉트·iframe 포함)을 검사한다. 비밀번호 input은 관찰에서 제외.
+- **extract 검증**: 레코드 필드는 정확히 `name,url,description,evidence`. `evidence`는 관찰 텍스트에 그대로 있어야 하고 `name`을 포함해야 한다. 레코드는 URL(끝 `/` 제거) 기준으로 누적된다.
+- **데이터** (`data.py`): `reviewed: true`이고 `complete`로 끝난 episode만 받으며, 레코드 이력을 재생해 일관성을 검증한다. split은 group(조직) 단위로 seed 해시 정렬해 나눈다 — group 최소 3개, 같은 group은 같은 split. `manifest.json`을 실험마다 고정한다.
+- **학습** (`training.py`): 4-bit NF4 + LoRA(rank 16, all-linear). 프롬프트 토큰은 전부 마스킹하고, chat template prefix 불일치나 `max_length` 초과는 잘라내지 않고 **예외**로 실패시킨다. CUDA 필수(Mac에서는 수집·평가만, 학습은 별도 GPU 머신 — `GPU_TRAINING.md`).
+- **평가** (`evaluation.py`): offline은 액션 exact match + invalid 비율, end-to-end는 URL precision/recall·필드 정확도·task success.
+- 무거운 의존성(playwright, torch, transformers 등)은 함수 안에서 지연 import한다. 코어 모듈과 `tests/test_core.py`는 extras 없이 돌아가야 한다.
+
+## 데이터·작업 파일
+
+- `tasks/github/*.json`: `instruction`, `start_url`, `domains`, `group` (평가용이면 `expected`). `allra.json`은 의도적으로 expected가 없다.
+- `data/`, `artifacts/`, `runs/`는 gitignore 대상이다. GPU 머신으로 옮길 때 `data/processed/`(manifest 포함)는 별도 복사해야 한다.
+- `configs/train.json`의 `revision: main`은 재현성을 위해 커밋 해시로 바꾸는 것이 원칙이다.
