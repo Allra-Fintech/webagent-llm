@@ -6,6 +6,7 @@ Every action is still checked with ``validate_action`` before it is returned.
 """
 import json
 import re
+from urllib.parse import urlsplit
 from .contracts import allowed_url, validate_action
 from .outline import FILLABLE, elements
 
@@ -75,7 +76,14 @@ class GuidedRecorder:
             if answer.lower() in ("u", "up"):
                 return "up"
             raise Retry("type d (down) or u (up)")
-        return {"type": "scroll", "direction": self._field("Direction d/u", check, default="d")}
+        direction = self._field("Direction d/u", check, default="d")
+        window, windows = self.observation.get("window", 0), self.observation.get("windows", 1)
+        if (direction == "down" and window >= windows - 1) or (direction == "up" and window == 0):
+            where = "below" if direction == "down" else "above"
+            self.say(f"  ! No more outline lines {where}: everything on this page is already shown.")
+            if not self._field("Scroll anyway, only to load lazy content? (y/N)", _yes_no, default="n"):
+                raise Retry("scroll cancelled")
+        return {"type": "scroll", "direction": direction}
 
     def _finish(self, status=None):
         def check(answer):
@@ -105,11 +113,12 @@ class GuidedRecorder:
         for number, (ref, item) in enumerate(links, 1):
             self.say(f"  {number:>3}. [{ref}] {item['name']}")
         chosen = self._field("Repositories to extract (e.g. 1-10,12)", lambda a: _numbers(a, len(links)))
+        chosen = self._add_similar(links, lines, chosen)
         records = []
         for number in chosen:
             ref, item = links[number - 1]
             index, line = next((n, l) for n, l in enumerate(lines) if l.startswith(f"[{ref}] "))
-            url = line.rsplit(" ", 1)[-1] if line.rsplit(" ", 1)[-1].startswith("http") else ""
+            url = _link_url(lines, ref)
             if not allowed_url(url, self.domains):
                 url = self._field(f"  URL for {item['name']}", self._url_check)
             record = {"name": item["name"], "url": url,
@@ -117,6 +126,33 @@ class GuidedRecorder:
                       "evidence": line.split("] ", 1)[1]}
             records.append(record)
         return {"type": "extract", "records": records}
+
+    def _add_similar(self, links, lines, chosen):
+        """Offer unselected links shaped like the chosen ones (same host and path depth/prefix).
+
+        Demonstrations should extract every visible item in one action; one-per-step
+        extraction teaches the model to exhaust the step budget on long lists.
+        """
+        def shape(number):
+            url = _link_url(lines, links[number - 1][0])
+            if not url:
+                return None
+            parts = urlsplit(url)
+            segments = [s for s in parts.path.split("/") if s]
+            return parts.hostname, len(segments), segments[0] if segments else "", bool(parts.fragment)
+        collected = {r["url"].rstrip("/") for r in self.records}
+        shapes = {shape(n) for n in chosen} - {None}
+        similar = [n for n in range(1, len(links) + 1)
+                   if n not in chosen and shape(n) in shapes
+                   and _link_url(lines, links[n - 1][0]).rstrip("/") not in collected]
+        if not similar:
+            return chosen
+        names = ", ".join(links[n - 1][1]["name"] for n in similar[:8]) + (" …" if len(similar) > 8 else "")
+        self.say(f"  ! {len(similar)} similar links on this view are not selected: {names}")
+        self.say("    Extract every visible item in one action, not one per step.")
+        if self._field("Add them to this extract? (Y/n)", _yes_no, default="y"):
+            return sorted(chosen + similar)
+        return chosen
 
     def _url_check(self, url):
         if not allowed_url(url, self.domains):
@@ -166,6 +202,12 @@ class GuidedRecorder:
             self.say("  → " + json.dumps(action, ensure_ascii=False))
             if self._confirm():
                 return action
+
+
+def _link_url(lines, ref):
+    line = next((l for l in lines if l.startswith(f"[{ref}] ")), "")
+    last = line.rsplit(" ", 1)[-1]
+    return last if last.startswith("http") else ""
 
 
 def _retry(message):

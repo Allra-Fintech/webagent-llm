@@ -56,7 +56,7 @@ Repositories to extract (e.g. 1-10,12): 1-2
     Description: number, exact text, or Enter for none: 2
 ```
 
-Extraction takes name and URL from the chosen link, the description from the numbered text pieces after it (Enter means none; typed text must appear exactly on the page), and uses the link line as evidence. `[d]one` finishes with complete/blocked/failed, `[q]uit` finishes as failed, and `[j]son` accepts a raw action. Evidence validation checks that the excerpt is on the page, not the factual correctness of every field; human review and expected-result evaluation remain necessary.
+Extraction takes name and URL from the chosen link, the description from the numbered text pieces after it (Enter means none; typed text must appear exactly on the page), and uses the link line as evidence. Extract every visible item in one action: if similar links (same host and path shape) are left unselected, the recorder offers to add them. Scrolling when the outline has no more lines in that direction asks for confirmation, since it only helps lazy-loading pages. `[d]one` finishes with complete/blocked/failed, `[q]uit` finishes as failed, and `[j]son` accepts a raw action. Evidence validation checks that the excerpt is on the page, not the factual correctness of every field; human review and expected-result evaluation remain necessary.
 
 Review the full episode and final records, then set `reviewed` to `true` in its JSON. Only reviewed, complete episodes are accepted for training. Do not use success status as a substitute for review.
 

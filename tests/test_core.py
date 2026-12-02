@@ -221,6 +221,31 @@ class RecorderTests(unittest.TestCase):
         self.assertEqual(recorder.predict([])["records"][0]["description"], "Python")
         self.assertTrue(any("must appear exactly" in line for line in said))
 
+    def test_scroll_guard_when_view_cannot_move(self):
+        recorder, said = self.recorder(["s", "", "", "s", "d", "y", ""])   # cancel at guard, then force it
+        self.assertEqual(recorder.predict([]), {"type": "scroll", "direction": "down"})
+        self.assertTrue(any("No more outline lines below" in line for line in said))
+        self.assertTrue(any("scroll cancelled" in line for line in said))
+
+    def test_extract_offers_similar_unselected_links(self):
+        from webagent.record import GuidedRecorder
+        aria = "- main:\n" + "".join(
+            f'  - link "repo-{i}" [ref=e{i}]:\n    - /url: /demo/repo-{i}\n  - text: Description {i}\n' for i in range(3)
+        ) + '  - link "Next page" [ref=e9]:\n    - /url: /orgs/demo/repositories?page=2\n'
+        observation = render({"url": "https://github.com/orgs/demo/repositories", "aria": aria, "blocked": False})
+        collected = [{"name": "repo-2", "url": "https://github.com/demo/repo-2"}]
+
+        def extract(answers):
+            answers, said = iter(answers), []
+            recorder = GuidedRecorder(ask=lambda p: next(answers), say=said.append)
+            recorder.set_context(observation, ["github.com"], collected)
+            return recorder.predict([]), said
+        action, said = extract(["e", "1", "", "1", "1", "y"])      # accept: adds repo-1 only (repo-2 collected)
+        self.assertEqual([r["name"] for r in action["records"]], ["repo-0", "repo-1"])
+        self.assertTrue(any("1 similar links" in line and "repo-1" in line for line in said))
+        action, _ = extract(["e", "1", "n", "1", "y"])             # decline: keeps the single selection
+        self.assertEqual([r["name"] for r in action["records"]], ["repo-0"])
+
     def test_recorded_episode_builds(self):
         from webagent.data import validate_episode
         from webagent.record import GuidedRecorder
