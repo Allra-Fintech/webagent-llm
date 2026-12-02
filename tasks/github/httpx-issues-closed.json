@@ -1,0 +1,9 @@
+{
+  "instruction": "List the closed issues shown on the first page of the Closed tab for encode/httpx. Extract number, title, URL, and state. Do not open further pages.",
+  "record_type": "issue",
+  "start_url": "https://github.com/encode/httpx/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode"
+}

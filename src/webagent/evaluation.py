@@ -1,18 +1,20 @@
-"""Offline action scoring and end-to-end repository metrics."""
+"""Offline action scoring and end-to-end record metrics."""
 import json
 from pathlib import Path
+from .schemas import compared_fields
 
 
-def score_records(actual, expected):
+def score_records(actual, expected, record_type=None):
     def keyed(records):
         return {r["url"].rstrip("/"): r for r in records}
     a, e = keyed(actual), keyed(expected)
     common = set(a) & set(e)
-    matches = sum(a[url].get(field) == e[url].get(field) for url in common for field in ("name", "description"))
+    fields = compared_fields(record_type)
+    matches = sum(a[url].get(field) == e[url].get(field) for url in common for field in fields)
     return {"precision": len(common)/len(a) if a else float(not e),
             "recall": len(common)/len(e) if e else 1.0,
-            "field_accuracy": matches/(2*len(e)) if e else float(not a),
-            "exact_records": set(a) == set(e) and matches == 2*len(e)}
+            "field_accuracy": matches/(len(fields)*len(e)) if e else float(not a),
+            "exact_records": set(a) == set(e) and matches == len(fields)*len(e)}
 
 
 def offline(dataset, policy):
@@ -23,7 +25,7 @@ def offline(dataset, policy):
         prompt, expected = row["messages"][:-1], json.loads(row["messages"][-1]["content"])
         total += 1
         try:
-            actual = validate_action(policy.predict(prompt), row["observation"], row["domains"])
+            actual = validate_action(policy.predict(prompt), row["observation"], row["domains"], row.get("record_type"))
             exact += actual == expected
         except Exception:
             invalid += 1

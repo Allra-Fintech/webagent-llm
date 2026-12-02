@@ -28,7 +28,7 @@ def validate_episode(episode):
         if observation["window"] != step["window"]:
             raise ValueError(f"Step {number}: outline window no longer exists under current rules")
         try:
-            validate_action(step["action"], observation, episode["domains"])
+            validate_action(step["action"], observation, episode["domains"], episode.get("record_type"))
         except ValueError as exc:
             raise ValueError(f"Step {number}: {exc} (under current outline rules)") from exc
         observations.append(observation)
@@ -59,10 +59,11 @@ def build(source, output, seed="42"):
         split = assignment[episode["group"]]
         manifest.append({"file": str(path), "sha256": hashlib.sha256(path.read_bytes()).hexdigest(), "group": episode["group"], "split": split})
         for step, observation in zip(episode["steps"], observations[str(path)]):
-            prompt = messages(episode["task"], observation, step["records_before"], episode["domains"])
+            prompt = messages(episode["task"], observation, step["records_before"], episode["domains"], episode.get("record_type"))
             prompt.append({"role": "assistant", "content": json.dumps(step["action"], ensure_ascii=False)})
             # observation/domains let offline evaluation validate predictions; training reads only messages.
-            rows[split].append({"messages": prompt, "observation": observation, "domains": episode["domains"]})
+            rows[split].append({"messages": prompt, "observation": observation, "domains": episode["domains"],
+                                "record_type": episode.get("record_type")})
     for split, items in rows.items():
         (target / (split + ".jsonl")).write_text("".join(json.dumps(row, ensure_ascii=False) + "\n" for row in items))
     (target / "manifest.json").write_text(json.dumps({"seed": seed, "outline_hash": rules_hash(), "episodes": manifest}, indent=2) + "\n")

@@ -1,0 +1,9 @@
+{
+  "instruction": "List all open issues of encode/httpx. Extract number, title, URL, and state. Check all result pages.",
+  "record_type": "issue",
+  "start_url": "https://github.com/encode/httpx/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode"
+}

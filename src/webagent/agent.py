@@ -5,14 +5,16 @@ from datetime import datetime, timezone
 from pathlib import Path
 from .contracts import messages, validate_action
 from .outline import render, rules_hash
+from .schemas import DEFAULT, schema
 
 
-def run(browser, policy, task, domains, max_steps=30, group="unknown"):
+def run(browser, policy, task, domains, max_steps=30, group="unknown", record_type=None):
     """Each step stores the raw snapshot plus the outline window it was shown.
 
     ``scroll`` moves the outline window (and wheels the page for lazy content);
     any other page-changing action resets it to the top.
     """
+    schema(record_type)  # fail fast on an unknown type
     records, steps = {}, []
     started = time.monotonic()
     status, error = "budget_exhausted", None
@@ -26,13 +28,13 @@ def run(browser, policy, task, domains, max_steps=30, group="unknown"):
                 break
             observation = render(snapshot, window)
             window = observation["window"]
-            prompt = messages(task, observation, list(records.values()), domains)
+            prompt = messages(task, observation, list(records.values()), domains, record_type)
             if hasattr(policy, "set_context"):  # interactive recorder needs the structured view
-                policy.set_context(observation, domains, list(records.values()))
+                policy.set_context(observation, domains, list(records.values()), record_type)
             action = policy.predict(prompt)
             steps.append({"snapshot": snapshot, "window": window, "action": action,
                           "records_before": list(records.values())})
-            validate_action(action, observation, domains)
+            validate_action(action, observation, domains, record_type)
             if action["type"] == "finish":
                 status = action["status"]
                 break
@@ -49,7 +51,7 @@ def run(browser, policy, task, domains, max_steps=30, group="unknown"):
             status, error = "failed", f"{type(exc).__name__}: {exc}"
             break
     return {"version": 2, "outline_hash": rules_hash(), "created_at": datetime.now(timezone.utc).isoformat(),
-            "last_snapshot": last_snapshot, "task": task, "group": group, "domains": domains,
+            "last_snapshot": last_snapshot, "task": task, "record_type": record_type or DEFAULT, "group": group, "domains": domains,
             "steps": steps, "records": list(records.values()), "status": status,
             "error": error, "elapsed_seconds": time.monotonic() - started, "reviewed": False}
 

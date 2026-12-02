@@ -1,0 +1,9 @@
+{
+  "instruction": "List the releases on the first releases page of pallets/click. Extract tag, title, and URL. Do not open further pages.",
+  "record_type": "release",
+  "start_url": "https://github.com/pallets/click",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pallets"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "List all open pull requests of pallets/flask. Extract number, title, URL, and state.",
+  "record_type": "pull_request",
+  "start_url": "https://github.com/pallets/flask",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pallets"
+}

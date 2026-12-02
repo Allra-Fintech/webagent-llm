@@ -1,0 +1,9 @@
+{
+  "instruction": "List the files and folders directly inside src/requests in psf/requests. Extract name, URL, and whether each is a file or folder.",
+  "record_type": "file",
+  "start_url": "https://github.com/psf/requests",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "List the releases shown on the first releases page of toss/es-toolkit. Extract tag, title, and URL. Do not open further pages.",
+  "record_type": "release",
+  "start_url": "https://github.com/toss/es-toolkit/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss"
+}

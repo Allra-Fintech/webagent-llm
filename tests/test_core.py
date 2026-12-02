@@ -256,5 +256,92 @@ class RecorderTests(unittest.TestCase):
         self.assertEqual(len(validate_episode(dict(episode, reviewed=True))), 3)
 
 
+ISSUES = """- main:
+  - link "Crash on empty input" [ref=e1]:
+    - /url: /pallets/click/issues/12
+  - text: "#12 · opened 2 days ago"
+  - link "Docs typo" [ref=e2]:
+    - /url: /pallets/click/issues/13
+  - text: "#13 · opened 3 days ago"
+  - link "Next" [ref=e3]:
+    - /url: /pallets/click/issues?page=2
+"""
+FILES = """- main:
+  - link "docs, (Directory)" [ref=e1]:
+    - /url: /psf/requests/tree/main/docs
+  - link "setup.py, (File)" [ref=e2]:
+    - /url: /psf/requests/blob/main/setup.py
+"""
+
+
+class RecordTypeTests(unittest.TestCase):
+    issue = {"number": 12, "title": "Crash on empty input", "url": "https://github.com/pallets/click/issues/12",
+             "state": "open", "evidence": 'link "Crash on empty input" https://github.com/pallets/click/issues/12'}
+
+    def observation(self, aria, url="https://github.com/pallets/click/issues"):
+        return render({"url": url, "aria": aria, "blocked": False})
+
+    def test_issue_record_validation(self):
+        observation = self.observation(ISSUES)
+        validate_action({"type": "extract", "records": [self.issue]}, observation, ["github.com"], "issue")
+        for bad in ({"state": "merged"}, {"number": "12"}, {"number": True}, {"title": "Other"}, {"description": None}):
+            with self.assertRaises(ValueError, msg=bad):
+                validate_action({"type": "extract", "records": [dict(self.issue, **bad)]}, observation, ["github.com"], "issue")
+        with self.assertRaises(ValueError):   # repository schema rejects issue fields
+            validate_action({"type": "extract", "records": [self.issue]}, observation, ["github.com"])
+        with self.assertRaisesRegex(ValueError, "Unknown record_type"):
+            validate_action({"type": "extract", "records": [self.issue]}, observation, ["github.com"], "commit")
+
+    def test_prompt_describes_record_type(self):
+        from webagent.contracts import messages
+        system = messages("t", self.observation(ISSUES), [], ["github.com"], "pull_request")[0]["content"]
+        self.assertIn('"state":"open"', system)
+        self.assertIn("state (open|closed|merged)", system)
+        self.assertNotIn("description", system)
+
+    def test_recorder_issue_extract(self):
+        from webagent.record import GuidedRecorder
+        answers = iter(["e", "1", "", "c", ""])          # pick 1, accept similar #13, state closed for all
+        recorder = GuidedRecorder(ask=lambda p: next(answers), say=lambda *_: None)
+        recorder.set_context(self.observation(ISSUES), ["github.com"], [], "issue")
+        records = recorder.predict([])["records"]
+        self.assertEqual([(r["number"], r["state"]) for r in records], [(12, "closed"), (13, "closed")])
+        self.assertEqual(records[0], dict(self.issue, state="closed"))
+
+    def test_recorder_file_extract_guesses_kind(self):
+        from webagent.record import GuidedRecorder
+        answers = iter(["e", "1-2", "each", "", "", ""])   # per item: accept guessed folder, file
+        recorder = GuidedRecorder(ask=lambda p: next(answers), say=lambda *_: None)
+        recorder.set_context(self.observation(FILES, "https://github.com/psf/requests"), ["github.com"], [], "file")
+        records = recorder.predict([])["records"]
+        self.assertEqual([(r["name"], r["type"]) for r in records], [("docs", "folder"), ("setup.py", "file")])
+        self.assertEqual(records[1]["evidence"], 'link "setup.py, (File)" https://github.com/psf/requests/blob/main/setup.py')
+
+    def test_recorder_release_takes_tag_from_url(self):
+        from webagent.record import GuidedRecorder
+        aria = '- main:\n  - link "Version 2.0" [ref=e1]:\n    - /url: /o/r/releases/tag/v2.0.0\n'
+        answers = iter(["e", "1", ""])
+        recorder = GuidedRecorder(ask=lambda p: next(answers), say=lambda *_: None)
+        recorder.set_context(self.observation(aria, "https://github.com/o/r/releases"), ["github.com"], [], "release")
+        record = recorder.predict([])["records"][0]
+        self.assertEqual(list(record), ["tag", "title", "url", "evidence"])
+        self.assertEqual((record["tag"], record["title"]), ("v2.0.0", "Version 2.0"))
+
+    def test_issue_episode_builds_and_scores(self):
+        from webagent.data import validate_episode
+
+        class Issues(FixtureBrowser):
+            def observe(self):
+                return {"url": "https://github.com/pallets/click/issues", "aria": ISSUES, "blocked": False}
+        episode = run(Issues(), ScriptPolicy([{"type": "extract", "records": [self.issue]},
+                                              {"type": "finish", "status": "complete"}]),
+                      "List open issues", ["github.com"], group="pallets", record_type="issue")
+        self.assertEqual((episode["status"], episode["record_type"]), ("complete", "issue"), episode["error"])
+        self.assertEqual(len(validate_episode(dict(episode, reviewed=True))), 2)
+        expected = [{k: v for k, v in self.issue.items() if k != "evidence"}]
+        self.assertTrue(score_records(episode["records"], expected, "issue")["exact_records"])
+        self.assertFalse(score_records([dict(self.issue, state="closed")], expected, "issue")["exact_records"])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -49,7 +49,8 @@ def main():
             policy = GuidedRecorder() if args.command == "record" else HTTPPolicy(args.endpoint, args.model)
             with Browser(task["domains"], args.headed) as browser:
                 browser.open(task["start_url"])
-                episode = run(browser, policy, task["instruction"], task["domains"], args.max_steps, task["group"])
+                episode = run(browser, policy, task["instruction"], task["domains"], args.max_steps, task["group"],
+                              task.get("record_type"))
             episode["task_file"] = args.task
             if args.command == "run":
                 episode["inference"] = {"endpoint": args.endpoint, "model": args.model}
@@ -84,7 +85,7 @@ def main():
             elif args.episode and args.expected and not args.dataset:
                 episode = json.loads(Path(args.episode).read_text())
                 expected = json.loads(Path(args.expected).read_text())["expected"]
-                report = score_records(episode["records"], expected)
+                report = score_records(episode["records"], expected, episode.get("record_type"))
                 report["task_success"] = episode["status"] == "complete" and report["exact_records"]
             else:
                 raise ValueError("Use --dataset OR --episode with --expected")

@@ -6,9 +6,10 @@ Every action is still checked with ``validate_action`` before it is returned.
 """
 import json
 import re
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urlsplit
 from .contracts import allowed_url, validate_action
 from .outline import FILLABLE, elements
+from .schemas import schema
 
 MENU = "[c]lick  [f]ill  [n]avigate  [s]croll  [e]xtract  [d]one  [q]uit  [j]son"
 
@@ -21,9 +22,11 @@ class GuidedRecorder:
     def __init__(self, ask=input, say=print):
         self.ask, self.say = ask, say
         self.observation, self.domains, self.records, self.step = None, [], [], 0
+        self.record_type = None
 
-    def set_context(self, observation, domains, records):
+    def set_context(self, observation, domains, records, record_type=None):
         self.observation, self.domains, self.records = observation, domains, records
+        self.record_type = record_type
 
     # -- prompting helpers -------------------------------------------------
     def _field(self, question, check, default=None):
@@ -105,6 +108,7 @@ class GuidedRecorder:
         return self._field("Action JSON", check)
 
     def _extract(self):
+        spec = schema(self.record_type)
         lines = self.observation["text"].splitlines()
         links = [(i, e) for i, e in elements(self.observation).items() if e["role"] == "link"]
         if not links:
@@ -112,23 +116,49 @@ class GuidedRecorder:
         self.say("  Links in this view:")
         for number, (ref, item) in enumerate(links, 1):
             self.say(f"  {number:>3}. [{ref}] {item['name']}")
-        chosen = self._field("Repositories to extract (e.g. 1-10,12)", lambda a: _numbers(a, len(links)))
+        kind = (self.record_type or "repository").replace("_", " ")
+        chosen = self._field(f"Which links are {kind} records? (e.g. 1-10,12)", lambda a: _numbers(a, len(links)))
         chosen = self._add_similar(links, lines, chosen)
-        records = []
-        for number in chosen:
-            ref, item = links[number - 1]
-            index, line = next((n, l) for n, l in enumerate(lines) if l.startswith(f"[{ref}] "))
-            url = _link_url(lines, ref)
-            if not allowed_url(url, self.domains):
-                url = self._field(f"  URL for {item['name']}", self._url_check)
-            record = {"name": item["name"], "url": url,
-                      "description": self._description(item["name"], lines, index),
-                      "evidence": line.split("] ", 1)[1]}
-            records.append(record)
-        return {"type": "extract", "records": records}
+        shared = {}
+        for field, options in spec["fields"].items():
+            if isinstance(options, list):
+                shared[field] = self._field(f"{field} for all selected ({'/'.join(options)}, or 'each' to ask per item)",
+                                            lambda a, o=options: _choice(a, o + ["each"]), default=options[0])
+        return {"type": "extract", "records": [self._record(spec, links[n - 1], lines, shared) for n in chosen]}
+
+    def _record(self, spec, link, lines, shared):
+        ref, item = link
+        index, line = next((n, l) for n, l in enumerate(lines) if l.startswith(f"[{ref}] "))
+        name, hint = _strip_kind(item["name"])
+        url = _link_url(lines, ref)
+        record = {}
+        tag = re.search(r"/releases/tag/([^/?#]+)", url)
+        if self.record_type == "release" and tag:
+            # GitHub release links show the release title; the tag is in the URL.
+            record["tag"], record["title"] = unquote(tag[1]), name
+        for field, kind in spec["fields"].items():
+            if field in record:
+                continue
+            if field == spec["label"]:
+                record[field] = name
+            elif kind == "url":
+                record[field] = url if allowed_url(url, self.domains) else self._field(f"  URL for {name}", self._url_check)
+            elif kind == "int":
+                found = re.search(r"/(\d+)(?:[/?#]|$)", url)
+                record[field] = int(found[1]) if found else self._field(f"  {field} for {name}", _integer)
+            elif isinstance(kind, list):
+                value = shared[field]
+                if value == "each":
+                    guess = hint if hint in kind else kind[0]
+                    value = self._field(f"  {field} for {name} ({'/'.join(kind)})", lambda a, o=kind: _choice(a, o), default=guess)
+                record[field] = value
+            else:
+                record[field] = self._text_piece(name, field, lines, index, optional=kind == "text?")
+        record["evidence"] = line.split("] ", 1)[1]
+        return {field: record[field] for field in [*spec["fields"], "evidence"]}
 
     def _add_similar(self, links, lines, chosen):
-        """Offer unselected links shaped like the chosen ones (same host and path depth/prefix).
+        """Offer unselected links shaped like the chosen ones (same host and parent path).
 
         Demonstrations should extract every visible item in one action; one-per-step
         extraction teaches the model to exhaust the step budget on long lists.
@@ -139,7 +169,7 @@ class GuidedRecorder:
                 return None
             parts = urlsplit(url)
             segments = [s for s in parts.path.split("/") if s]
-            return parts.hostname, len(segments), segments[0] if segments else "", bool(parts.fragment)
+            return parts.hostname, tuple(segments[:-1]), bool(parts.fragment)
         collected = {r["url"].rstrip("/") for r in self.records}
         shapes = {shape(n) for n in chosen} - {None}
         similar = [n for n in range(1, len(links) + 1)
@@ -159,23 +189,26 @@ class GuidedRecorder:
             raise Retry(f"URL must be http(s) on: {', '.join(self.domains)}")
         return url
 
-    def _description(self, name, lines, index):
-        """Offer the text pieces following the link line; Enter means none."""
+    def _text_piece(self, name, field, lines, index, optional):
+        """Offer the text pieces following the link line; Enter means none when optional."""
         following = lines[index + 1] if index + 1 < len(lines) else ""
         pieces = [] if following.startswith(("[", "#", "…")) else following.split(" · ")
         self.say(f"  {name}: " + "  ".join(f"{n}) {p}" for n, p in enumerate(pieces, 1)) if pieces else f"  {name}: (no text after link)")
 
         def check(answer):
             if answer in ("", "-"):
-                return None
-            if answer.isdigit():
+                if optional:
+                    return None
+                raise Retry(f"{field} is required")
+            if answer.isdigit() and pieces:
                 if not 1 <= int(answer) <= len(pieces):
                     raise Retry(f"choose 1-{len(pieces)}")
                 return pieces[int(answer) - 1]
             if answer not in self.observation["text"]:
-                raise Retry("typed description must appear exactly in the page")
+                raise Retry(f"typed {field} must appear exactly in the page")
             return answer
-        return self._field("    Description: number, exact text, or Enter for none", check, default="")
+        hint = "number, exact text, or Enter for none" if optional else "number or exact text"
+        return self._field(f"    {field.capitalize()}: {hint}", check, default="" if optional else None)
 
     # -- policy interface --------------------------------------------------
     def predict(self, messages):
@@ -195,7 +228,7 @@ class GuidedRecorder:
             key = self._field(MENU, lambda a: a[:1].lower() if a[:1].lower() in handlers else _retry("unknown choice"))
             try:
                 action = handlers[key]()
-                validate_action(action, self.observation, self.domains)
+                validate_action(action, self.observation, self.domains, self.record_type)
             except (Retry, ValueError) as exc:
                 self.say(f"  ✗ {exc}")
                 continue
@@ -208,6 +241,31 @@ def _link_url(lines, ref):
     line = next((l for l in lines if l.startswith(f"[{ref}] ")), "")
     last = line.rsplit(" ", 1)[-1]
     return last if last.startswith("http") else ""
+
+
+def _strip_kind(name):
+    """GitHub file lists name links like "setup.py, (File)"; split off the kind hint."""
+    match = re.fullmatch(r"(.*), \((File|Directory)\)", name)
+    if not match:
+        return name, None
+    return match[1], "file" if match[2] == "File" else "folder"
+
+
+def _choice(answer, options):
+    """Accept an option by full name or by an unambiguous prefix (c → closed)."""
+    answer = answer.lower()
+    if answer in options:
+        return answer
+    matches = [o for o in options if answer and o.startswith(answer)]
+    if len(matches) == 1:
+        return matches[0]
+    raise Retry(f"choose one of: {', '.join(options)}")
+
+
+def _integer(answer):
+    if not answer.isdigit():
+        raise Retry("type a whole number")
+    return int(answer)
 
 
 def _retry(message):

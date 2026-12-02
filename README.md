@@ -38,6 +38,20 @@ The demo uses an in-memory browser and scripted policy. It proves the pipeline w
 - `tasks/github/`: task definitions and fixture expectations.
 - `tests/`: dependency-free regression tests and optional real-browser tests.
 
+## Record types
+
+A task chooses what it extracts with `record_type` (default `repository`). Types are defined in `src/webagent/schemas.py`; the system prompt, action validation, recorder questions, and evaluation fields all follow the type.
+
+| `record_type` | Fields (plus `evidence`) | Example task |
+|---|---|---|
+| `repository` | name, url, description (nullable) | `tasks/github/allra.json` |
+| `issue` | number, title, url, state (open/closed) | `tasks/github/httpx-issues-open.json` |
+| `pull_request` | number, title, url, state (open/closed/merged) | `tasks/github/flask-prs-open.json` |
+| `release` | tag, title (nullable), url | `tasks/github/click-releases.json` |
+| `file` | name, url, type (file/folder) | `tasks/github/requests-src-files.json` |
+
+`evidence` must be exact outline text containing the type's label field (name, title, or tag). Records are identified by URL.
+
 ## 1. Collect reviewed demonstrations
 
 ```bash
@@ -51,12 +65,12 @@ The recorder prints the page outline, then asks for an action and one question p
   Links in this view:
     1. [e216] webagent-llm
     2. [e257] homebrew-tap
-Repositories to extract (e.g. 1-10,12): 1-2
+Which links are repository records? (e.g. 1-10,12): 1-2
   webagent-llm: 1) Public  2) Local 4B website agent and GPU training toolkit  3) Python
     Description: number, exact text, or Enter for none: 2
 ```
 
-Extraction takes name and URL from the chosen link, the description from the numbered text pieces after it (Enter means none; typed text must appear exactly on the page), and uses the link line as evidence. Extract every visible item in one action: if similar links (same host and path shape) are left unselected, the recorder offers to add them. Scrolling when the outline has no more lines in that direction asks for confirmation, since it only helps lazy-loading pages. `[d]one` finishes with complete/blocked/failed, `[q]uit` finishes as failed, and `[j]son` accepts a raw action. Evidence validation checks that the excerpt is on the page, not the factual correctness of every field; human review and expected-result evaluation remain necessary.
+Extraction takes the label (name, title, …) and URL from the chosen link, numbers such as issue numbers from the URL, optional text fields from the numbered text pieces after the link (Enter means none; typed text must appear exactly on the page), and uses the link line as evidence. Choice fields such as `state` are asked once for the whole selection (or `each` per item). On GitHub, release tags come from `/releases/tag/<tag>` URLs and file-list names drop the `, (File)`/`, (Directory)` suffix, which also preselects file or folder. Extract every visible item in one action: if similar links (same host and path shape) are left unselected, the recorder offers to add them. Scrolling when the outline has no more lines in that direction asks for confirmation, since it only helps lazy-loading pages. `[d]one` finishes with complete/blocked/failed, `[q]uit` finishes as failed, and `[j]son` accepts a raw action. Evidence validation checks that the excerpt is on the page, not the factual correctness of every field; human review and expected-result evaluation remain necessary.
 
 Review the full episode and final records, then set `reviewed` to `true` in its JSON. Only reviewed, complete episodes are accepted for training. Do not use success status as a substitute for review.
 

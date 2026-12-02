@@ -1,0 +1,9 @@
+{
+  "instruction": "List the files and folders at the top level of the fastapi/typer repository. Extract name, URL, and whether each is a file or folder.",
+  "record_type": "file",
+  "start_url": "https://github.com/fastapi/typer",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi"
+}

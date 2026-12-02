@@ -1,0 +1,9 @@
+{
+  "instruction": "List every open issue of the pallets/flask repository. Extract number, title, URL, and state.",
+  "record_type": "issue",
+  "start_url": "https://github.com/pallets/flask",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pallets"
+}
