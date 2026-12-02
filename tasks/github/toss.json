@@ -1,0 +1,8 @@
+{
+  "instruction": "List all public repositories for toss. Extract name, URL, and description; use null if the description is not displayed. Check all result pages.",
+  "start_url": "https://github.com/toss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss"
+}

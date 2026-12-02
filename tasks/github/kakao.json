@@ -1,0 +1,8 @@
+{
+  "instruction": "Collect every public repository of the kakao organization. Extract name, URL, and description; use null if the description is not displayed. Check all result pages.",
+  "start_url": "https://github.com/orgs/kakao/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao"
+}

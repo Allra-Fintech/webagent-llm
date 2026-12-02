@@ -1,0 +1,8 @@
+{
+  "instruction": "List all public repositories for the fastapi organization. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi"
+}

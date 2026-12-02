@@ -1,0 +1,8 @@
+{
+  "instruction": "Search the public repositories of psf for \"kotlin\" and list every result. Extract name, URL, and description; use null if the description is not displayed. If nothing matches, finish without extracting.",
+  "start_url": "https://github.com/orgs/psf/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf"
+}

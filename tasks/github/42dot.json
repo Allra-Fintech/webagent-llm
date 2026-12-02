@@ -1,0 +1,8 @@
+{
+  "instruction": "List every public repository of 42dot. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/42dot",
+  "domains": [
+    "github.com"
+  ],
+  "group": "42dot"
+}

@@ -1,0 +1,8 @@
+{
+  "instruction": "Search the public repositories of buzzvil for \"sdk\" and list every result. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/buzzvil/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil"
+}
