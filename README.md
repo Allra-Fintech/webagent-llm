@@ -1,4 +1,4 @@
-# Tiny Webagent
+# webagent-llm
 
 A local website-agent toolkit for collecting demonstrations, fine-tuning a 4B model, evaluating predictions, and executing browser tasks. GitHub public organization repositories are the first supported extraction schema.
 

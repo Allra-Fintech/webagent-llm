@@ -21,7 +21,7 @@ For example, after replacing the host and destination:
 ```bash
 rsync -av --exclude '.git' --exclude '.venv' --exclude '__pycache__' \
   --exclude 'runs' --exclude 'artifacts' \
-  ./ USER@GPU_HOST:~/tiny-llm/
+  ./ USER@GPU_HOST:~/webagent-llm/
 ```
 
 Review demonstrations for private page content before transferring them. If you use a Git remote instead, clone the source there and separately copy `data/processed/`.
@@ -31,7 +31,7 @@ Review demonstrations for private page content before transferring them. If you 
 Use Python 3.10–3.12 and a driver-compatible CUDA build of PyTorch. Select that build using the [official PyTorch installer](https://pytorch.org/get-started/locally/), then install this project's training extras:
 
 ```bash
-cd ~/tiny-llm
+cd ~/webagent-llm
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
@@ -81,7 +81,7 @@ This preserves localhost binding on the inference server. The Mac sends page obs
 
 ```bash
 # Run on the Mac:
-rsync -av USER@GPU_HOST:~/tiny-llm/artifacts/github-lora/ artifacts/github-lora/
+rsync -av USER@GPU_HOST:~/webagent-llm/artifacts/github-lora/ artifacts/github-lora/
 ```
 
 A LoRA adapter alone is not a standalone model. It needs the matching base weights. This project's built-in quantized serving path requires NVIDIA CUDA. For inference directly on Apple Silicon, merge/export on the GPU machine and convert to the format required by your chosen local server, or continue using the SSH tunnel. Conversion tools are not bundled here.
