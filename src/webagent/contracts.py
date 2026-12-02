@@ -66,6 +66,20 @@ Finish only after requested records have been extracted and all relevant pages c
 """
 
 
+def require_progress(action, records):
+    """Reject an extract that adds no new or changed record.
+
+    A model that repeats the same extract never leaves the page; failing fast
+    beats burning the whole step budget. ``records`` are the ones collected so
+    far (their ``source_url`` bookkeeping field is ignored).
+    """
+    if action.get("type") != "extract":
+        return
+    known = {r["url"].rstrip("/"): {k: v for k, v in r.items() if k != "source_url"} for r in records}
+    if all(known.get(r["url"].rstrip("/")) == r for r in action["records"]):
+        raise ValueError("extract adds no new or changed records; scroll, open the full list or finish")
+
+
 def system_prompt(record_type=None):
     extract, fields = describe(record_type)
     return SYSTEM.format(extract=extract, fields=fields)

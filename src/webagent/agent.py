@@ -3,7 +3,7 @@ import json
 import time
 from datetime import datetime, timezone
 from pathlib import Path
-from .contracts import messages, validate_action
+from .contracts import messages, require_progress, validate_action
 from .outline import render, rules_hash
 from .schemas import DEFAULT, schema
 
@@ -35,6 +35,7 @@ def run(browser, policy, task, domains, max_steps=30, group="unknown", record_ty
             steps.append({"snapshot": snapshot, "window": window, "action": action,
                           "records_before": list(records.values())})
             validate_action(action, observation, domains, record_type)
+            require_progress(action, list(records.values()))
             if action["type"] == "finish":
                 status = action["status"]
                 break

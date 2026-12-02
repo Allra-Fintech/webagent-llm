@@ -19,7 +19,7 @@ playwright install chromium
 
 # 테스트 (unittest 기반, pytest도 동작). 패키지 미설치 상태면 앞에 PYTHONPATH=src
 python -m unittest discover -s tests -v
-python -m unittest tests.test_core.CoreTests.test_domain_boundary -v      # 단일 테스트
+python -m unittest discover -s tests -p test_core.py -k test_domain_boundary -v   # 단일 테스트 (tests는 패키지가 아니라 discover 필요)
 RUN_BROWSER_TESTS=1 python -m unittest discover -s tests -p test_browser.py -v  # 실제 Chromium 테스트(기본 skip)
 
 # 설치 없이 실행
@@ -31,8 +31,10 @@ webagent record --task tasks/github/allra.json --headed --output data/episodes/x
 webagent data validate --source data/episodes
 webagent data build --source data/episodes --output data/processed
 webagent train --config configs/train.json            # 또는 scripts/train_gpu.sh (pip freeze·machine.json 기록 후 학습)
-webagent serve --adapter artifacts/github-lora --quantize   # localhost:8080, 직렬 처리
-webagent run --task tasks/github/allra.json --output runs/x/episode.json --max-steps 30
+scripts/export_gguf.sh artifacts/github-lora artifacts/gguf/github-agent-q8_0.gguf   # 병합(CPU) → GGUF Q8_0 (PYTHON·LLAMA_CPP 환경변수)
+llama-server -m artifacts/gguf/github-agent-q8_0.gguf --jinja -c 16384 -ngl 99 --parallel 1 --host 127.0.0.1 --port 8090   # 기본 서빙
+webagent serve --adapter artifacts/github-lora --quantize   # 대안: 내장 Transformers 서버, localhost:8080, 직렬 처리
+webagent run --task tasks/github/allra.json --output runs/x/episode.json --max-steps 30 --endpoint http://localhost:8090/v1/chat/completions
 webagent evaluate --dataset data/processed/test.jsonl
 webagent evaluate --episode runs/x/episode.json --expected <expected 배열이 있는 task JSON>
 ```
@@ -43,7 +45,7 @@ lint/formatter 설정은 없다.
 
 핵심 설계: **수집·학습·런타임이 같은 계약을 공유한다.** `contracts.py`의 `messages()`(프롬프트 형식)와 `validate_action()`(액션 검증)이 세 단계 모두에서 그대로 쓰이므로, 여기를 바꾸면 기존 episode·데이터셋·어댑터와의 호환이 깨진다.
 
-- **액션 루프** (`agent.run`): `browser.observe()`(raw snapshot) → `outline.render()` → `messages()` → `policy.predict()` → `validate_action()` → `browser.execute()`. 모델은 한 번에 JSON 액션 하나(`navigate/click/fill/scroll/extract/finish`)를 낸다. 검증 실패·예외는 즉시 `failed`로 종료, `blocked` 관찰은 자동 종료, `max_steps` 초과는 `budget_exhausted`. episode(version 2)는 `steps[].snapshot`(raw ARIA)·`window`·`action`·`records_before`를 저장하고, 모델이 본 outline은 저장하지 않고 다시 만든다.
+- **액션 루프** (`agent.run`): `browser.observe()`(raw snapshot) → `outline.render()` → `messages()` → `policy.predict()` → `validate_action()` → `browser.execute()`. 모델은 한 번에 JSON 액션 하나(`navigate/click/fill/scroll/extract/finish`)를 낸다. 검증 실패·예외는 즉시 `failed`로 종료(새 레코드를 하나도 추가하지 않는 extract도 `contracts.require_progress`가 거부 — 같은 extract를 반복하는 루프 방지. 녹화기·`data build`에도 같은 규칙), `blocked` 관찰은 자동 종료, `max_steps` 초과는 `budget_exhausted`. episode(version 2)는 `steps[].snapshot`(raw ARIA)·`window`·`action`·`records_before`를 저장하고, 모델이 본 outline은 저장하지 않고 다시 만든다.
 - **Policy 인터페이스**는 `predict(messages) -> dict` 하나다. `HTTPPolicy`(OpenAI 호환 chat completions, JSON 응답), `ScriptPolicy`(테스트), `record.GuidedRecorder`(record 모드 — 메뉴로 액션을 고르고 필드마다 묻고 바로 검증한다. 선택적 `set_context(observation, domains, records)` 훅으로 agent가 현재 outline을 넘겨준다).
 - **Browser 인터페이스**는 `observe()`/`execute(action)`. 실제 구현은 `browser.Browser`(Playwright), 테스트·데모용은 `demo.FixtureBrowser`. 요소 ID는 Playwright aria ref(`e44`, 프레임이 바뀌면 `f2e44`)이고 `page.locator("aria-ref=…")`로 찾는다. 검증은 현재 outline에 그 ID가 있는지로 하므로 다른 창(window)이나 이전 페이지의 ID는 거부된다.
 - **도메인 경계**: `allowed_url`은 정확한 hostname 일치, userinfo 금지, 포트 80/443만 허용(127.0.0.1·localhost 예외). Playwright route가 모든 navigation 요청(리다이렉트·iframe 포함)을 검사한다. 비밀번호 input은 관찰에서 제외.
@@ -52,6 +54,7 @@ lint/formatter 설정은 없다.
 - **extract 검증**: 필드는 스키마와 정확히 같아야 하고(`evidence` 포함), `evidence`는 현재 outline 텍스트에 그대로 있어야 하며 label 필드(name/title/tag) 값을 포함해야 한다. 레코드는 URL(끝 `/` 제거) 기준으로 누적된다.
 - **데이터** (`data.py`): `reviewed: true`이고 `complete`로 끝난 episode만 받으며, 레코드 이력을 재생해 일관성을 검증한다. split은 group(조직) 단위로 seed 해시 정렬해 나눈다 — group 최소 3개, 같은 group은 같은 split. `manifest.json`을 실험마다 고정한다.
 - **학습** (`training.py`): 4-bit NF4 + LoRA(rank 16, all-linear). 프롬프트 토큰은 전부 마스킹하고, chat template prefix 불일치나 `max_length` 초과는 잘라내지 않고 **예외**로 실패시킨다. `collate`가 `logits_to_keep`으로 답변 토큰 위치만 vocab logits를 만들고 `labels`도 그 위치로 줄인다(`answer_loss`가 Trainer `compute_loss_func`). 전체 logits 방식은 RTX 4070 Ti 12GB에서 ~3k 토큰이 한계였고, 이 방식으로 10k까지 측정됐다(`max_length` 8192는 여유를 둔 값). `train_gpu.sh`는 단편화 OOM을 막으려고 `PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True`를 설정한다. CUDA 필수(Mac에서는 수집·평가만, 학습은 별도 GPU 머신 — `GPU_TRAINING.md`).
+- **서빙**: 정책은 OpenAI 호환 `/v1/chat/completions`(`HTTPPolicy`)만 가정한다. 기본은 어댑터를 base에 병합해 GGUF로 바꾼 뒤 llama.cpp `llama-server --jinja`로 띄우는 방식(`scripts/export_gguf.sh`)이다. GPU 머신 venv는 시스템 Python 3.12로 만든다.
 - **평가** (`evaluation.py`): offline은 액션 exact match + invalid 비율, end-to-end는 URL precision/recall·필드 정확도·task success.
 - 무거운 의존성(playwright, torch, transformers 등)은 함수 안에서 지연 import한다. 코어 모듈과 `tests/test_core.py`는 extras 없이 돌아가야 한다.
 

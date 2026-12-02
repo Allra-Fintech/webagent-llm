@@ -2,7 +2,7 @@
 import hashlib
 import json
 from pathlib import Path
-from .contracts import allowed_url, messages, validate_action
+from .contracts import allowed_url, messages, require_progress, validate_action
 from .outline import render, rules_hash
 
 
@@ -29,6 +29,7 @@ def validate_episode(episode):
             raise ValueError(f"Step {number}: outline window no longer exists under current rules")
         try:
             validate_action(step["action"], observation, episode["domains"], episode.get("record_type"))
+            require_progress(step["action"], step["records_before"])
         except ValueError as exc:
             raise ValueError(f"Step {number}: {exc} (under current outline rules)") from exc
         observations.append(observation)

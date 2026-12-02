@@ -1,0 +1,8 @@
+{
+  "instruction": "List every public repository of hyperconnect. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/hyperconnect",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect"
+}

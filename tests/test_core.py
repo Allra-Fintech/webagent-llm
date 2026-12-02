@@ -42,6 +42,14 @@ class CoreTests(unittest.TestCase):
         episode = run(FixtureBrowser(), ScriptPolicy([]), "task", ["github.com"], max_steps=0)
         self.assertEqual(episode["status"], "budget_exhausted")
 
+    def test_repeated_extract_fails_fast(self):
+        extract = {"type": "extract", "records": [RECORD]}
+        episode = run(FixtureBrowser(), ScriptPolicy([{"type": "click", "target_id": "e3"}, extract, extract]),
+                      "task", ["github.com"], max_steps=10)
+        self.assertEqual(episode["status"], "failed")
+        self.assertIn("no new or changed records", episode["error"])
+        self.assertEqual(len(episode["records"]), 1)
+
     def test_blocked(self):
         class Blocked(FixtureBrowser):
             def observe(self):

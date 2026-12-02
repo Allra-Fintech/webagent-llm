@@ -100,21 +100,25 @@ Outputs include the adapter, tokenizer, config, resolved base revision, dataset 
 
 ## 3. Serve and run locally
 
-On an NVIDIA training machine:
+The policy talks to any OpenAI-compatible `/v1/chat/completions` endpoint that supports JSON responses. The recommended server is llama.cpp's `llama-server` with a GGUF export of the merged model:
 
 ```bash
-webagent serve --adapter artifacts/github-lora --quantize
+PYTHON=.venv/bin/python bash scripts/export_gguf.sh artifacts/github-lora artifacts/gguf/github-agent-q8_0.gguf
+llama-server -m artifacts/gguf/github-agent-q8_0.gguf --jinja -c 16384 -ngl 99 --parallel 1 --host 127.0.0.1 --port 8090
 ```
 
-For an unchanged-base baseline, omit `--adapter`. The server binds only to localhost and processes requests serially. The built-in server uses Transformers; Apple Silicon users should use a compatible external local model server (the CUDA training path does not support MLX).
+`scripts/export_gguf.sh` merges the adapter on CPU (`webagent export`) and runs llama.cpp's `convert_hf_to_gguf.py` (Q8_0 by default). For a baseline, pass the base model directory instead of the adapter. GGUF also runs on Apple Silicon with a Metal build of `llama-server`. See `GPU_TRAINING.md` for setup.
+
+The built-in Transformers server is an alternative on an NVIDIA machine: `webagent serve --adapter artifacts/github-lora --quantize` (localhost:8080, serial; omit `--adapter` for the baseline).
 
 In another terminal:
 
 ```bash
-webagent run --task tasks/github/allra.json --output runs/allra/episode.json --max-steps 30
+webagent run --task tasks/github/allra.json --output runs/allra/episode.json --max-steps 30 \
+  --endpoint http://localhost:8090/v1/chat/completions
 ```
 
-An external OpenAI-compatible local endpoint can be selected with `--endpoint http://localhost:PORT/v1/chat/completions --model MODEL_NAME`. It must support JSON responses. Model output is still parsed and validated locally.
+The default endpoint is the built-in server (`http://localhost:8080/...`); `--model MODEL_NAME` sets the request's model field. Model output is still parsed and validated locally. An extract that adds no new or changed record is rejected and ends the run as `failed`, so a model that repeats itself does not burn the step budget.
 
 Optional full-weight export (requires enough CPU RAM for the full base and merge):
 

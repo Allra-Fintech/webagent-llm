@@ -15,7 +15,10 @@ def serve(model_id, adapter=None, port=8080, quantize=False):
     if quantize:
         if not torch.cuda.is_available():
             raise RuntimeError("4-bit serving requires CUDA; use an external local server for Apple Silicon")
-        kwargs["quantization_config"] = BitsAndBytesConfig(load_in_4bit=True)
+        # Same NF4 setup the adapter was trained against.
+        dtype = torch.bfloat16 if torch.cuda.is_bf16_supported() else torch.float16
+        kwargs["quantization_config"] = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4",
+            bnb_4bit_use_double_quant=True, bnb_4bit_compute_dtype=dtype)
     if adapter:
         kwargs["revision"] = adapter_config.revision
     model = AutoModelForCausalLM.from_pretrained(model_id, **kwargs)
@@ -40,7 +43,7 @@ def serve(model_id, adapter=None, port=8080, quantize=False):
                     raise ValueError("Prompt exceeds server limit")
                 with torch.inference_mode():
                     output = model.generate(**inputs, do_sample=False,
-                        max_new_tokens=min(int(request.get("max_tokens", 1024)), 2048),
+                        max_new_tokens=min(int(request.get("max_tokens", 1024)), 4096),
                         pad_token_id=tokenizer.eos_token_id)
                 content = tokenizer.decode(output[0, inputs["input_ids"].shape[1]:], skip_special_tokens=True)
                 body = json.dumps({"choices": [{"message": {"role": "assistant", "content": content}}]}).encode()

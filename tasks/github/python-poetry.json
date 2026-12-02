@@ -1,0 +1,8 @@
+{
+  "instruction": "Collect all public repositories owned by python-poetry. Extract name, URL, and description; use null if the description is not displayed. Check all result pages.",
+  "start_url": "https://github.com/python-poetry",
+  "domains": [
+    "github.com"
+  ],
+  "group": "python-poetry"
+}

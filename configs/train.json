@@ -1,6 +1,6 @@
 {
   "model": "Qwen/Qwen3-4B-Instruct-2507",
-  "revision": "main",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
   "data_dir": "data/processed",
   "output_dir": "artifacts/github-lora",
   "seed": 42,

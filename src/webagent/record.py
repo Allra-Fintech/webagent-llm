@@ -7,7 +7,7 @@ Every action is still checked with ``validate_action`` before it is returned.
 import json
 import re
 from urllib.parse import unquote, urlsplit
-from .contracts import allowed_url, validate_action
+from .contracts import allowed_url, require_progress, validate_action
 from .outline import FILLABLE, elements
 from .schemas import schema
 
@@ -229,6 +229,7 @@ class GuidedRecorder:
             try:
                 action = handlers[key]()
                 validate_action(action, self.observation, self.domains, self.record_type)
+                require_progress(action, self.records)
             except (Retry, ValueError) as exc:
                 self.say(f"  ✗ {exc}")
                 continue

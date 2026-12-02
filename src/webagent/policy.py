@@ -10,7 +10,7 @@ class HTTPPolicy:
     def predict(self, messages):
         request = Request(self.endpoint, data=json.dumps({
             "model": self.model, "messages": messages, "temperature": 0,
-            "max_tokens": 1024, "response_format": {"type": "json_object"},
+            "max_tokens": 4096, "response_format": {"type": "json_object"},
         }).encode(), headers={"Content-Type": "application/json"})
         with urlopen(request, timeout=self.timeout) as response:
             body = json.load(response)

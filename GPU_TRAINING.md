@@ -28,7 +28,7 @@ Review demonstrations for private page content before transferring them. If you 
 
 ## On the GPU machine
 
-Use Python 3.10–3.12 and a driver-compatible CUDA build of PyTorch. Select that build using the [official PyTorch installer](https://pytorch.org/get-started/locally/), then install this project's training extras:
+Use Python 3.10–3.12 (prefer the distribution's system Python, e.g. `dnf install python3.12`, and create the venv with that exact interpreter; a venv built on a user-level Python shim breaks when that tool is removed) and a driver-compatible CUDA build of PyTorch. Select that build using the [official PyTorch installer](https://pytorch.org/get-started/locally/), then install this project's training extras:
 
 ```bash
 cd ~/webagent-llm
@@ -50,29 +50,51 @@ bash scripts/train_gpu.sh configs/train.json
 
 The launcher verifies CUDA and nonempty training/validation files before starting. The output directory contains the adapter, tokenizer, dataset hashes, resolved base revision, GPU details, and frozen Python dependencies. It does not download or install browser binaries.
 
-## Evaluate on the GPU machine
+## Serve with llama.cpp (recommended)
 
-Serve the adapter:
+The model is served through an OpenAI-compatible `/v1/chat/completions` endpoint, so any compatible server works. llama.cpp's `llama-server` is the default: a single GGUF file, no Python at serve time.
 
-```bash
-webagent serve --adapter artifacts/github-lora --quantize
-```
+One-time setup on the GPU machine: a llama.cpp checkout for the converter (`git clone https://github.com/ggml-org/llama.cpp ~/llama.cpp`), its `gguf-py` installed into the training venv (`pip install -e ~/llama.cpp/gguf-py sentencepiece protobuf`), and a CUDA build of `llama-server`.
 
-In another terminal with the virtual environment activated:
+Merge the adapter into the base weights on CPU and convert to a Q8_0 GGUF:
 
 ```bash
-webagent evaluate --dataset data/processed/test.jsonl
+PYTHON=.venv/bin/python bash scripts/export_gguf.sh artifacts/github-lora artifacts/gguf/github-agent-q8_0.gguf
+# Baseline: pass the base model's Hugging Face snapshot directory instead of the adapter.
 ```
 
-Repeat with `webagent serve --quantize` and no adapter for a base-model baseline, stopping the adapter server first. Use the same test data and base revision.
+`LLAMA_CPP` (default `~/llama.cpp`), `GGUF_OUTTYPE` (default `q8_0`) and `KEEP_MERGED=1` adjust the script. A 4B Q8_0 file is about 4.3 GB.
 
-For browser task evaluation on the GPU machine, install browser extras and Chromium there separately. Alternatively, keep the browser on the Mac and reach the model through an SSH tunnel:
+Serve it (bind to localhost; `--jinja` uses the model's own chat template, matching training):
+
+```bash
+llama-server -m artifacts/gguf/github-agent-q8_0.gguf --jinja -c 16384 -ngl 99 --parallel 1 \
+  --host 127.0.0.1 --port 8090
+# A prebuilt CUDA binary outside the default paths may need LD_LIBRARY_PATH set to its lib and CUDA lib dirs.
+```
+
+On an RTX 4070 Ti this uses about 6.7 GB of VRAM. Stop it before training.
+
+Offline evaluation against it, then the same for the baseline GGUF (swap servers; use the same data):
+
+```bash
+webagent evaluate --dataset data/processed/validation.jsonl \
+  --endpoint http://127.0.0.1:8090/v1/chat/completions --model github-agent
+webagent evaluate --dataset data/processed/test.jsonl \
+  --endpoint http://127.0.0.1:8090/v1/chat/completions --model github-agent
+```
+
+The built-in Transformers server is still available (`webagent serve --adapter artifacts/github-lora --quantize`, port 8080; omit `--adapter` for the baseline).
+
+For browser task evaluation, keep the browser on the Mac and reach the model through an SSH tunnel:
 
 ```bash
 # Run on the Mac while the model server is running on the GPU host:
-ssh -N -L 8080:127.0.0.1:8080 USER@GPU_HOST
+ssh -N -L 8090:127.0.0.1:8090 USER@GPU_HOST
 # In another Mac terminal:
-webagent run --task tasks/github/allra.json --output runs/allra/episode.json
+webagent run --task tasks/github/42dot.json --output runs/42dot/episode.json \
+  --endpoint http://localhost:8090/v1/chat/completions
+webagent evaluate --episode runs/42dot/episode.json --expected <task JSON with an expected array>
 ```
 
 This preserves localhost binding on the inference server. The Mac sends page observations through the tunnel; the GPU machine returns actions.
@@ -84,4 +106,4 @@ This preserves localhost binding on the inference server. The Mac sends page obs
 rsync -av USER@GPU_HOST:~/webagent-llm/artifacts/github-lora/ artifacts/github-lora/
 ```
 
-A LoRA adapter alone is not a standalone model. It needs the matching base weights. This project's built-in quantized serving path requires NVIDIA CUDA. For inference directly on Apple Silicon, merge/export on the GPU machine and convert to the format required by your chosen local server, or continue using the SSH tunnel. Conversion tools are not bundled here.
+A LoRA adapter alone is not a standalone model. It needs the matching base weights. For inference directly on Apple Silicon, copy the GGUF file instead (`artifacts/gguf/*.gguf`) and serve it with a Metal build of `llama-server`, or continue using the SSH tunnel.
