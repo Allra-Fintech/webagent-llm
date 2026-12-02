@@ -1,0 +1,8 @@
+{
+  "instruction": "Record all public repositories listed for hyperconnect with name, URL, and description; use null for a missing description.",
+  "start_url": "https://github.com/orgs/hyperconnect/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect"
+}

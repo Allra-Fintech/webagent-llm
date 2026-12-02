@@ -1,0 +1,141 @@
+{
+  "purpose": "control: the trained task shape",
+  "instruction": "List every public repository of excalidraw. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/excalidraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected": [
+    {
+      "name": "excalidraw",
+      "url": "https://github.com/excalidraw/excalidraw",
+      "description": "Virtual whiteboard for sketching hand-drawn like diagrams"
+    },
+    {
+      "name": "excalidraw-desktop",
+      "url": "https://github.com/excalidraw/excalidraw-desktop",
+      "description": "An Electron wrapper for Excalidraw (Deprecated)"
+    },
+    {
+      "name": "excalidraw-logo",
+      "url": "https://github.com/excalidraw/excalidraw-logo",
+      "description": null
+    },
+    {
+      "name": "excalidraw-room",
+      "url": "https://github.com/excalidraw/excalidraw-room",
+      "description": null
+    },
+    {
+      "name": "excalidraw-blog",
+      "url": "https://github.com/excalidraw/excalidraw-blog",
+      "description": "Official blog of Excalidraw"
+    },
+    {
+      "name": "excalidraw-playground",
+      "url": "https://github.com/excalidraw/excalidraw-playground",
+      "description": null
+    },
+    {
+      "name": "gatsby-embedder-excalidraw",
+      "url": "https://github.com/excalidraw/gatsby-embedder-excalidraw",
+      "description": "🤴 Custom transformer to embed Excalidraw diagrams"
+    },
+    {
+      "name": "excalidraw-embed",
+      "url": "https://github.com/excalidraw/excalidraw-embed",
+      "description": "Deprecated: Embeddable Excalidraw component"
+    },
+    {
+      "name": "excalidraw-libraries",
+      "url": "https://github.com/excalidraw/excalidraw-libraries",
+      "description": "Collection of publicly available libraries"
+    },
+    {
+      "name": "excalidraw-analytics",
+      "url": "https://github.com/excalidraw/excalidraw-analytics",
+      "description": null
+    },
+    {
+      "name": "svg-to-excalidraw",
+      "url": "https://github.com/excalidraw/svg-to-excalidraw",
+      "description": "Convert SVGs into Excalidraw data"
+    },
+    {
+      "name": "prettier-config",
+      "url": "https://github.com/excalidraw/prettier-config",
+      "description": "Excalidraw's Prettier config"
+    },
+    {
+      "name": "eslint-config",
+      "url": "https://github.com/excalidraw/eslint-config",
+      "description": "Excalidraw's ESLint config"
+    },
+    {
+      "name": "virgil",
+      "url": "https://github.com/excalidraw/virgil",
+      "description": "The old-font that powered Excalidraw. Now replaced by Excalifont."
+    },
+    {
+      "name": "excalidraw-vscode",
+      "url": "https://github.com/excalidraw/excalidraw-vscode",
+      "description": "Excalidraw for Visual Studio Code"
+    },
+    {
+      "name": "excalidraw-libraries-server",
+      "url": "https://github.com/excalidraw/excalidraw-libraries-server",
+      "description": "Automate the process of excalidraw libraries"
+    },
+    {
+      "name": "excalidraw-webex",
+      "url": "https://github.com/excalidraw/excalidraw-webex",
+      "description": "Excalidraw for webex"
+    },
+    {
+      "name": "random-username",
+      "url": "https://github.com/excalidraw/random-username",
+      "description": "generate random username"
+    },
+    {
+      "name": "excalidraw-store",
+      "url": "https://github.com/excalidraw/excalidraw-store",
+      "description": null
+    },
+    {
+      "name": "docs",
+      "url": "https://github.com/excalidraw/docs",
+      "description": "Docs related to Excalidraw npm package and codebase"
+    },
+    {
+      "name": "rough",
+      "url": "https://github.com/excalidraw/rough",
+      "description": "Create graphics with a hand-drawn, sketchy, appearance"
+    },
+    {
+      "name": "mermaid-to-excalidraw",
+      "url": "https://github.com/excalidraw/mermaid-to-excalidraw",
+      "description": "Generate Excalidraw diagrams from Mermaid"
+    },
+    {
+      "name": "markdown-to-text",
+      "url": "https://github.com/excalidraw/markdown-to-text",
+      "description": "Parse the markdown and returns string"
+    },
+    {
+      "name": "rfcs",
+      "url": "https://github.com/excalidraw/rfcs",
+      "description": "RFCs for updates in Excalidraw"
+    },
+    {
+      "name": "excalidraw-mcp",
+      "url": "https://github.com/excalidraw/excalidraw-mcp",
+      "description": "Fast and streamable Excalidraw MCP App"
+    },
+    {
+      "name": "cli",
+      "url": "https://github.com/excalidraw/cli",
+      "description": "Official Excalidraw CLI for humans and agents"
+    }
+  ]
+}

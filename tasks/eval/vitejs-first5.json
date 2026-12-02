@@ -1,0 +1,36 @@
+{
+  "purpose": "count limit (expected = first 5 in the page's default order as of 2026-12-03; GitHub's order changes as repos are pushed)",
+  "instruction": "Extract only the first 5 repositories shown in this list, in the default order. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/vitejs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected": [
+    {
+      "name": "vite-plugin-registry",
+      "url": "https://github.com/vitejs/vite-plugin-registry",
+      "description": "Discover plugins for your build tools"
+    },
+    {
+      "name": "docs-de",
+      "url": "https://github.com/vitejs/docs-de",
+      "description": "🇩🇪 German translation of vitejs.dev | Die deutsche Übersetzung von vitejs.dev."
+    },
+    {
+      "name": "vite-plugin-vue",
+      "url": "https://github.com/vitejs/vite-plugin-vue",
+      "description": "Vite Vue Plugins"
+    },
+    {
+      "name": "vite-plugin-react",
+      "url": "https://github.com/vitejs/vite-plugin-react",
+      "description": "The all-in-one Vite plugin for React projects."
+    },
+    {
+      "name": "vite",
+      "url": "https://github.com/vitejs/vite",
+      "description": "Next generation frontend tooling. It's fast!"
+    }
+  ]
+}

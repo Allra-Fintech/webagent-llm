@@ -1,0 +1,76 @@
+{
+  "purpose": "filter by name prefix",
+  "instruction": "List only the public repositories of excalidraw whose name starts with \"excalidraw-\". Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/excalidraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected": [
+    {
+      "name": "excalidraw-desktop",
+      "url": "https://github.com/excalidraw/excalidraw-desktop",
+      "description": "An Electron wrapper for Excalidraw (Deprecated)"
+    },
+    {
+      "name": "excalidraw-logo",
+      "url": "https://github.com/excalidraw/excalidraw-logo",
+      "description": null
+    },
+    {
+      "name": "excalidraw-room",
+      "url": "https://github.com/excalidraw/excalidraw-room",
+      "description": null
+    },
+    {
+      "name": "excalidraw-blog",
+      "url": "https://github.com/excalidraw/excalidraw-blog",
+      "description": "Official blog of Excalidraw"
+    },
+    {
+      "name": "excalidraw-playground",
+      "url": "https://github.com/excalidraw/excalidraw-playground",
+      "description": null
+    },
+    {
+      "name": "excalidraw-embed",
+      "url": "https://github.com/excalidraw/excalidraw-embed",
+      "description": "Deprecated: Embeddable Excalidraw component"
+    },
+    {
+      "name": "excalidraw-libraries",
+      "url": "https://github.com/excalidraw/excalidraw-libraries",
+      "description": "Collection of publicly available libraries"
+    },
+    {
+      "name": "excalidraw-analytics",
+      "url": "https://github.com/excalidraw/excalidraw-analytics",
+      "description": null
+    },
+    {
+      "name": "excalidraw-vscode",
+      "url": "https://github.com/excalidraw/excalidraw-vscode",
+      "description": "Excalidraw for Visual Studio Code"
+    },
+    {
+      "name": "excalidraw-libraries-server",
+      "url": "https://github.com/excalidraw/excalidraw-libraries-server",
+      "description": "Automate the process of excalidraw libraries"
+    },
+    {
+      "name": "excalidraw-webex",
+      "url": "https://github.com/excalidraw/excalidraw-webex",
+      "description": "Excalidraw for webex"
+    },
+    {
+      "name": "excalidraw-store",
+      "url": "https://github.com/excalidraw/excalidraw-store",
+      "description": null
+    },
+    {
+      "name": "excalidraw-mcp",
+      "url": "https://github.com/excalidraw/excalidraw-mcp",
+      "description": "Fast and streamable Excalidraw MCP App"
+    }
+  ]
+}

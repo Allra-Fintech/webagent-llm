@@ -1,0 +1,46 @@
+{
+  "purpose": "filter: translated docs repositories",
+  "instruction": "List only vitejs's documentation translation repositories, whose names start with \"docs-\". Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/vitejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected": [
+    {
+      "name": "docs-cn",
+      "url": "https://github.com/vitejs/docs-cn",
+      "description": "Chinese translation of vite.dev"
+    },
+    {
+      "name": "docs-de",
+      "url": "https://github.com/vitejs/docs-de",
+      "description": "🇩🇪 German translation of vitejs.dev | Die deutsche Übersetzung von vitejs.dev."
+    },
+    {
+      "name": "docs-fa",
+      "url": "https://github.com/vitejs/docs-fa",
+      "description": "The Persian Vite docs 🇮🇷"
+    },
+    {
+      "name": "docs-es",
+      "url": "https://github.com/vitejs/docs-es",
+      "description": "Traducción a Español de la documentación de vite.dev"
+    },
+    {
+      "name": "docs-pt",
+      "url": "https://github.com/vitejs/docs-pt",
+      "description": "Portuguese translation of vitejs.dev | Documentação da Vite em Português. 🇦🇴 🇧🇷 🇵🇹"
+    },
+    {
+      "name": "docs-ja",
+      "url": "https://github.com/vitejs/docs-ja",
+      "description": "Japanese translation of vitejs.dev"
+    },
+    {
+      "name": "docs-ko",
+      "url": "https://github.com/vitejs/docs-ko",
+      "description": "Vite 한글 공식 문서 (Korean translation of Vite)"
+    }
+  ]
+}

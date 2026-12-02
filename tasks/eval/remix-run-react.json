@@ -1,0 +1,51 @@
+{
+  "purpose": "filter by name substring across pages",
+  "instruction": "List the public repositories of remix-run whose name contains \"react\". Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/remix-run",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected": [
+    {
+      "name": "react-router",
+      "url": "https://github.com/remix-run/react-router",
+      "description": "Declarative routing for React"
+    },
+    {
+      "name": "react-router-website",
+      "url": "https://github.com/remix-run/react-router-website",
+      "description": "The React Router website"
+    },
+    {
+      "name": "react",
+      "url": "https://github.com/remix-run/react",
+      "description": "The library for web and native user interfaces."
+    },
+    {
+      "name": "react-router-api-docs",
+      "url": "https://github.com/remix-run/react-router-api-docs",
+      "description": null
+    },
+    {
+      "name": "react-router-templates",
+      "url": "https://github.com/remix-run/react-router-templates",
+      "description": null
+    },
+    {
+      "name": "custom-react-router-framework-example",
+      "url": "https://github.com/remix-run/custom-react-router-framework-example",
+      "description": "Shows how to integrate React Router into your own bundling and server abstractions"
+    },
+    {
+      "name": "react-router-v5-website",
+      "url": "https://github.com/remix-run/react-router-v5-website",
+      "description": "React Router v5 Docs Website"
+    },
+    {
+      "name": "react-router-examples",
+      "url": "https://github.com/remix-run/react-router-examples",
+      "description": "React Router Examples"
+    }
+  ]
+}

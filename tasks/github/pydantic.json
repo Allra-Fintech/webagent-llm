@@ -1,0 +1,8 @@
+{
+  "instruction": "Find all of pydantic's public GitHub repositories and record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic"
+}

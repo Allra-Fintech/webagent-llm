@@ -1,0 +1,8 @@
+{
+  "instruction": "Extract every repository in this list of oven-sh repositories: name, URL, and description (null if none is shown). Check all result pages.",
+  "start_url": "https://github.com/orgs/oven-sh/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh"
+}
