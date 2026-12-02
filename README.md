@@ -44,15 +44,19 @@ The demo uses an in-memory browser and scripted policy. It proves the pipeline w
 webagent record --task tasks/github/allra.json --headed --output data/episodes/allra-001.json
 ```
 
-The recorder prints the page outline and asks for one action JSON. Lines such as `[e44] link "name" https://...` are elements you can act on; copy the ID from the current outline. Example actions:
+The recorder prints the page outline, then asks for an action and one question per field. Lines such as `[e44] link "name" https://...` are elements you can act on. Wrong answers (unknown or non-fillable IDs, URLs outside the task domains, out-of-range numbers) are rejected and asked again, and every action is shown as JSON for confirmation before it runs.
 
-```json
-{"type":"click","target_id":"e44"}
-{"type":"extract","records":[{"name":"example","url":"https://github.com/org/example","description":null,"evidence":"example public repository"}]}
-{"type":"finish","status":"complete"}
+```
+[c]lick  [f]ill  [n]avigate  [s]croll  [e]xtract  [d]one  [q]uit  [j]son: e
+  Links in this view:
+    1. [e216] webagent-llm
+    2. [e257] homebrew-tap
+Repositories to extract (e.g. 1-10,12): 1-2
+  webagent-llm: 1) Public  2) Local 4B website agent and GPU training toolkit  3) Python
+    Description: number, exact text, or Enter for none: 2
 ```
 
-Each extraction needs an exact excerpt of the outline text containing the repository name. Evidence validation checks this excerpt, not the factual correctness of every field; human review and expected-result evaluation remain necessary.
+Extraction takes name and URL from the chosen link, the description from the numbered text pieces after it (Enter means none; typed text must appear exactly on the page), and uses the link line as evidence. `[d]one` finishes with complete/blocked/failed, `[q]uit` finishes as failed, and `[j]son` accepts a raw action. Evidence validation checks that the excerpt is on the page, not the factual correctness of every field; human review and expected-result evaluation remain necessary.
 
 Review the full episode and final records, then set `reviewed` to `true` in its JSON. Only reviewed, complete episodes are accepted for training. Do not use success status as a substitute for review.
 

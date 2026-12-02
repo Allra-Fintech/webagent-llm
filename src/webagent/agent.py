@@ -27,6 +27,8 @@ def run(browser, policy, task, domains, max_steps=30, group="unknown"):
             observation = render(snapshot, window)
             window = observation["window"]
             prompt = messages(task, observation, list(records.values()), domains)
+            if hasattr(policy, "set_context"):  # interactive recorder needs the structured view
+                policy.set_context(observation, domains, list(records.values()))
             action = policy.predict(prompt)
             steps.append({"snapshot": snapshot, "window": window, "action": action,
                           "records_before": list(records.values())})

@@ -3,12 +3,7 @@ import json
 from pathlib import Path
 from .agent import run, save_episode
 from .policy import HTTPPolicy
-
-
-class HumanPolicy:
-    def predict(self, messages):
-        print(messages[-1]["content"])
-        return json.loads(input("Next action JSON> "))
+from .record import GuidedRecorder
 
 
 def main():
@@ -51,7 +46,7 @@ def main():
         if args.command in ("run", "record"):
             from .browser import Browser
             task = json.loads(Path(args.task).read_text())
-            policy = HumanPolicy() if args.command == "record" else HTTPPolicy(args.endpoint, args.model)
+            policy = GuidedRecorder() if args.command == "record" else HTTPPolicy(args.endpoint, args.model)
             with Browser(task["domains"], args.headed) as browser:
                 browser.open(task["start_url"])
                 episode = run(browser, policy, task["instruction"], task["domains"], args.max_steps, task["group"])

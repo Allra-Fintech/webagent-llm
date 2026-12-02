@@ -192,5 +192,44 @@ class OutlineTests(unittest.TestCase):
             outline._site_files = original
 
 
+class RecorderTests(unittest.TestCase):
+    def recorder(self, answers):
+        from webagent.record import GuidedRecorder
+        answers, said = iter(answers), []
+        recorder = GuidedRecorder(ask=lambda prompt: next(answers), say=said.append)
+        recorder.set_context(render(OutlineTests.snapshot), ["github.com"], [])
+        return recorder, said
+
+    def test_reasks_invalid_answers_then_returns_valid_actions(self):
+        recorder, said = self.recorder([
+            "x", "c", "e99", "e7", "",                 # bad menu key, unknown ID, then click e7
+            "e", "3", "1", "9", "2", "y",              # extract: bad link number, bad description number
+            "f", "e7", "e4", "llm", "n",               # fill: link is not fillable; reject at confirm
+            "d", "", "",                               # finish complete
+        ])
+        self.assertEqual(recorder.predict([]), {"type": "click", "target_id": "e7"})
+        self.assertEqual(recorder.predict([]), {"type": "extract", "records": [{
+            "name": "webagent-llm", "url": "https://github.com/Allra-Fintech/webagent-llm",
+            "description": 'Local 4B "agent" toolkit',
+            "evidence": 'link "webagent-llm" https://github.com/Allra-Fintech/webagent-llm'}]})
+        self.assertEqual(recorder.predict([]), {"type": "finish", "status": "complete"})
+        errors = [line for line in said if "✗" in line]
+        self.assertEqual(len(errors), 5, errors)
+
+    def test_typed_description_must_be_on_page(self):
+        recorder, said = self.recorder(["e", "1", "made up text", "Python", "y"])
+        self.assertEqual(recorder.predict([])["records"][0]["description"], "Python")
+        self.assertTrue(any("must appear exactly" in line for line in said))
+
+    def test_recorded_episode_builds(self):
+        from webagent.data import validate_episode
+        from webagent.record import GuidedRecorder
+        answers = iter(["c", "e3", "", "j", json.dumps({"type": "extract", "records": [RECORD]}), "", "d", "", ""])
+        episode = run(FixtureBrowser(), GuidedRecorder(ask=lambda p: next(answers), say=lambda *_: None),
+                      "List all public repositories for demo", ["github.com"], group="demo")
+        self.assertEqual(episode["status"], "complete", episode["error"])
+        self.assertEqual(len(validate_episode(dict(episode, reviewed=True))), 3)
+
+
 if __name__ == "__main__":
     unittest.main()
