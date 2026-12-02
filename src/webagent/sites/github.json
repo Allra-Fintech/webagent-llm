@@ -8,6 +8,6 @@
   ],
   "drop_url": [
     "^/search\\?q=topic",
-    "/(stargazers|forks|issues|pulls|graphs/commit-activity)$"
+    "/(stargazers|forks|graphs/commit-activity)$"
   ]
 }

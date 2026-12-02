@@ -144,7 +144,22 @@ class OutlineTests(unittest.TestCase):
             'Public · Local 4B "agent" toolkit · Python',
             '[e15] link "Next: page 2" https://github.com/orgs/Allra-Fintech/repositories?page=2',
         ])
-        self.assertEqual(elements(render(self.snapshot))["e15"], {"role": "link", "name": "Next: page 2"})
+        self.assertEqual(elements(render(self.snapshot))["e15"], {"role": "link", "name": "Next: page 2", "disabled": False})
+
+    def test_disabled_control_is_marked_and_rejected(self):
+        aria = '- main:\n  - link [disabled] [aria-hidden] [ref=e9]:\n    - /url: /o/r/issues?page=4\n    - text: Next\n'
+        observation = render({"url": "https://github.com/o/r/issues", "aria": aria, "blocked": False})
+        self.assertEqual(observation["text"], '[e9] link "Next" (disabled) https://github.com/o/r/issues?page=4')
+        self.assertTrue(elements(observation)["e9"]["disabled"])
+        with self.assertRaisesRegex(ValueError, "disabled"):
+            validate_action({"type": "click", "target_id": "e9"}, observation, ["github.com"])
+
+    def test_unnamed_link_uses_all_inner_text(self):
+        aria = ('- main:\n  - link [ref=e1]:\n    - /url: /encode/httpx/issues/3734\n    - generic [ref=e2]:\n'
+                '      - text: The\n      - code [ref=e3]: create_ssl_context()\n      - text: call can consume memory\n')
+        text = render({"url": "https://github.com/encode/httpx/issues", "aria": aria, "blocked": False})["text"]
+        self.assertEqual(text, '[e1] link "The create_ssl_context() call can consume memory" '
+                               'https://github.com/encode/httpx/issues/3734')
 
     def test_unknown_site_uses_base_rules_only(self):
         text = render(dict(self.snapshot, url="https://example.com/x"))["text"]
@@ -291,6 +306,13 @@ class RecordTypeTests(unittest.TestCase):
             validate_action({"type": "extract", "records": [self.issue]}, observation, ["github.com"])
         with self.assertRaisesRegex(ValueError, "Unknown record_type"):
             validate_action({"type": "extract", "records": [self.issue]}, observation, ["github.com"], "commit")
+
+    def test_collected_records_are_summarized(self):
+        from webagent.contracts import collected_summary
+        self.assertEqual(collected_summary([self.issue, dict(self.issue, url="https://github.com/a/b/issues/13/")]),
+                         "Collected records (2): 12, 13")
+        many = collected_summary([{"url": f"https://github.com/o/r{i}"} for i in range(105)])
+        self.assertTrue(many.startswith("Collected records (105): … 5 earlier, r5, "))
 
     def test_prompt_describes_record_type(self):
         from webagent.contracts import messages

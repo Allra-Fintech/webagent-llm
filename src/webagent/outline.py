@@ -12,7 +12,7 @@ from functools import lru_cache
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
-VERSION = 1
+VERSION = 3  # bump whenever rendering changes what the model sees
 INTERACTIVE = {"link", "button", "textbox", "searchbox", "combobox", "checkbox", "radio",
                "switch", "tab", "menuitem", "option", "spinbutton", "slider"}
 FILLABLE = {"textbox", "searchbox", "combobox", "spinbutton"}
@@ -21,7 +21,7 @@ BASE = {"scope": "main", "drop_role": ["img", "separator", "presentation", "none
 SITES = Path(__file__).with_name("sites")
 
 _KEY = re.compile(r'(?P<role>[\w/-]+)(?: "(?P<name>(?:[^"\\]|\\.)*)")?(?P<attrs>(?: \[[^\]]*\])*)')
-_ELEMENT = re.compile(r'^\[(?P<id>[\w-]+)\] (?P<role>\w+) "(?P<name>(?:[^"\\]|\\.)*)"', re.M)
+_ELEMENT = re.compile(r'^\[(?P<id>[\w-]+)\] (?P<role>\w+) "(?P<name>(?:[^"\\]|\\.)*)"(?P<disabled> \(disabled\))?', re.M)
 _PUNCT = re.compile(r"^[\W_]*$")
 _MAX_LINE = 600
 
@@ -99,7 +99,7 @@ def parse(snapshot):
         name = (match["name"] or "").replace('\\"', '"').replace("\\\\", "\\")
         ref = re.search(r"\[ref=([\w-]+)\]", match["attrs"] or "")
         node = {"role": match["role"], "name": name, "ref": ref.group(1) if ref else None,
-                "inline": inline, "url": None, "children": []}
+                "inline": inline, "url": None, "children": [], "disabled": "[disabled]" in (match["attrs"] or "")}
         parent["children"].append(node)
         stack.append((indent, node))
     return root
@@ -115,13 +115,16 @@ def _find(node, role):
     return None
 
 
-def _first_text(node):
-    """Label for unnamed controls, e.g. an avatar link named only by its image."""
+def _inner_text(node):
+    """Label for unnamed controls: all descendant text joined, e.g. an issue title
+    split around a ``code`` element, or an avatar link named only by its image."""
+    parts = []
     for child in node["children"]:
-        text = child["name"] or child["inline"] or _first_text(child)
+        own = child["name"] if not child["children"] else ""
+        text = own or child["inline"] or _inner_text(child)
         if text:
-            return text
-    return ""
+            parts.append(text)
+    return " ".join(" ".join(parts).split())[:200]
 
 
 def _lines(node, rules, base_url, out):
@@ -131,8 +134,10 @@ def _lines(node, rules, base_url, out):
     if node["url"] and any(re.search(p, node["url"]) for p in rules["drop_url"]):
         return
     if node["role"] in INTERACTIVE and node["ref"]:
-        name = node["name"] or node["inline"] or _first_text(node)
+        name = node["name"] or node["inline"] or _inner_text(node)
         line = f'[{node["ref"]}] {node["role"]} {json.dumps(name, ensure_ascii=False)}'
+        if node.get("disabled"):
+            line += " (disabled)"
         if node["url"]:
             line += " " + urljoin(base_url, node["url"])
         if node["role"] in FILLABLE and node["inline"]:
@@ -184,5 +189,5 @@ def render(snapshot, window=0):
 
 
 def elements(observation):
-    return {m["id"]: {"role": m["role"], "name": json.loads('"' + m["name"] + '"')}
+    return {m["id"]: {"role": m["role"], "name": json.loads('"' + m["name"] + '"'), "disabled": bool(m["disabled"])}
             for m in _ELEMENT.finditer(observation["text"])}

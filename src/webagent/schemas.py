@@ -60,7 +60,9 @@ def check_record(record, record_type, allowed_url):
             raise ValueError(f"{field} must be one of {', '.join(kind)}")
     if not isinstance(record["evidence"], str) or not record["evidence"]:
         raise ValueError("Missing evidence")
-    if str(record[spec["label"]]) not in record["evidence"]:
+    label = str(record[spec["label"]])
+    # Outline element names are JSON-quoted, so a title with " appears as \" in evidence.
+    if label not in record["evidence"] and json.dumps(label, ensure_ascii=False)[1:-1] not in record["evidence"]:
         raise ValueError(f"{spec['label'].capitalize()} absent from evidence")
 
 
