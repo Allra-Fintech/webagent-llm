@@ -84,6 +84,27 @@ class CoreTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             encode_example(Tokenizer(), {"messages": [{}, {}]}, 3)
 
+    def test_answer_only_loss_matches_full_loss(self):
+        try:
+            import torch
+        except ImportError:
+            self.skipTest("torch not installed")
+        from types import SimpleNamespace
+        from webagent.training import answer_loss, collate
+        features = [{"input_ids": [5, 6, 7, 8, 9], "attention_mask": [1]*5, "labels": [-100, -100, -100, 8, 9]},
+                    {"input_ids": [5, 6, 7], "attention_mask": [1]*3, "labels": [-100, 6, 7]}]
+        batch = collate(features, pad_id=0)
+        self.assertEqual(batch["logits_to_keep"].tolist(), [0, 1, 2, 3])
+        self.assertEqual(batch["labels"].tolist(), [[-100, -100, 8, 9], [6, 7, -100, -100]])
+        torch.manual_seed(0)
+        full_logits = torch.randn(2, 5, 11)
+        full_labels = torch.tensor([f["labels"] + [-100]*(5-len(f["labels"])) for f in features])
+        expected = torch.nn.functional.cross_entropy(full_logits[:, :-1].reshape(-1, 11), full_labels[:, 1:].reshape(-1))
+        actual = answer_loss(SimpleNamespace(logits=full_logits[:, batch["logits_to_keep"]]), batch["labels"])
+        self.assertTrue(torch.allclose(actual, expected))
+        self.assertTrue(torch.allclose(answer_loss(SimpleNamespace(logits=full_logits[:, batch["logits_to_keep"]]),
+                                                   batch["labels"], num_items_in_batch=8), expected / 2))
+
 
 if __name__ == "__main__":
     unittest.main()

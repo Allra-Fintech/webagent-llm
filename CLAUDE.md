@@ -49,7 +49,7 @@ lint/formatter 설정은 없다.
 - **도메인 경계**: `allowed_url`은 정확한 hostname 일치, userinfo 금지, 포트 80/443만 허용(127.0.0.1·localhost 예외). Playwright route가 모든 navigation 요청(리다이렉트·iframe 포함)을 검사한다. 비밀번호 input은 관찰에서 제외.
 - **extract 검증**: 레코드 필드는 정확히 `name,url,description,evidence`. `evidence`는 관찰 텍스트에 그대로 있어야 하고 `name`을 포함해야 한다. 레코드는 URL(끝 `/` 제거) 기준으로 누적된다.
 - **데이터** (`data.py`): `reviewed: true`이고 `complete`로 끝난 episode만 받으며, 레코드 이력을 재생해 일관성을 검증한다. split은 group(조직) 단위로 seed 해시 정렬해 나눈다 — group 최소 3개, 같은 group은 같은 split. `manifest.json`을 실험마다 고정한다.
-- **학습** (`training.py`): 4-bit NF4 + LoRA(rank 16, all-linear). 프롬프트 토큰은 전부 마스킹하고, chat template prefix 불일치나 `max_length` 초과는 잘라내지 않고 **예외**로 실패시킨다. CUDA 필수(Mac에서는 수집·평가만, 학습은 별도 GPU 머신 — `GPU_TRAINING.md`).
+- **학습** (`training.py`): 4-bit NF4 + LoRA(rank 16, all-linear). 프롬프트 토큰은 전부 마스킹하고, chat template prefix 불일치나 `max_length` 초과는 잘라내지 않고 **예외**로 실패시킨다. `collate`가 `logits_to_keep`으로 답변 토큰 위치만 vocab logits를 만들고 `labels`도 그 위치로 줄인다(`answer_loss`가 Trainer `compute_loss_func`). 전체 logits 방식은 RTX 4070 Ti 12GB에서 ~3k 토큰이 한계였고, 이 방식으로 10k까지 측정됐다(`max_length` 8192는 여유를 둔 값). `train_gpu.sh`는 단편화 OOM을 막으려고 `PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True`를 설정한다. CUDA 필수(Mac에서는 수집·평가만, 학습은 별도 GPU 머신 — `GPU_TRAINING.md`).
 - **평가** (`evaluation.py`): offline은 액션 exact match + invalid 비율, end-to-end는 URL precision/recall·필드 정확도·task success.
 - 무거운 의존성(playwright, torch, transformers 등)은 함수 안에서 지연 import한다. 코어 모듈과 `tests/test_core.py`는 extras 없이 돌아가야 한다.
 

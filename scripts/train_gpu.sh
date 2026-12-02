@@ -3,6 +3,8 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 training_python="${TRAINING_PYTHON:-python}"
 training_config="${1:-configs/train.json}"
+# Long sequences sit close to the 12 GiB limit; avoid fragmentation OOMs.
+export PYTORCH_CUDA_ALLOC_CONF="${PYTORCH_CUDA_ALLOC_CONF:-expandable_segments:True}"
 "$training_python" - "$training_config" <<'PY'
 import json
 import subprocess

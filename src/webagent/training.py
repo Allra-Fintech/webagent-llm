@@ -17,6 +17,34 @@ def encode_example(tokenizer, row, max_length):
     return {"input_ids": full, "attention_mask": [1]*len(full), "labels": labels}
 
 
+def collate(features, pad_id):
+    """Pad a batch and keep only positions whose next token is supervised.
+
+    Prompts are fully masked, so materialising vocabulary logits for every
+    position wastes most of the activation memory. `logits_to_keep` makes the
+    model project only the hidden states that predict assistant tokens, and
+    `labels` is gathered to the same positions (already shifted by one).
+    """
+    import torch
+    length = max(len(f["input_ids"]) for f in features)
+    batch = {key: torch.tensor([f[key] + [pad]*(length-len(f[key])) for f in features])
+             for key, pad in (("input_ids", pad_id), ("attention_mask", 0), ("labels", -100))}
+    keep = batch["labels"][:, 1:].ne(-100).any(dim=0).nonzero().squeeze(1)
+    batch["logits_to_keep"] = keep
+    batch["labels"] = batch["labels"][:, keep + 1]
+    return batch
+
+
+def answer_loss(outputs, labels, num_items_in_batch=None):
+    """Token-summed cross entropy normalised over the whole accumulated batch."""
+    import torch
+    logits = outputs.logits.float()
+    labels = labels.to(logits.device)
+    loss = torch.nn.functional.cross_entropy(logits.reshape(-1, logits.size(-1)), labels.reshape(-1),
+                                             ignore_index=-100, reduction="sum")
+    return loss / (num_items_in_batch if num_items_in_batch is not None else labels.ne(-100).sum())
+
+
 def train(config_path):
     import torch
     from datasets import Dataset
@@ -47,22 +75,17 @@ def train(config_path):
     model = get_peft_model(model, LoraConfig(r=config["rank"], lora_alpha=2*config["rank"],
         revision=getattr(model.config, "_commit_hash", None) or config["revision"], lora_dropout=0.05, target_modules="all-linear", task_type="CAUSAL_LM"))
 
-    def collate(features):
-        length = max(len(f["input_ids"]) for f in features)
-        result = {}
-        for key, padding in (("input_ids", tokenizer.pad_token_id), ("attention_mask", 0), ("labels", -100)):
-            result[key] = torch.tensor([f[key]+[padding]*(length-len(f[key])) for f in features])
-        return result
-
     args = TrainingArguments(output_dir=config["output_dir"], num_train_epochs=config["epochs"],
         per_device_train_batch_size=1, per_device_eval_batch_size=1,
         gradient_accumulation_steps=config["gradient_accumulation"], gradient_checkpointing=True,
         learning_rate=config["learning_rate"], bf16=bf16, fp16=not bf16,
         eval_strategy="epoch", save_strategy="epoch", load_best_model_at_end=True,
         metric_for_best_model="eval_loss", save_total_limit=2, logging_steps=1,
+        label_names=["labels"], prediction_loss_only=True,
         report_to="none", seed=config["seed"])
     trainer = Trainer(model=model, args=args, train_dataset=datasets["train"],
-        eval_dataset=datasets["validation"], data_collator=collate)
+        eval_dataset=datasets["validation"], compute_loss_func=answer_loss,
+        data_collator=lambda features: collate(features, tokenizer.pad_token_id))
     trainer.train()
     trainer.save_model(config["output_dir"])
     tokenizer.save_pretrained(config["output_dir"])
