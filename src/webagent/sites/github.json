@@ -1,0 +1,13 @@
+{
+  "hosts": [
+    "github.com"
+  ],
+  "drop_name": [
+    "past year of commit activity$",
+    "^\\d[\\d,.]*k? (forks?|stars?|issues?|pull requests?) in "
+  ],
+  "drop_url": [
+    "^/search\\?q=topic",
+    "/(stargazers|forks|issues|pulls|graphs/commit-activity)$"
+  ]
+}

@@ -3,35 +3,48 @@ import hashlib
 import json
 from pathlib import Path
 from .contracts import allowed_url, messages, validate_action
+from .outline import render, rules_hash
 
 
 def validate_episode(episode):
-    if episode.get("version") != 1 or not episode.get("group") or not episode.get("task"):
-        raise ValueError("Missing episode version, group or task")
+    """Re-render every step with the current outline rules and replay validation.
+
+    A rule that hides a recorded click target or extraction evidence fails here.
+    Returns the rendered observation for each step.
+    """
+    if episode.get("version") != 2 or not episode.get("group") or not episode.get("task"):
+        raise ValueError("Missing episode version 2, group or task")
     if not episode.get("reviewed") or episode.get("status") != "complete":
         raise ValueError("Training requires human-reviewed complete episodes")
     if not episode.get("steps") or episode["steps"][-1]["action"] != {"type": "finish", "status": "complete"}:
         raise ValueError("Complete episode must end with a complete action")
-    accumulated = {}
-    for step in episode["steps"]:
-        if not allowed_url(step["observation"]["url"], episode["domains"]):
+    accumulated, observations = {}, []
+    for number, step in enumerate(episode["steps"]):
+        if not allowed_url(step["snapshot"]["url"], episode["domains"]):
             raise ValueError("Observation outside allowed domains")
         if step["records_before"] != list(accumulated.values()):
             raise ValueError("Episode record history is inconsistent")
-        validate_action(step["action"], step["observation"], episode["domains"])
+        observation = render(step["snapshot"], step["window"])
+        if observation["window"] != step["window"]:
+            raise ValueError(f"Step {number}: outline window no longer exists under current rules")
+        try:
+            validate_action(step["action"], observation, episode["domains"])
+        except ValueError as exc:
+            raise ValueError(f"Step {number}: {exc} (under current outline rules)") from exc
+        observations.append(observation)
         if step["action"]["type"] == "extract":
             for record in step["action"]["records"]:
-                accumulated[record["url"].rstrip("/")] = dict(record, source_url=step["observation"]["url"])
+                accumulated[record["url"].rstrip("/")] = dict(record, source_url=observation["url"])
     if episode["records"] != list(accumulated.values()):
         raise ValueError("Final episode records are inconsistent")
+    return observations
 
 
 def build(source, output, seed="42"):
     episodes = [(p, json.loads(p.read_text())) for p in sorted(Path(source).glob("*.json"))]
     if not episodes:
         raise ValueError("No episode JSON files found")
-    for _, episode in episodes:
-        validate_episode(episode)
+    observations = {str(path): validate_episode(episode) for path, episode in episodes}
     groups = sorted({e["group"] for _, e in episodes}, key=lambda g: hashlib.sha256((seed + g).encode()).hexdigest())
     if len(groups) < 3:
         raise ValueError("Need at least three independent groups for train/validation/test")
@@ -45,11 +58,12 @@ def build(source, output, seed="42"):
     for path, episode in episodes:
         split = assignment[episode["group"]]
         manifest.append({"file": str(path), "sha256": hashlib.sha256(path.read_bytes()).hexdigest(), "group": episode["group"], "split": split})
-        for step in episode["steps"]:
-            prompt = messages(episode["task"], step["observation"], step["records_before"], episode["domains"])
+        for step, observation in zip(episode["steps"], observations[str(path)]):
+            prompt = messages(episode["task"], observation, step["records_before"], episode["domains"])
             prompt.append({"role": "assistant", "content": json.dumps(step["action"], ensure_ascii=False)})
-            rows[split].append({"messages": prompt})
+            # observation/domains let offline evaluation validate predictions; training reads only messages.
+            rows[split].append({"messages": prompt, "observation": observation, "domains": episode["domains"]})
     for split, items in rows.items():
         (target / (split + ".jsonl")).write_text("".join(json.dumps(row, ensure_ascii=False) + "\n" for row in items))
-    (target / "manifest.json").write_text(json.dumps({"seed": seed, "episodes": manifest}, indent=2) + "\n")
+    (target / "manifest.json").write_text(json.dumps({"seed": seed, "outline_hash": rules_hash(), "episodes": manifest}, indent=2) + "\n")
     return {split: len(items) for split, items in rows.items()}

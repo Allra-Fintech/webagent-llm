@@ -7,6 +7,7 @@ from webagent.contracts import allowed_url, validate_action
 from webagent.data import build
 from webagent.demo import demo, FixtureBrowser, RECORD
 from webagent.evaluation import score_records, offline
+from webagent.outline import elements, render, rules_for, rules_hash
 from webagent.policy import ScriptPolicy
 from webagent.training import encode_example
 
@@ -28,12 +29,12 @@ class CoreTests(unittest.TestCase):
         browser = FixtureBrowser()
         browser.page = 1
         with self.assertRaises(ValueError):
-            validate_action({"type": "click", "target_id": "0:repositories"}, browser.observe(), ["github.com"])
+            validate_action({"type": "click", "target_id": "e3"}, render(browser.observe()), ["github.com"])
 
     def test_unsupported_evidence(self):
         record = dict(RECORD, evidence="invented")
         with self.assertRaises(ValueError):
-            validate_action({"type": "extract", "records": [record]}, FixtureBrowser().observe(), ["github.com"])
+            validate_action({"type": "extract", "records": [record]}, render(FixtureBrowser().observe()), ["github.com"])
 
     def test_failed_action_and_budget(self):
         episode = run(FixtureBrowser(), ScriptPolicy([{"type": "click", "target_id": "bad"}]), "task", ["github.com"])
@@ -104,6 +105,91 @@ class CoreTests(unittest.TestCase):
         self.assertTrue(torch.allclose(actual, expected))
         self.assertTrue(torch.allclose(answer_loss(SimpleNamespace(logits=full_logits[:, batch["logits_to_keep"]]),
                                                    batch["labels"], num_items_in_batch=8), expected / 2))
+
+
+GITHUB_CARD = """- banner [ref=e1]:
+  - link "Pricing" [ref=e2]:
+    - /url: /pricing
+- main [ref=e3]:
+  - combobox "Search repositories" [ref=e4]
+  - listitem "webagent-llm." [ref=e5]:
+    - heading [level=3] [ref=e6]:
+      - link "webagent-llm" [ref=e7] [cursor=pointer]:
+        - /url: /Allra-Fintech/webagent-llm
+    - generic [ref=e8]: Public
+    - link "Allra-Fintech/webagent-llm's past year of commit activity" [ref=e9]:
+      - /url: /Allra-Fintech/webagent-llm/graphs/commit-activity
+      - img
+    - generic "Local 4B \\"agent\\" toolkit" [ref=e10]
+    - link "markdown" [ref=e11]:
+      - /url: /search?q=topic%3Amarkdown+org%3AAllra-Fintech&type=Repositories
+    - generic [ref=e12]: Python
+    - generic [ref=e13]: •
+    - link "3 stars in Allra-Fintech/webagent-llm" [ref=e14]:
+      - /url: /Allra-Fintech/webagent-llm/stargazers
+      - text: "3"
+    - 'link "Next: page 2" [ref=e15]':
+      - /url: /orgs/Allra-Fintech/repositories?page=2
+"""
+
+
+class OutlineTests(unittest.TestCase):
+    snapshot = {"url": "https://github.com/orgs/Allra-Fintech/repositories", "aria": GITHUB_CARD, "blocked": False}
+
+    def test_github_outline(self):
+        text = render(self.snapshot)["text"]
+        self.assertEqual(text.splitlines(), [
+            '[e4] combobox "Search repositories"',
+            '[e7] link "webagent-llm" https://github.com/Allra-Fintech/webagent-llm',
+            'Public · Local 4B "agent" toolkit · Python',
+            '[e15] link "Next: page 2" https://github.com/orgs/Allra-Fintech/repositories?page=2',
+        ])
+        self.assertEqual(elements(render(self.snapshot))["e15"], {"role": "link", "name": "Next: page 2"})
+
+    def test_unknown_site_uses_base_rules_only(self):
+        text = render(dict(self.snapshot, url="https://example.com/x"))["text"]
+        self.assertIn("past year of commit activity", text)
+        self.assertNotIn("Pricing", text)
+        self.assertNotIn("•", text)
+
+    def test_windows(self):
+        aria = "- main:\n" + "".join(f'  - link "repo-{i}" [ref=e{i}]:\n    - /url: /r/{i}\n' for i in range(400))
+        snapshot = {"url": "https://example.com/", "aria": aria, "blocked": False}
+        first, second = render(snapshot), render(snapshot, 1)
+        self.assertGreater(first["windows"], 2)
+        self.assertLessEqual(len(first["text"]), rules_for("https://example.com/")["max_chars"] + 100)
+        self.assertTrue(first["text"].endswith("(scroll down)"))
+        self.assertTrue(second["text"].startswith("… "))
+        self.assertNotIn("e0", elements(second))
+        self.assertEqual(render(snapshot, 99)["window"], first["windows"] - 1)
+
+    def test_scroll_moves_window(self):
+        aria = "- main:\n" + "".join(f'  - link "repo-{i}" [ref=e{i}]:\n    - /url: /r/{i}\n' for i in range(400))
+
+        class Long(FixtureBrowser):
+            def observe(self):
+                return {"url": "https://github.com/demo", "aria": aria, "blocked": False}
+
+            def execute(self, action):
+                pass
+        episode = run(Long(), ScriptPolicy([{"type": "scroll", "direction": "down"},
+                                            {"type": "scroll", "direction": "up"},
+                                            {"type": "finish", "status": "complete"}]), "task", ["github.com"])
+        self.assertEqual([s["window"] for s in episode["steps"]], [0, 1, 0])
+
+    def test_rule_change_hiding_target_fails_build(self):
+        from webagent import outline
+        from webagent.data import validate_episode
+        episode = dict(demo(), reviewed=True)
+        self.assertEqual(len(validate_episode(episode)), 3)
+        original, before = outline._site_files, rules_hash()
+        outline._site_files = lambda: (("github.json", {"hosts": ["github.com"], "drop_name": ["^Repositories$"]}),)
+        try:
+            self.assertNotEqual(rules_hash(), before)
+            with self.assertRaisesRegex(ValueError, "Step 0: Unknown or stale element ID"):
+                validate_episode(episode)
+        finally:
+            outline._site_files = original
 
 
 if __name__ == "__main__":

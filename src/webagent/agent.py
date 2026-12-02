@@ -4,24 +4,32 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 from .contracts import messages, validate_action
+from .outline import render, rules_hash
 
 
 def run(browser, policy, task, domains, max_steps=30, group="unknown"):
+    """Each step stores the raw snapshot plus the outline window it was shown.
+
+    ``scroll`` moves the outline window (and wheels the page for lazy content);
+    any other page-changing action resets it to the top.
+    """
     records, steps = {}, []
     started = time.monotonic()
     status, error = "budget_exhausted", None
-    last_observation = None
+    last_snapshot, window = None, 0
     for _ in range(max_steps):
         try:
-            observation = browser.observe()
-            last_observation = observation
-            if observation.get("blocked"):
+            snapshot = browser.observe()
+            last_snapshot = snapshot
+            if snapshot.get("blocked"):
                 status = "blocked"
                 break
+            observation = render(snapshot, window)
+            window = observation["window"]
             prompt = messages(task, observation, list(records.values()), domains)
             action = policy.predict(prompt)
-            step = {"observation": observation, "action": action, "records_before": list(records.values())}
-            steps.append(step)
+            steps.append({"snapshot": snapshot, "window": window, "action": action,
+                          "records_before": list(records.values())})
             validate_action(action, observation, domains)
             if action["type"] == "finish":
                 status = action["status"]
@@ -29,13 +37,17 @@ def run(browser, policy, task, domains, max_steps=30, group="unknown"):
             if action["type"] == "extract":
                 for record in action["records"]:
                     records[record["url"].rstrip("/")] = dict(record, source_url=observation["url"])
-            else:
-                browser.execute(action)
+                continue
+            browser.execute(action)
+            if action["type"] == "scroll":
+                window = max(0, window + (1 if action["direction"] == "down" else -1))
+            elif action["type"] in ("click", "navigate"):
+                window = 0
         except Exception as exc:
             status, error = "failed", f"{type(exc).__name__}: {exc}"
             break
-    return {"version": 1, "created_at": datetime.now(timezone.utc).isoformat(),
-            "last_observation": last_observation, "task": task, "group": group, "domains": domains,
+    return {"version": 2, "outline_hash": rules_hash(), "created_at": datetime.now(timezone.utc).isoformat(),
+            "last_snapshot": last_snapshot, "task": task, "group": group, "domains": domains,
             "steps": steps, "records": list(records.values()), "status": status,
             "error": error, "elapsed_seconds": time.monotonic() - started, "reviewed": False}
 

@@ -23,8 +23,7 @@ def offline(dataset, policy):
         prompt, expected = row["messages"][:-1], json.loads(row["messages"][-1]["content"])
         total += 1
         try:
-            state = json.loads(prompt[-1]["content"])
-            actual = validate_action(policy.predict(prompt), state["observation"], state["allowed_domains"])
+            actual = validate_action(policy.predict(prompt), row["observation"], row["domains"])
             exact += actual == expected
         except Exception:
             invalid += 1

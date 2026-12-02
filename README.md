@@ -28,6 +28,7 @@ The demo uses an in-memory browser and scripted policy. It proves the pipeline w
 ## Layout
 
 - `src/webagent/contracts.py`: action validation and common prompt format.
+- `outline.py`, `sites/*.json`: raw ARIA snapshot → compact page outline, with base rules plus optional per-site noise rules.
 - `browser.py`, `agent.py`: domain-scoped Playwright operations and bounded execution.
 - `policy.py`, `server.py`: HTTP model client and local Transformers server.
 - `data.py`: reviewed episode validation, organization-group splits, SFT generation.
@@ -43,15 +44,15 @@ The demo uses an in-memory browser and scripted policy. It proves the pipeline w
 webagent record --task tasks/github/allra.json --headed --output data/episodes/allra-001.json
 ```
 
-The recorder prints the observation and asks for one action JSON. Copy current element IDs from that observation. Example actions:
+The recorder prints the page outline and asks for one action JSON. Lines such as `[e44] link "name" https://...` are elements you can act on; copy the ID from the current outline. Example actions:
 
 ```json
-{"type":"click","target_id":"CURRENT_SNAPSHOT:12"}
+{"type":"click","target_id":"e44"}
 {"type":"extract","records":[{"name":"example","url":"https://github.com/org/example","description":null,"evidence":"example public repository"}]}
 {"type":"finish","status":"complete"}
 ```
 
-Each extraction needs an exact visible evidence excerpt containing the repository name. Evidence validation checks this excerpt, not the factual correctness of every field; human review and expected-result evaluation remain necessary.
+Each extraction needs an exact excerpt of the outline text containing the repository name. Evidence validation checks this excerpt, not the factual correctness of every field; human review and expected-result evaluation remain necessary.
 
 Review the full episode and final records, then set `reviewed` to `true` in its JSON. Only reviewed, complete episodes are accepted for training. Do not use success status as a substitute for review.
 
@@ -118,7 +119,7 @@ Offline evaluation reports exact action match and invalid-response rate. Equival
 
 Every navigation document request, including redirects, is checked against exact allowed hostnames. Browser subresources may use other hosts. Password inputs are excluded. Invalid actions stop the episode; blocked observations stop automatically; a step budget prevents endless loops. These checks do not sandbox arbitrary website behavior or guarantee factual extraction.
 
-The observation includes bounded rendered page text and visible controls. Very long pages may require a site-specific observation adapter; virtualized lists and asynchronous navigation need additional live-site testing. Runtime does not solve access challenges, authenticate, submit purchases, or schedule crawls. Rate limiting across independent runs and richer per-site schemas are future extensions.
+The observation is an outline rendered from Playwright's AI-mode ARIA snapshot: interactive elements with aria-ref IDs and absolute link URLs, merged visible text, scoped to the `main` landmark when present. Long outlines are split into windows of `max_chars`; `scroll` moves between windows (and wheels the page for lazy content). Episodes store the raw snapshot, so outline rules in `src/webagent/sites/*.json` can change without re-recording: `data build` re-renders every step and fails if a rule hides a recorded target or evidence. The rules hash is written to episodes, dataset manifests, and adapter manifests; keep them identical between training and runtime. virtualized lists and asynchronous navigation need additional live-site testing. Runtime does not solve access challenges, authenticate, submit purchases, or schedule crawls. Rate limiting across independent runs and richer per-site schemas are future extensions.
 
 ## References
 

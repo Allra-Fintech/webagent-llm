@@ -89,7 +89,10 @@ def train(config_path):
     trainer.train()
     trainer.save_model(config["output_dir"])
     tokenizer.save_pretrained(config["output_dir"])
+    data_manifest = Path(config["data_dir"], "manifest.json")
+    outline_hash = json.loads(data_manifest.read_text()).get("outline_hash") if data_manifest.exists() else None
     Path(config["output_dir"], "manifest.json").write_text(json.dumps({"config": config,
+        "outline_hash": outline_hash,
         "resolved_model_revision": getattr(model.config, "_commit_hash", None),
         "data_sha256": hashes, "cuda_peak_bytes": torch.cuda.max_memory_allocated()}, indent=2))
 

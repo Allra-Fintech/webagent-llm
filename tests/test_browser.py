@@ -25,25 +25,28 @@ class BrowserTests(unittest.TestCase):
     def test_observe_and_execute(self):
         from webagent.browser import Browser
         from webagent.contracts import validate_action
+        from webagent.outline import elements, render
         with Browser(["127.0.0.1"]) as browser:
             browser.open(self.url)
-            first = browser.observe()
-            self.assertFalse(any(e["text"] == "Secret" for e in first["elements"]))
-            target = next(e for e in first["elements"] if e["text"] == "Repositories")
-            action = {"type": "click", "target_id": target["id"]}
+            snapshot = browser.observe()
+            self.assertNotIn("Secret", snapshot["aria"])
+            first = render(snapshot)
+            targets = {e["name"]: i for i, e in elements(first).items()}
+            self.assertIn("Search repositories", {e["name"] for e in elements(first).values() if e["role"] == "textbox"})
+            action = {"type": "click", "target_id": targets["Repositories"]}
             validate_action(action, first, ["127.0.0.1"])
             browser.execute(action)
-            second = browser.observe()
+            second = render(browser.observe())
             self.assertIn("example public repository", second["text"])
             with self.assertRaises(ValueError):
                 validate_action(action, second, ["127.0.0.1"])
             browser.open(self.url)
-            external = next(e for e in browser.observe()["elements"] if e["text"] == "External link")
+            external = {e["name"]: i for i, e in elements(render(browser.observe())).items()}["External link"]
             with self.assertRaises(ValueError):
-                browser.execute({"type": "click", "target_id": external["id"]})
+                browser.execute({"type": "click", "target_id": external})
 
     def test_agent_episode_in_chromium(self):
-        import json
+        import re
         from webagent.agent import run
         from webagent.browser import Browser
         from webagent.evaluation import score_records
@@ -51,13 +54,12 @@ class BrowserTests(unittest.TestCase):
 
         class Policy:
             def predict(self, messages):
-                state = json.loads(messages[-1]["content"])
-                if state["collected_records"]:
+                content = messages[-1]["content"]
+                if "Collected records (0)" not in content:
                     return {"type": "finish", "status": "complete"}
-                if "example public repository" in state["observation"]["text"]:
+                if "example public repository" in content:
                     return {"type": "extract", "records": [record]}
-                target = next(e for e in state["observation"]["elements"] if e["text"] == "Repositories")
-                return {"type": "click", "target_id": target["id"]}
+                return {"type": "click", "target_id": re.search(r'\[(\w+)\] link "Repositories"', content).group(1)}
 
         with Browser(["127.0.0.1"]) as browser:
             browser.open(self.url)

@@ -1,12 +1,10 @@
-"""Playwright adapter; IDs belong to one observation only."""
-import uuid
+"""Playwright adapter returning raw ARIA snapshots; IDs are Playwright aria refs."""
 from .contracts import allowed_url
 
 
 class Browser:
     def __init__(self, domains, headed=False):
         self.domains, self.headed = domains, headed
-        self.targets = {}
 
     def __enter__(self):
         from playwright.sync_api import sync_playwright
@@ -43,41 +41,37 @@ class Browser:
         self.http_status = response.status if response else None
 
     def observe(self):
+        """Raw snapshot; ``outline.render`` turns it into the model observation."""
         if not allowed_url(self.page.url, self.domains):
             raise ValueError("Page escaped allowed domains")
-        snapshot = uuid.uuid4().hex[:12]
-        self.targets = {}
-        elements = []
-        locator = self.page.locator("a[href], button, input:not([type=password]), textarea, [role=button]")
-        for index in range(min(locator.count(), 500)):
-            element = locator.nth(index)
-            if not element.is_visible():
-                continue
-            kind = element.evaluate("e => e.tagName.toLowerCase()")
-            identifier = f"{snapshot}:{index}"
-            self.targets[identifier] = element
-            elements.append({"id": identifier, "kind": kind,
-                             "text": (element.get_attribute("aria-label") or element.inner_text() or element.get_attribute("placeholder") or "")[:200],
-                             "href": element.get_attribute("href")})
-        text = self.page.locator("body").inner_text()[:18000]
+        # Password fields never reach the model, the episode, or a target ref.
+        self.page.evaluate("""() => document.querySelectorAll('input[type=password]')
+            .forEach(e => e.setAttribute('aria-hidden', 'true'))""")
+        aria = self.page.aria_snapshot(mode="ai")
+        text = self.page.locator("body").inner_text()[:18000].lower()
         blocked = getattr(self, "http_status", None) in (401, 403, 429) or any(
-            phrase in text.lower() for phrase in ("verify you are human", "access denied", "rate limit exceeded"))
-        return {"snapshot_id": snapshot, "url": self.page.url, "text": text,
-                "elements": elements, "blocked": blocked}
+            phrase in text for phrase in ("verify you are human", "access denied", "rate limit exceeded"))
+        return {"url": self.page.url, "aria": aria, "blocked": blocked}
+
+    def _target(self, target_id):
+        target = self.page.locator(f"aria-ref={target_id}")
+        if target.count() != 1:
+            raise ValueError("Unknown or stale element ID")
+        return target
 
     def execute(self, action):
         kind = action["type"]
         if kind == "navigate":
             self.open(action["url"])
         elif kind == "click":
-            target = self.targets[action["target_id"]]
+            target = self._target(action["target_id"])
             href = target.evaluate("e => e.href || null")
             if href and not allowed_url(href, self.domains):
                 raise ValueError("Link outside allowed domains")
             target.click()
             self.page.wait_for_load_state("domcontentloaded")
         elif kind == "fill":
-            self.targets[action["target_id"]].fill(action["text"])
+            self._target(action["target_id"]).fill(action["text"])
         elif kind == "scroll":
             self.page.mouse.wheel(0, 700 if action["direction"] == "down" else -700)
         if kind in ("click", "fill", "scroll"):
