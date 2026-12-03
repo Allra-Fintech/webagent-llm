@@ -92,12 +92,14 @@ def collected_summary(records):
     """Short IDs (last URL segment) of collected records, newest last.
 
     Full records would grow the prompt by ~100 tokens per item; the model only
-    needs to know which items it already has.
+    needs to know which items it already has. IDs are quoted like names in the outline
+    (`link "react"`): unquoted, `…, react-router, react` ended in the same ` react` token
+    that starts `react-router`, and v12/v13 re-extracted remix-run/react instead of finishing.
     """
     ids = [r["url"].rstrip("/").rsplit("/", 1)[-1] for r in records]
     shown = ids[-MAX_COLLECTED_IDS:]
     earlier = f"… {len(ids) - len(shown)} earlier, " if len(ids) > len(shown) else ""
-    return f"Collected records ({len(ids)}): {earlier}{', '.join(shown)}"
+    return f"Collected records ({len(ids)}): {earlier}{', '.join(json.dumps(i, ensure_ascii=False) for i in shown)}"
 
 
 def messages(task, observation, records, domains, record_type=None):

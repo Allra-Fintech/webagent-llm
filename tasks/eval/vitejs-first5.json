@@ -8,29 +8,29 @@
   "group": "eval",
   "expected": [
     {
-      "name": "vite",
-      "url": "https://github.com/vitejs/vite",
-      "description": "Next generation frontend tooling. It's fast!"
-    },
-    {
-      "name": "vite-ecosystem-ci",
-      "url": "https://github.com/vitejs/vite-ecosystem-ci",
-      "description": "Vite Ecosystem CI"
-    },
-    {
-      "name": "docs-es",
-      "url": "https://github.com/vitejs/docs-es",
-      "description": "Traducción a Español de la documentación de vite.dev"
-    },
-    {
-      "name": "vite-plugin-registry",
-      "url": "https://github.com/vitejs/vite-plugin-registry",
-      "description": "Discover plugins for your build tools"
+      "name": "launch-editor",
+      "url": "https://github.com/vitejs/launch-editor",
+      "description": "Open file in editor from Node.js."
     },
     {
       "name": "docs-de",
       "url": "https://github.com/vitejs/docs-de",
       "description": "🇩🇪 German translation of vitejs.dev | Die deutsche Übersetzung von vitejs.dev."
+    },
+    {
+      "name": "vite",
+      "url": "https://github.com/vitejs/vite",
+      "description": "Next generation frontend tooling. It's fast!"
+    },
+    {
+      "name": "docs-fa",
+      "url": "https://github.com/vitejs/docs-fa",
+      "description": "The Persian Vite docs 🇮🇷"
+    },
+    {
+      "name": "release-scripts",
+      "url": "https://github.com/vitejs/release-scripts",
+      "description": "@vitejs release scripts"
     }
   ]
 }

@@ -367,9 +367,9 @@ class RecordTypeTests(unittest.TestCase):
     def test_collected_records_are_summarized(self):
         from webagent.contracts import collected_summary
         self.assertEqual(collected_summary([self.issue, dict(self.issue, url="https://github.com/a/b/issues/13/")]),
-                         "Collected records (2): 12, 13")
+                         'Collected records (2): "12", "13"')
         many = collected_summary([{"url": f"https://github.com/o/r{i}"} for i in range(105)])
-        self.assertTrue(many.startswith("Collected records (105): … 5 earlier, r5, "))
+        self.assertTrue(many.startswith('Collected records (105): … 5 earlier, "r5", '))
 
     def test_prompt_describes_record_type(self):
         from webagent.contracts import messages
