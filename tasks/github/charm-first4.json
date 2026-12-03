@@ -1,0 +1,8 @@
+{
+  "instruction": "Get the first 4 repositories from charmbracelet's repository list, in its default order. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet"
+}

@@ -1,0 +1,8 @@
+{
+  "instruction": "Record only the first 6 repositories in the default order. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/drizzle-team/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team"
+}

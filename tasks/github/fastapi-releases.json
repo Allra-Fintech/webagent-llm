@@ -1,0 +1,9 @@
+{
+  "instruction": "List the releases on the first page of fastapi/fastapi releases only. Extract tag, title, and URL.",
+  "start_url": "https://github.com/fastapi/fastapi/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "record_type": "release"
+}

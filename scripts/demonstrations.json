@@ -1,0 +1,172 @@
+{
+ "sveltejs-sapper": {
+  "org": "sveltejs",
+  "filter": [
+   "prefix",
+   "sapper"
+  ],
+  "nav": true
+ },
+ "sveltejs-transitions": {
+  "org": "sveltejs",
+  "filter": [
+   "contains",
+   "transitions"
+  ],
+  "nav": false
+ },
+ "nuxt-prefix": {
+  "org": "nuxt",
+  "filter": [
+   "prefix",
+   "nuxt"
+  ],
+  "nav": true
+ },
+ "oxc-bench": {
+  "org": "oxc-project",
+  "filter": [
+   "prefix",
+   "bench-"
+  ],
+  "nav": false
+ },
+ "charm-vhs": {
+  "org": "charmbracelet",
+  "filter": [
+   "contains",
+   "vhs"
+  ],
+  "nav": true
+ },
+ "pydantic-logfire": {
+  "org": "pydantic",
+  "filter": [
+   "prefix",
+   "logfire"
+  ],
+  "nav": false
+ },
+ "withastro-houston": {
+  "org": "withastro",
+  "filter": [
+   "contains",
+   "houston"
+  ],
+  "nav": true
+ },
+ "jazzband-admin": {
+  "org": "jazzband",
+  "filter": [
+   "prefix",
+   "django-admin"
+  ],
+  "nav": false
+ },
+ "drizzle-northwind": {
+  "org": "drizzle-team",
+  "filter": [
+   "contains",
+   "northwind"
+  ],
+  "nav": true
+ },
+ "pydantic-none": {
+  "org": "pydantic",
+  "filter": [
+   "contains",
+   "kubernetes"
+  ],
+  "nav": false
+ },
+ "sveltejs-first10": {
+  "org": "sveltejs",
+  "limit": 10,
+  "nav": false
+ },
+ "nuxt-first3": {
+  "org": "nuxt",
+  "limit": 3,
+  "nav": true
+ },
+ "oxc-first7": {
+  "org": "oxc-project",
+  "limit": 7,
+  "nav": false
+ },
+ "charm-first4": {
+  "org": "charmbracelet",
+  "limit": 4,
+  "nav": true
+ },
+ "drizzle-first6": {
+  "org": "drizzle-team",
+  "limit": 6,
+  "nav": false
+ },
+ "withastro-first12": {
+  "org": "withastro",
+  "limit": 12,
+  "nav": false
+ },
+ "kakao-first5": {
+  "org": "kakao",
+  "limit": 5,
+  "nav": true
+ },
+ "psf-first8": {
+  "org": "psf",
+  "limit": 8,
+  "nav": false
+ },
+ "toss-to-honojs": {
+  "org": "honojs",
+  "goto": "https://github.com/orgs/honojs/repositories"
+ },
+ "kakao-to-mui": {
+  "org": "mui",
+  "goto": "https://github.com/orgs/mui/repositories"
+ },
+ "fastapi-to-trpc": {
+  "org": "trpc",
+  "goto": "https://github.com/orgs/trpc/repositories"
+ },
+ "buzzvil-to-banksalad": {
+  "org": "banksalad",
+  "goto": "https://github.com/orgs/banksalad/repositories"
+ },
+ "psf-to-biomejs": {
+  "org": "biomejs",
+  "goto": "https://github.com/orgs/biomejs/repositories"
+ },
+ "woowabros-to-hyperconnect": {
+  "org": "hyperconnect",
+  "goto": "https://github.com/orgs/hyperconnect/repositories"
+ },
+ "sveltejs-to-charm-bubble": {
+  "org": "charmbracelet",
+  "goto": "https://github.com/orgs/charmbracelet/repositories",
+  "filter": [
+   "contains",
+   "bubble"
+  ]
+ },
+ "fastapi-releases": {
+  "release": "fastapi/fastapi"
+ },
+ "black-releases": {
+  "release": "psf/black"
+ },
+ "pydantic-releases": {
+  "release": "pydantic/pydantic"
+ },
+ "bun-releases": {
+  "release": "oven-sh/bun"
+ },
+ "gum-releases": {
+  "release": "charmbracelet/gum"
+ },
+ "httpx-releases": {
+  "release": "encode/httpx"
+ }
+}

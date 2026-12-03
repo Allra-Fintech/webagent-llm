@@ -114,6 +114,28 @@ class CoreTests(unittest.TestCase):
         self.assertTrue(torch.allclose(answer_loss(SimpleNamespace(logits=full_logits[:, batch["logits_to_keep"]]),
                                                    batch["labels"], num_items_in_batch=8), expected / 2))
 
+    def test_decision_loss_adds_per_example_action_term(self):
+        try:
+            import torch
+        except ImportError:
+            self.skipTest("torch not installed")
+        from types import SimpleNamespace
+        from webagent.training import DECISION_TOKENS, decision_loss
+        torch.manual_seed(0)
+        n = DECISION_TOKENS
+        logits = torch.randn(2, n + 4, 11)
+        labels = torch.full((2, n + 4), -100)
+        labels[0] = torch.randint(0, 11, (n + 4,))      # long answer
+        labels[1, :n] = torch.randint(0, 11, (n,))      # short answer
+        ce = torch.nn.functional.cross_entropy(logits.reshape(-1, 11), labels.reshape(-1),
+                                               ignore_index=-100, reduction="none").view(2, -1)
+        tokens = ce.sum() / labels.ne(-100).sum()
+        decision = (ce[0, :n].mean() + ce[1, :n].mean()) / 2
+        out = SimpleNamespace(logits=logits)
+        self.assertTrue(torch.allclose(decision_loss(out, labels), tokens + decision))
+        self.assertTrue(torch.allclose(decision_loss(out, labels, num_items_in_batch=40, accumulation=4, weight=2.0),
+                                       ce.sum() / 40 + 2.0 * decision / 4))
+
 
 GITHUB_CARD = """- banner [ref=e1]:
   - link "Pricing" [ref=e2]:

@@ -1,0 +1,8 @@
+{
+  "instruction": "List the first 5 repositories on kakao's repositories page. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao"
+}

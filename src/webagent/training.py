@@ -1,5 +1,6 @@
 """CUDA QLoRA SFT with explicit assistant token masking."""
 import hashlib
+import functools
 import json
 from pathlib import Path
 
@@ -45,6 +46,35 @@ def answer_loss(outputs, labels, num_items_in_batch=None):
     return loss / (num_items_in_batch if num_items_in_batch is not None else labels.ne(-100).sum())
 
 
+DECISION_TOKENS = 6  # '{"', 'type', '":', ' "', <action>, '",' for every action under Qwen3's tokenizer
+
+
+def decision_loss(outputs, labels, num_items_in_batch=None, accumulation=1, weight=1.0):
+    """Token loss plus an equally weighted loss on each example's action choice.
+
+    With plain token-summed loss, long extract answers (thousands of copied
+    tokens, ~98% of answer tokens in the v4 data) drown the one token that
+    decides the action, so the model copies lists well but chooses badly.
+    Averaging per example instead (v5) flips the bias: the decision token is
+    1/10 of a finish answer but 1/750 of an extract answer, and the model
+    stopped extracting. Here the copy loss stays token-weighted and the first
+    DECISION_TOKENS of every answer get an extra per-example term.
+    """
+    import torch
+    logits = outputs.logits.float()
+    labels = labels.to(logits.device)
+    per_token = torch.nn.functional.cross_entropy(logits.reshape(-1, logits.size(-1)), labels.reshape(-1),
+                                                  ignore_index=-100, reduction="none").view(labels.shape)
+    supervised = labels.ne(-100)
+    tokens = per_token.sum() / (num_items_in_batch if num_items_in_batch is not None else supervised.sum())
+    first = supervised & (supervised.cumsum(dim=1) <= DECISION_TOKENS)
+    rows = first.any(dim=1)
+    decision = ((per_token * first).sum(dim=1)[rows] / first.sum(dim=1)[rows]).mean()
+    if num_items_in_batch is not None:  # training: the Trainer does not divide by accumulation for us
+        decision = decision / accumulation
+    return tokens + weight * decision
+
+
 def train(config_path):
     import torch
     from datasets import Dataset
@@ -83,8 +113,13 @@ def train(config_path):
         metric_for_best_model="eval_loss", save_total_limit=2, logging_steps=1,
         label_names=["labels"], prediction_loss_only=True,
         report_to="none", seed=config["seed"])
+    if config.get("loss", "token") == "decision":
+        loss_func = functools.partial(decision_loss, accumulation=config["gradient_accumulation"],
+                                      weight=config.get("decision_weight", 1.0))
+    else:
+        loss_func = answer_loss
     trainer = Trainer(model=model, args=args, train_dataset=datasets["train"],
-        eval_dataset=datasets["validation"], compute_loss_func=answer_loss,
+        eval_dataset=datasets["validation"], compute_loss_func=loss_func,
         data_collator=lambda features: collate(features, tokenizer.pad_token_id))
     trainer.train()
     trainer.save_model(config["output_dir"])

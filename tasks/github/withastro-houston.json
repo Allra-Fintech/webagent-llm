@@ -1,0 +1,8 @@
+{
+  "instruction": "Find withastro repositories that have \"houston\" in the name. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro"
+}

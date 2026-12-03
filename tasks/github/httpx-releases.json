@@ -1,0 +1,9 @@
+{
+  "instruction": "List the releases on the first page of encode/httpx releases only. Extract tag, title, and URL.",
+  "start_url": "https://github.com/encode/httpx/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "record_type": "release"
+}

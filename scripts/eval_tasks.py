@@ -15,6 +15,7 @@ from webagent.agent import run, save_episode
 from webagent.browser import Browser
 from webagent.evaluation import score_records
 from webagent.policy import HTTPPolicy
+from webagent.schemas import schema
 
 
 def main():
@@ -49,11 +50,22 @@ def main():
         trace = " ".join(s["action"]["type"][0] for s in episode["steps"])
         rows.append((path.stem, episode["status"], len(task["expected"]), len(episode["records"]),
                      score["precision"], score["recall"], success, trace, episode["error"]))
-        print(f"{path.stem:24} {episode['status']:16} expected {len(task['expected']):3}  got {len(episode['records']):3}  "
-              f"P {score['precision']:.2f}  R {score['recall']:.2f}  fields {score['field_accuracy']:.2f}  success {success!s:5}  [{trace}]"
-              + (f"  {episode['error']}" if episode["error"] else ""), flush=True)
+        label = schema(task.get("record_type"))["label"]
+        expected_urls = {r["url"].rstrip("/") for r in task["expected"]}
+        got_urls = {r["url"].rstrip("/") for r in episode["records"]}
+        print(f"\n== {path.stem}  ({task.get('purpose', '')})", flush=True)
+        print(f"   instruction: {task['instruction']}")
+        print(f"   start: {task['start_url']}   actions: [{trace}]   status: {episode['status']}"
+              + (f"   error: {episode['error']}" if episode["error"] else ""))
+        print(f"   got {len(episode['records'])}/{len(task['expected'])}  P {score['precision']:.2f}  R {score['recall']:.2f}  "
+              f"fields {score['field_accuracy']:.2f}  success {success}")
+        print("   extracted: " + (", ".join(("" if r["url"].rstrip("/") in expected_urls else "✗") + str(r.get(label))
+                                            for r in episode["records"]) or "(none)"))
+        missed = [str(r.get(label)) for r in task["expected"] if r["url"].rstrip("/") not in got_urls]
+        if missed:
+            print("   missed:    " + ", ".join(missed), flush=True)
     passed = sum(r[6] for r in rows)
-    print(f"\n{passed}/{len(rows)} tasks succeeded; episodes in {output}  (actions: c=click e=extract s=scroll f=finish/fill n=navigate)")
+    print(f"\n{passed}/{len(rows)} tasks succeeded; episodes in {output}  (actions: c=click e=extract s=scroll f=finish/fill n=navigate; ✗ = not in the expected answer)")
 
 
 if __name__ == "__main__":

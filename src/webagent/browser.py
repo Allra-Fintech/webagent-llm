@@ -42,6 +42,14 @@ class Browser:
 
     def observe(self):
         """Raw snapshot; ``outline.render`` turns it into the model observation."""
+        # Client-rendered lists (GitHub's repository pages) keep loading after
+        # domcontentloaded; observing too early shows an empty list and the model
+        # rightly finishes. Demonstrations were recorded with the same settle.
+        try:
+            self.page.wait_for_load_state("networkidle", timeout=8000)
+        except Exception:  # long-polling pages never go idle; observe anyway
+            pass
+        self.page.wait_for_timeout(1200)
         if not allowed_url(self.page.url, self.domains):
             raise ValueError("Page escaped allowed domains")
         # Password fields never reach the model, the episode, or a target ref.

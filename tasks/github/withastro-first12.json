@@ -1,0 +1,8 @@
+{
+  "instruction": "Extract the first 12 repositories listed for withastro. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/withastro/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro"
+}

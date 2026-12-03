@@ -1,0 +1,8 @@
+{
+  "instruction": "Collect every public pydantic repository whose name starts with \"logfire\". Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/pydantic/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic"
+}

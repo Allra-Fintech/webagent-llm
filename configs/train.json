@@ -8,5 +8,7 @@
   "rank": 16,
   "epochs": 2,
   "gradient_accumulation": 8,
-  "learning_rate": 0.0002
+  "learning_rate": 0.0002,
+  "loss": "decision",
+  "decision_weight": 1.0
 }

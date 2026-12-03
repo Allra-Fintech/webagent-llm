@@ -1,0 +1,8 @@
+{
+  "instruction": "List the pydantic repositories whose name contains \"kubernetes\". Extract name, URL, and description; use null if the description is not displayed. Finish with no records if none match.",
+  "start_url": "https://github.com/orgs/pydantic/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic"
+}

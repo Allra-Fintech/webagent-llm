@@ -1,0 +1,9 @@
+{
+  "instruction": "List the releases on the first page of oven-sh/bun releases only. Extract tag, title, and URL.",
+  "start_url": "https://github.com/oven-sh/bun/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "record_type": "release"
+}
