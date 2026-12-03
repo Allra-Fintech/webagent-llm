@@ -1,0 +1,8 @@
+{
+  "instruction": "Find the charmbracelet repositories with names starting with \"soft-serve\". For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/orgs/charmbracelet/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet"
+}

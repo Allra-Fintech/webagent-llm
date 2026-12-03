@@ -1,0 +1,8 @@
+{
+  "instruction": "Find all of oxc-project's public GitHub repositories. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project"
+}

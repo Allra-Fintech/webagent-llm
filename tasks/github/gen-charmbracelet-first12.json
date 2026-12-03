@@ -1,0 +1,8 @@
+{
+  "instruction": "List the first 12 repositories in charmbracelet's repository list, in the default order. For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/orgs/charmbracelet/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet"
+}

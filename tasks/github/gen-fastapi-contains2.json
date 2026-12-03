@@ -1,0 +1,8 @@
+{
+  "instruction": "Find every fastapi repository with \"fastapi\" in its name. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/fastapi/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi"
+}

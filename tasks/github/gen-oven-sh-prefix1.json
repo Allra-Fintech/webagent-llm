@@ -1,0 +1,8 @@
+{
+  "instruction": "Which oven-sh repositories have a name that starts with \"zig\"? List them. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh"
+}

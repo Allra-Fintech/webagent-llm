@@ -25,6 +25,11 @@ def main():
     p.add_argument("--seed", default="42")
     p = sub.add_parser("train")
     p.add_argument("--config", default="configs/train.json")
+    p = sub.add_parser("select", help="Score checkpoints by teacher-forced next-action accuracy")
+    p.add_argument("checkpoints", nargs="+")
+    p.add_argument("--dataset", default="data/processed/validation.jsonl")
+    p.add_argument("--max-length", type=int, default=8192)
+    p.add_argument("--output")
     p = sub.add_parser("serve")
     p.add_argument("--model", default="Qwen/Qwen3-4B-Instruct-2507")
     p.add_argument("--adapter")
@@ -72,6 +77,10 @@ def main():
         elif args.command == "train":
             from .training import train
             train(args.config)
+        elif args.command == "select":
+            from .training import select
+            summary = select(args.checkpoints, args.dataset, args.max_length, args.output)
+            print(json.dumps({"best": summary["best"]}))
         elif args.command == "serve":
             from .server import serve
             serve(args.model, args.adapter, args.port, args.quantize)

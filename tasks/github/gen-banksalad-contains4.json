@@ -1,0 +1,8 @@
+{
+  "instruction": "List banksalad repositories whose names include \"docker\". Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad"
+}

@@ -1,0 +1,8 @@
+{
+  "instruction": "List encode repositories whose names start with \"django-\", and nothing else. For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode"
+}

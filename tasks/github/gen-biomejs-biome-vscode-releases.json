@@ -1,0 +1,9 @@
+{
+  "instruction": "Get the releases listed on the first releases page of biomejs/biome-vscode: tag, title, and URL for each.",
+  "start_url": "https://github.com/biomejs/biome-vscode/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "record_type": "release"
+}

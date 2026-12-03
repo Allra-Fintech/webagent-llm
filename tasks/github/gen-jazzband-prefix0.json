@@ -1,0 +1,8 @@
+{
+  "instruction": "List jazzband repositories whose names start with \"django-admin\", and nothing else. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband"
+}

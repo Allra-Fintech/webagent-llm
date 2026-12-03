@@ -1,0 +1,8 @@
+{
+  "instruction": "Find all of buzzvil's public GitHub repositories. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/withastro/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil"
+}

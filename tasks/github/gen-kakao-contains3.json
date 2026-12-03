@@ -1,0 +1,8 @@
+{
+  "instruction": "Collect all kakao repositories that mention \"partner\" anywhere in the name. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/kakao/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao"
+}

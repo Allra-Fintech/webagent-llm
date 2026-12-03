@@ -1,0 +1,8 @@
+{
+  "instruction": "List the public repositories of hyperconnect whose name contains \"junit\". Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/hyperconnect/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect"
+}

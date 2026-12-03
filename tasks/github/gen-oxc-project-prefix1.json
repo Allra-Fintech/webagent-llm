@@ -1,0 +1,8 @@
+{
+  "instruction": "List oxc-project repositories whose names start with \"unicode-\", and nothing else. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/withastro/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project"
+}

@@ -1,0 +1,8 @@
+{
+  "instruction": "Which psf repositories have a name that starts with \"bpo-\"? List them. For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf"
+}

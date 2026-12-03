@@ -1,0 +1,8 @@
+{
+  "instruction": "Find every nuxt repository with \"news\" in its name. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/toss/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt"
+}

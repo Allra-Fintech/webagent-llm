@@ -1,0 +1,8 @@
+{
+  "instruction": "List all public repositories for the trpc organization. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/trpc/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc"
+}

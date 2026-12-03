@@ -1,0 +1,9 @@
+{
+  "instruction": "Extract the releases on the first page of buzzvil/buzzvil-python-styleguide's releases; do not open further pages. Extract tag, title, and URL.",
+  "start_url": "https://github.com/buzzvil/buzzvil-python-styleguide/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "record_type": "release"
+}

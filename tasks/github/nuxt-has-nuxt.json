@@ -1,0 +1,8 @@
+{
+  "instruction": "Find all nuxt repositories whose name includes \"nuxt\". Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/nuxt/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt"
+}

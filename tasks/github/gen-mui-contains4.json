@@ -1,0 +1,8 @@
+{
+  "instruction": "Collect all mui repositories that mention \"tech\" anywhere in the name. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui"
+}

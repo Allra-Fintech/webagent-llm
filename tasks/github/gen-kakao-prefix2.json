@@ -1,0 +1,8 @@
+{
+  "instruction": "List only the public repositories of kakao whose name starts with \"olive\". For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Get the releases listed on the first releases page of fastapi/typer: tag, title, and URL for each.",
+  "start_url": "https://github.com/fastapi/typer/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "record_type": "release"
+}

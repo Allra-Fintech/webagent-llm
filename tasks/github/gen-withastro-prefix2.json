@@ -1,0 +1,8 @@
+{
+  "instruction": "Find the withastro repositories with names starting with \"vite\". Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro"
+}

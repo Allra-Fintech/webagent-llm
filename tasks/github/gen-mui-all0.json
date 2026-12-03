@@ -1,0 +1,8 @@
+{
+  "instruction": "Get the complete list of mui's public repositories, going through every page. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui"
+}

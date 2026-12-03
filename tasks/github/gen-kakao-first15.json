@@ -1,0 +1,8 @@
+{
+  "instruction": "Extract only the first 15 repositories shown in kakao's repository list. For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/orgs/nuxt/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao"
+}

@@ -1,0 +1,8 @@
+{
+  "instruction": "Collect all toss repositories that mention \"react\" anywhere in the name. For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/orgs/fastapi/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss"
+}

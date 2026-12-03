@@ -1,0 +1,8 @@
+{
+  "instruction": "Find every banksalad repository with \"rules\" in its name. For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad"
+}

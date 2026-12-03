@@ -1,0 +1,8 @@
+{
+  "instruction": "Find every trpc repository with \"sse\" in its name. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/pydantic/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc"
+}

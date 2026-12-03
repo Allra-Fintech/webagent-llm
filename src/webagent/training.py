@@ -132,6 +132,53 @@ def train(config_path):
         "data_sha256": hashes, "cuda_peak_bytes": torch.cuda.max_memory_allocated()}, indent=2))
 
 
+def select(checkpoints, data_path, max_length=8192, output=None):
+    """Score adapter checkpoints on next-action prediction with teacher forcing.
+
+    One forward pass per example: `greedy_match` is true when every answer
+    token is the argmax given the gold prefix, i.e. greedy decoding would
+    reproduce the reference action exactly. `action_accuracy` checks only the
+    action-type token. Much faster than exporting and serving each checkpoint.
+    """
+    import torch
+    from peft import PeftModel, set_peft_model_state_dict
+    from safetensors.torch import load_file
+    from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
+    from peft import PeftConfig
+    checkpoints = [Path(c) for c in checkpoints]
+    config = PeftConfig.from_pretrained(checkpoints[0])
+    tokenizer = AutoTokenizer.from_pretrained(config.base_model_name_or_path, revision=config.revision)
+    tokenizer.pad_token = tokenizer.pad_token or tokenizer.eos_token
+    dtype = torch.bfloat16 if torch.cuda.is_bf16_supported() else torch.float16
+    base = AutoModelForCausalLM.from_pretrained(config.base_model_name_or_path, revision=config.revision,
+        quantization_config=BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4",
+            bnb_4bit_use_double_quant=True, bnb_4bit_compute_dtype=dtype), device_map={"": 0})
+    model = PeftModel.from_pretrained(base, checkpoints[0]).eval()
+    rows = [json.loads(line) for line in Path(data_path).read_text().splitlines()]
+    features = [encode_example(tokenizer, row, max_length) for row in rows]
+    results = []
+    for checkpoint in checkpoints:
+        set_peft_model_state_dict(model, load_file(str(checkpoint / "adapter_model.safetensors")))
+        greedy = action = 0
+        for feature in features:
+            batch = collate([feature], tokenizer.pad_token_id)
+            labels = batch.pop("labels")[0].to(model.device)
+            with torch.no_grad():
+                logits = model(**{k: v.to(model.device) for k, v in batch.items()}).logits[0]
+            predicted = logits.argmax(-1)
+            supervised = labels.ne(-100)
+            greedy += bool((predicted[supervised] == labels[supervised]).all())
+            action += bool(predicted[supervised][DECISION_TOKENS - 2] == labels[supervised][DECISION_TOKENS - 2])
+        results.append({"checkpoint": str(checkpoint), "examples": len(features),
+                        "greedy_match": greedy / len(features), "action_accuracy": action / len(features)})
+        print(json.dumps(results[-1]), flush=True)
+    best = max(results, key=lambda r: (r["greedy_match"], r["action_accuracy"]))
+    summary = {"data": str(data_path), "results": results, "best": best["checkpoint"]}
+    if output:
+        Path(output).write_text(json.dumps(summary, indent=2))
+    return summary
+
+
 def export(adapter, output):
     """Merge the adapter into full precision base weights on CPU."""
     from peft import PeftModel, PeftConfig

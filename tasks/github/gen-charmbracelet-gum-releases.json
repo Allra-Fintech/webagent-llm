@@ -1,0 +1,9 @@
+{
+  "instruction": "Collect the releases on the first page of the charmbracelet/gum releases list only. Extract tag, title, and URL.",
+  "start_url": "https://github.com/charmbracelet/gum",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "record_type": "release"
+}

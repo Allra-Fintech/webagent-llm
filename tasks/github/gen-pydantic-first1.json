@@ -1,0 +1,8 @@
+{
+  "instruction": "Extract just the first repository shown in pydantic's repository list. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/pydantic/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic"
+}

@@ -1,0 +1,8 @@
+{
+  "instruction": "List honojs repositories whose names include \"hono\". For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/orgs/honojs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs"
+}

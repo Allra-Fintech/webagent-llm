@@ -1,0 +1,8 @@
+{
+  "instruction": "Which buzzvil repositories have a name that starts with \"buzzvil-\"? List them. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/banksalad/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil"
+}

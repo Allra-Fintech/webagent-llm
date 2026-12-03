@@ -1,0 +1,9 @@
+{
+  "instruction": "Collect the releases on the first page of the oxc-project/oxc releases list only. Extract tag, title, and URL.",
+  "start_url": "https://github.com/oxc-project/oxc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "record_type": "release"
+}

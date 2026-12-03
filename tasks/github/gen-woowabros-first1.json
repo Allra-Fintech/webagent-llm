@@ -1,0 +1,8 @@
+{
+  "instruction": "Get only the first repository listed for woowabros. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/charmbracelet/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros"
+}

@@ -1,0 +1,8 @@
+{
+  "instruction": "Collect all public repositories owned by toss. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss"
+}

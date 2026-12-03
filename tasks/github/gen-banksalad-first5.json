@@ -1,0 +1,8 @@
+{
+  "instruction": "Get the first 5 repositories of banksalad in the default order. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/banksalad/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad"
+}

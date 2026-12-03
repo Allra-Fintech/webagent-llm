@@ -1,0 +1,8 @@
+{
+  "instruction": "Collect all mui repositories that mention \"design\" anywhere in the name. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/mui/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui"
+}

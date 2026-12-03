@@ -1,0 +1,8 @@
+{
+  "instruction": "Which psf repositories have a name that starts with \"black\"? List them. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf"
+}

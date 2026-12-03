@@ -1,0 +1,8 @@
+{
+  "instruction": "Get the first 9 repositories from tldraw's repository list in the default order. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw"
+}

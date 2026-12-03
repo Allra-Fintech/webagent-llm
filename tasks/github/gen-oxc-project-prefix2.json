@@ -1,0 +1,8 @@
+{
+  "instruction": "List only the public repositories of oxc-project whose name starts with \"release-\". Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project"
+}

@@ -1,0 +1,8 @@
+{
+  "instruction": "List only the public repositories of trpc whose name starts with \"examples\". Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc"
+}

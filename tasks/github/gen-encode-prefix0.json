@@ -1,0 +1,8 @@
+{
+  "instruction": "List only the public repositories of encode whose name starts with \"django\". Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode"
+}

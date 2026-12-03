@@ -1,0 +1,8 @@
+{
+  "instruction": "Extract the first 8 repositories of withastro in the default order. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/kakao/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Collect the releases on the first page of the trpc/trpc releases list only. Extract tag, title, and URL.",
+  "start_url": "https://github.com/trpc/trpc/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "record_type": "release"
+}

@@ -1,0 +1,8 @@
+{
+  "instruction": "Extract just the first 35 repositories in this list, in the default order. For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/orgs/drizzle-team/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "List the releases shown on the first page of tldraw/tldraw-office releases only. Extract tag, title, and URL.",
+  "start_url": "https://github.com/tldraw/tldraw-office",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "record_type": "release"
+}

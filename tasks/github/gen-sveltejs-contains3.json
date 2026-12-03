@@ -1,0 +1,8 @@
+{
+  "instruction": "List the public repositories of sveltejs whose name contains \"agent\". Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs"
+}

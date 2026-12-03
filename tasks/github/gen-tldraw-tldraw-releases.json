@@ -1,0 +1,9 @@
+{
+  "instruction": "Extract the releases on the first page of tldraw/tldraw's releases; do not open further pages. Extract tag, title, and URL.",
+  "start_url": "https://github.com/tldraw/tldraw/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "record_type": "release"
+}

@@ -1,0 +1,8 @@
+{
+  "instruction": "Collect all toss repositories that mention \"toolkit\" anywhere in the name. For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/orgs/toss/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss"
+}

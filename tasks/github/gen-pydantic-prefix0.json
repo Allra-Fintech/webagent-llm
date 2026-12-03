@@ -1,0 +1,8 @@
+{
+  "instruction": "Which pydantic repositories have a name that starts with \"perses\"? List them. For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic"
+}

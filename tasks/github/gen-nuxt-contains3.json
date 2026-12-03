@@ -1,0 +1,8 @@
+{
+  "instruction": "List the public repositories of nuxt whose name contains \"cli\". For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/orgs/nuxt/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt"
+}

@@ -1,0 +1,8 @@
+{
+  "instruction": "Collect all drizzle-team repositories that mention \"tento\" anywhere in the name. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/drizzle-team",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team"
+}

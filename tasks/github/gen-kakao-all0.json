@@ -1,0 +1,8 @@
+{
+  "instruction": "Collect all public repositories owned by kakao. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao"
+}

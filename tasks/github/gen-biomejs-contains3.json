@@ -1,0 +1,8 @@
+{
+  "instruction": "Which repositories of biomejs have \"gritql\" somewhere in their name? List them. For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/toss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs"
+}

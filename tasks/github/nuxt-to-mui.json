@@ -1,0 +1,8 @@
+{
+  "instruction": "List every public repository of mui. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Extract the releases on the first page of sveltejs/devalue's releases; do not open further pages. Extract tag, title, and URL.",
+  "start_url": "https://github.com/sveltejs/devalue",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "record_type": "release"
+}

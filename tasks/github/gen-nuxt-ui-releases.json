@@ -1,0 +1,9 @@
+{
+  "instruction": "Get the releases listed on the first releases page of nuxt/ui: tag, title, and URL for each.",
+  "start_url": "https://github.com/nuxt/ui/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "record_type": "release"
+}

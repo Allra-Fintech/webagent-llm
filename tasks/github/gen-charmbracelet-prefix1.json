@@ -1,0 +1,8 @@
+{
+  "instruction": "List only the public repositories of charmbracelet whose name starts with \"vhs\". Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/pydantic/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet"
+}

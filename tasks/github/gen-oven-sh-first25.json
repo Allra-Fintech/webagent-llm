@@ -1,0 +1,8 @@
+{
+  "instruction": "Get the first 25 repositories of oven-sh in the default order. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh"
+}

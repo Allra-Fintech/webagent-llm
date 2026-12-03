@@ -1,0 +1,8 @@
+{
+  "instruction": "Extract only the first 2 repositories shown in this list. For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/orgs/tldraw/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Collect the releases on the first page of the mui/mui-x releases list only. Extract tag, title, and URL.",
+  "start_url": "https://github.com/mui/mui-x/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "record_type": "release"
+}

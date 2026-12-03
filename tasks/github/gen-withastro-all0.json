@@ -1,0 +1,8 @@
+{
+  "instruction": "Collect all public repositories owned by withastro. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro"
+}

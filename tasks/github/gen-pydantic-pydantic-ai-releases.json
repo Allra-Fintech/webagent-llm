@@ -1,0 +1,9 @@
+{
+  "instruction": "Extract the releases on the first page of pydantic/pydantic-ai's releases; do not open further pages. Extract tag, title, and URL.",
+  "start_url": "https://github.com/pydantic/pydantic-ai/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "record_type": "release"
+}

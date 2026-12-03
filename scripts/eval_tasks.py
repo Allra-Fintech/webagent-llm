@@ -47,7 +47,7 @@ def main():
         # Success = finished on its own with exactly the requested set of items. Descriptions can be
         # truncated on the page, so field accuracy is reported separately.
         success = episode["status"] == "complete" and score["precision"] == 1.0 and score["recall"] == 1.0
-        trace = " ".join(s["action"]["type"][0] for s in episode["steps"])
+        trace = " ".join(str(s["action"].get("type", "?"))[:1] for s in episode["steps"])
         rows.append((path.stem, episode["status"], len(task["expected"]), len(episode["records"]),
                      score["precision"], score["recall"], success, trace, episode["error"]))
         label = schema(task.get("record_type"))["label"]

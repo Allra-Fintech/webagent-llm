@@ -1,0 +1,9 @@
+{
+  "instruction": "List the releases shown on the first page of nuxt/content releases only. Extract tag, title, and URL.",
+  "start_url": "https://github.com/nuxt/content/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "record_type": "release"
+}

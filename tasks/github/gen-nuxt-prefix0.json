@@ -1,0 +1,8 @@
+{
+  "instruction": "Collect every nuxt repository whose name begins with \"vue\". For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt"
+}

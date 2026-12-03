@@ -1,0 +1,8 @@
+{
+  "instruction": "Extract the first 35 repositories in the default order, continuing to the next page if needed. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/sveltejs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs"
+}

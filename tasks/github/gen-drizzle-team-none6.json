@@ -1,0 +1,8 @@
+{
+  "instruction": "Which repositories of drizzle-team have \"review\" somewhere in their name? List them. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team"
+}

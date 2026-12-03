@@ -1,0 +1,8 @@
+{
+  "instruction": "Collect every psf repository whose name begins with \"bpo-tracker\". Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/psf/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf"
+}

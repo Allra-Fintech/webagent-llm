@@ -1,0 +1,8 @@
+{
+  "instruction": "Get the first 8 repositories of hyperconnect in the default order. For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/orgs/encode/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect"
+}

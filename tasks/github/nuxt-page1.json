@@ -1,0 +1,8 @@
+{
+  "instruction": "List the repositories on the first page of nuxt's repository list only. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt"
+}

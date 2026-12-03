@@ -1,0 +1,9 @@
+{
+  "instruction": "List the releases shown on the first page of pydantic/monty releases only. Extract tag, title, and URL.",
+  "start_url": "https://github.com/pydantic/monty/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "record_type": "release"
+}

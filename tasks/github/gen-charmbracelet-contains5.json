@@ -1,0 +1,8 @@
+{
+  "instruction": "List the public repositories of charmbracelet whose name contains \"hyper\". Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/charmbracelet/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet"
+}

@@ -1,0 +1,8 @@
+{
+  "instruction": "Extract only the first 7 repositories shown in this list. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/fastapi/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi"
+}

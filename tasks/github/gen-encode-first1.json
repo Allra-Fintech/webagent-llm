@@ -1,0 +1,8 @@
+{
+  "instruction": "Extract just the first repository shown in encode's repository list. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode"
+}

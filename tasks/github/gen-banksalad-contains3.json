@@ -1,0 +1,8 @@
+{
+  "instruction": "List banksalad repositories whose names include \"helm\". For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/toss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad"
+}

@@ -1,0 +1,8 @@
+{
+  "instruction": "Find every oxc-project repository with \"parser\" in its name. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/oxc-project/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project"
+}

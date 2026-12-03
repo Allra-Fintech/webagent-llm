@@ -1,0 +1,8 @@
+{
+  "instruction": "Collect every oven-sh repository whose name begins with \"bun-\". Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/oven-sh/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh"
+}

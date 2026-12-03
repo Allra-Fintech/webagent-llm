@@ -1,0 +1,8 @@
+{
+  "instruction": "Find every encode repository with \"django\" in its name. For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/orgs/pydantic/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode"
+}

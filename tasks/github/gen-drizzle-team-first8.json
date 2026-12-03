@@ -1,0 +1,8 @@
+{
+  "instruction": "Take just the first 8 repositories listed for drizzle-team; ignore the rest. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/drizzle-team/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team"
+}

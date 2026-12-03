@@ -1,0 +1,9 @@
+{
+  "instruction": "Collect the releases on the first page of the drizzle-team/drizzle-orm releases list only. Extract tag, title, and URL.",
+  "start_url": "https://github.com/drizzle-team/drizzle-orm/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "record_type": "release"
+}

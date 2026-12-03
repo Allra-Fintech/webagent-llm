@@ -1,0 +1,8 @@
+{
+  "instruction": "List the first 6 repositories in encode's repository list, in the default order. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/banksalad/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode"
+}

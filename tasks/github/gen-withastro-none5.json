@@ -1,0 +1,8 @@
+{
+  "instruction": "List the public repositories of withastro whose name contains \"kakao\". Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/withastro/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro"
+}

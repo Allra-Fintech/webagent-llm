@@ -1,0 +1,8 @@
+{
+  "instruction": "Collect every biomejs repository whose name begins with \"benchmark\". For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs"
+}

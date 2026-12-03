@@ -1,0 +1,8 @@
+{
+  "instruction": "List only the repositories on the first page of sveltejs's repository list; do not open other pages. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs"
+}

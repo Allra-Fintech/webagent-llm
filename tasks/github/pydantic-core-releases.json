@@ -1,0 +1,9 @@
+{
+  "instruction": "List the releases on the first page of pydantic/pydantic-core releases only. Extract tag, title, and URL.",
+  "start_url": "https://github.com/pydantic/pydantic-core/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "record_type": "release"
+}

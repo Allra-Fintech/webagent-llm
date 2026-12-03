@@ -1,0 +1,8 @@
+{
+  "instruction": "Extract the repositories shown on the first page of nuxt's repositories, without going to later pages. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt"
+}

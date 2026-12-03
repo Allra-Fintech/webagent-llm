@@ -1,0 +1,8 @@
+{
+  "instruction": "Extract the repositories shown on the first page of oxc-project's repositories, without going to later pages. For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project"
+}

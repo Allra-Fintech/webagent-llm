@@ -1,0 +1,9 @@
+{
+  "instruction": "Extract the releases on the first page of withastro/starlight's releases; do not open further pages. Extract tag, title, and URL.",
+  "start_url": "https://github.com/withastro/starlight/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "record_type": "release"
+}

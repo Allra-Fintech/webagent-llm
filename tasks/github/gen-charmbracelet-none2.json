@@ -1,0 +1,8 @@
+{
+  "instruction": "Collect all charmbracelet repositories that mention \"newsletter\" anywhere in the name. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet"
+}

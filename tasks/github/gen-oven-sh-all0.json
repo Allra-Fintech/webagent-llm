@@ -1,0 +1,8 @@
+{
+  "instruction": "Find all of oven-sh's public GitHub repositories. For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh"
+}

@@ -1,0 +1,8 @@
+{
+  "instruction": "List withastro repositories whose names include \"skills\". For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro"
+}

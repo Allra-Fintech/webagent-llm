@@ -1,0 +1,9 @@
+{
+  "instruction": "List the releases shown on the first page of honojs/hono releases only. Extract tag, title, and URL.",
+  "start_url": "https://github.com/honojs/hono/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "record_type": "release"
+}

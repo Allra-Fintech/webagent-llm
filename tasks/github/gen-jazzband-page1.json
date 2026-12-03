@@ -1,0 +1,8 @@
+{
+  "instruction": "Extract the repositories shown on the first page of jazzband's repositories, without going to later pages. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband"
+}

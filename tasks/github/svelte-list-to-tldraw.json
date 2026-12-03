@@ -1,0 +1,8 @@
+{
+  "instruction": "Collect all public repositories owned by tldraw. Extract name, URL, and description; use null if the description is not displayed. Check all result pages.",
+  "start_url": "https://github.com/orgs/sveltejs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw"
+}

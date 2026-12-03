@@ -1,0 +1,8 @@
+{
+  "instruction": "List sveltejs repositories whose names start with \"kit-template\", and nothing else. For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/orgs/sveltejs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs"
+}

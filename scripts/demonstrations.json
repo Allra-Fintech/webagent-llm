@@ -168,5 +168,1775 @@
  },
  "httpx-releases": {
   "release": "encode/httpx"
+ },
+ "sveltejs-has-svelte": {
+  "org": "sveltejs",
+  "filter": [
+   "contains",
+   "svelte"
+  ],
+  "nav": false
+ },
+ "sveltejs-has-template": {
+  "org": "sveltejs",
+  "filter": [
+   "contains",
+   "template"
+  ],
+  "nav": true
+ },
+ "nuxt-has-nuxt": {
+  "org": "nuxt",
+  "filter": [
+   "contains",
+   "nuxt"
+  ],
+  "nav": false
+ },
+ "oxc-starts-oxc": {
+  "org": "oxc-project",
+  "filter": [
+   "prefix",
+   "oxc"
+  ],
+  "nav": true
+ },
+ "oxc-has-parser": {
+  "org": "oxc-project",
+  "filter": [
+   "contains",
+   "parser"
+  ],
+  "nav": false
+ },
+ "pydantic-has-datafusion": {
+  "org": "pydantic",
+  "filter": [
+   "contains",
+   "datafusion"
+  ],
+  "nav": true
+ },
+ "pydantic-has-logfire": {
+  "org": "pydantic",
+  "filter": [
+   "contains",
+   "logfire"
+  ],
+  "nav": false
+ },
+ "withastro-has-astro": {
+  "org": "withastro",
+  "filter": [
+   "contains",
+   "astro"
+  ],
+  "nav": false
+ },
+ "jazzband-starts-django": {
+  "org": "jazzband",
+  "filter": [
+   "prefix",
+   "django-"
+  ],
+  "nav": true
+ },
+ "drizzle-has-drizzle": {
+  "org": "drizzle-team",
+  "filter": [
+   "contains",
+   "drizzle"
+  ],
+  "nav": false
+ },
+ "nuxt-to-mui": {
+  "org": "mui",
+  "goto": "https://github.com/orgs/mui/repositories"
+ },
+ "svelte-list-to-tldraw": {
+  "org": "tldraw",
+  "goto": "https://github.com/orgs/tldraw/repositories"
+ },
+ "fastapi-rel-to-oven": {
+  "org": "oven-sh",
+  "goto": "https://github.com/orgs/oven-sh/repositories"
+ },
+ "charm-to-honojs": {
+  "org": "honojs",
+  "goto": "https://github.com/orgs/honojs/repositories"
+ },
+ "withastro-list-to-buzzvil": {
+  "org": "buzzvil",
+  "goto": "https://github.com/orgs/buzzvil/repositories"
+ },
+ "pydantic-to-fastapi": {
+  "org": "fastapi",
+  "goto": "https://github.com/orgs/fastapi/repositories"
+ },
+ "toss-to-jazzband": {
+  "org": "jazzband",
+  "goto": "https://github.com/orgs/jazzband/repositories"
+ },
+ "kakao-to-oxc-parser": {
+  "org": "oxc-project",
+  "goto": "https://github.com/orgs/oxc-project/repositories",
+  "filter": [
+   "contains",
+   "parser"
+  ]
+ },
+ "nuxt-to-drizzle-first5": {
+  "org": "drizzle-team",
+  "goto": "https://github.com/orgs/drizzle-team/repositories",
+  "limit": 5
+ },
+ "black-rel-to-trpc": {
+  "org": "trpc",
+  "goto": "https://github.com/orgs/trpc/repositories"
+ },
+ "toss-first3": {
+  "org": "toss",
+  "limit": 3,
+  "nav": true
+ },
+ "pydantic-first15": {
+  "org": "pydantic",
+  "limit": 15,
+  "nav": false
+ },
+ "jazzband-first1": {
+  "org": "jazzband",
+  "limit": 1,
+  "nav": false
+ },
+ "tldraw-first9": {
+  "org": "tldraw",
+  "limit": 9,
+  "nav": true
+ },
+ "oven-first6": {
+  "org": "oven-sh",
+  "limit": 6,
+  "nav": true
+ },
+ "sveltejs-first35": {
+  "org": "sveltejs",
+  "limit": 35,
+  "nav": false
+ },
+ "hyperconnect-first2": {
+  "org": "hyperconnect",
+  "limit": 2,
+  "nav": false
+ },
+ "nuxt-to-oxc-first4": {
+  "org": "oxc-project",
+  "limit": 4,
+  "goto": "https://github.com/orgs/oxc-project/repositories"
+ },
+ "kakao-to-withastro-first8": {
+  "org": "withastro",
+  "limit": 8,
+  "goto": "https://github.com/orgs/withastro/repositories"
+ },
+ "pydantic-page1": {
+  "org": "pydantic",
+  "max_pages": 1,
+  "nav": false
+ },
+ "nuxt-page1": {
+  "org": "nuxt",
+  "max_pages": 1,
+  "nav": true
+ },
+ "oxc-page1": {
+  "org": "oxc-project",
+  "max_pages": 1,
+  "nav": false
+ },
+ "withastro-page1": {
+  "org": "withastro",
+  "max_pages": 1,
+  "nav": true
+ },
+ "typer-releases": {
+  "release": "fastapi/typer"
+ },
+ "bubbletea-releases": {
+  "release": "charmbracelet/bubbletea"
+ },
+ "pydantic-core-releases": {
+  "release": "pydantic/pydantic-core"
+ },
+ "gen-banksalad-all0": {
+  "org": "banksalad"
+ },
+ "gen-banksalad-all1": {
+  "org": "banksalad",
+  "goto": "https://github.com/banksalad",
+  "nav": true
+ },
+ "gen-banksalad-prefix0": {
+  "org": "banksalad",
+  "filter": [
+   "prefix",
+   "docker-"
+  ],
+  "nav": true
+ },
+ "gen-banksalad-prefix1": {
+  "org": "banksalad",
+  "filter": [
+   "prefix",
+   "docker"
+  ]
+ },
+ "gen-banksalad-contains2": {
+  "org": "banksalad",
+  "filter": [
+   "contains",
+   "rules"
+  ],
+  "nav": true
+ },
+ "gen-banksalad-contains3": {
+  "org": "banksalad",
+  "filter": [
+   "contains",
+   "helm"
+  ],
+  "goto": "https://github.com/banksalad",
+  "nav": true
+ },
+ "gen-banksalad-contains4": {
+  "org": "banksalad",
+  "filter": [
+   "contains",
+   "docker"
+  ],
+  "goto": "https://github.com/banksalad",
+  "nav": true
+ },
+ "gen-banksalad-first5": {
+  "org": "banksalad",
+  "limit": 5
+ },
+ "gen-banksalad-first4": {
+  "org": "banksalad",
+  "limit": 4,
+  "nav": true
+ },
+ "gen-biomejs-all0": {
+  "org": "biomejs",
+  "goto": "https://github.com/orgs/biomejs/repositories"
+ },
+ "gen-biomejs-prefix0": {
+  "org": "biomejs",
+  "filter": [
+   "prefix",
+   "biome-"
+  ],
+  "goto": "https://github.com/biomejs",
+  "nav": true
+ },
+ "gen-biomejs-prefix1": {
+  "org": "biomejs",
+  "filter": [
+   "prefix",
+   "biome"
+  ]
+ },
+ "gen-biomejs-prefix2": {
+  "org": "biomejs",
+  "filter": [
+   "prefix",
+   "benchmark"
+  ],
+  "nav": true
+ },
+ "gen-biomejs-contains3": {
+  "org": "biomejs",
+  "filter": [
+   "contains",
+   "gritql"
+  ],
+  "goto": "https://github.com/orgs/biomejs/repositories"
+ },
+ "gen-biomejs-contains4": {
+  "org": "biomejs",
+  "filter": [
+   "contains",
+   "utils"
+  ],
+  "goto": "https://github.com/biomejs",
+  "nav": true
+ },
+ "gen-biomejs-contains5": {
+  "org": "biomejs",
+  "filter": [
+   "contains",
+   "biome"
+  ],
+  "goto": "https://github.com/orgs/biomejs/repositories"
+ },
+ "gen-biomejs-first3": {
+  "org": "biomejs",
+  "limit": 3,
+  "nav": true
+ },
+ "gen-biomejs-first10": {
+  "org": "biomejs",
+  "limit": 10,
+  "goto": "https://github.com/orgs/biomejs/repositories"
+ },
+ "gen-buzzvil-all0": {
+  "org": "buzzvil",
+  "nav": true
+ },
+ "gen-buzzvil-all1": {
+  "org": "buzzvil",
+  "nav": true
+ },
+ "gen-buzzvil-prefix0": {
+  "org": "buzzvil",
+  "filter": [
+   "prefix",
+   "buzzvil"
+  ]
+ },
+ "gen-buzzvil-prefix1": {
+  "org": "buzzvil",
+  "filter": [
+   "prefix",
+   "buzzvil-"
+  ],
+  "goto": "https://github.com/buzzvil",
+  "nav": true
+ },
+ "gen-buzzvil-prefix2": {
+  "org": "buzzvil",
+  "filter": [
+   "prefix",
+   "buzz-"
+  ],
+  "nav": true
+ },
+ "gen-buzzvil-contains3": {
+  "org": "buzzvil",
+  "filter": [
+   "contains",
+   "sdk"
+  ],
+  "goto": "https://github.com/orgs/buzzvil/repositories"
+ },
+ "gen-buzzvil-contains4": {
+  "org": "buzzvil",
+  "filter": [
+   "contains",
+   "mcp"
+  ]
+ },
+ "gen-buzzvil-contains5": {
+  "org": "buzzvil",
+  "filter": [
+   "contains",
+   "ios"
+  ],
+  "nav": true
+ },
+ "gen-buzzvil-first14": {
+  "org": "buzzvil",
+  "limit": 14,
+  "nav": true
+ },
+ "gen-buzzvil-first5": {
+  "org": "buzzvil",
+  "limit": 5,
+  "goto": "https://github.com/orgs/buzzvil/repositories"
+ },
+ "gen-charmbracelet-all0": {
+  "org": "charmbracelet"
+ },
+ "gen-charmbracelet-all1": {
+  "org": "charmbracelet",
+  "goto": "https://github.com/orgs/charmbracelet/repositories"
+ },
+ "gen-charmbracelet-prefix0": {
+  "org": "charmbracelet",
+  "filter": [
+   "prefix",
+   "soft-serve"
+  ]
+ },
+ "gen-charmbracelet-prefix1": {
+  "org": "charmbracelet",
+  "filter": [
+   "prefix",
+   "vhs"
+  ],
+  "goto": "https://github.com/orgs/charmbracelet/repositories"
+ },
+ "gen-charmbracelet-prefix2": {
+  "org": "charmbracelet",
+  "filter": [
+   "prefix",
+   "bubbletea"
+  ]
+ },
+ "gen-charmbracelet-contains3": {
+  "org": "charmbracelet",
+  "filter": [
+   "contains",
+   "action"
+  ],
+  "goto": "https://github.com/charmbracelet",
+  "nav": true
+ },
+ "gen-charmbracelet-contains4": {
+  "org": "charmbracelet",
+  "filter": [
+   "contains",
+   "git"
+  ]
+ },
+ "gen-charmbracelet-contains5": {
+  "org": "charmbracelet",
+  "filter": [
+   "contains",
+   "hyper"
+  ]
+ },
+ "gen-charmbracelet-first10": {
+  "org": "charmbracelet",
+  "limit": 10,
+  "goto": "https://github.com/charmbracelet",
+  "nav": true
+ },
+ "gen-charmbracelet-first12": {
+  "org": "charmbracelet",
+  "limit": 12
+ },
+ "gen-charmbracelet-page1": {
+  "org": "charmbracelet",
+  "max_pages": 1,
+  "goto": "https://github.com/charmbracelet",
+  "nav": true
+ },
+ "gen-drizzle-team-all0": {
+  "org": "drizzle-team"
+ },
+ "gen-drizzle-team-prefix0": {
+  "org": "drizzle-team",
+  "filter": [
+   "prefix",
+   "waddler"
+  ]
+ },
+ "gen-drizzle-team-prefix1": {
+  "org": "drizzle-team",
+  "filter": [
+   "prefix",
+   "drizzle-single"
+  ],
+  "nav": true
+ },
+ "gen-drizzle-team-prefix2": {
+  "org": "drizzle-team",
+  "filter": [
+   "prefix",
+   "tento"
+  ],
+  "nav": true
+ },
+ "gen-drizzle-team-contains3": {
+  "org": "drizzle-team",
+  "filter": [
+   "contains",
+   "sql"
+  ]
+ },
+ "gen-drizzle-team-contains4": {
+  "org": "drizzle-team",
+  "filter": [
+   "contains",
+   "example"
+  ]
+ },
+ "gen-drizzle-team-contains5": {
+  "org": "drizzle-team",
+  "filter": [
+   "contains",
+   "tento"
+  ],
+  "nav": true
+ },
+ "gen-drizzle-team-first8": {
+  "org": "drizzle-team",
+  "limit": 8
+ },
+ "gen-drizzle-team-first35": {
+  "org": "drizzle-team",
+  "limit": 35
+ },
+ "gen-drizzle-team-page1": {
+  "org": "drizzle-team",
+  "max_pages": 1
+ },
+ "gen-encode-all0": {
+  "org": "encode",
+  "nav": true
+ },
+ "gen-encode-prefix0": {
+  "org": "encode",
+  "filter": [
+   "prefix",
+   "django"
+  ],
+  "goto": "https://github.com/orgs/encode/repositories"
+ },
+ "gen-encode-prefix1": {
+  "org": "encode",
+  "filter": [
+   "prefix",
+   "django-"
+  ],
+  "nav": true
+ },
+ "gen-encode-contains2": {
+  "org": "encode",
+  "filter": [
+   "contains",
+   "rest"
+  ],
+  "nav": true
+ },
+ "gen-encode-contains3": {
+  "org": "encode",
+  "filter": [
+   "contains",
+   "framework"
+  ],
+  "goto": "https://github.com/encode",
+  "nav": true
+ },
+ "gen-encode-contains4": {
+  "org": "encode",
+  "filter": [
+   "contains",
+   "django"
+  ],
+  "goto": "https://github.com/encode",
+  "nav": true
+ },
+ "gen-encode-first1": {
+  "org": "encode",
+  "limit": 1,
+  "nav": true
+ },
+ "gen-encode-first6": {
+  "org": "encode",
+  "limit": 6,
+  "goto": "https://github.com/encode",
+  "nav": true
+ },
+ "gen-fastapi-all0": {
+  "org": "fastapi",
+  "nav": true
+ },
+ "gen-fastapi-all1": {
+  "org": "fastapi"
+ },
+ "gen-fastapi-prefix0": {
+  "org": "fastapi",
+  "filter": [
+   "prefix",
+   "fastapi-"
+  ],
+  "nav": true
+ },
+ "gen-fastapi-prefix1": {
+  "org": "fastapi",
+  "filter": [
+   "prefix",
+   "fastapi"
+  ]
+ },
+ "gen-fastapi-contains2": {
+  "org": "fastapi",
+  "filter": [
+   "contains",
+   "fastapi"
+  ]
+ },
+ "gen-fastapi-first7": {
+  "org": "fastapi",
+  "limit": 7
+ },
+ "gen-fastapi-first6": {
+  "org": "fastapi",
+  "limit": 6,
+  "nav": true
+ },
+ "gen-honojs-all0": {
+  "org": "honojs",
+  "goto": "https://github.com/honojs",
+  "nav": true
+ },
+ "gen-honojs-prefix0": {
+  "org": "honojs",
+  "filter": [
+   "prefix",
+   "honox"
+  ],
+  "nav": true
+ },
+ "gen-honojs-prefix1": {
+  "org": "honojs",
+  "filter": [
+   "prefix",
+   "hono"
+  ]
+ },
+ "gen-honojs-contains2": {
+  "org": "honojs",
+  "filter": [
+   "contains",
+   "hono"
+  ]
+ },
+ "gen-honojs-contains3": {
+  "org": "honojs",
+  "filter": [
+   "contains",
+   "website"
+  ],
+  "nav": true
+ },
+ "gen-honojs-contains4": {
+  "org": "honojs",
+  "filter": [
+   "contains",
+   "honox"
+  ],
+  "nav": true
+ },
+ "gen-honojs-first1": {
+  "org": "honojs",
+  "limit": 1
+ },
+ "gen-honojs-first15": {
+  "org": "honojs",
+  "limit": 15
+ },
+ "gen-hyperconnect-all0": {
+  "org": "hyperconnect"
+ },
+ "gen-hyperconnect-prefix0": {
+  "org": "hyperconnect",
+  "filter": [
+   "prefix",
+   "junit"
+  ],
+  "nav": true
+ },
+ "gen-hyperconnect-contains1": {
+  "org": "hyperconnect",
+  "filter": [
+   "contains",
+   "ent"
+  ],
+  "nav": true
+ },
+ "gen-hyperconnect-contains2": {
+  "org": "hyperconnect",
+  "filter": [
+   "contains",
+   "view"
+  ]
+ },
+ "gen-hyperconnect-contains3": {
+  "org": "hyperconnect",
+  "filter": [
+   "contains",
+   "junit"
+  ]
+ },
+ "gen-hyperconnect-first8": {
+  "org": "hyperconnect",
+  "limit": 8,
+  "goto": "https://github.com/orgs/hyperconnect/repositories"
+ },
+ "gen-hyperconnect-page1": {
+  "org": "hyperconnect",
+  "max_pages": 1
+ },
+ "gen-jazzband-all0": {
+  "org": "jazzband"
+ },
+ "gen-jazzband-prefix0": {
+  "org": "jazzband",
+  "filter": [
+   "prefix",
+   "django-admin"
+  ],
+  "nav": true
+ },
+ "gen-jazzband-contains1": {
+  "org": "jazzband",
+  "filter": [
+   "contains",
+   "auth"
+  ],
+  "goto": "https://github.com/jazzband",
+  "nav": true
+ },
+ "gen-jazzband-contains2": {
+  "org": "jazzband",
+  "filter": [
+   "contains",
+   "admin"
+  ],
+  "nav": true
+ },
+ "gen-jazzband-first40": {
+  "org": "jazzband",
+  "limit": 40
+ },
+ "gen-jazzband-first6": {
+  "org": "jazzband",
+  "limit": 6
+ },
+ "gen-jazzband-page1": {
+  "org": "jazzband",
+  "max_pages": 1,
+  "goto": "https://github.com/jazzband",
+  "nav": true
+ },
+ "gen-kakao-all0": {
+  "org": "kakao",
+  "nav": true
+ },
+ "gen-kakao-prefix0": {
+  "org": "kakao",
+  "filter": [
+   "prefix",
+   "cite"
+  ],
+  "goto": "https://github.com/kakao",
+  "nav": true
+ },
+ "gen-kakao-prefix1": {
+  "org": "kakao",
+  "filter": [
+   "prefix",
+   "kakao-ios"
+  ],
+  "nav": true
+ },
+ "gen-kakao-prefix2": {
+  "org": "kakao",
+  "filter": [
+   "prefix",
+   "olive"
+  ],
+  "goto": "https://github.com/kakao",
+  "nav": true
+ },
+ "gen-kakao-contains3": {
+  "org": "kakao",
+  "filter": [
+   "contains",
+   "partner"
+  ]
+ },
+ "gen-kakao-contains4": {
+  "org": "kakao",
+  "filter": [
+   "contains",
+   "recoteam"
+  ],
+  "nav": true
+ },
+ "gen-kakao-contains5": {
+  "org": "kakao",
+  "filter": [
+   "contains",
+   "mrte"
+  ]
+ },
+ "gen-kakao-first5": {
+  "org": "kakao",
+  "limit": 5
+ },
+ "gen-kakao-first15": {
+  "org": "kakao",
+  "limit": 15,
+  "goto": "https://github.com/orgs/kakao/repositories"
+ },
+ "gen-kakao-page1": {
+  "org": "kakao",
+  "max_pages": 1,
+  "nav": true
+ },
+ "gen-mui-all0": {
+  "org": "mui",
+  "nav": true
+ },
+ "gen-mui-all1": {
+  "org": "mui"
+ },
+ "gen-mui-prefix0": {
+  "org": "mui",
+  "filter": [
+   "prefix",
+   "mui-fork"
+  ],
+  "goto": "https://github.com/orgs/mui/repositories"
+ },
+ "gen-mui-prefix1": {
+  "org": "mui",
+  "filter": [
+   "prefix",
+   "tech-"
+  ],
+  "goto": "https://github.com/mui",
+  "nav": true
+ },
+ "gen-mui-prefix2": {
+  "org": "mui",
+  "filter": [
+   "prefix",
+   "material-"
+  ],
+  "goto": "https://github.com/orgs/mui/repositories"
+ },
+ "gen-mui-contains3": {
+  "org": "mui",
+  "filter": [
+   "contains",
+   "argos"
+  ]
+ },
+ "gen-mui-contains4": {
+  "org": "mui",
+  "filter": [
+   "contains",
+   "tech"
+  ],
+  "goto": "https://github.com/mui",
+  "nav": true
+ },
+ "gen-mui-contains5": {
+  "org": "mui",
+  "filter": [
+   "contains",
+   "design"
+  ]
+ },
+ "gen-mui-first2": {
+  "org": "mui",
+  "limit": 2,
+  "goto": "https://github.com/orgs/mui/repositories"
+ },
+ "gen-mui-first5": {
+  "org": "mui",
+  "limit": 5
+ },
+ "gen-nuxt-all0": {
+  "org": "nuxt",
+  "nav": true
+ },
+ "gen-nuxt-all1": {
+  "org": "nuxt"
+ },
+ "gen-nuxt-prefix0": {
+  "org": "nuxt",
+  "filter": [
+   "prefix",
+   "vue"
+  ],
+  "goto": "https://github.com/nuxt",
+  "nav": true
+ },
+ "gen-nuxt-prefix1": {
+  "org": "nuxt",
+  "filter": [
+   "prefix",
+   "hacker"
+  ],
+  "goto": "https://github.com/nuxt",
+  "nav": true
+ },
+ "gen-nuxt-prefix2": {
+  "org": "nuxt",
+  "filter": [
+   "prefix",
+   "nuxt-"
+  ]
+ },
+ "gen-nuxt-contains3": {
+  "org": "nuxt",
+  "filter": [
+   "contains",
+   "cli"
+  ]
+ },
+ "gen-nuxt-contains4": {
+  "org": "nuxt",
+  "filter": [
+   "contains",
+   "builder"
+  ],
+  "nav": true
+ },
+ "gen-nuxt-contains5": {
+  "org": "nuxt",
+  "filter": [
+   "contains",
+   "news"
+  ],
+  "goto": "https://github.com/nuxt",
+  "nav": true
+ },
+ "gen-nuxt-first1": {
+  "org": "nuxt",
+  "limit": 1,
+  "nav": true
+ },
+ "gen-nuxt-first25": {
+  "org": "nuxt",
+  "limit": 25,
+  "nav": true
+ },
+ "gen-nuxt-page1": {
+  "org": "nuxt",
+  "max_pages": 1,
+  "nav": true
+ },
+ "gen-oven-sh-all0": {
+  "org": "oven-sh",
+  "nav": true
+ },
+ "gen-oven-sh-all1": {
+  "org": "oven-sh",
+  "nav": true
+ },
+ "gen-oven-sh-prefix0": {
+  "org": "oven-sh",
+  "filter": [
+   "prefix",
+   "bun"
+  ],
+  "nav": true
+ },
+ "gen-oven-sh-prefix1": {
+  "org": "oven-sh",
+  "filter": [
+   "prefix",
+   "zig"
+  ],
+  "nav": true
+ },
+ "gen-oven-sh-prefix2": {
+  "org": "oven-sh",
+  "filter": [
+   "prefix",
+   "bun-"
+  ]
+ },
+ "gen-oven-sh-contains3": {
+  "org": "oven-sh",
+  "filter": [
+   "contains",
+   "docker"
+  ],
+  "goto": "https://github.com/orgs/oven-sh/repositories"
+ },
+ "gen-oven-sh-contains4": {
+  "org": "oven-sh",
+  "filter": [
+   "contains",
+   "bun"
+  ]
+ },
+ "gen-oven-sh-contains5": {
+  "org": "oven-sh",
+  "filter": [
+   "contains",
+   "install"
+  ]
+ },
+ "gen-oven-sh-first35": {
+  "org": "oven-sh",
+  "limit": 35
+ },
+ "gen-oven-sh-first25": {
+  "org": "oven-sh",
+  "limit": 25,
+  "nav": true
+ },
+ "gen-oven-sh-page1": {
+  "org": "oven-sh",
+  "max_pages": 1
+ },
+ "gen-oxc-project-all0": {
+  "org": "oxc-project",
+  "nav": true
+ },
+ "gen-oxc-project-prefix0": {
+  "org": "oxc-project",
+  "filter": [
+   "prefix",
+   "setup-"
+  ]
+ },
+ "gen-oxc-project-prefix1": {
+  "org": "oxc-project",
+  "filter": [
+   "prefix",
+   "unicode-"
+  ],
+  "goto": "https://github.com/orgs/oxc-project/repositories"
+ },
+ "gen-oxc-project-prefix2": {
+  "org": "oxc-project",
+  "filter": [
+   "prefix",
+   "release-"
+  ],
+  "nav": true
+ },
+ "gen-oxc-project-contains3": {
+  "org": "oxc-project",
+  "filter": [
+   "contains",
+   "unicode"
+  ],
+  "goto": "https://github.com/orgs/oxc-project/repositories"
+ },
+ "gen-oxc-project-contains4": {
+  "org": "oxc-project",
+  "filter": [
+   "contains",
+   "css"
+  ],
+  "nav": true
+ },
+ "gen-oxc-project-contains5": {
+  "org": "oxc-project",
+  "filter": [
+   "contains",
+   "mirrors"
+  ]
+ },
+ "gen-oxc-project-first2": {
+  "org": "oxc-project",
+  "limit": 2
+ },
+ "gen-oxc-project-first20": {
+  "org": "oxc-project",
+  "limit": 20
+ },
+ "gen-oxc-project-page1": {
+  "org": "oxc-project",
+  "max_pages": 1,
+  "nav": true
+ },
+ "gen-psf-all0": {
+  "org": "psf"
+ },
+ "gen-psf-all1": {
+  "org": "psf"
+ },
+ "gen-psf-prefix0": {
+  "org": "psf",
+  "filter": [
+   "prefix",
+   "bpo-tracker"
+  ]
+ },
+ "gen-psf-prefix1": {
+  "org": "psf",
+  "filter": [
+   "prefix",
+   "bpo-"
+  ],
+  "nav": true
+ },
+ "gen-psf-prefix2": {
+  "org": "psf",
+  "filter": [
+   "prefix",
+   "black"
+  ],
+  "nav": true
+ },
+ "gen-psf-contains3": {
+  "org": "psf",
+  "filter": [
+   "contains",
+   "org"
+  ],
+  "goto": "https://github.com/psf",
+  "nav": true
+ },
+ "gen-psf-contains4": {
+  "org": "psf",
+  "filter": [
+   "contains",
+   "bpo"
+  ],
+  "goto": "https://github.com/psf",
+  "nav": true
+ },
+ "gen-psf-contains5": {
+  "org": "psf",
+  "filter": [
+   "contains",
+   "python"
+  ],
+  "goto": "https://github.com/orgs/psf/repositories"
+ },
+ "gen-psf-first6": {
+  "org": "psf",
+  "limit": 6
+ },
+ "gen-psf-first12": {
+  "org": "psf",
+  "limit": 12
+ },
+ "gen-psf-page1": {
+  "org": "psf",
+  "max_pages": 1,
+  "goto": "https://github.com/orgs/psf/repositories"
+ },
+ "gen-pydantic-all0": {
+  "org": "pydantic",
+  "nav": true
+ },
+ "gen-pydantic-all1": {
+  "org": "pydantic",
+  "nav": true
+ },
+ "gen-pydantic-prefix0": {
+  "org": "pydantic",
+  "filter": [
+   "prefix",
+   "perses"
+  ],
+  "goto": "https://github.com/orgs/pydantic/repositories"
+ },
+ "gen-pydantic-prefix1": {
+  "org": "pydantic",
+  "filter": [
+   "prefix",
+   "pydantic-ai"
+  ],
+  "goto": "https://github.com/orgs/pydantic/repositories"
+ },
+ "gen-pydantic-prefix2": {
+  "org": "pydantic",
+  "filter": [
+   "prefix",
+   "arrow-"
+  ],
+  "nav": true
+ },
+ "gen-pydantic-contains3": {
+  "org": "pydantic",
+  "filter": [
+   "contains",
+   "mcp"
+  ],
+  "goto": "https://github.com/pydantic",
+  "nav": true
+ },
+ "gen-pydantic-contains4": {
+  "org": "pydantic",
+  "filter": [
+   "contains",
+   "rust"
+  ],
+  "nav": true
+ },
+ "gen-pydantic-contains5": {
+  "org": "pydantic",
+  "filter": [
+   "contains",
+   "core"
+  ],
+  "goto": "https://github.com/orgs/pydantic/repositories"
+ },
+ "gen-pydantic-first8": {
+  "org": "pydantic",
+  "limit": 8
+ },
+ "gen-pydantic-first1": {
+  "org": "pydantic",
+  "limit": 1
+ },
+ "gen-pydantic-page1": {
+  "org": "pydantic",
+  "max_pages": 1
+ },
+ "gen-sveltejs-all0": {
+  "org": "sveltejs",
+  "nav": true
+ },
+ "gen-sveltejs-all1": {
+  "org": "sveltejs",
+  "nav": true
+ },
+ "gen-sveltejs-prefix0": {
+  "org": "sveltejs",
+  "filter": [
+   "prefix",
+   "kit-template"
+  ]
+ },
+ "gen-sveltejs-prefix1": {
+  "org": "sveltejs",
+  "filter": [
+   "prefix",
+   "ai"
+  ],
+  "nav": true
+ },
+ "gen-sveltejs-prefix2": {
+  "org": "sveltejs",
+  "filter": [
+   "prefix",
+   "eslint-plugin"
+  ]
+ },
+ "gen-sveltejs-contains3": {
+  "org": "sveltejs",
+  "filter": [
+   "contains",
+   "agent"
+  ],
+  "nav": true
+ },
+ "gen-sveltejs-contains4": {
+  "org": "sveltejs",
+  "filter": [
+   "contains",
+   "devtools"
+  ],
+  "nav": true
+ },
+ "gen-sveltejs-contains5": {
+  "org": "sveltejs",
+  "filter": [
+   "contains",
+   "railway"
+  ],
+  "goto": "https://github.com/sveltejs",
+  "nav": true
+ },
+ "gen-sveltejs-first25": {
+  "org": "sveltejs",
+  "limit": 25,
+  "goto": "https://github.com/orgs/sveltejs/repositories"
+ },
+ "gen-sveltejs-first1": {
+  "org": "sveltejs",
+  "limit": 1,
+  "goto": "https://github.com/sveltejs",
+  "nav": true
+ },
+ "gen-sveltejs-page1": {
+  "org": "sveltejs",
+  "max_pages": 1,
+  "nav": true
+ },
+ "gen-tldraw-all0": {
+  "org": "tldraw",
+  "goto": "https://github.com/orgs/tldraw/repositories"
+ },
+ "gen-tldraw-all1": {
+  "org": "tldraw",
+  "nav": true
+ },
+ "gen-tldraw-prefix0": {
+  "org": "tldraw",
+  "filter": [
+   "prefix",
+   "make-"
+  ],
+  "nav": true
+ },
+ "gen-tldraw-prefix1": {
+  "org": "tldraw",
+  "filter": [
+   "prefix",
+   "tldraw-office"
+  ],
+  "nav": true
+ },
+ "gen-tldraw-prefix2": {
+  "org": "tldraw",
+  "filter": [
+   "prefix",
+   "tldraw-sync"
+  ],
+  "nav": true
+ },
+ "gen-tldraw-contains3": {
+  "org": "tldraw",
+  "filter": [
+   "contains",
+   "tldraw"
+  ]
+ },
+ "gen-tldraw-contains4": {
+  "org": "tldraw",
+  "filter": [
+   "contains",
+   "office"
+  ]
+ },
+ "gen-tldraw-contains5": {
+  "org": "tldraw",
+  "filter": [
+   "contains",
+   "make"
+  ],
+  "nav": true
+ },
+ "gen-tldraw-first2": {
+  "org": "tldraw",
+  "limit": 2
+ },
+ "gen-tldraw-first10": {
+  "org": "tldraw",
+  "limit": 10
+ },
+ "gen-toss-all0": {
+  "org": "toss",
+  "goto": "https://github.com/orgs/toss/repositories"
+ },
+ "gen-toss-prefix0": {
+  "org": "toss",
+  "filter": [
+   "prefix",
+   "toss-"
+  ],
+  "nav": true
+ },
+ "gen-toss-prefix1": {
+  "org": "toss",
+  "filter": [
+   "prefix",
+   "react"
+  ],
+  "nav": true
+ },
+ "gen-toss-prefix2": {
+  "org": "toss",
+  "filter": [
+   "prefix",
+   "yarn-"
+  ],
+  "goto": "https://github.com/orgs/toss/repositories"
+ },
+ "gen-toss-contains3": {
+  "org": "toss",
+  "filter": [
+   "contains",
+   "react"
+  ],
+  "goto": "https://github.com/toss",
+  "nav": true
+ },
+ "gen-toss-contains4": {
+  "org": "toss",
+  "filter": [
+   "contains",
+   "toolkit"
+  ]
+ },
+ "gen-toss-contains5": {
+  "org": "toss",
+  "filter": [
+   "contains",
+   "examples"
+  ],
+  "nav": true
+ },
+ "gen-toss-first15": {
+  "org": "toss",
+  "limit": 15,
+  "nav": true
+ },
+ "gen-toss-first3": {
+  "org": "toss",
+  "limit": 3
+ },
+ "gen-toss-page1": {
+  "org": "toss",
+  "max_pages": 1,
+  "nav": true
+ },
+ "gen-trpc-all0": {
+  "org": "trpc"
+ },
+ "gen-trpc-all1": {
+  "org": "trpc"
+ },
+ "gen-trpc-prefix0": {
+  "org": "trpc",
+  "filter": [
+   "prefix",
+   "examples"
+  ],
+  "nav": true
+ },
+ "gen-trpc-prefix1": {
+  "org": "trpc",
+  "filter": [
+   "prefix",
+   "examples-minimal"
+  ]
+ },
+ "gen-trpc-prefix2": {
+  "org": "trpc",
+  "filter": [
+   "prefix",
+   "examples-next"
+  ]
+ },
+ "gen-trpc-contains3": {
+  "org": "trpc",
+  "filter": [
+   "contains",
+   "starter"
+  ],
+  "goto": "https://github.com/trpc",
+  "nav": true
+ },
+ "gen-trpc-contains4": {
+  "org": "trpc",
+  "filter": [
+   "contains",
+   "sse"
+  ],
+  "goto": "https://github.com/trpc",
+  "nav": true
+ },
+ "gen-trpc-contains5": {
+  "org": "trpc",
+  "filter": [
+   "contains",
+   "next"
+  ]
+ },
+ "gen-trpc-first2": {
+  "org": "trpc",
+  "limit": 2,
+  "goto": "https://github.com/orgs/trpc/repositories"
+ },
+ "gen-trpc-first3": {
+  "org": "trpc",
+  "limit": 3
+ },
+ "gen-withastro-all0": {
+  "org": "withastro",
+  "nav": true
+ },
+ "gen-withastro-prefix0": {
+  "org": "withastro",
+  "filter": [
+   "prefix",
+   "action"
+  ]
+ },
+ "gen-withastro-prefix1": {
+  "org": "withastro",
+  "filter": [
+   "prefix",
+   "houston-"
+  ]
+ },
+ "gen-withastro-prefix2": {
+  "org": "withastro",
+  "filter": [
+   "prefix",
+   "vite"
+  ],
+  "goto": "https://github.com/withastro",
+  "nav": true
+ },
+ "gen-withastro-contains3": {
+  "org": "withastro",
+  "filter": [
+   "contains",
+   "skills"
+  ],
+  "nav": true
+ },
+ "gen-withastro-contains4": {
+  "org": "withastro",
+  "filter": [
+   "contains",
+   "compiler"
+  ],
+  "goto": "https://github.com/orgs/withastro/repositories"
+ },
+ "gen-withastro-contains5": {
+  "org": "withastro",
+  "filter": [
+   "contains",
+   "github"
+  ]
+ },
+ "gen-withastro-first6": {
+  "org": "withastro",
+  "limit": 6,
+  "nav": true
+ },
+ "gen-withastro-first8": {
+  "org": "withastro",
+  "limit": 8,
+  "nav": true
+ },
+ "gen-withastro-page1": {
+  "org": "withastro",
+  "max_pages": 1,
+  "goto": "https://github.com/orgs/withastro/repositories"
+ },
+ "gen-woowabros-all0": {
+  "org": "woowabros",
+  "goto": "https://github.com/orgs/woowabros/repositories"
+ },
+ "gen-woowabros-prefix0": {
+  "org": "woowabros",
+  "filter": [
+   "prefix",
+   "nestjs-"
+  ]
+ },
+ "gen-woowabros-prefix1": {
+  "org": "woowabros",
+  "filter": [
+   "prefix",
+   "nestjs"
+  ]
+ },
+ "gen-woowabros-prefix2": {
+  "org": "woowabros",
+  "filter": [
+   "prefix",
+   "nestjs-library"
+  ]
+ },
+ "gen-woowabros-contains3": {
+  "org": "woowabros",
+  "filter": [
+   "contains",
+   "euljiro"
+  ],
+  "nav": true
+ },
+ "gen-woowabros-contains4": {
+  "org": "woowabros",
+  "filter": [
+   "contains",
+   "nestjs"
+  ]
+ },
+ "gen-woowabros-contains5": {
+  "org": "woowabros",
+  "filter": [
+   "contains",
+   "sql"
+  ]
+ },
+ "gen-woowabros-first2": {
+  "org": "woowabros",
+  "limit": 2,
+  "nav": true
+ },
+ "gen-woowabros-first1": {
+  "org": "woowabros",
+  "limit": 1,
+  "goto": "https://github.com/woowabros",
+  "nav": true
+ },
+ "gen-withastro-none0": {
+  "org": "withastro",
+  "filter": [
+   "contains",
+   "toolbox"
+  ]
+ },
+ "gen-hyperconnect-none1": {
+  "org": "hyperconnect",
+  "filter": [
+   "contains",
+   "action"
+  ]
+ },
+ "gen-charmbracelet-none2": {
+  "org": "charmbracelet",
+  "filter": [
+   "contains",
+   "newsletter"
+  ],
+  "nav": true
+ },
+ "gen-honojs-none3": {
+  "org": "honojs",
+  "filter": [
+   "contains",
+   "editorconfig"
+  ],
+  "goto": "https://github.com/honojs",
+  "nav": true
+ },
+ "gen-biomejs-none4": {
+  "org": "biomejs",
+  "filter": [
+   "contains",
+   "stack"
+  ],
+  "nav": true
+ },
+ "gen-withastro-none5": {
+  "org": "withastro",
+  "filter": [
+   "contains",
+   "kakao"
+  ]
+ },
+ "gen-drizzle-team-none6": {
+  "org": "drizzle-team",
+  "filter": [
+   "contains",
+   "review"
+  ],
+  "goto": "https://github.com/orgs/drizzle-team/repositories"
+ },
+ "gen-banksalad-none7": {
+  "org": "banksalad",
+  "filter": [
+   "contains",
+   "hono"
+  ]
+ },
+ "gen-woowabros-nestjs-library-crud-releases": {
+  "release": "woowabros/nestjs-library-crud"
+ },
+ "gen-toss-es-hangul-releases": {
+  "release": "toss/es-hangul"
+ },
+ "gen-oxc-project-eslint-plugin-oxlint-releases": {
+  "release": "oxc-project/eslint-plugin-oxlint"
+ },
+ "gen-mui-material-ui-releases": {
+  "release": "mui/material-ui"
+ },
+ "gen-honojs-hono-releases": {
+  "release": "honojs/hono"
+ },
+ "gen-oxc-project-tsgolint-releases": {
+  "release": "oxc-project/tsgolint",
+  "release_nav": true
+ },
+ "gen-charmbracelet-bubbletea-releases": {
+  "release": "charmbracelet/bubbletea"
+ },
+ "gen-pydantic-monty-releases": {
+  "release": "pydantic/monty"
+ },
+ "gen-fastapi-typer-releases": {
+  "release": "fastapi/typer"
+ },
+ "gen-pydantic-pydantic-ai-releases": {
+  "release": "pydantic/pydantic-ai"
+ },
+ "gen-sveltejs-devalue-releases": {
+  "release": "sveltejs/devalue",
+  "release_nav": true
+ },
+ "gen-woowabros-nestjs-library-config-releases": {
+  "release": "woowabros/nestjs-library-config"
+ },
+ "gen-sveltejs-kit-releases": {
+  "release": "sveltejs/kit"
+ },
+ "gen-mui-mui-x-releases": {
+  "release": "mui/mui-x"
+ },
+ "gen-tldraw-tldraw-releases": {
+  "release": "tldraw/tldraw"
+ },
+ "gen-psf-black-releases": {
+  "release": "psf/black"
+ },
+ "gen-tldraw-tldraw-office-releases": {
+  "release": "tldraw/tldraw-office",
+  "release_nav": true
+ },
+ "gen-mui-base-ui-releases": {
+  "release": "mui/base-ui"
+ },
+ "gen-withastro-starlight-releases": {
+  "release": "withastro/starlight"
+ },
+ "gen-jazzband-django-silk-releases": {
+  "release": "jazzband/django-silk"
+ },
+ "gen-nuxt-content-releases": {
+  "release": "nuxt/content"
+ },
+ "gen-charmbracelet-glow-releases": {
+  "release": "charmbracelet/glow"
+ },
+ "gen-charmbracelet-crush-releases": {
+  "release": "charmbracelet/crush"
+ },
+ "gen-fastapi-fastapi-releases": {
+  "release": "fastapi/fastapi"
+ },
+ "gen-honojs-middleware-releases": {
+  "release": "honojs/middleware"
+ },
+ "gen-pydantic-pydantic-releases": {
+  "release": "pydantic/pydantic"
+ },
+ "gen-withastro-astro-releases": {
+  "release": "withastro/astro",
+  "release_nav": true
+ },
+ "gen-oxc-project-oxc-releases": {
+  "release": "oxc-project/oxc",
+  "release_nav": true
+ },
+ "gen-nuxt-ui-releases": {
+  "release": "nuxt/ui"
+ },
+ "gen-psf-requests-releases": {
+  "release": "psf/requests"
+ },
+ "gen-biomejs-biome-vscode-releases": {
+  "release": "biomejs/biome-vscode"
+ },
+ "gen-trpc-trpc-releases": {
+  "release": "trpc/trpc"
+ },
+ "gen-pydantic-logfire-releases": {
+  "release": "pydantic/logfire",
+  "release_nav": true
+ },
+ "gen-charmbracelet-gum-releases": {
+  "release": "charmbracelet/gum",
+  "release_nav": true
+ },
+ "gen-buzzvil-buzzvil-python-styleguide-releases": {
+  "release": "buzzvil/buzzvil-python-styleguide"
+ },
+ "gen-drizzle-team-drizzle-orm-releases": {
+  "release": "drizzle-team/drizzle-orm"
  }
 }

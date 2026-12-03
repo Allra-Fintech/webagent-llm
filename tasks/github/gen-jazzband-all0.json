@@ -1,0 +1,8 @@
+{
+  "instruction": "List every public repository of jazzband. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/jazzband/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband"
+}

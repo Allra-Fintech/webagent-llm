@@ -1,0 +1,9 @@
+{
+  "instruction": "List the releases on the first page of charmbracelet/bubbletea releases only. Extract tag, title, and URL.",
+  "start_url": "https://github.com/charmbracelet/bubbletea/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "record_type": "release"
+}

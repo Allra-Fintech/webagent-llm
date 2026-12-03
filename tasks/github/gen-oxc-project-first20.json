@@ -1,0 +1,8 @@
+{
+  "instruction": "Take just the first 20 repositories listed for oxc-project; ignore the rest. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/oxc-project/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project"
+}

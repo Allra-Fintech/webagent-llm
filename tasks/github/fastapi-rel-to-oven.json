@@ -1,0 +1,8 @@
+{
+  "instruction": "List every public repository of oven-sh. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/fastapi/fastapi/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh"
+}

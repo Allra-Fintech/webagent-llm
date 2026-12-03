@@ -1,0 +1,9 @@
+{
+  "instruction": "Get the releases listed on the first releases page of jazzband/django-silk: tag, title, and URL for each.",
+  "start_url": "https://github.com/jazzband/django-silk/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "record_type": "release"
+}

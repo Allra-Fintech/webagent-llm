@@ -1,0 +1,8 @@
+{
+  "instruction": "Take just the first 4 repositories listed for banksalad; ignore the rest. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad"
+}

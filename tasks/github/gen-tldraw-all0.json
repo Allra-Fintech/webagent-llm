@@ -1,0 +1,8 @@
+{
+  "instruction": "Find all of tldraw's public GitHub repositories. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/honojs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw"
+}

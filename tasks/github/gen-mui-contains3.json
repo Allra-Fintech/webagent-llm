@@ -1,0 +1,8 @@
+{
+  "instruction": "List mui repositories whose names include \"argos\". For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/orgs/mui/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui"
+}

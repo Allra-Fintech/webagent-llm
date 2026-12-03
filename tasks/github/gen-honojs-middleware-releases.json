@@ -1,0 +1,9 @@
+{
+  "instruction": "Collect the releases on the first page of the honojs/middleware releases list only. Extract tag, title, and URL.",
+  "start_url": "https://github.com/honojs/middleware/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "record_type": "release"
+}

@@ -1,0 +1,8 @@
+{
+  "instruction": "Record only the first 2 repositories listed. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/hyperconnect/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect"
+}

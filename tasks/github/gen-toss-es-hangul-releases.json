@@ -1,0 +1,9 @@
+{
+  "instruction": "List the releases shown on the first page of toss/es-hangul releases only. Extract tag, title, and URL.",
+  "start_url": "https://github.com/toss/es-hangul/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "record_type": "release"
+}

@@ -1,0 +1,8 @@
+{
+  "instruction": "Collect the repositories on the first page of withastro's repository list, without going to later pages. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "List the releases shown on the first page of sveltejs/kit releases only. Extract tag, title, and URL.",
+  "start_url": "https://github.com/sveltejs/kit/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "record_type": "release"
+}

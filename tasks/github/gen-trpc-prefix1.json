@@ -1,0 +1,8 @@
+{
+  "instruction": "Which trpc repositories have a name that starts with \"examples-minimal\"? List them. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/trpc/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc"
+}

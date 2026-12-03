@@ -1,0 +1,8 @@
+{
+  "instruction": "List biomejs repositories whose names start with \"biome-\", and nothing else. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs"
+}

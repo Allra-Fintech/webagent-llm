@@ -1,0 +1,8 @@
+{
+  "instruction": "List the public repositories of banksalad whose name contains \"hono\". Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/banksalad/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad"
+}

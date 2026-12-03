@@ -1,0 +1,8 @@
+{
+  "instruction": "List every public repository of sveltejs. For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs"
+}

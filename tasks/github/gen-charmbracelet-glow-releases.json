@@ -1,0 +1,9 @@
+{
+  "instruction": "Get the releases listed on the first releases page of charmbracelet/glow: tag, title, and URL for each.",
+  "start_url": "https://github.com/charmbracelet/glow/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "record_type": "release"
+}

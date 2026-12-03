@@ -1,0 +1,8 @@
+{
+  "instruction": "Collect the repositories on the first page of hyperconnect's repository list only. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/hyperconnect/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect"
+}

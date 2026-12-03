@@ -1,0 +1,8 @@
+{
+  "instruction": "Get the first 6 repositories of fastapi in the default order. For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi"
+}

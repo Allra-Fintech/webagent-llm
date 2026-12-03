@@ -12,8 +12,10 @@ reviewed=false; check them (e.g. against the API) before marking them reviewed.
 
 Plan keys: org (repository lists), nav (true: click the org's Repositories tab
 first), filter ["prefix"|"contains", text] on the repository name, limit (first N
-in page order), goto (URL to navigate to first), release ("owner/repo": first
-release page only).
+in page order), max_pages (1: first page only), goto (URL to navigate to first), release ("owner/repo": first
+release page only), release_nav (true: start on the repository page and click its Releases link).
+
+Several names can be recorded in parallel by running more than one process.
 """
 import json
 import re
@@ -126,14 +128,16 @@ def named(kind, value):
 def oracle(spec):
     if "release" in spec:
         repo = re.escape(spec["release"])
-        return Oracle("release", [], lambda i, u: re.search(rf"/{repo}/releases/tag/[^/]+$", u), max_pages=1)
+        nav = [("Releases link", lambda item, url: re.fullmatch(rf"https://github\.com/{repo}/releases", url, re.I))]
+        return Oracle("release", nav if spec.get("release_nav") else [],
+                      lambda i, u: re.search(rf"/{repo}/releases/tag/[^/]+$", u), max_pages=1)
     org = spec["org"]
     is_item = org_repo(org)
     if "filter" in spec:
         base, keep = is_item, named(*spec["filter"])
         is_item = lambda item, url: base(item, url) and keep(item)
     return Oracle("repository", [repos_tab(org)] if spec.get("nav") else [], is_item, limit=spec.get("limit"),
-                  goto=spec.get("goto"), descriptions=api_descriptions(org))
+                  goto=spec.get("goto"), max_pages=spec.get("max_pages"), descriptions=api_descriptions(org))
 
 
 def record(name, plans):

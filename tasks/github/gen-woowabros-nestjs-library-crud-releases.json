@@ -1,0 +1,9 @@
+{
+  "instruction": "Collect the releases on the first page of the woowabros/nestjs-library-crud releases list only. Extract tag, title, and URL.",
+  "start_url": "https://github.com/woowabros/nestjs-library-crud/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "record_type": "release"
+}

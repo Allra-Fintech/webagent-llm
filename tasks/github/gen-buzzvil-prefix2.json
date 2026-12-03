@@ -1,0 +1,8 @@
+{
+  "instruction": "Collect every buzzvil repository whose name begins with \"buzz-\". For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil"
+}

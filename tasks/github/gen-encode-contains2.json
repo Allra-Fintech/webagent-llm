@@ -1,0 +1,8 @@
+{
+  "instruction": "List encode repositories whose names include \"rest\". Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode"
+}

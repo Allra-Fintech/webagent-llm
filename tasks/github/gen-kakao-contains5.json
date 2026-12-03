@@ -1,0 +1,8 @@
+{
+  "instruction": "List the public repositories of kakao whose name contains \"mrte\". Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/kakao/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao"
+}

@@ -1,0 +1,8 @@
+{
+  "instruction": "Extract only the first 3 repositories shown in toss's repository list. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/toss/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss"
+}

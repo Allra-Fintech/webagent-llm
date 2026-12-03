@@ -1,0 +1,8 @@
+{
+  "instruction": "Collect the repositories on the first page of psf's repository list only. For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/hyperconnect",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf"
+}

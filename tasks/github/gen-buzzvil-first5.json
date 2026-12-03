@@ -1,0 +1,8 @@
+{
+  "instruction": "List the first 5 repositories in buzzvil's repository list, in the default order. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil"
+}

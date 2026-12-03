@@ -1,0 +1,8 @@
+{
+  "instruction": "Get the first 10 repositories of biomejs in the default order. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/charmbracelet/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs"
+}
