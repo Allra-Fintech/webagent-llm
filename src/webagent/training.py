@@ -75,6 +75,63 @@ def decision_loss(outputs, labels, num_items_in_batch=None, accumulation=1, weig
     return tokens + weight * decision
 
 
+ACTION_INDEX = DECISION_TOKENS - 2  # answer token that names the action type
+
+
+def margins(logits, labels):
+    """Per example: the smallest greedy margin over the answer, and the action-type margin.
+
+    margin = logit(gold token) - max logit of any other token. A negative value
+    means greedy decoding emits a different token there, so the example's action
+    is reproduced exactly iff its smallest margin is positive. Padding gives +inf.
+    """
+    import torch
+    logits = logits.float()
+    top = logits.topk(2, dim=-1)
+    gold = logits.gather(-1, labels.clamp(min=0).unsqueeze(-1)).squeeze(-1)
+    other = torch.where(top.indices[..., 0] == labels, top.values[..., 1], top.values[..., 0])
+    supervised = labels.ne(-100)
+    margin = (gold - other).masked_fill(~supervised, float("inf"))
+    at_action = supervised & (supervised.cumsum(dim=1) == ACTION_INDEX + 1)
+    return margin.min(dim=1).values, margin.masked_fill(~at_action, float("inf")).min(dim=1).values
+
+
+def margin_summary(smallest, action, kinds):
+    """exact: share of examples greedy reproduces; margin_loss: macro mean over action
+    kinds of softplus(1 - smallest margin), continuous and sensitive to near misses."""
+    import math
+    groups = {}
+    for m, a, kind in zip(smallest, action, kinds):
+        groups.setdefault(kind, []).append((m, a))
+    soft = lambda m: math.log1p(math.exp(min(1 - m, 50))) + max(1 - m - 50, 0)
+    n = len(kinds)
+    return {"exact": sum(m > 0 for m in smallest) / n,
+            "action_accuracy": sum(a > 0 for a in action) / n,
+            "margin_loss": sum(sum(soft(m) for m, _ in g) / len(g) for g in groups.values()) / len(groups),
+            "exact_by_action": {k: round(sum(m > 0 for m, _ in g) / len(g), 3) for k, g in sorted(groups.items())},
+            "count_by_action": {k: len(g) for k, g in sorted(groups.items())}}
+
+
+def metric_functions(tokenizer):
+    """Trainer hooks: reduce eval logits to per-example margins, then summarise them."""
+    import torch
+
+    def preprocess(logits, labels):
+        smallest, action = margins(logits, labels)
+        supervised = labels.ne(-100)
+        at_action = supervised & (supervised.cumsum(dim=1) == ACTION_INDEX + 1)
+        token = labels.masked_fill(~at_action, -1).max(dim=1).values
+        return torch.stack([smallest, action, token.float()], dim=1)
+
+    def metrics(prediction):
+        values = prediction.predictions
+        kinds = [tokenizer.decode([int(t)]).strip() for t in values[:, 2]]
+        summary = margin_summary(values[:, 0].tolist(), values[:, 1].tolist(), kinds)
+        return {k: v for k, v in summary.items() if not isinstance(v, dict)}
+
+    return preprocess, metrics
+
+
 def train(config_path):
     import torch
     from datasets import Dataset
@@ -105,13 +162,20 @@ def train(config_path):
     model = get_peft_model(model, LoraConfig(r=config["rank"], lora_alpha=2*config["rank"],
         revision=getattr(model.config, "_commit_hash", None) or config["revision"], lora_dropout=0.05, target_modules="all-linear", task_type="CAUSAL_LM"))
 
+    # Evaluate by greedy margins (see margins()), not eval_loss: the loss averages over
+    # copied names/URLs and stayed tiny while the agent's action choice got worse.
+    steps = config.get("eval_steps")
+    strategy = "steps" if steps else "epoch"
+
+    preprocess, metrics = metric_functions(tokenizer)
+
     args = TrainingArguments(output_dir=config["output_dir"], num_train_epochs=config["epochs"],
         per_device_train_batch_size=1, per_device_eval_batch_size=1,
         gradient_accumulation_steps=config["gradient_accumulation"], gradient_checkpointing=True,
         learning_rate=config["learning_rate"], bf16=bf16, fp16=not bf16,
-        eval_strategy="epoch", save_strategy="epoch", load_best_model_at_end=True,
-        metric_for_best_model="eval_loss", save_total_limit=2, logging_steps=1,
-        label_names=["labels"], prediction_loss_only=True,
+        eval_strategy=strategy, save_strategy=strategy, eval_steps=steps, save_steps=steps,
+        load_best_model_at_end=True, metric_for_best_model="exact", greater_is_better=True,
+        save_total_limit=None, logging_steps=1, label_names=["labels"], prediction_loss_only=False,
         report_to="none", seed=config["seed"])
     if config.get("loss", "token") == "decision":
         loss_func = functools.partial(decision_loss, accumulation=config["gradient_accumulation"],
@@ -120,6 +184,7 @@ def train(config_path):
         loss_func = answer_loss
     trainer = Trainer(model=model, args=args, train_dataset=datasets["train"],
         eval_dataset=datasets["validation"], compute_loss_func=loss_func,
+        preprocess_logits_for_metrics=preprocess, compute_metrics=metrics,
         data_collator=lambda features: collate(features, tokenizer.pad_token_id))
     trainer.train()
     trainer.save_model(config["output_dir"])
@@ -135,10 +200,10 @@ def train(config_path):
 def select(checkpoints, data_path, max_length=8192, output=None):
     """Score adapter checkpoints on next-action prediction with teacher forcing.
 
-    One forward pass per example: `greedy_match` is true when every answer
-    token is the argmax given the gold prefix, i.e. greedy decoding would
-    reproduce the reference action exactly. `action_accuracy` checks only the
-    action-type token. Much faster than exporting and serving each checkpoint.
+    One forward pass per example (see margins/margin_summary): `exact` is the
+    share of examples whose every answer token is the argmax given the gold
+    prefix, i.e. greedy decoding reproduces the reference action; ties are broken
+    by the lower `margin_loss`. Much faster than exporting and serving each one.
     """
     import torch
     from peft import PeftModel, set_peft_model_state_dict
@@ -159,20 +224,20 @@ def select(checkpoints, data_path, max_length=8192, output=None):
     results = []
     for checkpoint in checkpoints:
         set_peft_model_state_dict(model, load_file(str(checkpoint / "adapter_model.safetensors")))
-        greedy = action = 0
-        for feature in features:
+        smallest, action, kinds = [], [], []
+        for feature, row in zip(features, rows):
             batch = collate([feature], tokenizer.pad_token_id)
-            labels = batch.pop("labels")[0].to(model.device)
+            labels = batch.pop("labels").to(model.device)
             with torch.no_grad():
-                logits = model(**{k: v.to(model.device) for k, v in batch.items()}).logits[0]
-            predicted = logits.argmax(-1)
-            supervised = labels.ne(-100)
-            greedy += bool((predicted[supervised] == labels[supervised]).all())
-            action += bool(predicted[supervised][DECISION_TOKENS - 2] == labels[supervised][DECISION_TOKENS - 2])
+                logits = model(**{k: v.to(model.device) for k, v in batch.items()}).logits
+            m, a = margins(logits, labels)
+            smallest.append(m.item())
+            action.append(a.item())
+            kinds.append(json.loads(row["messages"][-1]["content"]).get("type", "?"))
         results.append({"checkpoint": str(checkpoint), "examples": len(features),
-                        "greedy_match": greedy / len(features), "action_accuracy": action / len(features)})
+                        **margin_summary(smallest, action, kinds)})
         print(json.dumps(results[-1]), flush=True)
-    best = max(results, key=lambda r: (r["greedy_match"], r["action_accuracy"]))
+    best = max(results, key=lambda r: (r["exact"], -r["margin_loss"]))
     summary = {"data": str(data_path), "results": results, "best": best["checkpoint"]}
     if output:
         Path(output).write_text(json.dumps(summary, indent=2))

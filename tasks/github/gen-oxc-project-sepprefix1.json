@@ -1,0 +1,8 @@
+{
+  "instruction": "Collect every oxc-project repository whose name begins with \"mirrors-\". Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/oxc-project/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project"
+}

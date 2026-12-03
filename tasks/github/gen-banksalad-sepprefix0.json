@@ -1,0 +1,8 @@
+{
+  "instruction": "Which banksalad repositories have a name that starts with \"docker-\"? List them. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/banksalad/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad"
+}

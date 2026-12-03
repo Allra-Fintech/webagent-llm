@@ -137,6 +137,33 @@ class CoreTests(unittest.TestCase):
                                        ce.sum() / 40 + 2.0 * decision / 4))
 
 
+    def test_margins_detect_greedy_mismatch(self):
+        try:
+            import torch
+        except ImportError:
+            self.skipTest("torch not installed")
+        from webagent.training import ACTION_INDEX, margin_summary, margins
+        n = ACTION_INDEX + 3
+        labels = torch.full((2, n), -100)
+        labels[0] = torch.arange(n) % 5
+        labels[1, :ACTION_INDEX + 1] = torch.arange(ACTION_INDEX + 1) % 5
+        logits = torch.zeros(2, n, 5)
+        for row in range(2):
+            for t in range(n):
+                if labels[row, t] >= 0:
+                    logits[row, t, labels[row, t]] = 2.0     # gold wins by 2 everywhere
+        logits[0, n - 1, (labels[0, n - 1] + 1) % 5] = 3.0  # except the last token of row 0
+        logits[1, ACTION_INDEX, (labels[1, ACTION_INDEX] + 1) % 5] = 2.5  # and row 1's action token
+        smallest, action = margins(logits, labels)
+        self.assertEqual(smallest.tolist(), [-1.0, -0.5])
+        self.assertEqual(action.tolist(), [2.0, -0.5])
+        summary = margin_summary(smallest.tolist(), action.tolist(), ["extract", "click"])
+        self.assertEqual((summary["exact"], summary["action_accuracy"]), (0.0, 0.5))
+        self.assertEqual(summary["exact_by_action"], {"click": 0.0, "extract": 0.0})
+        good = margin_summary([3.0, 3.0], [3.0, 3.0], ["extract", "click"])
+        self.assertEqual(good["exact"], 1.0)
+        self.assertLess(good["margin_loss"], summary["margin_loss"])
+
 GITHUB_CARD = """- banner [ref=e1]:
   - link "Pricing" [ref=e2]:
     - /url: /pricing
@@ -376,7 +403,7 @@ class RecordTypeTests(unittest.TestCase):
         recorder = GuidedRecorder(ask=lambda p: next(answers), say=lambda *_: None)
         recorder.set_context(self.observation(aria, "https://github.com/o/r/releases"), ["github.com"], [], "release")
         record = recorder.predict([])["records"][0]
-        self.assertEqual(list(record), ["tag", "title", "url", "evidence"])
+        self.assertEqual(list(record), ["url", "tag", "title", "evidence"])
         self.assertEqual((record["tag"], record["title"]), ("v2.0.0", "Version 2.0"))
 
     def test_issue_episode_builds_and_scores(self):

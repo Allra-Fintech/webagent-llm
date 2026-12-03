@@ -1,0 +1,8 @@
+{
+  "instruction": "Which nuxt repositories have a name that starts with \"vue-\"? List them. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/nuxt/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt"
+}

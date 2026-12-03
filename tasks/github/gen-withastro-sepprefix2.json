@@ -1,0 +1,8 @@
+{
+  "instruction": "List withastro repositories whose names start with \"server-\", and nothing else. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/oxc-project/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro"
+}

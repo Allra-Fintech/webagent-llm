@@ -1,0 +1,8 @@
+{
+  "instruction": "Find the woowabros repositories with names starting with \"nestjs-\". Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros"
+}

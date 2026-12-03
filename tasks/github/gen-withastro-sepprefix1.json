@@ -1,0 +1,8 @@
+{
+  "instruction": "List only the public repositories of withastro whose name starts with \"houston-\". For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/orgs/withastro/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro"
+}

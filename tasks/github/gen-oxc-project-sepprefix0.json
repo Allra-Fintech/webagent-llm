@@ -1,0 +1,8 @@
+{
+  "instruction": "Find the oxc-project repositories with names starting with \"oxc-\". Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project"
+}

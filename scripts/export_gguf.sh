@@ -9,6 +9,10 @@
 # Env: PYTHON (needs the train extras plus llama.cpp's gguf-py), LLAMA_CPP
 # (llama.cpp checkout with convert_hf_to_gguf.py), GGUF_OUTTYPE (default q8_0),
 # KEEP_MERGED=1 to keep the intermediate merged Hugging Face directory.
+# The "incorrect regex pattern ... fix_mistral_regex=True" warning during conversion is a
+# transformers 4.57.3+ false positive for any locally saved model; do NOT set that flag (it
+# swaps in Mistral's pre-tokenizer). v9's GGUF tokenized 134 prompts (~91k tokens)
+# identically to the original Qwen tokenizer via llama-server /tokenize.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 source_dir="${1:?adapter or model directory}"

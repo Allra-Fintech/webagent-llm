@@ -1,0 +1,8 @@
+{
+  "instruction": "Collect every nuxt repository whose name begins with \"nuxt-\". Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/charmbracelet/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt"
+}

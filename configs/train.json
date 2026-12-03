@@ -10,5 +10,6 @@
   "gradient_accumulation": 8,
   "learning_rate": 0.0002,
   "loss": "decision",
-  "decision_weight": 1.0
+  "decision_weight": 1.0,
+  "eval_steps": 60
 }

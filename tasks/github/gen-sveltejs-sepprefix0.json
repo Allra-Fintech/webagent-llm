@@ -1,0 +1,8 @@
+{
+  "instruction": "Which sveltejs repositories have a name that starts with \"svelte-\"? List them. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs"
+}

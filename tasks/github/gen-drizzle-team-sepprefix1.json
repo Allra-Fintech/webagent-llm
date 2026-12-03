@@ -1,0 +1,8 @@
+{
+  "instruction": "Collect every drizzle-team repository whose name begins with \"onedollarstats-\". For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/drizzle-team",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team"
+}

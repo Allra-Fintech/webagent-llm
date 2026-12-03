@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 from .contracts import allowed_url, messages, require_progress, validate_action
 from .outline import render, rules_hash
+from .schemas import ordered
 
 
 def validate_episode(episode):
@@ -61,7 +62,10 @@ def build(source, output, seed="42"):
         manifest.append({"file": str(path), "sha256": hashlib.sha256(path.read_bytes()).hexdigest(), "group": episode["group"], "split": split})
         for step, observation in zip(episode["steps"], observations[str(path)]):
             prompt = messages(episode["task"], observation, step["records_before"], episode["domains"], episode.get("record_type"))
-            prompt.append({"role": "assistant", "content": json.dumps(step["action"], ensure_ascii=False)})
+            action = step["action"]
+            if action.get("type") == "extract":  # recorded key order may predate the url-first schemas
+                action = {**action, "records": [ordered(r, episode.get("record_type")) for r in action["records"]]}
+            prompt.append({"role": "assistant", "content": json.dumps(action, ensure_ascii=False)})
             # observation/domains let offline evaluation validate predictions; training reads only messages.
             rows[split].append({"messages": prompt, "observation": observation, "domains": episode["domains"],
                                 "record_type": episode.get("record_type")})

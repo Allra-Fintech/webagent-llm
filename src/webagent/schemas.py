@@ -7,16 +7,25 @@ text that contains the value of the ``label`` field. ``url`` identifies a record
 """
 import json
 
+# url comes first in every schema, so the model picks the item by copying its URL from the
+# outline. With the label first, a quoted instruction prefix ("excalidraw-") ends in a bare
+# "-" token; copying it made only names that tokenize as "-"+rest reachable (v9/v10 got 1/13).
 SCHEMAS = {
-    "repository": {"label": "name", "fields": {"name": "text", "url": "url", "description": "text?"}},
-    "issue": {"label": "title", "fields": {"number": "int", "title": "text", "url": "url",
+    "repository": {"label": "name", "fields": {"url": "url", "name": "text", "description": "text?"}},
+    "issue": {"label": "title", "fields": {"url": "url", "number": "int", "title": "text",
                                            "state": ["open", "closed"]}},
-    "pull_request": {"label": "title", "fields": {"number": "int", "title": "text", "url": "url",
+    "pull_request": {"label": "title", "fields": {"url": "url", "number": "int", "title": "text",
                                                   "state": ["open", "closed", "merged"]}},
-    "release": {"label": "tag", "fields": {"tag": "text", "title": "text?", "url": "url"}},
-    "file": {"label": "name", "fields": {"name": "text", "url": "url", "type": ["file", "folder"]}},
+    "release": {"label": "tag", "fields": {"url": "url", "tag": "text", "title": "text?"}},
+    "file": {"label": "name", "fields": {"url": "url", "name": "text", "type": ["file", "folder"]}},
 }
 DEFAULT = "repository"
+
+
+def ordered(record, record_type=None):
+    """The record with its keys in schema order, evidence last (as the model should write it)."""
+    keys = list(schema(record_type)["fields"]) + ["evidence"]
+    return {**{k: record[k] for k in keys if k in record}, **{k: v for k, v in record.items() if k not in keys}}
 
 
 def schema(record_type=None):

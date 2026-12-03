@@ -10,7 +10,7 @@ used, not even as start pages. Record with scripts/demonstrate.py and check with
 scripts/verify_demonstrations.py.
 
 Task kinds: every repository, name prefix / substring filters (2-20 matches, also
-mid-name substrings, a few with no match), first N in page order, first page only,
+mid-name substrings, a few with no match, prefixes ending in "-"/"_" up to 35 matches), first N in page order, first page only,
 and the first page of a repository's releases. Repository tasks start on the org
 overview, the org's repository list, or another organization's page.
 """
@@ -103,8 +103,8 @@ def matches(names, kind, value):
     return [n for n in names if (n.lower().startswith(value) if kind == "prefix" else value in n.lower())]
 
 
-def filters(names):
-    """Candidate (kind, value) pairs with 2-20 matches that do not cover the whole list."""
+def filters(names, most=20):
+    """Candidate (kind, value) pairs with 2-`most` matches that do not cover the whole list."""
     found = set()
     for name in names:
         parts = [p for p in re.split(r"[-_.]", name.lower()) if p]
@@ -122,7 +122,7 @@ def filters(names):
     good = []
     for kind, value in sorted(found):
         hit = matches(names, kind, value)
-        if 2 <= len(hit) <= 20 and len(hit) < len(names):
+        if 2 <= len(hit) <= most and len(hit) < len(names):
             good.append((kind, value, len(hit)))
     return good
 
@@ -213,6 +213,21 @@ def main():
         url = f"https://github.com/{repo}" + ("" if from_repo else "/releases")
         plan = {"release": repo, **({"release_nav": True} if from_repo else {})}
         add(f"{repo.replace('/', '-')}-releases", org, rng.choice(RELEASES).format(repo=repo), url, plan, "release")
+
+    # prefixes ending in a separator ("excalidraw-"): copying the quoted prefix splits the
+    # name's usual tokens ("-lib" -> "-", "lib"), and v9 then extracted only the one name
+    # that tokenizes as "-"+rest. Separate RNG so the tasks above stay unchanged.
+    rng2 = random.Random(args.seed + 1)
+    for org in ORGS:
+        names = [r["name"] for r in orgs[org]]
+        seps = [c for c in filters(names, most=35) if c[0] == "prefix" and c[1][-1] in "-_"]
+        own = [c for c in seps if c[1][:-1] in org.lower()]
+        rng2.shuffle(seps)
+        for i, (kind, value, _) in enumerate((own + [c for c in seps if c not in own])[:3]):
+            url, plan = start(rng2, org)
+            phrase = rng2.choice(PREFIX).format(org=org, v=value)
+            add(f"{org}-sepprefix{i}", org, phrase + " " + rng2.choice(FIELDS), url,
+                {"org": org, "filter": [kind, value], **plan})
 
     plans_path = ROOT / "scripts/demonstrations.json"
     plans = {k: v for k, v in json.loads(plans_path.read_text()).items() if not k.startswith("gen-")}

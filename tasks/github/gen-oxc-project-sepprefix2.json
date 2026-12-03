@@ -1,0 +1,8 @@
+{
+  "instruction": "Find the oxc-project repositories with names starting with \"unicode-\". For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project"
+}

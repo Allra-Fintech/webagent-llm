@@ -1,0 +1,8 @@
+{
+  "instruction": "Which pydantic repositories have a name that starts with \"tracing-\"? List them. For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic"
+}
