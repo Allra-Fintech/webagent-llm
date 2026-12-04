@@ -8,14 +8,33 @@ Episodes are saved under --output (default runs/eval/<timestamp>/) for inspectio
 """
 import argparse
 import json
+import re
 from datetime import datetime
 from pathlib import Path
 
 from webagent.agent import run, save_episode
 from webagent.browser import Browser
 from webagent.evaluation import score_records
+from webagent.outline import elements, render
 from webagent.policy import HTTPPolicy
 from webagent.schemas import schema
+
+
+def first_on_page(episode, task):
+    """``expected_first`` tasks ("the first N shown"): the answer is the first N matching links on the
+    page the model started on, as it saw them. GitHub reorders repositories as they are pushed, so a
+    stored answer goes stale within hours (v15c540/c600 extracted the right five and were scored wrong).
+    Descriptions still come from the stored answer when it has the repository."""
+    rule = task["expected_first"]
+    snapshot = episode["steps"][0]["snapshot"]
+    known = {r["url"].rstrip("/"): r for r in task["expected"]}
+    found = []
+    for window in range(render(snapshot, 0)["windows"]):
+        for item in elements(render(snapshot, window)).values():
+            url = (item["url"] or "").rstrip("/")
+            if item["role"] == "link" and re.fullmatch(rule["pattern"], url) and url not in [f["url"] for f in found]:
+                found.append(known.get(url) or {"name": item["name"], "url": url, "description": None})
+    return found[:rule["count"]]
 
 
 def main():
@@ -43,6 +62,11 @@ def main():
         episode["task_file"] = str(path)
         episode["inference"] = {"endpoint": args.endpoint, "model": args.model}
         save_episode(episode, output / f"{path.stem}.json")
+        if task.get("expected_first") and episode["steps"]:
+            live = first_on_page(episode, task)
+            if [r["url"] for r in live] != [r["url"].rstrip("/") for r in task["expected"]]:
+                print(f"\n   ({path.stem}: page order changed since the stored answer; scoring against the page)")
+            task["expected"] = live
         score = score_records(episode["records"], task["expected"], task.get("record_type"))
         # Success = finished on its own with exactly the requested set of items. Descriptions can be
         # truncated on the page, so field accuracy is reported separately.

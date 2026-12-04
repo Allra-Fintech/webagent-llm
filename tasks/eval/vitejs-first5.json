@@ -32,5 +32,9 @@
       "url": "https://github.com/vitejs/vite",
       "description": "Next generation frontend tooling. It's fast!"
     }
-  ]
+  ],
+  "expected_first": {
+    "count": 5,
+    "pattern": "https://github\\.com/vitejs/[^/?#]+"
+  }
 }
