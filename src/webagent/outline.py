@@ -12,16 +12,22 @@ from functools import lru_cache
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
-VERSION = 3  # bump whenever rendering changes what the model sees
+VERSION = 4  # bump whenever rendering changes what the model sees
 INTERACTIVE = {"link", "button", "textbox", "searchbox", "combobox", "checkbox", "radio",
                "switch", "tab", "menuitem", "option", "spinbutton", "slider"}
 FILLABLE = {"textbox", "searchbox", "combobox", "spinbutton"}
+# Repeated sibling containers of these roles are list items (records): a GitHub repository
+# list is list > listitem, a releases page is a run of region elements, a file table is rows.
+ITEM_ROLES = {"listitem", "region", "article", "row"}
+MIN_ITEMS = 3
 BASE = {"scope": "main", "drop_role": ["img", "separator", "presentation", "none"],
-        "drop_name": [], "drop_url": [], "max_chars": 6000}
+        "drop_name": [], "drop_url": [], "max_chars": 6000, "item_lines": 4}
 SITES = Path(__file__).with_name("sites")
 
 _KEY = re.compile(r'(?P<role>[\w/-]+)(?: "(?P<name>(?:[^"\\]|\\.)*)")?(?P<attrs>(?: \[[^\]]*\])*)')
-_ELEMENT = re.compile(r'^\[(?P<id>[\w-]+)\] (?P<role>\w+) "(?P<name>(?:[^"\\]|\\.)*)"(?P<disabled> \(disabled\))?', re.M)
+_ELEMENT = re.compile(r'^(?:\d+\. |   )?\[(?P<id>[\w-]+)\] (?P<role>\w+) "(?P<name>(?:[^"\\]|\\.)*)"'
+                      r'(?P<disabled> \(disabled\))?(?P<rest>.*)$', re.M)
+_URL = re.compile(r" (https?://\S+)")
 _PUNCT = re.compile(r"^[\W_]*$")
 _MAX_LINE = 600
 
@@ -127,7 +133,7 @@ def _inner_text(node):
     return " ".join(" ".join(parts).split())[:200]
 
 
-def _lines(node, rules, base_url, out):
+def _lines(node, rules, base_url, out, in_nav=False):
     label = node["name"] or (node["inline"] or "")
     if node["role"] in rules["drop_role"] or any(re.search(p, label) for p in rules["drop_name"]):
         return
@@ -150,35 +156,81 @@ def _lines(node, rules, base_url, out):
             out.append(("heading" if node["role"] == "heading" else "text",
                         ("# " if node["role"] == "heading" else "") + " ".join(text.split())))
         return
+    in_nav = in_nav or node["role"] == "navigation"  # menus and tabs are not records
+    roles = [child["role"] for child in node["children"]]
+    item_roles = set() if in_nav else {r for r in ITEM_ROLES if roles.count(r) >= MIN_ITEMS}
+    number = 0
     for child in node["children"]:
-        _lines(child, rules, base_url, out)
+        if child["role"] in item_roles:
+            inner = []
+            _lines(child, rules, base_url, inner)
+            if inner:
+                number += 1
+                out.append(("item", (number, inner)))
+        else:
+            _lines(child, rules, base_url, out, in_nav)
 
 
-def outline_lines(snapshot, url, rules):
-    tree = parse(snapshot["aria"] if isinstance(snapshot, dict) else snapshot)
-    scope = (rules.get("scope") and _find(tree, rules["scope"])) or tree
-    items = []
-    _lines(scope, rules, url, items)
+def _merge(entries):
     merged = []
-    for kind, line in items:
+    for kind, line in entries:
         if kind == "text" and merged and merged[-1][0] == "text" and len(merged[-1][1]) + len(line) < _MAX_LINE:
             merged[-1] = ("text", merged[-1][1] + " · " + line)
         else:
             merged.append((kind, line))
-    return [line for _, line in merged]
+    return merged
+
+
+def _item_block(number, entries, rules):
+    """One list item as a numbered block: first line numbered, the rest indented.
+
+    A heading that repeats a link name in the item (a release's "# v1.2" over its link) is
+    dropped, and lines past ``item_lines`` are collapsed: records are read from the item's
+    link and the text right after it, while release notes and the like only push the next
+    items out of the window.
+    """
+    names = {m["name"] for kind, line in entries if kind == "element" for m in [_ELEMENT.match(line)] if m}
+    lines = [line for kind, line in _merge(entries)
+             if not (kind == "heading" and json.dumps(line[2:], ensure_ascii=False)[1:-1] in names)]
+    limit = rules["item_lines"]
+    if len(lines) > limit:
+        lines = lines[:limit] + [f"… {len(lines) - limit} more lines in this item"]
+    return [f"{number}. {lines[0]}"] + ["   " + line for line in lines[1:]]
+
+
+def outline_blocks(snapshot, url, rules):
+    """Outline as blocks that windows never split: one per list item, one per other line."""
+    tree = parse(snapshot["aria"] if isinstance(snapshot, dict) else snapshot)
+    scope = (rules.get("scope") and _find(tree, rules["scope"])) or tree
+    entries = []
+    _lines(scope, rules, url, entries)
+    blocks, loose = [], []
+    for kind, value in entries + [("end", None)]:
+        if kind in ("item", "end"):
+            blocks.extend([line] for _, line in _merge(loose))
+            loose = []
+            if kind == "item":
+                blocks.append(_item_block(*value, rules))
+        else:
+            loose.append((kind, value))
+    return blocks
+
+
+def outline_lines(snapshot, url, rules):
+    return [line for block in outline_blocks(snapshot, url, rules) for line in block]
 
 
 def render(snapshot, window=0):
     """Return the model-facing observation for one window of the outline."""
     rules = rules_for(snapshot["url"])
-    lines = outline_lines(snapshot, snapshot["url"], rules)
     chunks, current, size = [], [], 0
-    for line in lines:
-        if current and size + len(line) + 1 > rules["max_chars"]:
+    for block in outline_blocks(snapshot, snapshot["url"], rules):
+        length = sum(len(line) + 1 for line in block)
+        if current and size + length > rules["max_chars"]:
             chunks.append(current)
             current, size = [], 0
-        current.append(line)
-        size += len(line) + 1
+        current.extend(block)
+        size += length
     chunks.append(current)
     window = max(0, min(window, len(chunks) - 1))
     above = sum(len(c) for c in chunks[:window])
@@ -189,5 +241,20 @@ def render(snapshot, window=0):
 
 
 def elements(observation):
-    return {m["id"]: {"role": m["role"], "name": json.loads('"' + m["name"] + '"'), "disabled": bool(m["disabled"])}
-            for m in _ELEMENT.finditer(observation["text"])}
+    """Elements in the view by ID: role, name, disabled, url (or None) and their line
+    without the ID prefix (``link "name" https://...``)."""
+    found = {}
+    for m in _ELEMENT.finditer(observation["text"]):
+        url = _URL.match(m["rest"])
+        found[m["id"]] = {"role": m["role"], "name": json.loads('"' + m["name"] + '"'), "disabled": bool(m["disabled"]),
+                          "url": url[1] if url else None,
+                          "line": m.group(0)[m.group(0).index("] ") + 2:]}
+    return found
+
+
+def mark_collected(text, urls):
+    """Append " (collected)" to element lines whose URL is a collected record's."""
+    def mark(m):
+        url = _URL.match(m["rest"])
+        return m.group(0) + " (collected)" if url and url[1].rstrip("/") in urls else m.group(0)
+    return _ELEMENT.sub(mark, text) if urls else text

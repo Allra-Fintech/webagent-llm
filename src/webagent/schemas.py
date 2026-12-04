@@ -2,30 +2,72 @@
 
 Field kinds: ``text`` (non-empty string), ``text?`` (string or null),
 ``int`` (non-negative integer), ``url`` (allowed-domain URL), or a list of
-allowed string values. Every record also carries ``evidence``: exact outline
-text that contains the value of the ``label`` field. ``url`` identifies a record.
+allowed string values. ``url`` identifies a record.
+
+The model picks a record by the ID of its link in the outline (``ref``) and writes only
+the ``model`` fields; the runtime reads the rest from that link (``from_link``). Copying
+names and URLs token by token went wrong in ways the page did not explain: a quoted prefix
+"excalidraw-" ends in a bare "-" token, and copying it reached only excalidraw-embed (v9-v15);
+after collected tags "v8.4.1", "v8.4.0" the next copied tag was another v8 one, skipping
+create-vite@9.4.0. Stored records keep every field plus ``evidence``: the link's outline line.
 """
 import json
+import re
+from urllib.parse import unquote
 
-# url comes first in every schema, so the model picks the item by copying its URL from the
-# outline. With the label first, a quoted instruction prefix ("excalidraw-") ends in a bare
-# "-" token; copying it made only names that tokenize as "-"+rest reachable (v9/v10 got 1/13).
 SCHEMAS = {
-    "repository": {"label": "name", "fields": {"url": "url", "name": "text", "description": "text?"}},
+    "repository": {"label": "name", "fields": {"url": "url", "name": "text", "description": "text?"},
+                   "model": ["description"]},
     "issue": {"label": "title", "fields": {"url": "url", "number": "int", "title": "text",
-                                           "state": ["open", "closed"]}},
+                                           "state": ["open", "closed"]}, "model": ["state"]},
     "pull_request": {"label": "title", "fields": {"url": "url", "number": "int", "title": "text",
-                                                  "state": ["open", "closed", "merged"]}},
-    "release": {"label": "tag", "fields": {"url": "url", "tag": "text", "title": "text?"}},
-    "file": {"label": "name", "fields": {"url": "url", "name": "text", "type": ["file", "folder"]}},
+                                                  "state": ["open", "closed", "merged"]}, "model": ["state"]},
+    "release": {"label": "tag", "fields": {"url": "url", "tag": "text", "title": "text?"}, "model": []},
+    "file": {"label": "name", "fields": {"url": "url", "name": "text", "type": ["file", "folder"]}, "model": []},
 }
 DEFAULT = "repository"
 
 
 def ordered(record, record_type=None):
-    """The record with its keys in schema order, evidence last (as the model should write it)."""
+    """The record with its keys in schema order, evidence last."""
     keys = list(schema(record_type)["fields"]) + ["evidence"]
     return {**{k: record[k] for k in keys if k in record}, **{k: v for k, v in record.items() if k not in keys}}
+
+
+def strip_kind(name):
+    """GitHub file lists name links like "setup.py, (File)"; split off the kind hint."""
+    match = re.fullmatch(r"(.*), \((File|Directory)\)", name)
+    if not match:
+        return name, None
+    return match[1], "file" if match[2] == "File" else "folder"
+
+
+def from_link(link, given, record_type=None):
+    """Full record from an outline link (``elements()`` entry) and the model-written fields."""
+    kind = record_type or DEFAULT
+    url, name = link["url"], link["name"]
+    if not url:
+        raise ValueError("ref is not a link with a URL")
+    record = {"url": url}
+    if kind == "repository":
+        record.update(name=name, description=given["description"])
+    elif kind == "release":
+        tag = re.search(r"/releases/tag/([^/?#]+)", url)
+        if not tag:
+            raise ValueError("ref is not a release link")
+        record.update(tag=unquote(tag[1]), title=name)  # release links show the title; the tag is in the URL
+    elif kind in ("issue", "pull_request"):
+        number = re.search(r"/(\d+)(?:[/?#]|$)", url)
+        if not number:
+            raise ValueError(f"ref is not a numbered {kind.replace('_', ' ')} link")
+        record.update(number=int(number[1]), title=name, state=given["state"])
+    elif kind == "file":
+        base, hint = strip_kind(name)
+        if not hint:
+            raise ValueError("ref is not a file or folder link")
+        record.update(name=base, type=hint)
+    record["evidence"] = link["line"]
+    return ordered(record, record_type)
 
 
 def schema(record_type=None):
@@ -38,17 +80,19 @@ def schema(record_type=None):
 def describe(record_type=None):
     """Prompt lines: an extract example and the field rules for this record type."""
     spec = schema(record_type)
-    example, rules = {}, []
-    for field, kind in spec["fields"].items():
+    example, rules = {"ref": "e12"}, []
+    for field in spec["model"]:
+        kind = spec["fields"][field]
         if isinstance(kind, list):
             example[field] = kind[0]
             rules.append(f"{field} ({'|'.join(kind)})")
         else:
-            example[field] = {"text": "...", "text?": None, "int": 123, "url": "https://..."}[kind]
-            rules.append(field + {"text": "", "text?": " (null if not displayed)", "int": " (integer)", "url": ""}[kind])
-    example["evidence"] = f"exact outline text containing {spec['label']}"
+            example[field] = {"text": "...", "text?": None, "int": 123}[kind]
+            rules.append(field + {"text": "", "text?": " (exact page text, null if not displayed)", "int": " (integer)"}[kind])
     action = json.dumps({"type": "extract", "records": [example]}, ensure_ascii=False, separators=(",", ":"))
-    return action, f"Record fields: {', '.join(rules)}, evidence."
+    derived = [f for f in spec["fields"] if f not in spec["model"]]
+    return action, (f"Record fields: ref (ID of the item's link){''.join(', ' + r for r in rules)}; "
+                    f"{', '.join(derived)} are read from that link.")
 
 
 def check_record(record, record_type, allowed_url):
@@ -69,10 +113,6 @@ def check_record(record, record_type, allowed_url):
             raise ValueError(f"{field} must be one of {', '.join(kind)}")
     if not isinstance(record["evidence"], str) or not record["evidence"]:
         raise ValueError("Missing evidence")
-    label = str(record[spec["label"]])
-    # Outline element names are JSON-quoted, so a title with " appears as \" in evidence.
-    if label not in record["evidence"] and json.dumps(label, ensure_ascii=False)[1:-1] not in record["evidence"]:
-        raise ValueError(f"{spec['label'].capitalize()} absent from evidence")
 
 
 def compared_fields(record_type=None):

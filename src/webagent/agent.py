@@ -3,7 +3,7 @@ import json
 import time
 from datetime import datetime, timezone
 from pathlib import Path
-from .contracts import messages, require_progress, validate_action
+from .contracts import messages, require_progress, resolve_records, validate_action
 from .outline import render, rules_hash
 from .schemas import DEFAULT, schema
 
@@ -35,12 +35,13 @@ def run(browser, policy, task, domains, max_steps=30, group="unknown", record_ty
             steps.append({"snapshot": snapshot, "window": window, "action": action,
                           "records_before": list(records.values())})
             validate_action(action, observation, domains, record_type)
-            require_progress(action, list(records.values()))
             if action["type"] == "finish":
                 status = action["status"]
                 break
             if action["type"] == "extract":
-                for record in action["records"]:
+                extracted = resolve_records(action, observation, domains, record_type)
+                require_progress(extracted, list(records.values()))
+                for record in extracted:
                     records[record["url"].rstrip("/")] = dict(record, source_url=observation["url"])
                 continue
             browser.execute(action)
@@ -51,7 +52,7 @@ def run(browser, policy, task, domains, max_steps=30, group="unknown", record_ty
         except Exception as exc:
             status, error = "failed", f"{type(exc).__name__}: {exc}"
             break
-    return {"version": 2, "outline_hash": rules_hash(), "created_at": datetime.now(timezone.utc).isoformat(),
+    return {"version": 3, "outline_hash": rules_hash(), "created_at": datetime.now(timezone.utc).isoformat(),
             "last_snapshot": last_snapshot, "task": task, "record_type": record_type or DEFAULT, "group": group, "domains": domains,
             "steps": steps, "records": list(records.values()), "status": status,
             "error": error, "elapsed_seconds": time.monotonic() - started, "reviewed": False}

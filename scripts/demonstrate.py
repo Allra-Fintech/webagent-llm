@@ -22,7 +22,6 @@ import re
 import subprocess
 import sys
 from pathlib import Path
-from urllib.parse import unquote
 
 from webagent.agent import run, save_episode
 from webagent.browser import Browser
@@ -50,9 +49,8 @@ class Oracle:
     def _links(self):
         lines = self.obs["text"].splitlines()
         for ref, item in elements(self.obs).items():
-            line = next(l for l in lines if l.startswith(f"[{ref}] "))
-            url = line.rsplit(" ", 1)[-1]
-            yield ref, item, url if url.startswith("http") else "", line, lines.index(line), lines
+            index = next(n for n, l in enumerate(lines) if re.match(rf"^(?:\d+\. |   )?\[{re.escape(ref)}\] ", l))
+            yield ref, item, item["url"] or "", item["line"], index, lines
 
     def predict(self, messages):
         more_below = self.obs["window"] < self.obs["windows"] - 1
@@ -75,7 +73,7 @@ class Oracle:
         for ref, item, url, line, index, lines in self._links():
             if url and url.rstrip("/") not in collected and url not in seen and self.is_item(item, url):
                 seen.add(url)
-                records.append(self._record(item, url, line, index, lines))
+                records.append(self._record(ref, item, url, index, lines))
         if self.limit is not None:
             records = records[:self.limit - len(self.records)]
         if records:
@@ -89,8 +87,8 @@ class Oracle:
             return {"type": "scroll", "direction": "down"}
         return {"type": "finish", "status": "complete"}
 
-    def _record(self, item, url, line, index, lines):
-        evidence = line.split("] ", 1)[1]
+    def _record(self, ref, item, url, index, lines):
+        """Ref extract item; the runtime reads name/tag/title from the link itself."""
         name = item["name"]
         if self.record_type == "repository":
             desc = self.descriptions.get(url.lower(), "missing")
@@ -99,15 +97,15 @@ class Oracle:
                 desc = None
             if desc is not None:
                 desc = " ".join(desc.split())
-                following = lines[index + 1] if index + 1 < len(lines) else ""
+                following = lines[index + 1].removeprefix("   ") if index + 1 < len(lines) else ""
                 if desc not in following.split(" · "):  # truncated on the page: keep the visible text
                     pieces = following.split(" · ")
                     guess = pieces[1] if len(pieces) > 1 and pieces[0].startswith("Public") else None
                     self.notes.append(f"description differs from API for {name}: page piece {guess!r}")
                     desc = guess if guess and guess in self.obs["text"] else None
-            return {"name": name, "url": url, "description": desc, "evidence": evidence}
+            return {"ref": ref, "description": desc}
         if self.record_type == "release":
-            return {"tag": unquote(url.rsplit("/releases/tag/", 1)[1]), "title": name, "url": url, "evidence": evidence}
+            return {"ref": ref}
         raise ValueError(self.record_type)
 
 

@@ -2,9 +2,9 @@
 import hashlib
 import json
 from pathlib import Path
-from .contracts import allowed_url, messages, require_progress, validate_action
+from .contracts import allowed_url, messages, require_progress, resolve_records, validate_action
+from .legacy import upgrade
 from .outline import render, rules_hash
-from .schemas import ordered
 
 
 def validate_episode(episode):
@@ -13,8 +13,8 @@ def validate_episode(episode):
     A rule that hides a recorded click target or extraction evidence fails here.
     Returns the rendered observation for each step.
     """
-    if episode.get("version") != 2 or not episode.get("group") or not episode.get("task"):
-        raise ValueError("Missing episode version 2, group or task")
+    if episode.get("version") not in (2, 3) or not episode.get("group") or not episode.get("task"):
+        raise ValueError("Missing episode version 2/3, group or task")
     if not episode.get("reviewed") or episode.get("status") != "complete":
         raise ValueError("Training requires human-reviewed complete episodes")
     if not episode.get("steps") or episode["steps"][-1]["action"] != {"type": "finish", "status": "complete"}:
@@ -28,22 +28,25 @@ def validate_episode(episode):
         observation = render(step["snapshot"], step["window"])
         if observation["window"] != step["window"]:
             raise ValueError(f"Step {number}: outline window no longer exists under current rules")
+        extracted = []
         try:
             validate_action(step["action"], observation, episode["domains"], episode.get("record_type"))
-            require_progress(step["action"], step["records_before"])
+            if step["action"]["type"] == "extract":
+                extracted = resolve_records(step["action"], observation, episode["domains"], episode.get("record_type"))
+                require_progress(extracted, step["records_before"])
         except ValueError as exc:
             raise ValueError(f"Step {number}: {exc} (under current outline rules)") from exc
         observations.append(observation)
-        if step["action"]["type"] == "extract":
-            for record in step["action"]["records"]:
-                accumulated[record["url"].rstrip("/")] = dict(record, source_url=observation["url"])
+        for record in extracted:
+            accumulated[record["url"].rstrip("/")] = dict(record, source_url=observation["url"])
     if episode["records"] != list(accumulated.values()):
         raise ValueError("Final episode records are inconsistent")
     return observations
 
 
 def build(source, output, seed="42"):
-    episodes = [(p, json.loads(p.read_text())) for p in sorted(Path(source).glob("*.json"))]
+    # version 2 episodes (records copied by the model) are re-planned into ref extracts
+    episodes = [(p, upgrade(json.loads(p.read_text()))) for p in sorted(Path(source).glob("*.json"))]
     if not episodes:
         raise ValueError("No episode JSON files found")
     observations = {str(path): validate_episode(episode) for path, episode in episodes}
@@ -63,8 +66,6 @@ def build(source, output, seed="42"):
         for step, observation in zip(episode["steps"], observations[str(path)]):
             prompt = messages(episode["task"], observation, step["records_before"], episode["domains"], episode.get("record_type"))
             action = step["action"]
-            if action.get("type") == "extract":  # recorded key order may predate the url-first schemas
-                action = {**action, "records": [ordered(r, episode.get("record_type")) for r in action["records"]]}
             prompt.append({"role": "assistant", "content": json.dumps(action, ensure_ascii=False)})
             # observation/domains let offline evaluation validate predictions; training reads only messages.
             rows[split].append({"messages": prompt, "observation": observation, "domains": episode["domains"],

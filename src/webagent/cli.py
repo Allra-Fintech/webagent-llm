@@ -65,6 +65,7 @@ def main():
                 raise SystemExit(1)
         elif args.command == "data":
             from .data import build, validate_episode
+            from .legacy import upgrade
             if args.operation == "build":
                 print(json.dumps(build(args.source, args.output, args.seed)))
             else:
@@ -72,7 +73,7 @@ def main():
                 if not paths:
                     raise ValueError("No episode JSON files found")
                 for path in paths:
-                    validate_episode(json.loads(path.read_text()))
+                    validate_episode(upgrade(json.loads(path.read_text())))
                 print(f"Validated {len(paths)} episodes")
         elif args.command == "train":
             from .training import train

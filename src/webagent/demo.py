@@ -2,13 +2,16 @@
 from .agent import run
 from .policy import ScriptPolicy
 
-RECORD = {"name": "example", "url": "https://github.com/demo/example", "description": None, "evidence": "example public repository"}
+RECORD = {"url": "https://github.com/demo/example", "name": "example", "description": "example public repository",
+          "evidence": 'link "example" https://github.com/demo/example'}
+EXTRACT = {"type": "extract", "records": [{"ref": "e5", "description": "example public repository"}]}
 
 
 PAGES = [
     '- main [ref=e1]:\n  - heading "demo" [level=1] [ref=e2]\n'
     '  - link "Repositories" [ref=e3] [cursor=pointer]:\n    - /url: /demo?tab=repositories',
-    '- main [ref=e1]:\n  - heading "Repositories" [level=1] [ref=e4]\n  - text: example public repository',
+    '- main [ref=e1]:\n  - heading "Repositories" [level=1] [ref=e4]\n'
+    '  - link "example" [ref=e5]:\n    - /url: /demo/example\n  - text: example public repository',
 ]
 
 
@@ -29,6 +32,6 @@ class FixtureBrowser:
 def demo():
     return run(FixtureBrowser(), ScriptPolicy([
         {"type": "click", "target_id": "e3"},
-        {"type": "extract", "records": [RECORD]},
+        EXTRACT,
         {"type": "finish", "status": "complete"},
     ]), "List all public repositories for demo", ["github.com"], group="demo")

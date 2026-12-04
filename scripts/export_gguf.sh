@@ -22,6 +22,12 @@ llama_cpp="${LLAMA_CPP:-$HOME/llama.cpp}"
 outtype="${GGUF_OUTTYPE:-q8_0}"
 
 model_dir="$source_dir"
+# Trainer checkpoints (checkpoint-N/) have no tokenizer files; take them from the run directory.
+if [ -f "$source_dir/adapter_config.json" ] && [ ! -f "$source_dir/tokenizer_config.json" ]; then
+  for f in tokenizer.json tokenizer_config.json vocab.json merges.txt added_tokens.json special_tokens_map.json chat_template.jinja; do
+    [ -f "$source_dir/../$f" ] && cp "$source_dir/../$f" "$source_dir/"
+  done
+fi
 if [ -f "$source_dir/adapter_config.json" ]; then
   model_dir="${output%.gguf}-merged"
   rm -rf "$model_dir"

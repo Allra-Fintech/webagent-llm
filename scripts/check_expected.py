@@ -43,10 +43,10 @@ def views(browser, url):
 def page_items(observation, pattern):
     lines = observation["text"].splitlines()
     for ref, item in elements(observation).items():
-        line = next(l for l in lines if l.startswith(f"[{ref}] "))
-        url = line.rsplit(" ", 1)[-1]
+        index = next(n for n, l in enumerate(lines) if re.match(rf"^(?:\d+\. |   )?\[{re.escape(ref)}\] ", l))
+        url = item["url"] or ""
         if item["role"] == "link" and re.fullmatch(pattern, url):
-            after = lines[lines.index(line) + 1] if lines.index(line) + 1 < len(lines) else ""
+            after = lines[index + 1].removeprefix("   ") if index + 1 < len(lines) else ""
             pieces = after.split(" · ")
             desc = pieces[1] if pieces[0].startswith("Public") and len(pieces) > 1 else None
             yield item["name"], url, desc
