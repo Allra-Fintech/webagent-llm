@@ -61,4 +61,5 @@ regress (v17: 25/27).
 | Version | Date | UC1 | UC3 | UC8 | Existing 27 | Notes |
 |---|---|---|---|---|---|---|
 | v17 | 2026-12-07 | 1/8 | 0/6 | 5/8 | 25/27 | trained before this plan; UC1 extracts issues as repositories, UC3 never filters by merge date |
-| v18 | training | | | | | +177 use-case demos (172 verified), +51 first-item filter episodes |
+| v18 | 2026-12-07 | 2/8 | 0/6 | 6/8 | 25/27 | +172 verified use-case demos, +51 first-item filter episodes (UC 10 % of rows). UC1 still extracts issues as repositories; UC3 writes `merged:>=DATE-7d` or `state:merged` and finishes without an answer; comment/merge emit unknown action types |
+| v19 | training | | | | | +568 g3b demos: UC 32 % of 6027 rows |
