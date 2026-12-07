@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning child in honojs/honox and link up to 3 of them.",
+  "start_url": "https://github.com/honojs/honox/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_issue_search": {
+    "repo": "honojs/honox",
+    "query": "child",
+    "max": 3
+  }
+}

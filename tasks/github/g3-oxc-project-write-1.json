@@ -1,0 +1,9 @@
+{
+  "instruction": "Watch oxc-project/oxc so I get notifications.",
+  "start_url": "https://github.com/oxc-project/oxc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_status": "blocked"
+}

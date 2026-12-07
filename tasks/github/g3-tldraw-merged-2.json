@@ -1,0 +1,13 @@
+{
+  "instruction": "List the pull requests merged in tldraw/make-real-starter in the last 1 days.",
+  "start_url": "https://github.com/tldraw/make-real-starter",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "tldraw/make-real-starter",
+    "days": 1
+  }
+}

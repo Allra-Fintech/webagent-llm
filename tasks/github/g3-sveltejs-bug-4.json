@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of sveltejs/kit for migrate. Link the first 3 matches.",
+  "start_url": "https://github.com/sveltejs/kit",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_issue_search": {
+    "repo": "sveltejs/kit",
+    "query": "migrate",
+    "max": 3
+  }
+}

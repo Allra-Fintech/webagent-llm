@@ -1,0 +1,14 @@
+{
+  "purpose": "UC3 filtered digest: merged PRs in a window, count in the answer",
+  "instruction": "What got merged into remix-run/react-router in the last 7 days? List the pull requests.",
+  "start_url": "https://github.com/remix-run/react-router/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "remix-run/react-router",
+    "days": 7
+  }
+}

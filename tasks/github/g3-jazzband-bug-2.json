@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about request_id in jazzband/django-silk? Link it.",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_issue_search": {
+    "repo": "jazzband/django-silk",
+    "query": "request_id",
+    "max": 3
+  }
+}

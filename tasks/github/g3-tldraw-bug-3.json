@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with makeemptyresponseshape in tldraw/make-real-starter? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_issue_search": {
+    "repo": "tldraw/make-real-starter",
+    "query": "makeemptyresponseshape",
+    "max": 3
+  }
+}

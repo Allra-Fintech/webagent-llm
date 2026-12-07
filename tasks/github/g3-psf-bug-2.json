@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with catch in psf/requests? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/psf/requests/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_issue_search": {
+    "repo": "psf/requests",
+    "query": "catch",
+    "max": 3
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Go to the documentation website of charmbracelet/bubbletea.",
+  "start_url": "https://github.com/charmbracelet/bubbletea",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_status": "failed"
+}

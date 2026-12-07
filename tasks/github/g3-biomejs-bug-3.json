@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about print in biomejs/gritql? Link it.",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_issue_search": {
+    "repo": "biomejs/gritql",
+    "query": "print",
+    "max": 3
+  }
+}

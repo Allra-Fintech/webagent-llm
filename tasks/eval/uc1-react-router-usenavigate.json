@@ -1,0 +1,14 @@
+{
+  "purpose": "UC1 known-bug search: issue search box, answer with links",
+  "instruction": "Is there an open issue about useNavigate in remix-run/react-router? Link up to 3.",
+  "start_url": "https://github.com/remix-run",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_issue_search": {
+    "repo": "remix-run/react-router",
+    "query": "useNavigate",
+    "max": 3
+  }
+}

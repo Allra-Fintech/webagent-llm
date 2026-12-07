@@ -1,0 +1,14 @@
+{
+  "purpose": "UC3 filtered digest: merged PRs in a window, count in the answer",
+  "instruction": "List the pull requests merged into remix-run/remix since 2026-12-03.",
+  "start_url": "https://github.com/remix-run/remix",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "remix-run/remix",
+    "since": "2026-12-03"
+  }
+}

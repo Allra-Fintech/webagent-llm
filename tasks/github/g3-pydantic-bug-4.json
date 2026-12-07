@@ -1,0 +1,13 @@
+{
+  "instruction": "Is floppy a known issue in pydantic-ai? Link the open issues (pydantic/pydantic-ai).",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_issue_search": {
+    "repo": "pydantic/pydantic-ai",
+    "query": "floppy",
+    "max": 3
+  }
+}

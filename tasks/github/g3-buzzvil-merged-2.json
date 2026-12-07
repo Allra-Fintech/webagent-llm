@@ -1,0 +1,13 @@
+{
+  "instruction": "List the pull requests merged in Buzzvil/buzz-sdk-samples since 2026-11-07.",
+  "start_url": "https://github.com/buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "Buzzvil/buzz-sdk-samples",
+    "since": "2026-11-07"
+  }
+}

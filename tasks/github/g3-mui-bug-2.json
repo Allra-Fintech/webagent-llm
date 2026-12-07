@@ -1,0 +1,13 @@
+{
+  "instruction": "Is codex a known issue in material-ui? Link the open issues (mui/material-ui).",
+  "start_url": "https://github.com/tldraw/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_issue_search": {
+    "repo": "mui/material-ui",
+    "query": "codex",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Is evaluation a known issue in MMNet? Link the open issues (hyperconnect/MMNet).",
+  "start_url": "https://github.com/hyperconnect/MMNet/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_issue_search": {
+    "repo": "hyperconnect/MMNet",
+    "query": "evaluation",
+    "max": 3
+  }
+}

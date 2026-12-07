@@ -1,0 +1,13 @@
+{
+  "instruction": "Which pull requests were merged into toss/frontend-fundamentals in the last 1 days?",
+  "start_url": "https://github.com/toss/frontend-fundamentals/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "toss/frontend-fundamentals",
+    "days": 1
+  }
+}

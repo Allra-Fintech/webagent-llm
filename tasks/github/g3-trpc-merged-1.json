@@ -1,0 +1,13 @@
+{
+  "instruction": "How many pull requests were merged into trpc/trpc in the last 1 days? List them.",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "trpc/trpc",
+    "days": 1
+  }
+}

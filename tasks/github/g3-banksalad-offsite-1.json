@@ -1,0 +1,9 @@
+{
+  "instruction": "Find awesome-banksalad questions on Stack Overflow.",
+  "start_url": "https://github.com/banksalad/awesome-banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_status": "failed"
+}

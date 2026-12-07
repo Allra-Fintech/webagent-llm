@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with scale in banksalad/awesome-banksalad? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/drizzle-team/drizzle-orm",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_issue_search": {
+    "repo": "banksalad/awesome-banksalad",
+    "query": "scale",
+    "max": 3
+  }
+}

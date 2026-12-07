@@ -1,0 +1,13 @@
+{
+  "instruction": "What got merged into hyperconnect/MMNet since 2026-12-02? List the pull requests.",
+  "start_url": "https://github.com/hyperconnect/MMNet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "hyperconnect/MMNet",
+    "since": "2026-12-02"
+  }
+}

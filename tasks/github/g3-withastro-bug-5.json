@@ -1,0 +1,13 @@
+{
+  "instruction": "Is floppy a known issue in starlight? Link the open issues (withastro/starlight).",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_issue_search": {
+    "repo": "withastro/starlight",
+    "query": "floppy",
+    "max": 3
+  }
+}

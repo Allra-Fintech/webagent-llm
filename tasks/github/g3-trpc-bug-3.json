@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of trpc/examples-next-prisma-starter for bluetooth. Link the first 3 matches.",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_issue_search": {
+    "repo": "trpc/examples-next-prisma-starter",
+    "query": "bluetooth",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about fortran in Buzzvil/buzz-sdk-samples? Link it.",
+  "start_url": "https://github.com/Buzzvil/buzz-sdk-samples",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_issue_search": {
+    "repo": "Buzzvil/buzz-sdk-samples",
+    "query": "fortran",
+    "max": 3
+  }
+}

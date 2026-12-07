@@ -1,0 +1,14 @@
+{
+  "purpose": "UC1 known-bug search: issue search box, answer with links",
+  "instruction": "Look for open python-poetry/poetry issues about keyring and link up to 3.",
+  "start_url": "https://github.com/python-poetry/poetry",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_issue_search": {
+    "repo": "python-poetry/poetry",
+    "query": "keyring",
+    "max": 3
+  }
+}

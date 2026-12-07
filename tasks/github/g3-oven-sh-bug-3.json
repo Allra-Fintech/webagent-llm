@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with broken in oven-sh/awesome-bun? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/oven-sh/awesome-bun/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_issue_search": {
+    "repo": "oven-sh/awesome-bun",
+    "query": "broken",
+    "max": 3
+  }
+}

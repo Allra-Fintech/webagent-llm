@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about blockchain in Buzzvil/recovergoroutine? Link it.",
+  "start_url": "https://github.com/Buzzvil/recovergoroutine/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_issue_search": {
+    "repo": "Buzzvil/recovergoroutine",
+    "query": "blockchain",
+    "max": 3
+  }
+}

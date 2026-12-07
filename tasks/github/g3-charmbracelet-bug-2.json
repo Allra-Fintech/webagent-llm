@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with enough in charmbracelet/bubbletea? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/charmbracelet/bubbletea",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_issue_search": {
+    "repo": "charmbracelet/bubbletea",
+    "query": "enough",
+    "max": 3
+  }
+}

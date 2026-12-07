@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the crates.io page of astro.",
+  "start_url": "https://github.com/withastro/astro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_status": "failed"
+}

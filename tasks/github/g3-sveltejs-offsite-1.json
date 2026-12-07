@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the npm page of svelte.",
+  "start_url": "https://github.com/sveltejs/svelte",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_status": "failed"
+}

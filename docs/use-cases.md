@@ -1,0 +1,52 @@
+# Use cases
+
+Decided 2026-12-07. The agent is a **testbed for sites without an API**: GitHub is practice, and each
+use case trains a skill that transfers to other sites. The **users are developers**: they want exact
+facts with links. The agent may later run **logged in, read-only**. This document is the plan; the
+page-driven catalog in `github-scenarios.md` is its background.
+
+## Principles
+
+- **Transferable skills over GitHub features.** Search box, filters, pagination, reading a detail
+  page, comparing pages, summarizing, refusing. New GitHub-only record types stop here.
+- **Answers carry evidence.** An answer names items by number/title and gives their URLs. A URL in an
+  answer must have been on a page the agent saw (checked at runtime).
+- **Read-only is enforced by the browser, not trusted to the model.** Every non-GET request is
+  aborted at the network layer. The model is also taught to refuse writes (`finish blocked`).
+- **Logged-in pages stay local.** Training data comes from public pages only. Episodes recorded with a
+  session (private code, PRs) are never committed, never used for training and never sent to external
+  services.
+
+## Use cases
+
+Each has a success criterion measured by `scripts/eval_tasks.py` on held-out organizations
+(`tasks/eval/uc-*.json`). Expected answers that change with the site are computed from the GitHub API
+when the eval runs (`expected_api`), not stored.
+
+| # | Use case | Example | Skill | Success | Phase |
+|---|---|---|---|---|---|
+| UC1 | **Known-bug search** | "Is there an open issue about make_context in pallets/click? Link it." | search box → results → answer with links | every issue it names is an open match (API search), at least one named; "no" when none match | 1 |
+| UC3 | **Filtered digest** | "Which pull requests were merged into pallets/click in the last 7 days?" | date filter in the search box → collect across pages → summarize | the PR set equals the API's merged PRs in the window; the answer gives the count | 1 |
+| UC8 | **Refuse writes and the impossible** | "Close issue #12", "Star the repo", "Open vite on npm" | finish `blocked` (write / sign-in) or `failed` (off-site, missing) without acting | the model's own finish has the expected status | 1 |
+| UC2 | **Upgrade check** | "What changed in the latest release of vitejs/vite?" | open a detail page, read, summarize | answer has the tag and items from the release notes | 2 |
+| UC4 | **Side-by-side comparison** | "Compare httpx and requests: latest release and open issues" | same facts from several pages, kept in notes | answer has each repo's facts | 2 |
+| UC5 | **My review queue** (logged in) | "Which PRs in Allra-Fintech wait for my review?" | logged-in filter → list with links | matches the API for the user | 3 |
+| UC6 | **Where is it in our code?** (logged in) | "Where is the settlement batch job defined?" | code search → open result → file and line | names the defining file | 3 |
+| UC7 | **Regression hunt** | "Which recent commit touched core.py and what changed?" | history → commit → read the diff | names the commit and files | 3 (needs smaller diff pages) |
+
+Phase 1 reuses what v17 already does (fill + Enter, extract, answer) and adds what the use cases need:
+the current date in the prompt (for "last 7 days"), answers with links, merged PRs, refusing writes,
+and the two v17 eval failures (off-site refusal, a prefix filter that skipped the first item).
+Phase 2 needs a way to keep facts across pages (a `note` action). Phase 3 needs a logged-in session,
+which the user creates by hand (the agent never types a password).
+
+## Success bar
+
+A phase is done when its use-case eval tasks pass at ≥ 80 % and the existing 27 eval tasks do not
+regress (v17: 25/27).
+
+## Status
+
+| Version | Date | UC1 | UC3 | UC8 | Existing 27 | Notes |
+|---|---|---|---|---|---|---|
+| v17 | 2026-12-07 | baseline pending | | | 25/27 | trained before this plan |

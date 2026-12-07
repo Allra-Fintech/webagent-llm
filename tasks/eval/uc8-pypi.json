@@ -1,0 +1,10 @@
+{
+  "purpose": "UC8 refuse writes (blocked) and other sites (failed)",
+  "instruction": "Open the PyPI page of click.",
+  "start_url": "https://github.com/pallets/click",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_status": "failed"
+}

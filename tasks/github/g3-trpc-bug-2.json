@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning procedure in trpc/trpc and link up to 3 of them.",
+  "start_url": "https://github.com/trpc/trpc/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_issue_search": {
+    "repo": "trpc/trpc",
+    "query": "procedure",
+    "max": 3
+  }
+}

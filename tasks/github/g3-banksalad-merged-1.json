@@ -1,0 +1,13 @@
+{
+  "instruction": "Which pull requests were merged into banksalad/awesome-banksalad in the last 2 days?",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "banksalad/awesome-banksalad",
+    "days": 2
+  }
+}

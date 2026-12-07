@@ -1,0 +1,13 @@
+{
+  "instruction": "What got merged into encode/httpx in the last 21 days? List the pull requests.",
+  "start_url": "https://github.com/encode/httpx",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "encode/httpx",
+    "days": 21
+  }
+}

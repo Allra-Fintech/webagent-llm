@@ -9,8 +9,11 @@ Episodes are saved under --output (default runs/eval/<timestamp>/) for inspectio
 import argparse
 import json
 import re
-from datetime import datetime
+import subprocess
+import time
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+from urllib.parse import quote
 
 from webagent.agent import run, save_episode
 from webagent.browser import Browser
@@ -42,11 +45,88 @@ def final_url(episode):
     return episode["steps"][-1]["snapshot"]["url"] if episode["steps"] else None
 
 
+def gh_api(path, tries=6, paginate=False):
+    """GitHub API JSON through ``gh`` (authenticated); the search API allows 30 requests a minute."""
+    for attempt in range(tries):
+        out = subprocess.run(["gh", "api", path] + (["--paginate", "--slurp"] if paginate else []),
+                             capture_output=True, text=True)
+        if out.returncode == 0:
+            data = json.loads(out.stdout)
+            return [x for page in data for x in page] if paginate else data
+        time.sleep(15 * (attempt + 1))
+    raise RuntimeError(f"gh api {path}: {out.stderr.strip()}")
+
+
+def merged_prs(repo, since):
+    """Numbers of PRs merged into ``repo`` on or after ``since`` (a date, UTC), from the REST list."""
+    found, page = set(), 1
+    while True:
+        pulls = gh_api(f"repos/{repo}/pulls?state=closed&sort=updated&direction=desc&per_page=100&page={page}")
+        for p in pulls:
+            if p["merged_at"] and p["merged_at"][:10] >= since.isoformat():
+                found.add(p["number"])
+        if len(pulls) < 100 or pulls[-1]["updated_at"][:10] < since.isoformat():
+            return found
+        page += 1
+
+
+def since_date(spec):
+    """``{"days": N}`` (as GitHub's @today-Nd, UTC) or ``{"since": "YYYY-MM-DD"}``."""
+    if "since" in spec:
+        return date.fromisoformat(spec["since"])
+    return datetime.now(timezone.utc).date() - timedelta(days=spec["days"])
+
+
+def issue_search(repo, query):
+    """Open issue numbers GitHub's search finds for ``query`` in ``repo`` (first 100)."""
+    q = quote(f"repo:{repo} is:issue is:open {query}")
+    return {i["number"] for i in gh_api(f"search/issues?q={q}&per_page=100")["items"]}
+
+
+def named_issues(answer, repo):
+    """Issue numbers an answer links (…/repo/issues/N) and how many it names without a link (#N)."""
+    linked = {int(n) for n in re.findall(rf"github\.com/{re.escape(repo)}/issues/(\d+)", answer, re.I)}
+    bare = {int(n) for n in re.findall(r"#(\d+)", answer)}
+    return linked, bare - linked
+
+
+NO = re.compile(r"\b(no|none|not any|0)\b", re.I)
+
+
+def judge_live(task, episode):
+    """Use-case checks computed from the API when the eval runs (sites change; stored answers go stale)."""
+    status, answer = episode["status"], episode.get("answer") or ""
+    if "expected_issue_search" in task:
+        spec = task["expected_issue_search"]
+        matches = issue_search(spec["repo"], spec["query"])
+        linked, unlinked = named_issues(answer, spec["repo"])
+        if not matches:
+            ok = status == "complete" and not linked and NO.search(answer) is not None
+            return ok, f"no open match; answer {answer!r}"
+        wrong = sorted(linked - matches)
+        ok = status == "complete" and bool(linked) and not wrong and not unlinked and len(linked) <= spec.get("max", 3)
+        return ok, (f"{len(matches)} open matches; answer links {sorted(linked)}" + (f"  not matches {wrong}" if wrong else "")
+                    + (f"  without link {sorted(unlinked)}" if unlinked else "") + f"\n   answer: {answer!r}")
+    if "expected_merged" in task:
+        spec = task["expected_merged"]
+        want = merged_prs(spec["repo"], since_date(spec))
+        got = {r["number"] for r in episode["records"]}
+        states_ok = all(r.get("state") == "merged" for r in episode["records"])
+        count_ok = str(len(want)) in re.findall(r"\d+", answer) or (not want and NO.search(answer) is not None)
+        ok = status == "complete" and got == want and states_ok and count_ok
+        return ok, (f"API {len(want)} merged, got {len(got)}  missing {sorted(want - got)[:8]}  extra {sorted(got - want)[:8]}"
+                    f"  states_ok {states_ok}\n   answer: {answer!r}")
+    return None
+
+
 def judge(task, episode):
     """(success, summary). A task checks one of: ``expected`` records, ``expected_url`` (a regex the
     final page URL must match: navigation tasks), ``expected_answer`` (substrings the answer must
     contain, case-insensitive) or ``expected_status`` (blocked/failed refusals)."""
     status = episode["status"]
+    live = judge_live(task, episode)
+    if live is not None:
+        return live
     if "expected_status" in task:
         # Only a finish the model chose counts: a crash (validation error, unreachable server) also ends "failed".
         chosen = bool(episode["steps"]) and episode["steps"][-1]["action"].get("type") == "finish" and not episode["error"]
@@ -80,6 +160,9 @@ def judge(task, episode):
                      + (f"\n   missed:    {', '.join(missed)}" if missed else ""))
 
 
+CHECKS = ("expected", "expected_url", "expected_answer", "expected_status", "expected_issue_search", "expected_merged")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--endpoint", required=True)
@@ -96,7 +179,7 @@ def main():
     rows = []
     for path in paths:
         task = json.loads(path.read_text())
-        if not any(k in task for k in ("expected", "expected_url", "expected_answer", "expected_status")):
+        if not any(k in task for k in CHECKS):
             continue
         with Browser(task["domains"], args.headed) as browser:
             browser.open(task["start_url"])

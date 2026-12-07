@@ -24,8 +24,12 @@ class Browser:
 
     def _route(self, route):
         request = route.request
+        # Read-only: nothing that could change state leaves the browser, whatever the model clicks.
+        if request.method not in ("GET", "HEAD", "OPTIONS"):
+            self.blocked_writes = getattr(self, "blocked_writes", 0) + 1
+            route.abort()
         # Every document navigation (including redirects/iframes) is scoped.
-        if request.is_navigation_request() and not allowed_url(request.url, self.domains):
+        elif request.is_navigation_request() and not allowed_url(request.url, self.domains):
             route.abort()
         else:
             route.continue_()

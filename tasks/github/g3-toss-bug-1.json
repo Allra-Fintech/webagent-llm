@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning behavioral in toss/es-toolkit and link up to 3 of them.",
+  "start_url": "https://github.com/toss/es-toolkit/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_issue_search": {
+    "repo": "toss/es-toolkit",
+    "query": "behavioral",
+    "max": 3
+  }
+}

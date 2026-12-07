@@ -1,0 +1,9 @@
+{
+  "instruction": "Search Google for material-ui tutorials.",
+  "start_url": "https://github.com/mui/material-ui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_status": "failed"
+}

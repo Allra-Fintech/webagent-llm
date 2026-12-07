@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of woowabros/critical-script for solidity. Link the first 3 matches.",
+  "start_url": "https://github.com/fastapi/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_issue_search": {
+    "repo": "woowabros/critical-script",
+    "query": "solidity",
+    "max": 3
+  }
+}

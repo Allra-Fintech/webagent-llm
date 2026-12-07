@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the biome page on Wikipedia.",
+  "start_url": "https://github.com/biomejs/biome",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_status": "failed"
+}

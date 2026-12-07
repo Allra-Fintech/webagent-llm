@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the PyPI page of critical-script.",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_status": "failed"
+}

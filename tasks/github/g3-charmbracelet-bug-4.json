@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about teletext in charmbracelet/crush? Link it.",
+  "start_url": "https://github.com/charmbracelet/crush",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_issue_search": {
+    "repo": "charmbracelet/crush",
+    "query": "teletext",
+    "max": 3
+  }
+}

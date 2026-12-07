@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about check in kakao/n2? Link it.",
+  "start_url": "https://github.com/kakao/n2/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_issue_search": {
+    "repo": "kakao/n2",
+    "query": "check",
+    "max": 3
+  }
+}

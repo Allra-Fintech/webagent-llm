@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning schemas in charmbracelet/crush and link up to 3 of them.",
+  "start_url": "https://github.com/charmbracelet/crush/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_issue_search": {
+    "repo": "charmbracelet/crush",
+    "query": "schemas",
+    "max": 3
+  }
+}

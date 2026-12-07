@@ -25,6 +25,9 @@ Each step is resolved against the current outline, scrolling down until its targ
   {"op": "walk", "url": blob URL}                   click down folders (GitHub joins single-child ones)
   {"op": "finish", "status": s, "answer": text, "evidence": [texts the page must show],
    "answer_from": regex}                            answer = the regex's first group on the page
+     also "links": {"target": T, "max": n} ({items}: "#N title (URL)" of the first matching links),
+     "from_records": true ({n}: records collected), "answer_template", and "none_if" (regex the page
+     must show) + "none_answer" for an empty result
 
     python scripts/demonstrate.py [--tasks DIR] [--plans FILE] [--out DIR] TASK_NAME ...
 
@@ -202,13 +205,34 @@ class StepOracle(Oracle):
                     return {"type": "scroll", "direction": "down"}
                 raise RuntimeError(f"no folder link toward {target}")
             if op == "finish":
-                if step.get("answer_from"):
-                    found = re.search(step["answer_from"], self.obs["text"])
-                    if not found:
-                        if more_below:
-                            return {"type": "scroll", "direction": "down"}
-                        raise RuntimeError(f"answer pattern not on the page: {step['answer_from']}")
-                    step["answer"] = step.get("answer_template", "{0}").format(found[1])
+                if step.get("answer_from") or step.get("links") or "from_records" in step:
+                    groups, fmt = [], {"n": len(self.records)}
+                    if step.get("answer_from"):
+                        found = re.search(step["answer_from"], self.obs["text"])
+                        if not found:
+                            if more_below:
+                                return {"type": "scroll", "direction": "down"}
+                            raise RuntimeError(f"answer pattern not on the page: {step['answer_from']}")
+                        groups = list(found.groups())
+                    empty = False
+                    if step.get("links"):  # name the first matching result links: "#N title URL"
+                        spec, picked = step["links"], {}
+                        for ref, item, url, *_ in self._links():
+                            if matches(spec["target"], item, url) and url not in picked:
+                                picked[url] = item["name"]
+                        items = list(picked.items())[:spec.get("max", 3)]
+                        fmt["items"] = "; ".join(f"#{u.rsplit('/', 1)[1]} {name} ({u})" for u, name in items)
+                        empty = not items
+                    if "from_records" in step:
+                        empty = not self.records
+                    if empty:  # only when the page says so (a list still loading also has no links)
+                        if not re.search(step["none_if"], self.obs["text"]):
+                            if more_below:
+                                return {"type": "scroll", "direction": "down"}
+                            raise RuntimeError(f"no results and no empty-list text: {step['none_if']}")
+                        step["answer"] = step["none_answer"]
+                    else:
+                        step["answer"] = step.get("answer_template", "{0}").format(*groups, **fmt)
                 missing = [t for t in step.get("evidence", []) if t.lower() not in self.obs["text"].lower()]
                 if missing:
                     if more_below:

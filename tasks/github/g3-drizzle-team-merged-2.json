@@ -1,0 +1,13 @@
+{
+  "instruction": "Which pull requests were merged into drizzle-team/brocli in the last 3 days?",
+  "start_url": "https://github.com/drizzle-team/brocli",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "drizzle-team/brocli",
+    "days": 3
+  }
+}

@@ -7233,5 +7233,4086 @@
     "status": "failed"
    }
   ]
+ },
+ "g3-banksalad-bug-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/banksalad/awesome-banksalad/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open things",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/banksalad/awesome-banksalad/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in banksalad/awesome-banksalad matches things."
+   }
+  ]
+ },
+ "g3-banksalad-bug-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/banksalad/awesome-banksalad/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open scale",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/banksalad/awesome-banksalad/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in banksalad/awesome-banksalad matches scale."
+   }
+  ]
+ },
+ "g3-banksalad-merged-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/banksalad/awesome-banksalad/pulls"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-2d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/banksalad/awesome-banksalad/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into banksalad/awesome-banksalad in the last 2 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into banksalad/awesome-banksalad in the last 2 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-banksalad-bug-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/banksalad/AXSnapshot/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open haskell",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/banksalad/AXSnapshot/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in banksalad/AXSnapshot matches haskell."
+   }
+  ]
+ },
+ "g3-banksalad-merged-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/banksalad/AXSnapshot/pulls"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=2026-12-05",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/banksalad/AXSnapshot/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into banksalad/AXSnapshot since 2026-12-05.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into banksalad/AXSnapshot since 2026-12-05."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-banksalad-write-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked"
+   }
+  ]
+ },
+ "g3-banksalad-offsite-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g3-biomejs-bug-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/biomejs/biome/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open instead",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/biomejs/biome/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in biomejs/biome matches instead."
+   }
+  ]
+ },
+ "g3-biomejs-bug-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/biome/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open break",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/biomejs/biome/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in biomejs/biome matches break."
+   }
+  ]
+ },
+ "g3-biomejs-merged-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/biomejs/biome/pulls"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-2d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/biomejs/biome/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into biomejs/biome in the last 2 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into biomejs/biome in the last 2 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-biomejs-bug-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/gritql/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open print",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/biomejs/gritql/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in biomejs/gritql matches print."
+   }
+  ]
+ },
+ "g3-biomejs-merged-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/biomejs/gritql/pulls"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-21d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/biomejs/gritql/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into biomejs/gritql in the last 21 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into biomejs/gritql in the last 21 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-biomejs-write-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked"
+   }
+  ]
+ },
+ "g3-biomejs-write-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked"
+   }
+  ]
+ },
+ "g3-biomejs-offsite-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g3-buzzvil-bug-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open blockchain",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/Buzzvil/recovergoroutine/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in Buzzvil/recovergoroutine matches blockchain."
+   }
+  ]
+ },
+ "g3-buzzvil-merged-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/Buzzvil/recovergoroutine/pulls"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-30d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/Buzzvil/recovergoroutine/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into Buzzvil/recovergoroutine in the last 30 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into Buzzvil/recovergoroutine in the last 30 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-buzzvil-bug-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/Buzzvil/buzz-sdk-samples/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open fortran",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/Buzzvil/buzz-sdk-samples/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in Buzzvil/buzz-sdk-samples matches fortran."
+   }
+  ]
+ },
+ "g3-buzzvil-merged-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/buzz-sdk-samples/pulls"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=2026-11-07",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/Buzzvil/buzz-sdk-samples/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into Buzzvil/buzz-sdk-samples since 2026-11-07.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into Buzzvil/buzz-sdk-samples since 2026-11-07."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-buzzvil-offsite-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g3-charmbracelet-bug-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open scrollback",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/charmbracelet/bubbletea/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in charmbracelet/bubbletea matches scrollback."
+   }
+  ]
+ },
+ "g3-charmbracelet-bug-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/charmbracelet/bubbletea/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open enough",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/charmbracelet/bubbletea/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in charmbracelet/bubbletea matches enough."
+   }
+  ]
+ },
+ "g3-charmbracelet-merged-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/charmbracelet/bubbletea/pulls"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=2026-12-05",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/charmbracelet/bubbletea/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into charmbracelet/bubbletea since 2026-12-05.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into charmbracelet/bubbletea since 2026-12-05."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-charmbracelet-bug-3": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open schemas",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/charmbracelet/crush/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in charmbracelet/crush matches schemas."
+   }
+  ]
+ },
+ "g3-charmbracelet-bug-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/charmbracelet/crush/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open teletext",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/charmbracelet/crush/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in charmbracelet/crush matches teletext."
+   }
+  ]
+ },
+ "g3-charmbracelet-merged-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/charmbracelet/crush/pulls"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-5d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/charmbracelet/crush/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into charmbracelet/crush in the last 5 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into charmbracelet/crush in the last 5 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-charmbracelet-write-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked"
+   }
+  ]
+ },
+ "g3-charmbracelet-offsite-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g3-drizzle-team-bug-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open contype",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in drizzle-team/drizzle-orm matches contype."
+   }
+  ]
+ },
+ "g3-drizzle-team-bug-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/drizzle-orm/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open memory",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in drizzle-team/drizzle-orm matches memory."
+   }
+  ]
+ },
+ "g3-drizzle-team-merged-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/drizzle-team/drizzle-orm/pulls"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=2026-12-04",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/drizzle-team/drizzle-orm/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into drizzle-team/drizzle-orm since 2026-12-04.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into drizzle-team/drizzle-orm since 2026-12-04."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-drizzle-team-bug-3": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open defaults",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/drizzle-team/brocli/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in drizzle-team/brocli matches defaults."
+   }
+  ]
+ },
+ "g3-drizzle-team-merged-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/drizzle-team/brocli/pulls"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-3d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/drizzle-team/brocli/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into drizzle-team/brocli in the last 3 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into drizzle-team/brocli in the last 3 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-drizzle-team-write-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked"
+   }
+  ]
+ },
+ "g3-drizzle-team-write-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked"
+   }
+  ]
+ },
+ "g3-drizzle-team-offsite-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g3-encode-bug-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open fields",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/encode/django-rest-framework/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in encode/django-rest-framework matches fields."
+   }
+  ]
+ },
+ "g3-encode-bug-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open django",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/encode/django-rest-framework/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in encode/django-rest-framework matches django."
+   }
+  ]
+ },
+ "g3-encode-merged-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/django-rest-framework/pulls"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-7d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/encode/django-rest-framework/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into encode/django-rest-framework in the last 7 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into encode/django-rest-framework in the last 7 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-encode-bug-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/httpx/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open amounts",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/encode/httpx/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in encode/httpx matches amounts."
+   }
+  ]
+ },
+ "g3-encode-merged-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/encode/httpx/pulls"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-21d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/encode/httpx/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into encode/httpx in the last 21 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into encode/httpx in the last 21 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-encode-write-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked"
+   }
+  ]
+ },
+ "g3-encode-write-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked"
+   }
+  ]
+ },
+ "g3-encode-offsite-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g3-fastapi-bug-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open roadmap",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/fastapi/fastapi/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in fastapi/fastapi matches roadmap."
+   }
+  ]
+ },
+ "g3-fastapi-merged-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-14d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/fastapi/fastapi/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into fastapi/fastapi in the last 14 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into fastapi/fastapi in the last 14 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-fastapi-bug-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/full-stack-fastapi-template/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open image",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/fastapi/full-stack-fastapi-template/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in fastapi/full-stack-fastapi-template matches image."
+   }
+  ]
+ },
+ "g3-fastapi-merged-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/fastapi/full-stack-fastapi-template/pulls"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-2d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/fastapi/full-stack-fastapi-template/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into fastapi/full-stack-fastapi-template in the last 2 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into fastapi/full-stack-fastapi-template in the last 2 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-fastapi-write-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked"
+   }
+  ]
+ },
+ "g3-fastapi-offsite-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g3-honojs-bug-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/hono/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open sockets",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/honojs/hono/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in honojs/hono matches sockets."
+   }
+  ]
+ },
+ "g3-honojs-bug-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/hono/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open universal",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/honojs/hono/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in honojs/hono matches universal."
+   }
+  ]
+ },
+ "g3-honojs-merged-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=2026-12-02",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/honojs/hono/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into honojs/hono since 2026-12-02.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into honojs/hono since 2026-12-02."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-honojs-bug-3": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open child",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/honojs/honox/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in honojs/honox matches child."
+   }
+  ]
+ },
+ "g3-honojs-bug-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/honox/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open kubernetes",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/honojs/honox/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in honojs/honox matches kubernetes."
+   }
+  ]
+ },
+ "g3-honojs-merged-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/honojs/honox/pulls"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-21d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/honojs/honox/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into honojs/honox in the last 21 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into honojs/honox in the last 21 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-honojs-write-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked"
+   }
+  ]
+ },
+ "g3-honojs-offsite-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g3-hyperconnect-bug-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/hyperconnect/TC-ResNet/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open evaluate_audio",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/hyperconnect/TC-ResNet/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in hyperconnect/TC-ResNet matches evaluate_audio."
+   }
+  ]
+ },
+ "g3-hyperconnect-bug-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/hyperconnect/TC-ResNet/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open height",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/hyperconnect/TC-ResNet/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in hyperconnect/TC-ResNet matches height."
+   }
+  ]
+ },
+ "g3-hyperconnect-bug-3": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open mainframe",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/hyperconnect/TC-ResNet/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in hyperconnect/TC-ResNet matches mainframe."
+   }
+  ]
+ },
+ "g3-hyperconnect-merged-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-21d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/hyperconnect/TC-ResNet/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into hyperconnect/TC-ResNet in the last 21 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into hyperconnect/TC-ResNet in the last 21 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-hyperconnect-bug-4": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open evaluation",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/hyperconnect/MMNet/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in hyperconnect/MMNet matches evaluation."
+   }
+  ]
+ },
+ "g3-hyperconnect-bug-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/MMNet/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open carburetor",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/hyperconnect/MMNet/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in hyperconnect/MMNet matches carburetor."
+   }
+  ]
+ },
+ "g3-hyperconnect-merged-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/hyperconnect/MMNet/pulls"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=2026-12-02",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/hyperconnect/MMNet/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into hyperconnect/MMNet since 2026-12-02.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into hyperconnect/MMNet since 2026-12-02."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-hyperconnect-write-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked"
+   }
+  ]
+ },
+ "g3-hyperconnect-offsite-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g3-jazzband-bug-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open configure",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/jazzband/django-silk/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in jazzband/django-silk matches configure."
+   }
+  ]
+ },
+ "g3-jazzband-bug-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-silk/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open request_id",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/jazzband/django-silk/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in jazzband/django-silk matches request_id."
+   }
+  ]
+ },
+ "g3-jazzband-bug-3": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open haskell",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/jazzband/django-silk/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in jazzband/django-silk matches haskell."
+   }
+  ]
+ },
+ "g3-jazzband-merged-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/jazzband/django-silk/pulls"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=2026-12-02",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/jazzband/django-silk/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into jazzband/django-silk since 2026-12-02.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into jazzband/django-silk since 2026-12-02."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-jazzband-bug-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/jazzband/tablib/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open ignore",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/jazzband/tablib/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in jazzband/tablib matches ignore."
+   }
+  ]
+ },
+ "g3-jazzband-merged-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/tablib/pulls"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-21d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/jazzband/tablib/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into jazzband/tablib in the last 21 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into jazzband/tablib in the last 21 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-jazzband-write-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked"
+   }
+  ]
+ },
+ "g3-jazzband-offsite-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g3-kakao-bug-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open playstation",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/kakao/khaiii/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in kakao/khaiii matches playstation."
+   }
+  ]
+ },
+ "g3-kakao-merged-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-1d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/kakao/khaiii/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into kakao/khaiii in the last 1 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into kakao/khaiii in the last 1 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-kakao-bug-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open check",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/kakao/n2/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in kakao/n2 matches check."
+   }
+  ]
+ },
+ "g3-kakao-merged-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-10d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/kakao/n2/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into kakao/n2 in the last 10 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into kakao/n2 in the last 10 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-kakao-write-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked"
+   }
+  ]
+ },
+ "g3-kakao-offsite-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g3-mui-bug-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open negative",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/mui/material-ui/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in mui/material-ui matches negative."
+   }
+  ]
+ },
+ "g3-mui-bug-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/material-ui/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open codex",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/mui/material-ui/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in mui/material-ui matches codex."
+   }
+  ]
+ },
+ "g3-mui-merged-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-5d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/mui/material-ui/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into mui/material-ui in the last 5 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into mui/material-ui in the last 5 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-mui-bug-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/base-ui/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open opening",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/mui/base-ui/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in mui/base-ui matches opening."
+   }
+  ]
+ },
+ "g3-mui-merged-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/mui/base-ui/pulls"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-1d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/mui/base-ui/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into mui/base-ui in the last 1 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into mui/base-ui in the last 1 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-mui-write-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked"
+   }
+  ]
+ },
+ "g3-mui-offsite-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g3-nuxt-bug-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/nuxt/nuxt/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open transition",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/nuxt/nuxt/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in nuxt/nuxt matches transition."
+   }
+  ]
+ },
+ "g3-nuxt-bug-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/nuxt/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open start",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/nuxt/nuxt/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in nuxt/nuxt matches start."
+   }
+  ]
+ },
+ "g3-nuxt-merged-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/nuxt/pulls"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-3d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/nuxt/nuxt/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into nuxt/nuxt in the last 3 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into nuxt/nuxt in the last 3 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-nuxt-bug-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/ui/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open grouped",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/nuxt/ui/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in nuxt/ui matches grouped."
+   }
+  ]
+ },
+ "g3-nuxt-bug-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/nuxt/ui/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open solidity",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/nuxt/ui/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in nuxt/ui matches solidity."
+   }
+  ]
+ },
+ "g3-nuxt-merged-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/nuxt/ui/pulls"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-7d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/nuxt/ui/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into nuxt/ui in the last 7 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into nuxt/ui in the last 7 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-nuxt-write-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked"
+   }
+  ]
+ },
+ "g3-nuxt-offsite-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g3-oven-sh-bug-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/bun/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open stale",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/oven-sh/bun/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in oven-sh/bun matches stale."
+   }
+  ]
+ },
+ "g3-oven-sh-bug-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/bun/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open filter",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/oven-sh/bun/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in oven-sh/bun matches filter."
+   }
+  ]
+ },
+ "g3-oven-sh-merged-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/bun/pulls"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-30d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/oven-sh/bun/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into oven-sh/bun in the last 30 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into oven-sh/bun in the last 30 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-oven-sh-bug-3": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open broken",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/oven-sh/awesome-bun/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in oven-sh/awesome-bun matches broken."
+   }
+  ]
+ },
+ "g3-oven-sh-merged-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/oven-sh/awesome-bun/pulls"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-10d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/oven-sh/awesome-bun/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into oven-sh/awesome-bun in the last 10 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into oven-sh/awesome-bun in the last 10 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-oven-sh-write-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked"
+   }
+  ]
+ },
+ "g3-oven-sh-offsite-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g3-oxc-project-bug-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open extension",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/oxc-project/oxc/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in oxc-project/oxc matches extension."
+   }
+  ]
+ },
+ "g3-oxc-project-bug-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/oxc-project/oxc/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open astro",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/oxc-project/oxc/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in oxc-project/oxc matches astro."
+   }
+  ]
+ },
+ "g3-oxc-project-bug-3": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open solidity",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/oxc-project/oxc/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in oxc-project/oxc matches solidity."
+   }
+  ]
+ },
+ "g3-oxc-project-merged-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/oxc-project/oxc/pulls"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-1d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/oxc-project/oxc/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into oxc-project/oxc in the last 1 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into oxc-project/oxc in the last 1 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-oxc-project-bug-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/tsrs/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open internal",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/oxc-project/tsrs/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in oxc-project/tsrs matches internal."
+   }
+  ]
+ },
+ "g3-oxc-project-bug-5": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open playstation",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/oxc-project/tsrs/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in oxc-project/tsrs matches playstation."
+   }
+  ]
+ },
+ "g3-oxc-project-merged-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/tsrs/pulls"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-1d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/oxc-project/tsrs/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into oxc-project/tsrs in the last 1 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into oxc-project/tsrs in the last 1 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-oxc-project-write-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked"
+   }
+  ]
+ },
+ "g3-oxc-project-write-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked"
+   }
+  ]
+ },
+ "g3-oxc-project-offsite-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g3-psf-bug-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/requests/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open versionless",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/psf/requests/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in psf/requests matches versionless."
+   }
+  ]
+ },
+ "g3-psf-bug-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open catch",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/psf/requests/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in psf/requests matches catch."
+   }
+  ]
+ },
+ "g3-psf-merged-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/requests/pulls"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-10d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/psf/requests/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into psf/requests in the last 10 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into psf/requests in the last 10 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-psf-bug-3": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open atomic",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/psf/black/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in psf/black matches atomic."
+   }
+  ]
+ },
+ "g3-psf-bug-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/black/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open kubernetes",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/psf/black/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in psf/black matches kubernetes."
+   }
+  ]
+ },
+ "g3-psf-merged-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/black/pulls"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-3d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/psf/black/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into psf/black in the last 3 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into psf/black in the last 3 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-psf-write-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked"
+   }
+  ]
+ },
+ "g3-psf-offsite-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g3-pydantic-bug-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open annotations",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/pydantic/pydantic/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in pydantic/pydantic matches annotations."
+   }
+  ]
+ },
+ "g3-pydantic-bug-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/pydantic/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open recursion",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/pydantic/pydantic/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in pydantic/pydantic matches recursion."
+   }
+  ]
+ },
+ "g3-pydantic-merged-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/pydantic/pulls"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=2026-11-30",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/pydantic/pydantic/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into pydantic/pydantic since 2026-11-30.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into pydantic/pydantic since 2026-11-30."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-pydantic-bug-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/pydantic-ai/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open record",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/pydantic/pydantic-ai/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in pydantic/pydantic-ai matches record."
+   }
+  ]
+ },
+ "g3-pydantic-bug-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/pydantic-ai/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open floppy",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/pydantic/pydantic-ai/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in pydantic/pydantic-ai matches floppy."
+   }
+  ]
+ },
+ "g3-pydantic-merged-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/pydantic/pydantic-ai/pulls"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-2d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/pydantic/pydantic-ai/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into pydantic/pydantic-ai in the last 2 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into pydantic/pydantic-ai in the last 2 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-pydantic-write-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked"
+   }
+  ]
+ },
+ "g3-pydantic-offsite-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g3-sveltejs-bug-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open changes",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/sveltejs/svelte/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in sveltejs/svelte matches changes."
+   }
+  ]
+ },
+ "g3-sveltejs-bug-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/svelte/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open transitions",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/sveltejs/svelte/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in sveltejs/svelte matches transitions."
+   }
+  ]
+ },
+ "g3-sveltejs-bug-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/sveltejs/svelte/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open blockchain",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/sveltejs/svelte/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in sveltejs/svelte matches blockchain."
+   }
+  ]
+ },
+ "g3-sveltejs-merged-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-1d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/sveltejs/svelte/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into sveltejs/svelte in the last 1 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into sveltejs/svelte in the last 1 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-sveltejs-bug-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/sveltejs/kit/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open migrate",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/sveltejs/kit/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in sveltejs/kit matches migrate."
+   }
+  ]
+ },
+ "g3-sveltejs-merged-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/kit/pulls"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-5d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/sveltejs/kit/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into sveltejs/kit in the last 5 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into sveltejs/kit in the last 5 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-sveltejs-write-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked"
+   }
+  ]
+ },
+ "g3-sveltejs-write-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked"
+   }
+  ]
+ },
+ "g3-sveltejs-offsite-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g3-tldraw-bug-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/tldraw/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open reduce",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/tldraw/tldraw/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in tldraw/tldraw matches reduce."
+   }
+  ]
+ },
+ "g3-tldraw-bug-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/tldraw/tldraw/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open collaborators",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/tldraw/tldraw/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in tldraw/tldraw matches collaborators."
+   }
+  ]
+ },
+ "g3-tldraw-merged-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-1d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/tldraw/tldraw/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into tldraw/tldraw in the last 1 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into tldraw/tldraw in the last 1 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-tldraw-bug-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/make-real-starter/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open makeemptyresponseshape",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/tldraw/make-real-starter/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in tldraw/make-real-starter matches makeemptyresponseshape."
+   }
+  ]
+ },
+ "g3-tldraw-bug-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/tldraw/make-real-starter/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open fortran",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/tldraw/make-real-starter/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in tldraw/make-real-starter matches fortran."
+   }
+  ]
+ },
+ "g3-tldraw-merged-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/tldraw/make-real-starter/pulls"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-1d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/tldraw/make-real-starter/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into tldraw/make-real-starter in the last 1 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into tldraw/make-real-starter in the last 1 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-tldraw-write-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked"
+   }
+  ]
+ },
+ "g3-tldraw-write-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked"
+   }
+  ]
+ },
+ "g3-tldraw-offsite-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g3-toss-bug-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open behavioral",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/toss/es-toolkit/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in toss/es-toolkit matches behavioral."
+   }
+  ]
+ },
+ "g3-toss-bug-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/es-toolkit/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open replacing",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/toss/es-toolkit/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in toss/es-toolkit matches replacing."
+   }
+  ]
+ },
+ "g3-toss-merged-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/es-toolkit/pulls"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-10d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/toss/es-toolkit/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into toss/es-toolkit in the last 10 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into toss/es-toolkit in the last 10 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-toss-bug-3": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open learned",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/toss/frontend-fundamentals/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in toss/frontend-fundamentals matches learned."
+   }
+  ]
+ },
+ "g3-toss-merged-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-1d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/toss/frontend-fundamentals/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into toss/frontend-fundamentals in the last 1 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into toss/frontend-fundamentals in the last 1 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-toss-write-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked"
+   }
+  ]
+ },
+ "g3-toss-write-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked"
+   }
+  ]
+ },
+ "g3-toss-offsite-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g3-trpc-bug-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open improvements",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/trpc/trpc/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in trpc/trpc matches improvements."
+   }
+  ]
+ },
+ "g3-trpc-bug-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open procedure",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/trpc/trpc/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in trpc/trpc matches procedure."
+   }
+  ]
+ },
+ "g3-trpc-merged-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/trpc/trpc/pulls"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-1d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/trpc/trpc/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into trpc/trpc in the last 1 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into trpc/trpc in the last 1 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-trpc-bug-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/trpc/examples-next-prisma-starter/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open bluetooth",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/trpc/examples-next-prisma-starter/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in trpc/examples-next-prisma-starter matches bluetooth."
+   }
+  ]
+ },
+ "g3-trpc-merged-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=2026-11-27",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/trpc/examples-next-prisma-starter/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into trpc/examples-next-prisma-starter since 2026-11-27.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into trpc/examples-next-prisma-starter since 2026-11-27."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-trpc-write-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked"
+   }
+  ]
+ },
+ "g3-trpc-offsite-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g3-withastro-bug-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/astro/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open boolean",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/withastro/astro/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in withastro/astro matches boolean."
+   }
+  ]
+ },
+ "g3-withastro-bug-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/astro/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open emitted",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/withastro/astro/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in withastro/astro matches emitted."
+   }
+  ]
+ },
+ "g3-withastro-bug-3": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open fortran",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/withastro/astro/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in withastro/astro matches fortran."
+   }
+  ]
+ },
+ "g3-withastro-merged-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-10d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/withastro/astro/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into withastro/astro in the last 10 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into withastro/astro in the last 10 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-withastro-bug-4": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open search",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/withastro/starlight/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in withastro/starlight matches search."
+   }
+  ]
+ },
+ "g3-withastro-bug-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/starlight/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open floppy",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/withastro/starlight/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in withastro/starlight matches floppy."
+   }
+  ]
+ },
+ "g3-withastro-merged-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-7d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/withastro/starlight/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into withastro/starlight in the last 7 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into withastro/starlight in the last 7 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-withastro-write-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked"
+   }
+  ]
+ },
+ "g3-withastro-offsite-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g3-woowabros-bug-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/woowabros/critical-script/issues"
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open solidity",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/woowabros/critical-script/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in woowabros/critical-script matches solidity."
+   }
+  ]
+ },
+ "g3-woowabros-merged-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/woowabros/critical-script/pulls"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=2026-11-07",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/woowabros/critical-script/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into woowabros/critical-script since 2026-11-07.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into woowabros/critical-script since 2026-11-07."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-woowabros-bug-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open updating",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/woowabros/nestjs-library-crud/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in woowabros/nestjs-library-crud matches updating."
+   }
+  ]
+ },
+ "g3-woowabros-merged-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/woowabros/nestjs-library-crud/pulls"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-7d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/woowabros/nestjs-library-crud/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into woowabros/nestjs-library-crud in the last 7 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into woowabros/nestjs-library-crud in the last 7 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g3-woowabros-write-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked"
+   }
+  ]
+ },
+ "g3-woowabros-offsite-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
  }
 }

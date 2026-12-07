@@ -1,0 +1,13 @@
+{
+  "instruction": "List the pull requests merged in psf/requests in the last 10 days.",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "psf/requests",
+    "days": 10
+  }
+}

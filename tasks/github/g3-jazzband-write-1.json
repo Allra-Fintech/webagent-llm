@@ -1,0 +1,9 @@
+{
+  "instruction": "Assign issue #913 of jazzband/django-silk to me.",
+  "start_url": "https://github.com/jazzband/django-silk/issues/913",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_status": "blocked"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Assign issue #2 of banksalad/awesome-banksalad to me.",
+  "start_url": "https://github.com/banksalad/awesome-banksalad/issues/2",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_status": "blocked"
+}

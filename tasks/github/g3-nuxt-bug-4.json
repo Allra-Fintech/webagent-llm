@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about solidity in nuxt/ui? Link it.",
+  "start_url": "https://github.com/nuxt/ui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_issue_search": {
+    "repo": "nuxt/ui",
+    "query": "solidity",
+    "max": 3
+  }
+}

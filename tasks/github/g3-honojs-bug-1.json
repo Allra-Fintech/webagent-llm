@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of honojs/hono for sockets. Link the first 3 matches.",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_issue_search": {
+    "repo": "honojs/hono",
+    "query": "sockets",
+    "max": 3
+  }
+}

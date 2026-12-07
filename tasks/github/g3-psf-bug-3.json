@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about atomic in psf/black? Link it.",
+  "start_url": "https://github.com/psf/black/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_issue_search": {
+    "repo": "psf/black",
+    "query": "atomic",
+    "max": 3
+  }
+}

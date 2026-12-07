@@ -1,0 +1,14 @@
+{
+  "purpose": "UC1 known-bug search: issue search box, answer with links",
+  "instruction": "Is there an open werkzeug issue about multipart parsing? Link it.",
+  "start_url": "https://github.com/vitejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_issue_search": {
+    "repo": "pallets/werkzeug",
+    "query": "multipart",
+    "max": 3
+  }
+}

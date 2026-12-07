@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about carburetor in hyperconnect/MMNet? Link it.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_issue_search": {
+    "repo": "hyperconnect/MMNet",
+    "query": "carburetor",
+    "max": 3
+  }
+}

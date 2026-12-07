@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about solidity in oxc-project/oxc? Link it.",
+  "start_url": "https://github.com/oxc-project/oxc/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_issue_search": {
+    "repo": "oxc-project/oxc",
+    "query": "solidity",
+    "max": 3
+  }
+}

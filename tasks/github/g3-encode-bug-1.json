@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about fields in encode/django-rest-framework? Link it.",
+  "start_url": "https://github.com/encode/django-rest-framework/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_issue_search": {
+    "repo": "encode/django-rest-framework",
+    "query": "fields",
+    "max": 3
+  }
+}

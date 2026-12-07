@@ -1,0 +1,13 @@
+{
+  "instruction": "Which pull requests were merged into Buzzvil/recovergoroutine in the last 30 days?",
+  "start_url": "https://github.com/Buzzvil/recovergoroutine",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "Buzzvil/recovergoroutine",
+    "days": 30
+  }
+}

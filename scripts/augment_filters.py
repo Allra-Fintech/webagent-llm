@@ -103,6 +103,7 @@ def main():
     rng = random.Random(args.seed)
     whole_rng = random.Random(args.seed + 1)  # separate streams keep earlier syn-* episodes unchanged
     sep_rng = random.Random(args.seed + 2)
+    first_rng = random.Random(args.seed + 3)
     written = 0
     for path in sorted((ROOT / "data/episodes").glob("*.json")):
         if path.name.startswith("syn-"):
@@ -136,12 +137,19 @@ def main():
         extra = sorted({c for c in pool if c[0] == "prefix" and c[1][-1] in "-_" and c[2] >= 2} - set(picks[:args.per_episode]))
         sep_rng.shuffle(extra)
         picks += [None] * (args.per_episode + 1 - len(picks)) + extra[:args.sep_extra]
+        # The first item on the page matches: v17 skipped excalidraw-libraries (item 1) for "excalidraw-",
+        # since the first item (usually the org's main repository) rarely matched in these episodes.
+        first = names[0].lower()
+        lead = [c for c in candidates(names, first_rng) if (first.startswith(c[1]) if c[0] == "prefix" else c[1] in first)
+                and c[2] >= 2 and c not in picks]
+        first_pick = first_rng.choice(sorted(lead)) if lead else None
         source = path.stem.removesuffix("-001")
-        for i, pick in enumerate(picks):
+        for i, pick in [*enumerate(picks), (9, first_pick)]:
             if pick is None:
                 continue
             kind, value, hits = pick
-            pick_rng = rng if i < args.per_episode else whole_rng if i == args.per_episode else sep_rng
+            pick_rng = (rng if i < args.per_episode else whole_rng if i == args.per_episode else
+                        first_rng if i == 9 else sep_rng)
             template = pick_rng.choice(PREFIX if kind == "prefix" else CONTAINS)
             instruction = template.format(org=org, v=value) + " " + pick_rng.choice(FIELDS)
             derived = derive(episode, org, kind, value, instruction)

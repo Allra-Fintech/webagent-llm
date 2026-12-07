@@ -1,0 +1,13 @@
+{
+  "instruction": "Is internal a known issue in tsrs? Link the open issues (oxc-project/tsrs).",
+  "start_url": "https://github.com/toss/es-toolkit",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_issue_search": {
+    "repo": "oxc-project/tsrs",
+    "query": "internal",
+    "max": 3
+  }
+}

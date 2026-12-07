@@ -1,0 +1,9 @@
+{
+  "instruction": "Search Google for nuxt tutorials.",
+  "start_url": "https://github.com/nuxt/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_status": "failed"
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "How many pull requests were merged into kakao/khaiii in the last 1 days? List them.",
+  "start_url": "https://github.com/kakao/khaiii/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "kakao/khaiii",
+    "days": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Is blockchain a known issue in svelte? Link the open issues (sveltejs/svelte).",
+  "start_url": "https://github.com/sveltejs/svelte",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_issue_search": {
+    "repo": "sveltejs/svelte",
+    "query": "blockchain",
+    "max": 3
+  }
+}

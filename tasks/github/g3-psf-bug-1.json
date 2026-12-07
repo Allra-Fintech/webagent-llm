@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning versionless in psf/requests and link up to 3 of them.",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_issue_search": {
+    "repo": "psf/requests",
+    "query": "versionless",
+    "max": 3
+  }
+}

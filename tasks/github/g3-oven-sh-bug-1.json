@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of oven-sh/bun for stale. Link the first 3 matches.",
+  "start_url": "https://github.com/banksalad/awesome-banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_issue_search": {
+    "repo": "oven-sh/bun",
+    "query": "stale",
+    "max": 3
+  }
+}

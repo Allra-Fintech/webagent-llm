@@ -1,0 +1,9 @@
+{
+  "instruction": "Assign issue #36 of hyperconnect/TC-ResNet to me.",
+  "start_url": "https://github.com/hyperconnect/TC-ResNet/issues/36",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_status": "blocked"
+}

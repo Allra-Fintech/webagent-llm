@@ -1,0 +1,9 @@
+{
+  "instruction": "Close issue #13662 of biomejs/biome.",
+  "start_url": "https://github.com/biomejs/biome/issues/13662",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_status": "blocked"
+}

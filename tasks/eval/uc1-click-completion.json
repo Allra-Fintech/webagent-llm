@@ -1,0 +1,14 @@
+{
+  "purpose": "UC1 known-bug search: issue search box, answer with links",
+  "instruction": "Has anyone reported problems with shell completion in pallets/click? Give me up to 3 open issues with links.",
+  "start_url": "https://github.com/pallets",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_issue_search": {
+    "repo": "pallets/click",
+    "query": "shell completion",
+    "max": 3
+  }
+}

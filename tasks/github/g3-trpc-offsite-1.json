@@ -1,0 +1,9 @@
+{
+  "instruction": "Search Google for trpc tutorials.",
+  "start_url": "https://github.com/trpc/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_status": "failed"
+}

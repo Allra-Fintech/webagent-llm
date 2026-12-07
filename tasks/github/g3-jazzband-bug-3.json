@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning haskell in jazzband/django-silk and link up to 3 of them.",
+  "start_url": "https://github.com/jazzband/django-silk/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_issue_search": {
+    "repo": "jazzband/django-silk",
+    "query": "haskell",
+    "max": 3
+  }
+}

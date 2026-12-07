@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about scrollback in charmbracelet/bubbletea? Link it.",
+  "start_url": "https://github.com/charmbracelet/bubbletea/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_issue_search": {
+    "repo": "charmbracelet/bubbletea",
+    "query": "scrollback",
+    "max": 3
+  }
+}

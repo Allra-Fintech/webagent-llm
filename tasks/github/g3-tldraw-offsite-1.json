@@ -1,0 +1,9 @@
+{
+  "instruction": "Search Google for tldraw tutorials.",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_status": "failed"
+}

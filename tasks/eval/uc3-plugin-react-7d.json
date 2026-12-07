@@ -1,0 +1,14 @@
+{
+  "purpose": "UC3 filtered digest: merged PRs in a window, count in the answer",
+  "instruction": "List the pull requests merged in vitejs/vite-plugin-react during the last 7 days.",
+  "start_url": "https://github.com/vitejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "vitejs/vite-plugin-react",
+    "days": 7
+  }
+}

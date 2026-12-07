@@ -1,0 +1,13 @@
+{
+  "instruction": "Is filter a known issue in bun? Link the open issues (oven-sh/bun).",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_issue_search": {
+    "repo": "oven-sh/bun",
+    "query": "filter",
+    "max": 3
+  }
+}

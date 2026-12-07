@@ -1,0 +1,9 @@
+{
+  "instruction": "Search Google for khaiii tutorials.",
+  "start_url": "https://github.com/kakao/khaiii",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_status": "failed"
+}

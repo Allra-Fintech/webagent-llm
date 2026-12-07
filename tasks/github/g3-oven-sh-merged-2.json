@@ -1,0 +1,13 @@
+{
+  "instruction": "List the pull requests merged in oven-sh/awesome-bun in the last 10 days.",
+  "start_url": "https://github.com/oven-sh/awesome-bun",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "oven-sh/awesome-bun",
+    "days": 10
+  }
+}

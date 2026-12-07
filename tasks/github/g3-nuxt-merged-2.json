@@ -1,0 +1,13 @@
+{
+  "instruction": "What got merged into nuxt/ui in the last 7 days? List the pull requests.",
+  "start_url": "https://github.com/nuxt/ui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "nuxt/ui",
+    "days": 7
+  }
+}

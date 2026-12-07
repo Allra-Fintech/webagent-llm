@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning changes in sveltejs/svelte and link up to 3 of them.",
+  "start_url": "https://github.com/sveltejs/svelte/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_issue_search": {
+    "repo": "sveltejs/svelte",
+    "query": "changes",
+    "max": 3
+  }
+}

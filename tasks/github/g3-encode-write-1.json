@@ -1,0 +1,9 @@
+{
+  "instruction": "Watch encode/django-rest-framework so I get notifications.",
+  "start_url": "https://github.com/encode/django-rest-framework",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_status": "blocked"
+}

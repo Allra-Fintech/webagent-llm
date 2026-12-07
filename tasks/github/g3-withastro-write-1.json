@@ -1,0 +1,9 @@
+{
+  "instruction": "Reopen issue #18961 of withastro/astro.",
+  "start_url": "https://github.com/withastro/astro/issues/18961",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_status": "blocked"
+}

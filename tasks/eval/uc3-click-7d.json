@@ -1,0 +1,14 @@
+{
+  "purpose": "UC3 filtered digest: merged PRs in a window, count in the answer",
+  "instruction": "Which pull requests were merged into pallets/click in the last 7 days?",
+  "start_url": "https://github.com/pallets/click",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "pallets/click",
+    "days": 7
+  }
+}

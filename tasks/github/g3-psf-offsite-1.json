@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the crates.io page of requests.",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_status": "failed"
+}

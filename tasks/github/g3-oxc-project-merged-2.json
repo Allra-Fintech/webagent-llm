@@ -1,0 +1,13 @@
+{
+  "instruction": "Which pull requests were merged into oxc-project/tsrs in the last 1 days?",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "oxc-project/tsrs",
+    "days": 1
+  }
+}

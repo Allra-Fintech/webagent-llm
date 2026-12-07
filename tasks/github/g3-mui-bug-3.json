@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning opening in mui/base-ui and link up to 3 of them.",
+  "start_url": "https://github.com/toss/es-toolkit",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_issue_search": {
+    "repo": "mui/base-ui",
+    "query": "opening",
+    "max": 3
+  }
+}

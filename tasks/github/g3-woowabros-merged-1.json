@@ -1,0 +1,13 @@
+{
+  "instruction": "List the pull requests merged in woowabros/critical-script since 2026-11-07.",
+  "start_url": "https://github.com/woowabros/critical-script",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "woowabros/critical-script",
+    "since": "2026-11-07"
+  }
+}

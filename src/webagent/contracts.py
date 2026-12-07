@@ -1,4 +1,5 @@
 """Shared wire contracts used during collection, training and inference."""
+import re
 from difflib import SequenceMatcher
 from urllib.parse import urlsplit
 from .outline import FILLABLE, elements, item_pieces, mark_collected
@@ -105,7 +106,27 @@ Extract every matching item visible in the view in one action, in page order.
 Finish only after requested records have been extracted and all relevant pages checked.
 When the instruction only asks to open a page, finish once that page is shown.
 To search GitHub, navigate to https://github.com/search?q=WORDS&type=repositories (or issues, pullrequests, commits).
+To filter an issue or pull request list, fill its search box with submit true, e.g. is:issue state:open WORDS,
+or is:pr is:merged merged:>=@today-7d (merged in the last 7 days).
+Give the URL of every item you name in an answer, copied from the page.
+You only read. If the instruction asks to change anything (close, comment, star, fork, merge, edit, create,
+delete, sign in), finish with status blocked. If it needs a site outside the allowed domains, finish failed.
 """
+
+
+_ANSWER_URL = re.compile(r"https?://[^\s)\]>,;\"']+")
+
+
+def page_urls(observation):
+    """URLs shown in an outline view (element lines)."""
+    return {u.rstrip("/.") for u in _ANSWER_URL.findall(observation["text"])}
+
+
+def check_answer_urls(answer, seen):
+    """Every URL in an answer must have been on a page the agent saw (``seen``: page_urls so far)."""
+    unseen = [u for u in _ANSWER_URL.findall(answer or "") if u.rstrip("/.") not in seen]
+    if unseen:
+        raise ValueError(f"answer links a URL not seen on any page: {unseen[0]}")
 
 
 def require_progress(new_records, records):
@@ -134,9 +155,10 @@ def collected_summary(records):
     return f"Collected records: {len(records)}"
 
 
-def messages(task, observation, records, domains, record_type=None):
+def messages(task, observation, records, domains, record_type=None, today=None):
+    """``today`` (YYYY-MM-DD) lets the model resolve "last 7 days"; episodes store the date they ran on."""
     page = mark_collected(observation["text"], {r["url"].rstrip("/") for r in records})
     return [{"role": "system", "content": system_prompt(record_type)}, {"role": "user", "content": (
-        f"Instruction: {task}\nAllowed domains: {', '.join(domains)}\n"
+        f"Instruction: {task}\n" + (f"Today: {today}\n" if today else "") + f"Allowed domains: {', '.join(domains)}\n"
         f"{collected_summary(records)}\n"
         f"URL: {observation['url']}\nPage:\n{page}")}]

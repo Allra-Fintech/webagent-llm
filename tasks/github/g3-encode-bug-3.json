@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with amounts in encode/httpx? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/toss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_issue_search": {
+    "repo": "encode/httpx",
+    "query": "amounts",
+    "max": 3
+  }
+}

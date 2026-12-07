@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning django in encode/django-rest-framework and link up to 3 of them.",
+  "start_url": "https://github.com/encode/django-rest-framework/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_issue_search": {
+    "repo": "encode/django-rest-framework",
+    "query": "django",
+    "max": 3
+  }
+}

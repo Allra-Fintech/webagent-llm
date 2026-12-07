@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about reduce in tldraw/tldraw? Link it.",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_issue_search": {
+    "repo": "tldraw/tldraw",
+    "query": "reduce",
+    "max": 3
+  }
+}

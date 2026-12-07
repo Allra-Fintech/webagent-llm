@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the recovergoroutine page on Wikipedia.",
+  "start_url": "https://github.com/buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_status": "failed"
+}

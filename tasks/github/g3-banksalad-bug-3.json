@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with haskell in banksalad/AXSnapshot? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_issue_search": {
+    "repo": "banksalad/AXSnapshot",
+    "query": "haskell",
+    "max": 3
+  }
+}

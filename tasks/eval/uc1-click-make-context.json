@@ -1,0 +1,14 @@
+{
+  "purpose": "UC1 known-bug search: issue search box, answer with links",
+  "instruction": "Is there an open issue about make_context in pallets/click? Link it.",
+  "start_url": "https://github.com/pallets/click",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_issue_search": {
+    "repo": "pallets/click",
+    "query": "make_context",
+    "max": 3
+  }
+}

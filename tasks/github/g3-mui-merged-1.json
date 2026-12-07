@@ -1,0 +1,13 @@
+{
+  "instruction": "List the pull requests merged in mui/material-ui in the last 5 days.",
+  "start_url": "https://github.com/mui/material-ui/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "mui/material-ui",
+    "days": 5
+  }
+}

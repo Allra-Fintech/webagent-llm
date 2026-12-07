@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with extension in oxc-project/oxc? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/fastapi/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_issue_search": {
+    "repo": "oxc-project/oxc",
+    "query": "extension",
+    "max": 3
+  }
+}

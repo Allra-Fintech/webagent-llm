@@ -1,0 +1,13 @@
+{
+  "instruction": "Is universal a known issue in hono? Link the open issues (honojs/hono).",
+  "start_url": "https://github.com/banksalad/awesome-banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_issue_search": {
+    "repo": "honojs/hono",
+    "query": "universal",
+    "max": 3
+  }
+}

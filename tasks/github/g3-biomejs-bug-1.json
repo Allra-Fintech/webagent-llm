@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of biomejs/biome for instead. Link the first 3 matches.",
+  "start_url": "https://github.com/biomejs/biome",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_issue_search": {
+    "repo": "biomejs/biome",
+    "query": "instead",
+    "max": 3
+  }
+}

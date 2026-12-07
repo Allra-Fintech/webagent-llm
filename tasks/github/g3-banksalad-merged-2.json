@@ -1,0 +1,13 @@
+{
+  "instruction": "List the pull requests merged in banksalad/AXSnapshot since 2026-12-05.",
+  "start_url": "https://github.com/banksalad/AXSnapshot",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "banksalad/AXSnapshot",
+    "since": "2026-12-05"
+  }
+}

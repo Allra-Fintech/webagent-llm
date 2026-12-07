@@ -1,0 +1,14 @@
+{
+  "purpose": "UC1 known-bug search: issue search box, answer with links",
+  "instruction": "Are there open issues in vitejs/vite about HMR css? Give at most 3 with links.",
+  "start_url": "https://github.com/vitejs/vite",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_issue_search": {
+    "repo": "vitejs/vite",
+    "query": "hmr css",
+    "max": 3
+  }
+}

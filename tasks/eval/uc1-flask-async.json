@@ -1,0 +1,14 @@
+{
+  "purpose": "UC1 known-bug search: issue search box, answer with links",
+  "instruction": "Is there an open issue about async in pallets/flask? Link it if there is.",
+  "start_url": "https://github.com/pallets/flask",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_issue_search": {
+    "repo": "pallets/flask",
+    "query": "async",
+    "max": 3
+  }
+}

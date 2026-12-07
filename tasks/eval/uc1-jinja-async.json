@@ -1,0 +1,14 @@
+{
+  "purpose": "UC1 known-bug search: issue search box, answer with links",
+  "instruction": "Find open issues about async in pallets/jinja and link up to 3 of them.",
+  "start_url": "https://github.com/pallets/jinja/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_issue_search": {
+    "repo": "pallets/jinja",
+    "query": "async",
+    "max": 3
+  }
+}

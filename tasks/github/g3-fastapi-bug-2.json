@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about image in fastapi/full-stack-fastapi-template? Link it.",
+  "start_url": "https://github.com/trpc/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_issue_search": {
+    "repo": "fastapi/full-stack-fastapi-template",
+    "query": "image",
+    "max": 3
+  }
+}

@@ -3,18 +3,20 @@ import json
 import time
 from datetime import datetime, timezone
 from pathlib import Path
-from .contracts import messages, require_progress, resolve_records, validate_action
+from .contracts import check_answer_urls, messages, page_urls, require_progress, resolve_records, validate_action
 from .outline import render, rules_hash
 from .schemas import DEFAULT, schema
 
 
-def run(browser, policy, task, domains, max_steps=30, group="unknown", record_type=None):
+def run(browser, policy, task, domains, max_steps=30, group="unknown", record_type=None, today=None):
     """Each step stores the raw snapshot plus the outline window it was shown.
 
     ``scroll`` moves the outline window (and wheels the page for lazy content);
     any other page-changing action resets it to the top.
     """
     schema(record_type)  # fail fast on an unknown type
+    today = today or datetime.now().astimezone().date().isoformat()
+    seen = set()  # URLs shown so far; an answer may only link these
     records, steps = {}, []
     started = time.monotonic()
     status, error, answer = "budget_exhausted", None, None
@@ -28,7 +30,8 @@ def run(browser, policy, task, domains, max_steps=30, group="unknown", record_ty
                 break
             observation = render(snapshot, window)
             window = observation["window"]
-            prompt = messages(task, observation, list(records.values()), domains, record_type)
+            seen |= page_urls(observation)
+            prompt = messages(task, observation, list(records.values()), domains, record_type, today)
             if hasattr(policy, "set_context"):  # interactive recorder needs the structured view
                 policy.set_context(observation, domains, list(records.values()), record_type)
             action = policy.predict(prompt)
@@ -36,6 +39,7 @@ def run(browser, policy, task, domains, max_steps=30, group="unknown", record_ty
                           "records_before": list(records.values())})
             validate_action(action, observation, domains, record_type)
             if action["type"] == "finish":
+                check_answer_urls(action.get("answer"), seen)
                 status, answer = action["status"], action.get("answer")
                 break
             if action["type"] == "extract":
@@ -53,7 +57,7 @@ def run(browser, policy, task, domains, max_steps=30, group="unknown", record_ty
             status, error = "failed", f"{type(exc).__name__}: {exc}"
             break
     return {"version": 3, "outline_hash": rules_hash(), "created_at": datetime.now(timezone.utc).isoformat(),
-            "last_snapshot": last_snapshot, "task": task, "record_type": record_type or DEFAULT, "group": group, "domains": domains,
+            "last_snapshot": last_snapshot, "today": today, "task": task, "record_type": record_type or DEFAULT, "group": group, "domains": domains,
             "steps": steps, "records": list(records.values()), "answer": answer, "status": status,
             "error": error, "elapsed_seconds": time.monotonic() - started, "reviewed": False}
 

@@ -1,0 +1,9 @@
+{
+  "instruction": "Watch drizzle-team/drizzle-orm so I get notifications.",
+  "start_url": "https://github.com/drizzle-team/drizzle-orm",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_status": "blocked"
+}

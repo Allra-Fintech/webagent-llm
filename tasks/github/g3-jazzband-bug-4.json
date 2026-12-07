@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of jazzband/tablib for ignore. Link the first 3 matches.",
+  "start_url": "https://github.com/jazzband/tablib",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_issue_search": {
+    "repo": "jazzband/tablib",
+    "query": "ignore",
+    "max": 3
+  }
+}

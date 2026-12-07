@@ -1,0 +1,13 @@
+{
+  "instruction": "Which pull requests were merged into fastapi/full-stack-fastapi-template in the last 2 days?",
+  "start_url": "https://github.com/fastapi/full-stack-fastapi-template",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "fastapi/full-stack-fastapi-template",
+    "days": 2
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "What got merged into drizzle-team/drizzle-orm since 2026-12-04? List the pull requests.",
+  "start_url": "https://github.com/drizzle-team/drizzle-orm",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "drizzle-team/drizzle-orm",
+    "since": "2026-12-04"
+  }
+}

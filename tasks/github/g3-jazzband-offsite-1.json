@@ -1,0 +1,9 @@
+{
+  "instruction": "Open django-silk's Discord server.",
+  "start_url": "https://github.com/jazzband/django-silk",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_status": "failed"
+}
