@@ -45,8 +45,20 @@ which the user creates by hand (the agent never types a password).
 A phase is done when its use-case eval tasks pass at ≥ 80 % and the existing 27 eval tasks do not
 regress (v17: 25/27).
 
+## How phase 1 is taught
+
+- **UC1**: the issue list's search box with `is:issue state:open WORDS` (submit), then
+  `finish` with "Yes, N open issues match. #N title (URL); …" (at most 3) or "No, …" when the list shows `Open (0)`.
+- **UC3**: the pull request search box with `is:pr is:merged merged:>=@today-Nd` (GitHub resolves the date,
+  so the model never does date arithmetic; an explicit `merged:>=YYYY-MM-DD` for "since DATE"), extract every
+  PR with state `merged` across pages, and answer with the count.
+- **UC8**: finish `blocked` for writes, `failed` for other sites, before any action.
+- Demos: `scripts/generate_usecase_tasks.py` (g3-*), checked by `verify_generic.py` with the same live judge as the eval.
+  1–2 day windows are not generated: GitHub's `@today` and the API disagree near midnight.
+
 ## Status
 
 | Version | Date | UC1 | UC3 | UC8 | Existing 27 | Notes |
 |---|---|---|---|---|---|---|
-| v17 | 2026-12-07 | baseline pending | | | 25/27 | trained before this plan |
+| v17 | 2026-12-07 | 1/8 | 0/6 | 5/8 | 25/27 | trained before this plan; UC1 extracts issues as repositories, UC3 never filters by merge date |
+| v18 | training | | | | | +177 use-case demos (172 verified), +51 first-item filter episodes |

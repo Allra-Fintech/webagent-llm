@@ -121,9 +121,10 @@ def generate(data, rng, today):
             # UC3: merged PRs in a window small enough to read (≤ 2 pages)
             merged = repo["merged"]
             options = []
-            for d in (1, 2, 3, 5, 7, 10, 14, 21, 30):
-                n = sum(m >= (today - timedelta(days=d)).isoformat() for m in merged)
-                if n <= 45 and (len(merged) < 100 or n < len(merged)):
+            for d in (3, 5, 7, 10, 14, 21, 30):  # 1–2 days: GitHub's @today and the API disagree at midnight
+                start = (today - timedelta(days=d)).isoformat()
+                n = sum(m >= start for m in merged)
+                if n <= 45 and (len(merged) < 100 or merged[0] < start):  # else the cache saw only part of the window
                     options.append((d, n))
             if options:
                 nonzero = [o for o in options if o[1]] or options

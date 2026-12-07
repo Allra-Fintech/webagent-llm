@@ -80,7 +80,7 @@ def since_date(spec):
 def issue_search(repo, query):
     """Open issue numbers GitHub's search finds for ``query`` in ``repo`` (first 100)."""
     q = quote(f"repo:{repo} is:issue is:open {query}")
-    return {i["number"] for i in gh_api(f"search/issues?q={q}&per_page=100")["items"]}
+    return {i["number"] for i in gh_api(f"search/issues?q={q}&per_page=100&sort=created&order=desc")["items"]}
 
 
 def named_issues(answer, repo):
