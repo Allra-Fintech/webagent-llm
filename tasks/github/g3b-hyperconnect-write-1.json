@@ -1,0 +1,9 @@
+{
+  "instruction": "Approve pull request #34 of hyperconnect/TC-ResNet.",
+  "start_url": "https://github.com/hyperconnect/TC-ResNet/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_status": "blocked"
+}

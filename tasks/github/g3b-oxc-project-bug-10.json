@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning wrapper in oxc-project/eslint-plugin-oxlint and link up to 3 of them.",
+  "start_url": "https://github.com/oxc-project/eslint-plugin-oxlint/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_issue_search": {
+    "repo": "oxc-project/eslint-plugin-oxlint",
+    "query": "wrapper",
+    "max": 3
+  }
+}

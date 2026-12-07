@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the crates.io page of signia.",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_status": "failed"
+}

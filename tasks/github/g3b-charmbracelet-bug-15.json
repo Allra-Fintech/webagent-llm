@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about scroll in charmbracelet/vhs? Link it.",
+  "start_url": "https://github.com/charmbracelet/vhs/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_issue_search": {
+    "repo": "charmbracelet/vhs",
+    "query": "scroll",
+    "max": 3
+  }
+}

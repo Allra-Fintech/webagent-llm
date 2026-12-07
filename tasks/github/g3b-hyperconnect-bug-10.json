@@ -1,0 +1,13 @@
+{
+  "instruction": "Is question a known issue in LADE? Link the open issues (hyperconnect/LADE).",
+  "start_url": "https://github.com/hyperconnect/LADE/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_issue_search": {
+    "repo": "hyperconnect/LADE",
+    "query": "question",
+    "max": 3
+  }
+}

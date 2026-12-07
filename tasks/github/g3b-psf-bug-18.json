@@ -1,0 +1,13 @@
+{
+  "instruction": "Is software a known issue in pypistats.org? Link the open issues (psf/pypistats.org).",
+  "start_url": "https://github.com/psf/pypistats.org",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_issue_search": {
+    "repo": "psf/pypistats.org",
+    "query": "software",
+    "max": 3
+  }
+}

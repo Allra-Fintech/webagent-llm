@@ -1,0 +1,13 @@
+{
+  "instruction": "Is dashboard a known issue in setup-biome? Link the open issues (biomejs/setup-biome).",
+  "start_url": "https://github.com/biomejs/setup-biome",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_issue_search": {
+    "repo": "biomejs/setup-biome",
+    "query": "dashboard",
+    "max": 3
+  }
+}

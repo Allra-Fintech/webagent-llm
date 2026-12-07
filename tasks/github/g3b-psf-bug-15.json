@@ -1,0 +1,13 @@
+{
+  "instruction": "Is limiting a known issue in cachecontrol? Link the open issues (psf/cachecontrol).",
+  "start_url": "https://github.com/psf/cachecontrol/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_issue_search": {
+    "repo": "psf/cachecontrol",
+    "query": "limiting",
+    "max": 3
+  }
+}

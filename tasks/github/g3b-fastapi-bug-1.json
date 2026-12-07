@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with adminer in fastapi/full-stack-fastapi-template? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_issue_search": {
+    "repo": "fastapi/full-stack-fastapi-template",
+    "query": "adminer",
+    "max": 3
+  }
+}

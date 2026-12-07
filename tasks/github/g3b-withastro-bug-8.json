@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning createnodetransactionsync in withastro/flue and link up to 3 of them.",
+  "start_url": "https://github.com/withastro/flue/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_issue_search": {
+    "repo": "withastro/flue",
+    "query": "createnodetransactionsync",
+    "max": 3
+  }
+}

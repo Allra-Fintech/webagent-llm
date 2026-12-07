@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with herdclient in jazzband/django-redis? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/jazzband/django-redis/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_issue_search": {
+    "repo": "jazzband/django-redis",
+    "query": "herdclient",
+    "max": 3
+  }
+}

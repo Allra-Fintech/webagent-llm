@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about kubernetes in hyperconnect/HypeUI? Link it.",
+  "start_url": "https://github.com/hyperconnect/HypeUI",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_issue_search": {
+    "repo": "hyperconnect/HypeUI",
+    "query": "kubernetes",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning completion in charmbracelet/vhs and link up to 3 of them.",
+  "start_url": "https://github.com/buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_issue_search": {
+    "repo": "charmbracelet/vhs",
+    "query": "completion",
+    "max": 3
+  }
+}

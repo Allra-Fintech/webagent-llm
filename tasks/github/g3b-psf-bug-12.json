@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of psf/pyperf for warmup. Link the first 3 matches.",
+  "start_url": "https://github.com/psf/pyperf/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_issue_search": {
+    "repo": "psf/pyperf",
+    "query": "warmup",
+    "max": 3
+  }
+}

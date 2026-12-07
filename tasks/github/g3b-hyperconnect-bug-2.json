@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with serving in hyperconnect/TC-ResNet? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/hyperconnect/TC-ResNet/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_issue_search": {
+    "repo": "hyperconnect/TC-ResNet",
+    "query": "serving",
+    "max": 3
+  }
+}

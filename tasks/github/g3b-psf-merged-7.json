@@ -1,0 +1,13 @@
+{
+  "instruction": "Which pull requests were merged into psf/pyperf since 2026-11-16?",
+  "start_url": "https://github.com/psf/pyperf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "psf/pyperf",
+    "since": "2026-11-16"
+  }
+}

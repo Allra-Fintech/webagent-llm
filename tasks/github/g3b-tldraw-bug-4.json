@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with example in tldraw/make-real-starter? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/tldraw/make-real-starter/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_issue_search": {
+    "repo": "tldraw/make-real-starter",
+    "query": "example",
+    "max": 3
+  }
+}

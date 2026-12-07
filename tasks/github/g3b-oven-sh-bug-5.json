@@ -1,0 +1,13 @@
+{
+  "instruction": "Is server a known issue in awesome-bun? Link the open issues (oven-sh/awesome-bun).",
+  "start_url": "https://github.com/oven-sh/awesome-bun",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_issue_search": {
+    "repo": "oven-sh/awesome-bun",
+    "query": "server",
+    "max": 3
+  }
+}

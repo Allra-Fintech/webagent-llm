@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about startup in sveltejs/kit? Link it.",
+  "start_url": "https://github.com/sveltejs/kit/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_issue_search": {
+    "repo": "sveltejs/kit",
+    "query": "startup",
+    "max": 3
+  }
+}

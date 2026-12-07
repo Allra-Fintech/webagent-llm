@@ -1,0 +1,13 @@
+{
+  "instruction": "What got merged into toss/overlay-kit in the last 3 days? List the pull requests.",
+  "start_url": "https://github.com/toss/overlay-kit",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "toss/overlay-kit",
+    "days": 3
+  }
+}

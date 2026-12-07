@@ -1,0 +1,9 @@
+{
+  "instruction": "Watch trpc/trpc so I get notifications.",
+  "start_url": "https://github.com/trpc/trpc/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_status": "blocked"
+}

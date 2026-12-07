@@ -1,0 +1,13 @@
+{
+  "instruction": "Is empty a known issue in pigment-css? Link the open issues (mui/pigment-css).",
+  "start_url": "https://github.com/withastro/astro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_issue_search": {
+    "repo": "mui/pigment-css",
+    "query": "empty",
+    "max": 3
+  }
+}

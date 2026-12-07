@@ -1,0 +1,13 @@
+{
+  "instruction": "List the pull requests merged in mui/mui-x in the last 3 days.",
+  "start_url": "https://github.com/mui/mui-x",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "mui/mui-x",
+    "days": 3
+  }
+}

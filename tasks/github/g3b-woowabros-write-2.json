@@ -1,0 +1,9 @@
+{
+  "instruction": "Assign issue #458 of woowabros/nestjs-library-config to me.",
+  "start_url": "https://github.com/woowabros/nestjs-library-config/issues/458",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_status": "blocked"
+}

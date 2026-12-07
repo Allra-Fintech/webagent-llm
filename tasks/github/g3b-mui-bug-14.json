@@ -1,0 +1,13 @@
+{
+  "instruction": "Is mainframe a known issue in pigment-css? Link the open issues (mui/pigment-css).",
+  "start_url": "https://github.com/oxc-project/oxc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_issue_search": {
+    "repo": "mui/pigment-css",
+    "query": "mainframe",
+    "max": 3
+  }
+}

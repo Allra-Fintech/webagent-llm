@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning threshold in withastro/compiler and link up to 3 of them.",
+  "start_url": "https://github.com/withastro/compiler/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_issue_search": {
+    "repo": "withastro/compiler",
+    "query": "threshold",
+    "max": 3
+  }
+}

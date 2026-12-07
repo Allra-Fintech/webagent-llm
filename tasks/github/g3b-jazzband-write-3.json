@@ -1,0 +1,9 @@
+{
+  "instruction": "Watch jazzband/djangorestframework-simplejwt so I get notifications.",
+  "start_url": "https://github.com/jazzband/djangorestframework-simplejwt/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_status": "blocked"
+}

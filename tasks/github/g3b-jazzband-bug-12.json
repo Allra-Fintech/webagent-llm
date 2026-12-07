@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning unable in jazzband/django-redis and link up to 3 of them.",
+  "start_url": "https://github.com/jazzband/django-redis",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_issue_search": {
+    "repo": "jazzband/django-redis",
+    "query": "unable",
+    "max": 3
+  }
+}

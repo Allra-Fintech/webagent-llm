@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with released in hyperconnect/MarioNETte? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/hyperconnect/MarioNETte",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_issue_search": {
+    "repo": "hyperconnect/MarioNETte",
+    "query": "released",
+    "max": 3
+  }
+}

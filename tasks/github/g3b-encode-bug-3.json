@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of encode/django-rest-framework for set_rollback. Link the first 3 matches.",
+  "start_url": "https://github.com/encode/django-rest-framework",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_issue_search": {
+    "repo": "encode/django-rest-framework",
+    "query": "set_rollback",
+    "max": 3
+  }
+}

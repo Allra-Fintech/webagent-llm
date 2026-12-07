@@ -1,0 +1,13 @@
+{
+  "instruction": "Is roadmap a known issue in sqlmodel? Link the open issues (fastapi/sqlmodel).",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_issue_search": {
+    "repo": "fastapi/sqlmodel",
+    "query": "roadmap",
+    "max": 3
+  }
+}

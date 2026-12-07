@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about cloudflare in honojs/examples? Link it.",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_issue_search": {
+    "repo": "honojs/examples",
+    "query": "cloudflare",
+    "max": 3
+  }
+}

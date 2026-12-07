@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of oven-sh/bun for loader. Link the first 3 matches.",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_issue_search": {
+    "repo": "oven-sh/bun",
+    "query": "loader",
+    "max": 3
+  }
+}

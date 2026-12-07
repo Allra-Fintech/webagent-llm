@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with identifier in drizzle-team/waddler? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/drizzle-team/waddler/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_issue_search": {
+    "repo": "drizzle-team/waddler",
+    "query": "identifier",
+    "max": 3
+  }
+}

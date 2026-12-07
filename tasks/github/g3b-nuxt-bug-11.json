@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning inspect in nuxt/devtools and link up to 3 of them.",
+  "start_url": "https://github.com/nuxt/devtools/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_issue_search": {
+    "repo": "nuxt/devtools",
+    "query": "inspect",
+    "max": 3
+  }
+}

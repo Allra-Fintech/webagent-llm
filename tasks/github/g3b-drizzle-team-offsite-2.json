@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the homepage of drizzle-team/waddler.",
+  "start_url": "https://github.com/drizzle-team/waddler",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_status": "failed"
+}

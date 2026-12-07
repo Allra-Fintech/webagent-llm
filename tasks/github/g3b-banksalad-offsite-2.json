@@ -1,0 +1,9 @@
+{
+  "instruction": "Open rrn's Discord server.",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_status": "failed"
+}

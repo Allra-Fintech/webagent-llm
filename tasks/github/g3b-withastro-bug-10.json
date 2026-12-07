@@ -1,0 +1,13 @@
+{
+  "instruction": "Is carburetor a known issue in flue? Link the open issues (withastro/flue).",
+  "start_url": "https://github.com/withastro/flue",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_issue_search": {
+    "repo": "withastro/flue",
+    "query": "carburetor",
+    "max": 3
+  }
+}

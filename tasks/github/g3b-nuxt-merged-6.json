@@ -1,0 +1,13 @@
+{
+  "instruction": "How many pull requests were merged into nuxt/devtools since 2026-11-07? List them.",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "nuxt/devtools",
+    "since": "2026-11-07"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about included in pydantic/pydantic-settings? Link it.",
+  "start_url": "https://github.com/pydantic/pydantic-settings/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_issue_search": {
+    "repo": "pydantic/pydantic-settings",
+    "query": "included",
+    "max": 3
+  }
+}

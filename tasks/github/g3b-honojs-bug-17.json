@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with extends in honojs/node-server? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_issue_search": {
+    "repo": "honojs/node-server",
+    "query": "extends",
+    "max": 3
+  }
+}

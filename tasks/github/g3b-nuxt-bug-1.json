@@ -1,0 +1,13 @@
+{
+  "instruction": "Is prerendered a known issue in nuxt? Link the open issues (nuxt/nuxt).",
+  "start_url": "https://github.com/nuxt/nuxt/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_issue_search": {
+    "repo": "nuxt/nuxt",
+    "query": "prerendered",
+    "max": 3
+  }
+}

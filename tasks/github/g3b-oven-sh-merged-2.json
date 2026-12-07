@@ -1,0 +1,13 @@
+{
+  "instruction": "How many pull requests were merged into oven-sh/bun in the last 5 days? List them.",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "oven-sh/bun",
+    "days": 5
+  }
+}

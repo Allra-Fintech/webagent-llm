@@ -1,0 +1,9 @@
+{
+  "instruction": "Search Google for rrn tutorials.",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_status": "failed"
+}

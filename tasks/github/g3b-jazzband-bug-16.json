@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of jazzband/django-two-factor-auth for bluetooth. Link the first 3 matches.",
+  "start_url": "https://github.com/jazzband/django-two-factor-auth/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_issue_search": {
+    "repo": "jazzband/django-two-factor-auth",
+    "query": "bluetooth",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of tldraw/signia for release. Link the first 3 matches.",
+  "start_url": "https://github.com/tldraw/signia/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_issue_search": {
+    "repo": "tldraw/signia",
+    "query": "release",
+    "max": 3
+  }
+}

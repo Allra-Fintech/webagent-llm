@@ -1,0 +1,13 @@
+{
+  "instruction": "What got merged into oxc-project/oxc-zed in the last 10 days? List the pull requests.",
+  "start_url": "https://github.com/oxc-project/oxc-zed",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "oxc-project/oxc-zed",
+    "days": 10
+  }
+}

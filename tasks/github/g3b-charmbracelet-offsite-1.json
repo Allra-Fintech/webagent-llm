@@ -1,0 +1,9 @@
+{
+  "instruction": "Search Google for glow tutorials.",
+  "start_url": "https://github.com/charmbracelet/glow",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_status": "failed"
+}

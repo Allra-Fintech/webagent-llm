@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning imports in oxc-project/oxc-zed and link up to 3 of them.",
+  "start_url": "https://github.com/encode/django-rest-framework",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_issue_search": {
+    "repo": "oxc-project/oxc-zed",
+    "query": "imports",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning nodecompat in oxc-project/oxc-resolver and link up to 3 of them.",
+  "start_url": "https://github.com/kakao/khaiii",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_issue_search": {
+    "repo": "oxc-project/oxc-resolver",
+    "query": "nodecompat",
+    "max": 3
+  }
+}

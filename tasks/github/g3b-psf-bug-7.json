@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with status in psf/requests-html? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/psf/requests-html/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_issue_search": {
+    "repo": "psf/requests-html",
+    "query": "status",
+    "max": 3
+  }
+}

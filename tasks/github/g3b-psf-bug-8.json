@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning poetry in psf/requests-html and link up to 3 of them.",
+  "start_url": "https://github.com/psf/requests-html/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_issue_search": {
+    "repo": "psf/requests-html",
+    "query": "poetry",
+    "max": 3
+  }
+}

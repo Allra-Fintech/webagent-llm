@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning fortran in nuxt/devtools and link up to 3 of them.",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_issue_search": {
+    "repo": "nuxt/devtools",
+    "query": "fortran",
+    "max": 3
+  }
+}

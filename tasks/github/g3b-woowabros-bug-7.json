@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning fortran in woowabros/nestjs-library-config and link up to 3 of them.",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_issue_search": {
+    "repo": "woowabros/nestjs-library-config",
+    "query": "fortran",
+    "max": 3
+  }
+}

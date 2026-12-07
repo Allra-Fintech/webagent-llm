@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of kakao/buffalo for blockchain. Link the first 3 matches.",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_issue_search": {
+    "repo": "kakao/buffalo",
+    "query": "blockchain",
+    "max": 3
+  }
+}

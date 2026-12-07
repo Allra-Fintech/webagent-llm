@@ -1,0 +1,9 @@
+{
+  "instruction": "Read the es-hangul blog.",
+  "start_url": "https://github.com/toss/es-hangul",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_status": "failed"
+}

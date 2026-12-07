@@ -1,0 +1,13 @@
+{
+  "instruction": "How many pull requests were merged into psf/cachecontrol in the last 21 days? List them.",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "psf/cachecontrol",
+    "days": 21
+  }
+}

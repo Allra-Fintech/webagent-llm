@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with korea in toss/frontend-fundamentals? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/toss/frontend-fundamentals/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_issue_search": {
+    "repo": "toss/frontend-fundamentals",
+    "query": "korea",
+    "max": 3
+  }
+}

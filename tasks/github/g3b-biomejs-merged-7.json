@@ -1,0 +1,13 @@
+{
+  "instruction": "What got merged into biomejs/biome-vscode in the last 30 days? List the pull requests.",
+  "start_url": "https://github.com/biomejs/biome-vscode/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "biomejs/biome-vscode",
+    "days": 30
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "List the pull requests merged in biomejs/gritql since 2026-11-07.",
+  "start_url": "https://github.com/biomejs/gritql/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "biomejs/gritql",
+    "since": "2026-11-07"
+  }
+}

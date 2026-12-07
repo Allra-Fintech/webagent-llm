@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the homepage of kakao/buffalo.",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_status": "failed"
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "How many pull requests were merged into biomejs/biome in the last 3 days? List them.",
+  "start_url": "https://github.com/biomejs/biome",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "biomejs/biome",
+    "days": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning fortran in biomejs/gritql and link up to 3 of them.",
+  "start_url": "https://github.com/biomejs/gritql/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_issue_search": {
+    "repo": "biomejs/gritql",
+    "query": "fortran",
+    "max": 3
+  }
+}

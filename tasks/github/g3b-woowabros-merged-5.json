@@ -1,0 +1,13 @@
+{
+  "instruction": "List the pull requests merged in woowabros/tomcat-jdbc-pool-sql-caller-info-comment in the last 14 days.",
+  "start_url": "https://github.com/woowabros/tomcat-jdbc-pool-sql-caller-info-comment",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "woowabros/tomcat-jdbc-pool-sql-caller-info-comment",
+    "days": 14
+  }
+}

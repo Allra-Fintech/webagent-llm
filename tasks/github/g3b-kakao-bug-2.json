@@ -1,0 +1,13 @@
+{
+  "instruction": "Is benchmarks a known issue in n2? Link the open issues (kakao/n2).",
+  "start_url": "https://github.com/kakao/n2/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_issue_search": {
+    "repo": "kakao/n2",
+    "query": "benchmarks",
+    "max": 3
+  }
+}

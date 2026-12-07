@@ -1,0 +1,13 @@
+{
+  "instruction": "Is wipes a known issue in crush? Link the open issues (charmbracelet/crush).",
+  "start_url": "https://github.com/charmbracelet/crush",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_issue_search": {
+    "repo": "charmbracelet/crush",
+    "query": "wipes",
+    "max": 3
+  }
+}

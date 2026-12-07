@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of nuxt/nuxt for runtime. Link the first 3 matches.",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_issue_search": {
+    "repo": "nuxt/nuxt",
+    "query": "runtime",
+    "max": 3
+  }
+}

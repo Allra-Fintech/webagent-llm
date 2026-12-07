@@ -1,0 +1,13 @@
+{
+  "instruction": "How many pull requests were merged into encode/django-rest-framework in the last 10 days? List them.",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "encode/django-rest-framework",
+    "days": 10
+  }
+}

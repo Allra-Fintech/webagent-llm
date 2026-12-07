@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of sveltejs/kit for environment. Link the first 3 matches.",
+  "start_url": "https://github.com/sveltejs/kit",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_issue_search": {
+    "repo": "sveltejs/kit",
+    "query": "environment",
+    "max": 3
+  }
+}

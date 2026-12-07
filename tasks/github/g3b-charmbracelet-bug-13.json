@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning index in charmbracelet/gum and link up to 3 of them.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_issue_search": {
+    "repo": "charmbracelet/gum",
+    "query": "index",
+    "max": 3
+  }
+}

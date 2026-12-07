@@ -1,0 +1,9 @@
+{
+  "instruction": "Find django-vanilla-views questions on Stack Overflow.",
+  "start_url": "https://github.com/encode/django-vanilla-views",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_status": "failed"
+}

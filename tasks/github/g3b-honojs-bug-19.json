@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of honojs/cli for benchmark. Link the first 3 matches.",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_issue_search": {
+    "repo": "honojs/cli",
+    "query": "benchmark",
+    "max": 3
+  }
+}

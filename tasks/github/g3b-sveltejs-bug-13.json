@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of sveltejs/svelte-preprocess for migrating. Link the first 3 matches.",
+  "start_url": "https://github.com/toss/es-toolkit",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_issue_search": {
+    "repo": "sveltejs/svelte-preprocess",
+    "query": "migrating",
+    "max": 3
+  }
+}

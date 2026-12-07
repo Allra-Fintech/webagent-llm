@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with handler in nuxt/nuxt? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_issue_search": {
+    "repo": "nuxt/nuxt",
+    "query": "handler",
+    "max": 3
+  }
+}

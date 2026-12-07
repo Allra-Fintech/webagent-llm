@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about dangerous in jazzband/django-silk? Link it.",
+  "start_url": "https://github.com/jazzband/django-silk/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_issue_search": {
+    "repo": "jazzband/django-silk",
+    "query": "dangerous",
+    "max": 3
+  }
+}

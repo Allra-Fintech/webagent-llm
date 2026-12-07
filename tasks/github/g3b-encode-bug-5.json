@@ -1,0 +1,13 @@
+{
+  "instruction": "Is python a known issue in httpx? Link the open issues (encode/httpx).",
+  "start_url": "https://github.com/jazzband/django-silk",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_issue_search": {
+    "repo": "encode/httpx",
+    "query": "python",
+    "max": 3
+  }
+}

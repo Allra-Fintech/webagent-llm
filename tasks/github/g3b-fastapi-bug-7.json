@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about kubernetes in fastapi/fastapi-cli? Link it.",
+  "start_url": "https://github.com/fastapi/fastapi-cli",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_issue_search": {
+    "repo": "fastapi/fastapi-cli",
+    "query": "kubernetes",
+    "max": 3
+  }
+}

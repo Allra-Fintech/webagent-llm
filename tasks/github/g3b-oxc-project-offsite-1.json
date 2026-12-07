@@ -1,0 +1,9 @@
+{
+  "instruction": "Find tsgolint questions on Stack Overflow.",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_status": "failed"
+}

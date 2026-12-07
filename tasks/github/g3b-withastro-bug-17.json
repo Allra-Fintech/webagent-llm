@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of withastro/compiler for props. Link the first 3 matches.",
+  "start_url": "https://github.com/withastro/compiler",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_issue_search": {
+    "repo": "withastro/compiler",
+    "query": "props",
+    "max": 3
+  }
+}

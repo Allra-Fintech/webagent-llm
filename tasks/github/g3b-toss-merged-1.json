@@ -1,0 +1,13 @@
+{
+  "instruction": "List the pull requests merged in toss/es-toolkit in the last 14 days.",
+  "start_url": "https://github.com/toss/es-toolkit",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "toss/es-toolkit",
+    "days": 14
+  }
+}

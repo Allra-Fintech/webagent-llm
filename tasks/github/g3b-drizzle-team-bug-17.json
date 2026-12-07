@@ -1,0 +1,13 @@
+{
+  "instruction": "Is playstation a known issue in fastabase? Link the open issues (drizzle-team/fastabase).",
+  "start_url": "https://github.com/drizzle-team",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_issue_search": {
+    "repo": "drizzle-team/fastabase",
+    "query": "playstation",
+    "max": 3
+  }
+}

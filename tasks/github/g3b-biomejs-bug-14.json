@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about formatonsave in biomejs/biome-vscode? Link it.",
+  "start_url": "https://github.com/jazzband/django-silk",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_issue_search": {
+    "repo": "biomejs/biome-vscode",
+    "query": "formatonsave",
+    "max": 3
+  }
+}

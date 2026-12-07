@@ -1,0 +1,13 @@
+{
+  "instruction": "How many pull requests were merged into trpc/examples-kitchen-sink in the last 21 days? List them.",
+  "start_url": "https://github.com/trpc/examples-kitchen-sink/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "trpc/examples-kitchen-sink",
+    "days": 21
+  }
+}

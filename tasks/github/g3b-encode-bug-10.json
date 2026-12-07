@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning response in encode/httpcore and link up to 3 of them.",
+  "start_url": "https://github.com/nuxt/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_issue_search": {
+    "repo": "encode/httpcore",
+    "query": "response",
+    "max": 3
+  }
+}

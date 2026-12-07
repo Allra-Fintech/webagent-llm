@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with recognize in biomejs/biome-vscode? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_issue_search": {
+    "repo": "biomejs/biome-vscode",
+    "query": "recognize",
+    "max": 3
+  }
+}

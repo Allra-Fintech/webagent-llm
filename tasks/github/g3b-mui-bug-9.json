@@ -1,0 +1,13 @@
+{
+  "instruction": "Is returns a known issue in mui-x? Link the open issues (mui/mui-x).",
+  "start_url": "https://github.com/banksalad/awesome-banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_issue_search": {
+    "repo": "mui/mui-x",
+    "query": "returns",
+    "max": 3
+  }
+}

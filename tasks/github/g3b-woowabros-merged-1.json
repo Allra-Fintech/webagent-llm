@@ -1,0 +1,13 @@
+{
+  "instruction": "How many pull requests were merged into woowabros/nestjs-library-crud in the last 5 days? List them.",
+  "start_url": "https://github.com/woowabros/nestjs-library-crud",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "woowabros/nestjs-library-crud",
+    "days": 5
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about broken in sveltejs/realworld? Link it.",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_issue_search": {
+    "repo": "sveltejs/realworld",
+    "query": "broken",
+    "max": 3
+  }
+}

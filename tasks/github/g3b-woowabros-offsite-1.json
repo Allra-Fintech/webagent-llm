@@ -1,0 +1,9 @@
+{
+  "instruction": "Go to the documentation website of woowabros/nestjs-library-config.",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_status": "failed"
+}

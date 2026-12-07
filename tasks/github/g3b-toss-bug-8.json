@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning hyphens in toss/es-hangul and link up to 3 of them.",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_issue_search": {
+    "repo": "toss/es-hangul",
+    "query": "hyphens",
+    "max": 3
+  }
+}

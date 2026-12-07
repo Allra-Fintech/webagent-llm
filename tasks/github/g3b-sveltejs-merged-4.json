@@ -1,0 +1,13 @@
+{
+  "instruction": "List the pull requests merged in sveltejs/devalue in the last 3 days.",
+  "start_url": "https://github.com/sveltejs/devalue",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "sveltejs/devalue",
+    "days": 3
+  }
+}

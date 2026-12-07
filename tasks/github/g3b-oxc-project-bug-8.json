@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about linting in oxc-project/tsgolint? Link it.",
+  "start_url": "https://github.com/oxc-project/tsgolint/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_issue_search": {
+    "repo": "oxc-project/tsgolint",
+    "query": "linting",
+    "max": 3
+  }
+}

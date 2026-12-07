@@ -1,0 +1,13 @@
+{
+  "instruction": "Is ignores a known issue in httpcore? Link the open issues (encode/httpcore).",
+  "start_url": "https://github.com/encode/httpcore",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_issue_search": {
+    "repo": "encode/httpcore",
+    "query": "ignores",
+    "max": 3
+  }
+}

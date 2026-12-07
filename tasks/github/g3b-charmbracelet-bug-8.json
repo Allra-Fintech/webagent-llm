@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about loading in charmbracelet/glow? Link it.",
+  "start_url": "https://github.com/charmbracelet/glow/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_issue_search": {
+    "repo": "charmbracelet/glow",
+    "query": "loading",
+    "max": 3
+  }
+}

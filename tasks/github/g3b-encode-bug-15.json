@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with outputs in encode/mkdocs? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_issue_search": {
+    "repo": "encode/mkdocs",
+    "query": "outputs",
+    "max": 3
+  }
+}

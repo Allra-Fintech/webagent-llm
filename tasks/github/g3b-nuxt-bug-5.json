@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about labels in nuxt/ui? Link it.",
+  "start_url": "https://github.com/nuxt/ui/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_issue_search": {
+    "repo": "nuxt/ui",
+    "query": "labels",
+    "max": 3
+  }
+}

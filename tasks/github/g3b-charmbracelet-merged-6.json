@@ -1,0 +1,13 @@
+{
+  "instruction": "What got merged into charmbracelet/glow in the last 14 days? List the pull requests.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "charmbracelet/glow",
+    "days": 14
+  }
+}

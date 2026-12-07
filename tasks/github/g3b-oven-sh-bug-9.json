@@ -1,0 +1,13 @@
+{
+  "instruction": "Is works a known issue in setup-bun? Link the open issues (oven-sh/setup-bun).",
+  "start_url": "https://github.com/oven-sh/setup-bun/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_issue_search": {
+    "repo": "oven-sh/setup-bun",
+    "query": "works",
+    "max": 3
+  }
+}

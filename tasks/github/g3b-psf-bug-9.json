@@ -1,0 +1,13 @@
+{
+  "instruction": "Is memory a known issue in requests-html? Link the open issues (psf/requests-html).",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_issue_search": {
+    "repo": "psf/requests-html",
+    "query": "memory",
+    "max": 3
+  }
+}

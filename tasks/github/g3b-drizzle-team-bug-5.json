@@ -1,0 +1,13 @@
+{
+  "instruction": "Is parsed a known issue in brocli? Link the open issues (drizzle-team/brocli).",
+  "start_url": "https://github.com/drizzle-team/brocli/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_issue_search": {
+    "repo": "drizzle-team/brocli",
+    "query": "parsed",
+    "max": 3
+  }
+}

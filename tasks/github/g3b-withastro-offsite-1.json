@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the npm page of flue.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_status": "failed"
+}

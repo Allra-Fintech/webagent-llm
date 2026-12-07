@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning optional in honojs/middleware and link up to 3 of them.",
+  "start_url": "https://github.com/honojs/middleware/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_issue_search": {
+    "repo": "honojs/middleware",
+    "query": "optional",
+    "max": 3
+  }
+}

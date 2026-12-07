@@ -1,0 +1,13 @@
+{
+  "instruction": "Is log_file a known issue in MMNet? Link the open issues (hyperconnect/MMNet).",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_issue_search": {
+    "repo": "hyperconnect/MMNet",
+    "query": "log_file",
+    "max": 3
+  }
+}

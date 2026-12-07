@@ -1,0 +1,9 @@
+{
+  "instruction": "Read the biome-zed blog.",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_status": "failed"
+}

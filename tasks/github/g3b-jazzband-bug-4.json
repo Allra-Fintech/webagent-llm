@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning indexerror in jazzband/tablib and link up to 3 of them.",
+  "start_url": "https://github.com/jazzband/tablib/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_issue_search": {
+    "repo": "jazzband/tablib",
+    "query": "indexerror",
+    "max": 3
+  }
+}

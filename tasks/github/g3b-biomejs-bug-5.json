@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about sending in biomejs/gritql? Link it.",
+  "start_url": "https://github.com/biomejs/gritql/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_issue_search": {
+    "repo": "biomejs/gritql",
+    "query": "sending",
+    "max": 3
+  }
+}

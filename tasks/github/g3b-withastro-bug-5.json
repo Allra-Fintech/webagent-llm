@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning gives in withastro/starlight and link up to 3 of them.",
+  "start_url": "https://github.com/withastro/starlight",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_issue_search": {
+    "repo": "withastro/starlight",
+    "query": "gives",
+    "max": 3
+  }
+}

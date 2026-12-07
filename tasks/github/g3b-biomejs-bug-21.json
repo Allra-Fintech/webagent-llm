@@ -1,0 +1,13 @@
+{
+  "instruction": "Is query a known issue in gritql-stdlib? Link the open issues (biomejs/gritql-stdlib).",
+  "start_url": "https://github.com/drizzle-team",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_issue_search": {
+    "repo": "biomejs/gritql-stdlib",
+    "query": "query",
+    "max": 3
+  }
+}

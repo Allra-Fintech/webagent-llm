@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the Docker Hub page of es-hangul.",
+  "start_url": "https://github.com/toss/es-hangul",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_status": "failed"
+}

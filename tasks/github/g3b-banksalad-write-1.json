@@ -1,0 +1,9 @@
+{
+  "instruction": "Leave a thumbs-up reaction on issue #3 of banksalad/rrn.",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_status": "blocked"
+}

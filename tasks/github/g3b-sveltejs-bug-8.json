@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about writable in sveltejs/devalue? Link it.",
+  "start_url": "https://github.com/sveltejs/devalue/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_issue_search": {
+    "repo": "sveltejs/devalue",
+    "query": "writable",
+    "max": 3
+  }
+}

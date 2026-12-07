@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with roadmap in fastapi/typer? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_issue_search": {
+    "repo": "fastapi/typer",
+    "query": "roadmap",
+    "max": 3
+  }
+}

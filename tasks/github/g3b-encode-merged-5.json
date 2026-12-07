@@ -1,0 +1,13 @@
+{
+  "instruction": "List the pull requests merged in encode/rest-framework-tutorial since 2026-12-04.",
+  "start_url": "https://github.com/encode/rest-framework-tutorial",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "encode/rest-framework-tutorial",
+    "since": "2026-12-04"
+  }
+}

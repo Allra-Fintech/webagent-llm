@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the Docker Hub page of trpc.",
+  "start_url": "https://github.com/trpc/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_status": "failed"
+}

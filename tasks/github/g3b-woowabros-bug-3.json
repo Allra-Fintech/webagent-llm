@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with primarycolumn in woowabros/nestjs-library-crud? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/woowabros/nestjs-library-crud/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_issue_search": {
+    "repo": "woowabros/nestjs-library-crud",
+    "query": "primarycolumn",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of honojs/node-server for responses. Link the first 3 matches.",
+  "start_url": "https://github.com/honojs/node-server/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_issue_search": {
+    "repo": "honojs/node-server",
+    "query": "responses",
+    "max": 3
+  }
+}

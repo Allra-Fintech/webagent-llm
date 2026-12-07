@@ -1,0 +1,9 @@
+{
+  "instruction": "Search Google for monty tutorials.",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_status": "failed"
+}

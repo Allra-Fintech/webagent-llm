@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of trpc/trpc for transformation. Link the first 3 matches.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_issue_search": {
+    "repo": "trpc/trpc",
+    "query": "transformation",
+    "max": 3
+  }
+}

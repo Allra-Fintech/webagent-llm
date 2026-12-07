@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning entry in toss/es-toolkit and link up to 3 of them.",
+  "start_url": "https://github.com/encode/django-rest-framework",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_issue_search": {
+    "repo": "toss/es-toolkit",
+    "query": "entry",
+    "max": 3
+  }
+}

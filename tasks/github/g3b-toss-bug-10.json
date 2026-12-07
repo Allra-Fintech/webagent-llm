@@ -1,0 +1,13 @@
+{
+  "instruction": "Is objects a known issue in suspensive? Link the open issues (toss/suspensive).",
+  "start_url": "https://github.com/toss/suspensive",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_issue_search": {
+    "repo": "toss/suspensive",
+    "query": "objects",
+    "max": 3
+  }
+}

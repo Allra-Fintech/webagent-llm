@@ -1,0 +1,13 @@
+{
+  "instruction": "How many pull requests were merged into trpc/examples-tanstack-start-sse-chat since 2026-11-23? List them.",
+  "start_url": "https://github.com/trpc/examples-tanstack-start-sse-chat",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "trpc/examples-tanstack-start-sse-chat",
+    "since": "2026-11-23"
+  }
+}

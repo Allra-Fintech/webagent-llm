@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of pydantic/logfire for spans. Link the first 3 matches.",
+  "start_url": "https://github.com/Buzzvil/recovergoroutine",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_issue_search": {
+    "repo": "pydantic/logfire",
+    "query": "spans",
+    "max": 3
+  }
+}

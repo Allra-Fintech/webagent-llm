@@ -1,0 +1,9 @@
+{
+  "instruction": "Watch biomejs/biome-zed so I get notifications.",
+  "start_url": "https://github.com/biomejs/biome-zed",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_status": "blocked"
+}

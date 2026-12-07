@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of biomejs/gritql for question. Link the first 3 matches.",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_issue_search": {
+    "repo": "biomejs/gritql",
+    "query": "question",
+    "max": 3
+  }
+}

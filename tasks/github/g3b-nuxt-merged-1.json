@@ -1,0 +1,13 @@
+{
+  "instruction": "Which pull requests were merged into nuxt/nuxt in the last 5 days?",
+  "start_url": "https://github.com/nuxt/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "nuxt/nuxt",
+    "days": 5
+  }
+}

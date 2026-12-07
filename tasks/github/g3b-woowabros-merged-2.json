@@ -1,0 +1,13 @@
+{
+  "instruction": "What got merged into woowabros/nestjs-library-config in the last 5 days? List the pull requests.",
+  "start_url": "https://github.com/woowabros/nestjs-library-config/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "woowabros/nestjs-library-config",
+    "days": 5
+  }
+}

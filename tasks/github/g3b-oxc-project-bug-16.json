@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with node_modules in oxc-project/oxc-zed? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/oxc-project/oxc-zed/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_issue_search": {
+    "repo": "oxc-project/oxc-zed",
+    "query": "node_modules",
+    "max": 3
+  }
+}

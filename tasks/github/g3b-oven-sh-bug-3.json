@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of oven-sh/bun for exports. Link the first 3 matches.",
+  "start_url": "https://github.com/psf/requests",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_issue_search": {
+    "repo": "oven-sh/bun",
+    "query": "exports",
+    "max": 3
+  }
+}

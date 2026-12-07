@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of banksalad/K-Format for bluetooth. Link the first 3 matches.",
+  "start_url": "https://github.com/banksalad/K-Format",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_issue_search": {
+    "repo": "banksalad/K-Format",
+    "query": "bluetooth",
+    "max": 3
+  }
+}

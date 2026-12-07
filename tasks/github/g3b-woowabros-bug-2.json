@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning relation in woowabros/nestjs-library-crud and link up to 3 of them.",
+  "start_url": "https://github.com/woowabros/nestjs-library-crud/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_issue_search": {
+    "repo": "woowabros/nestjs-library-crud",
+    "query": "relation",
+    "max": 3
+  }
+}

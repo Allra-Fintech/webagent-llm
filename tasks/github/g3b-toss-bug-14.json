@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of toss/overlay-kit for imports. Link the first 3 matches.",
+  "start_url": "https://github.com/toss/overlay-kit/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_issue_search": {
+    "repo": "toss/overlay-kit",
+    "query": "imports",
+    "max": 3
+  }
+}

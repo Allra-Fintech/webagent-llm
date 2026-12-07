@@ -1,0 +1,13 @@
+{
+  "instruction": "List the pull requests merged in trpc/trpc since 2026-11-27.",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "trpc/trpc",
+    "since": "2026-11-27"
+  }
+}

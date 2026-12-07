@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning server in psf/pypistats.org and link up to 3 of them.",
+  "start_url": "https://github.com/psf/pypistats.org",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_issue_search": {
+    "repo": "psf/pypistats.org",
+    "query": "server",
+    "max": 3
+  }
+}

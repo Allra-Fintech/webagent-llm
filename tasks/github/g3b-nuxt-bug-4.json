@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning calendar in nuxt/ui and link up to 3 of them.",
+  "start_url": "https://github.com/nuxt/ui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_issue_search": {
+    "repo": "nuxt/ui",
+    "query": "calendar",
+    "max": 3
+  }
+}

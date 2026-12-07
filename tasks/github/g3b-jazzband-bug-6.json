@@ -1,0 +1,13 @@
+{
+  "instruction": "Is omitted a known issue in tablib? Link the open issues (jazzband/tablib).",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_issue_search": {
+    "repo": "jazzband/tablib",
+    "query": "omitted",
+    "max": 3
+  }
+}

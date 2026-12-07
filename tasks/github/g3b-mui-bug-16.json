@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning original in mui/mui-design-kits and link up to 3 of them.",
+  "start_url": "https://github.com/mui/mui-design-kits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_issue_search": {
+    "repo": "mui/mui-design-kits",
+    "query": "original",
+    "max": 3
+  }
+}

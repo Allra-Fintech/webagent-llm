@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning shows in mui/base-ui and link up to 3 of them.",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_issue_search": {
+    "repo": "mui/base-ui",
+    "query": "shows",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of charmbracelet/crush for default. Link the first 3 matches.",
+  "start_url": "https://github.com/charmbracelet/crush/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_issue_search": {
+    "repo": "charmbracelet/crush",
+    "query": "default",
+    "max": 3
+  }
+}

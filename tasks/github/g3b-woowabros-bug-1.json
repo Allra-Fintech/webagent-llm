@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of woowabros/nestjs-library-crud for primarygeneratedcolumn. Link the first 3 matches.",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_issue_search": {
+    "repo": "woowabros/nestjs-library-crud",
+    "query": "primarygeneratedcolumn",
+    "max": 3
+  }
+}

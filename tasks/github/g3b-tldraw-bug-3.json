@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of tldraw/tldraw for highlight. Link the first 3 matches.",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_issue_search": {
+    "repo": "tldraw/tldraw",
+    "query": "highlight",
+    "max": 3
+  }
+}

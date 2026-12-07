@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of psf/requests for match. Link the first 3 matches.",
+  "start_url": "https://github.com/psf/requests/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_issue_search": {
+    "repo": "psf/requests",
+    "query": "match",
+    "max": 3
+  }
+}

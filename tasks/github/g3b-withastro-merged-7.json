@@ -1,0 +1,13 @@
+{
+  "instruction": "How many pull requests were merged into withastro/compiler in the last 3 days? List them.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "withastro/compiler",
+    "days": 3
+  }
+}

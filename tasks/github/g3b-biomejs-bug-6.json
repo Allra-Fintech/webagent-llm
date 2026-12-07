@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning channel in biomejs/gritql and link up to 3 of them.",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_issue_search": {
+    "repo": "biomejs/gritql",
+    "query": "channel",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning iterable in encode/httpx and link up to 3 of them.",
+  "start_url": "https://github.com/encode/httpx/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_issue_search": {
+    "repo": "encode/httpx",
+    "query": "iterable",
+    "max": 3
+  }
+}

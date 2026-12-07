@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about regex_engine in pydantic/pydantic? Link it.",
+  "start_url": "https://github.com/pydantic/pydantic/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_issue_search": {
+    "repo": "pydantic/pydantic",
+    "query": "regex_engine",
+    "max": 3
+  }
+}

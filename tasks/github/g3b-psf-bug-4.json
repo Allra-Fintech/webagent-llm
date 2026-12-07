@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about setting in psf/black? Link it.",
+  "start_url": "https://github.com/psf/black",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_issue_search": {
+    "repo": "psf/black",
+    "query": "setting",
+    "max": 3
+  }
+}

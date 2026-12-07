@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the npm page of setup-bun.",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_status": "failed"
+}

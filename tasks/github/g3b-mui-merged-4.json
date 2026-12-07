@@ -1,0 +1,13 @@
+{
+  "instruction": "What got merged into mui/base-ui in the last 3 days? List the pull requests.",
+  "start_url": "https://github.com/mui/base-ui/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "mui/base-ui",
+    "days": 3
+  }
+}

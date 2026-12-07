@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about virtual in mui/base-ui? Link it.",
+  "start_url": "https://github.com/kakao/khaiii",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_issue_search": {
+    "repo": "mui/base-ui",
+    "query": "virtual",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "How many pull requests were merged into charmbracelet/gum in the last 21 days? List them.",
+  "start_url": "https://github.com/charmbracelet/gum/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "charmbracelet/gum",
+    "days": 21
+  }
+}

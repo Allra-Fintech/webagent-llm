@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the crates.io page of glow.",
+  "start_url": "https://github.com/charmbracelet/glow",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_status": "failed"
+}

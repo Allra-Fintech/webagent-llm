@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about oxlint in oxc-project/eslint-plugin-oxlint? Link it.",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_issue_search": {
+    "repo": "oxc-project/eslint-plugin-oxlint",
+    "query": "oxlint",
+    "max": 3
+  }
+}

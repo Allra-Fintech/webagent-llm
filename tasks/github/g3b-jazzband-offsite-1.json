@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the djangorestframework-simplejwt account on X (Twitter).",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_status": "failed"
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about calls in honojs/middleware? Link it.",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_issue_search": {
+    "repo": "honojs/middleware",
+    "query": "calls",
+    "max": 3
+  }
+}

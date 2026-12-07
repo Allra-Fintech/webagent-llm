@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with mainframe in Buzzvil/buzzvil-python-styleguide? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/Buzzvil/buzzvil-python-styleguide",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_issue_search": {
+    "repo": "Buzzvil/buzzvil-python-styleguide",
+    "query": "mainframe",
+    "max": 3
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Go to the documentation website of nuxt/content.",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_status": "failed"
+}

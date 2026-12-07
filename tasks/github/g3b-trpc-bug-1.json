@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with return in trpc/trpc? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/trpc/trpc/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_issue_search": {
+    "repo": "trpc/trpc",
+    "query": "return",
+    "max": 3
+  }
+}

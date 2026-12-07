@@ -1,0 +1,9 @@
+{
+  "instruction": "Read the middleware blog.",
+  "start_url": "https://github.com/honojs/middleware",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_status": "failed"
+}

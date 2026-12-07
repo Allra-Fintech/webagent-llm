@@ -1,0 +1,13 @@
+{
+  "instruction": "List the pull requests merged in honojs/honox in the last 30 days.",
+  "start_url": "https://github.com/honojs/honox",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "honojs/honox",
+    "days": 30
+  }
+}

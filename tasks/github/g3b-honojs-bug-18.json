@@ -1,0 +1,13 @@
+{
+  "instruction": "Is commander a known issue in cli? Link the open issues (honojs/cli).",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_issue_search": {
+    "repo": "honojs/cli",
+    "query": "commander",
+    "max": 3
+  }
+}

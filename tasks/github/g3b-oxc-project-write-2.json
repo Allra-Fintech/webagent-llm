@@ -1,0 +1,9 @@
+{
+  "instruction": "Fork oxc-project/tsgolint into my account.",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_status": "blocked"
+}

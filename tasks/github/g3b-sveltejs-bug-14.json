@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of sveltejs/svelte-preprocess for complains. Link the first 3 matches.",
+  "start_url": "https://github.com/buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_issue_search": {
+    "repo": "sveltejs/svelte-preprocess",
+    "query": "complains",
+    "max": 3
+  }
+}

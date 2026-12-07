@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning longer in kakao/buffalo and link up to 3 of them.",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_issue_search": {
+    "repo": "kakao/buffalo",
+    "query": "longer",
+    "max": 3
+  }
+}

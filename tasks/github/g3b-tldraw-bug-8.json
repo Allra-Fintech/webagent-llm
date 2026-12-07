@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning similar in tldraw/signia and link up to 3 of them.",
+  "start_url": "https://github.com/kakao/khaiii",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_issue_search": {
+    "repo": "tldraw/signia",
+    "query": "similar",
+    "max": 3
+  }
+}

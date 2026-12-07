@@ -1,0 +1,13 @@
+{
+  "instruction": "Is solidity a known issue in eslint-plugin-oxlint? Link the open issues (oxc-project/eslint-plugin-oxlint).",
+  "start_url": "https://github.com/oxc-project/eslint-plugin-oxlint/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_issue_search": {
+    "repo": "oxc-project/eslint-plugin-oxlint",
+    "query": "solidity",
+    "max": 3
+  }
+}

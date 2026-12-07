@@ -1,0 +1,13 @@
+{
+  "instruction": "Is merge a known issue in es-toolkit? Link the open issues (toss/es-toolkit).",
+  "start_url": "https://github.com/toss/es-toolkit/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_issue_search": {
+    "repo": "toss/es-toolkit",
+    "query": "merge",
+    "max": 3
+  }
+}

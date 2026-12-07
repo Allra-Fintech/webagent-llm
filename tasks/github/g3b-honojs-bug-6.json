@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning component in honojs/honox and link up to 3 of them.",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_issue_search": {
+    "repo": "honojs/honox",
+    "query": "component",
+    "max": 3
+  }
+}

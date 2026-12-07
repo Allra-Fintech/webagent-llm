@@ -1,0 +1,13 @@
+{
+  "instruction": "List the pull requests merged in toss/technical-writing in the last 10 days.",
+  "start_url": "https://github.com/toss/technical-writing",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "toss/technical-writing",
+    "days": 10
+  }
+}

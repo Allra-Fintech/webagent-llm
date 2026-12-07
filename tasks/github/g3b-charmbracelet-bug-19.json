@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with values in charmbracelet/lipgloss? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/charmbracelet/lipgloss/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_issue_search": {
+    "repo": "charmbracelet/lipgloss",
+    "query": "values",
+    "max": 3
+  }
+}

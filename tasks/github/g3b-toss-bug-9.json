@@ -1,0 +1,13 @@
+{
+  "instruction": "Is negative a known issue in es-hangul? Link the open issues (toss/es-hangul).",
+  "start_url": "https://github.com/toss/es-hangul/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_issue_search": {
+    "repo": "toss/es-hangul",
+    "query": "negative",
+    "max": 3
+  }
+}

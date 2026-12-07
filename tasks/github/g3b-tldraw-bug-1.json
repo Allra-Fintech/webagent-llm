@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about treated in tldraw/tldraw? Link it.",
+  "start_url": "https://github.com/tldraw/tldraw/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_issue_search": {
+    "repo": "tldraw/tldraw",
+    "query": "treated",
+    "max": 3
+  }
+}

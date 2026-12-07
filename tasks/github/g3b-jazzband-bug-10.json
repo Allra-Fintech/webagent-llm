@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about missing in jazzband/django-redis? Link it.",
+  "start_url": "https://github.com/jazzband/django-redis/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_issue_search": {
+    "repo": "jazzband/django-redis",
+    "query": "missing",
+    "max": 3
+  }
+}

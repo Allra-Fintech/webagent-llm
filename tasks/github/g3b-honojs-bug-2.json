@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning setter in honojs/hono and link up to 3 of them.",
+  "start_url": "https://github.com/honojs/hono/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_issue_search": {
+    "repo": "honojs/hono",
+    "query": "setter",
+    "max": 3
+  }
+}

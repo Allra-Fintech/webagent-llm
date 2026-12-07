@@ -1,0 +1,9 @@
+{
+  "instruction": "Read the django-vanilla-views blog.",
+  "start_url": "https://github.com/encode/django-vanilla-views",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_status": "failed"
+}

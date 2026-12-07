@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with longer in charmbracelet/glow? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/charmbracelet/glow/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_issue_search": {
+    "repo": "charmbracelet/glow",
+    "query": "longer",
+    "max": 3
+  }
+}

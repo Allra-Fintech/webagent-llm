@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the npm page of mui-x.",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_status": "failed"
+}

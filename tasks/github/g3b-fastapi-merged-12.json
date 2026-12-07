@@ -1,0 +1,13 @@
+{
+  "instruction": "What got merged into fastapi/fastapi-cli since 2026-12-02? List the pull requests.",
+  "start_url": "https://github.com/fastapi/fastapi-cli",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "fastapi/fastapi-cli",
+    "since": "2026-12-02"
+  }
+}

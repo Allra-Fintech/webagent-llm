@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about abortsignal in withastro/flue? Link it.",
+  "start_url": "https://github.com/withastro/flue",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_issue_search": {
+    "repo": "withastro/flue",
+    "query": "abortsignal",
+    "max": 3
+  }
+}

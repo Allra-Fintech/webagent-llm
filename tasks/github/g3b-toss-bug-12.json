@@ -1,0 +1,13 @@
+{
+  "instruction": "Is viteplus a known issue in suspensive? Link the open issues (toss/suspensive).",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_issue_search": {
+    "repo": "toss/suspensive",
+    "query": "viteplus",
+    "max": 3
+  }
+}

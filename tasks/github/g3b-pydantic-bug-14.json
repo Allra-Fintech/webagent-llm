@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning files in pydantic/httpx2 and link up to 3 of them.",
+  "start_url": "https://github.com/pydantic/httpx2/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_issue_search": {
+    "repo": "pydantic/httpx2",
+    "query": "files",
+    "max": 3
+  }
+}

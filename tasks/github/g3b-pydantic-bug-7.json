@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about certificates in pydantic/monty? Link it.",
+  "start_url": "https://github.com/oxc-project/oxc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_issue_search": {
+    "repo": "pydantic/monty",
+    "query": "certificates",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of sveltejs/kit for ssr_fetch_eager. Link the first 3 matches.",
+  "start_url": "https://github.com/sveltejs/kit/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_issue_search": {
+    "repo": "sveltejs/kit",
+    "query": "ssr_fetch_eager",
+    "max": 3
+  }
+}

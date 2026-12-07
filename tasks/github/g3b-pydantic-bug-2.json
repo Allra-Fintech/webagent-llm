@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with types in pydantic/pydantic? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/pydantic/pydantic/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_issue_search": {
+    "repo": "pydantic/pydantic",
+    "query": "types",
+    "max": 3
+  }
+}

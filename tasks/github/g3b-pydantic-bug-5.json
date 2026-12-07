@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of pydantic/pydantic-ai for synthesizer. Link the first 3 matches.",
+  "start_url": "https://github.com/toss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_issue_search": {
+    "repo": "pydantic/pydantic-ai",
+    "query": "synthesizer",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning intermediate in pydantic/httpx2 and link up to 3 of them.",
+  "start_url": "https://github.com/woowabros/critical-script",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_issue_search": {
+    "repo": "pydantic/httpx2",
+    "query": "intermediate",
+    "max": 3
+  }
+}

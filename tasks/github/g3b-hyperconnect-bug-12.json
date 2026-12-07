@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of hyperconnect/MarioNETte for bluetooth. Link the first 3 matches.",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_issue_search": {
+    "repo": "hyperconnect/MarioNETte",
+    "query": "bluetooth",
+    "max": 3
+  }
+}

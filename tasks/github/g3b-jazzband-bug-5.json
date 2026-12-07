@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about ascii in jazzband/tablib? Link it.",
+  "start_url": "https://github.com/jazzband/tablib",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_issue_search": {
+    "repo": "jazzband/tablib",
+    "query": "ascii",
+    "max": 3
+  }
+}

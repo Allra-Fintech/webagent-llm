@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with explicitly in toss/overlay-kit? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/toss/overlay-kit",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_issue_search": {
+    "repo": "toss/overlay-kit",
+    "query": "explicitly",
+    "max": 3
+  }
+}

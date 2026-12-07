@@ -1,0 +1,13 @@
+{
+  "instruction": "What got merged into encode/mkdocs in the last 5 days? List the pull requests.",
+  "start_url": "https://github.com/encode/mkdocs/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "encode/mkdocs",
+    "days": 5
+  }
+}

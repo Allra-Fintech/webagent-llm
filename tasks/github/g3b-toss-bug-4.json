@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of toss/frontend-fundamentals for manifest. Link the first 3 matches.",
+  "start_url": "https://github.com/toss/frontend-fundamentals/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_issue_search": {
+    "repo": "toss/frontend-fundamentals",
+    "query": "manifest",
+    "max": 3
+  }
+}

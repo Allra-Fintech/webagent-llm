@@ -1,0 +1,13 @@
+{
+  "instruction": "Is adoption a known issue in pigment-css? Link the open issues (mui/pigment-css).",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_issue_search": {
+    "repo": "mui/pigment-css",
+    "query": "adoption",
+    "max": 3
+  }
+}

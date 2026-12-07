@@ -1,0 +1,13 @@
+{
+  "instruction": "List the pull requests merged in nuxt/devtools in the last 14 days.",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "nuxt/devtools",
+    "days": 14
+  }
+}

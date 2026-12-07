@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about react in mui/base-ui? Link it.",
+  "start_url": "https://github.com/mui/base-ui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_issue_search": {
+    "repo": "mui/base-ui",
+    "query": "react",
+    "max": 3
+  }
+}

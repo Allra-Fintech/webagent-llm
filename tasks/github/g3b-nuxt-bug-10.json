@@ -1,0 +1,13 @@
+{
+  "instruction": "Is string a known issue in devtools? Link the open issues (nuxt/devtools).",
+  "start_url": "https://github.com/nuxt/devtools/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_issue_search": {
+    "repo": "nuxt/devtools",
+    "query": "string",
+    "max": 3
+  }
+}

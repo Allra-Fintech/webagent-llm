@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about clear in honojs/examples? Link it.",
+  "start_url": "https://github.com/honojs/examples",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_issue_search": {
+    "repo": "honojs/examples",
+    "query": "clear",
+    "max": 3
+  }
+}

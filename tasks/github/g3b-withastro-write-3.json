@@ -1,0 +1,9 @@
+{
+  "instruction": "Reopen issue #963 of withastro/flue.",
+  "start_url": "https://github.com/withastro/flue/issues/963",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_status": "blocked"
+}

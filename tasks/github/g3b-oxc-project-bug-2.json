@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning superlinear in oxc-project/oxc and link up to 3 of them.",
+  "start_url": "https://github.com/oxc-project/oxc/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_issue_search": {
+    "repo": "oxc-project/oxc",
+    "query": "superlinear",
+    "max": 3
+  }
+}

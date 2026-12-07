@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning start in charmbracelet/bubbletea and link up to 3 of them.",
+  "start_url": "https://github.com/charmbracelet/bubbletea/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_issue_search": {
+    "repo": "charmbracelet/bubbletea",
+    "query": "start",
+    "max": 3
+  }
+}

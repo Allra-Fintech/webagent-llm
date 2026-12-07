@@ -1,0 +1,9 @@
+{
+  "instruction": "Leave a thumbs-up reaction on issue #458 of woowabros/nestjs-library-config.",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_status": "blocked"
+}

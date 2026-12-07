@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the Docker Hub page of biome-zed.",
+  "start_url": "https://github.com/biomejs/biome-zed",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_status": "failed"
+}

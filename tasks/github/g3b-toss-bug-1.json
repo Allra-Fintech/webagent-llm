@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with lightweight in toss/es-toolkit? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/toss/es-toolkit/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_issue_search": {
+    "repo": "toss/es-toolkit",
+    "query": "lightweight",
+    "max": 3
+  }
+}

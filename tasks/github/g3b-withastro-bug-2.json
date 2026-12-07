@@ -1,0 +1,13 @@
+{
+  "instruction": "Is partitioned a known issue in astro? Link the open issues (withastro/astro).",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_issue_search": {
+    "repo": "withastro/astro",
+    "query": "partitioned",
+    "max": 3
+  }
+}

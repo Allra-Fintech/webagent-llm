@@ -1,0 +1,13 @@
+{
+  "instruction": "Is constrain a known issue in httpx2? Link the open issues (pydantic/httpx2).",
+  "start_url": "https://github.com/pydantic/httpx2/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_issue_search": {
+    "repo": "pydantic/httpx2",
+    "query": "constrain",
+    "max": 3
+  }
+}

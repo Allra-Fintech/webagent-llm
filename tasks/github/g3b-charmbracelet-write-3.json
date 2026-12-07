@@ -1,0 +1,9 @@
+{
+  "instruction": "Add the label bug to issue #1113 of charmbracelet/glow.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_status": "blocked"
+}

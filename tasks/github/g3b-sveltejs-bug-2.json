@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about defer in sveltejs/svelte? Link it.",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_issue_search": {
+    "repo": "sveltejs/svelte",
+    "query": "defer",
+    "max": 3
+  }
+}

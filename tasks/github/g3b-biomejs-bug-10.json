@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with fallback in biomejs/biome-zed? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/biomejs/biome-zed/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_issue_search": {
+    "repo": "biomejs/biome-zed",
+    "query": "fallback",
+    "max": 3
+  }
+}

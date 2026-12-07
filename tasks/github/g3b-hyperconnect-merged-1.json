@@ -1,0 +1,13 @@
+{
+  "instruction": "Which pull requests were merged into hyperconnect/TC-ResNet in the last 3 days?",
+  "start_url": "https://github.com/hyperconnect/TC-ResNet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "hyperconnect/TC-ResNet",
+    "days": 3
+  }
+}

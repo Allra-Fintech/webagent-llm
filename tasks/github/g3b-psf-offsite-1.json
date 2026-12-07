@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the npm page of requests-html.",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_status": "failed"
+}

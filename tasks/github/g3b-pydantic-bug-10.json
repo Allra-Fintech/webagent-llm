@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with anthropic in pydantic/logfire? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_issue_search": {
+    "repo": "pydantic/logfire",
+    "query": "anthropic",
+    "max": 3
+  }
+}

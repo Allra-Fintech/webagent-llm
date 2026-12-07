@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about created in honojs/honox? Link it.",
+  "start_url": "https://github.com/honojs/honox/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_issue_search": {
+    "repo": "honojs/honox",
+    "query": "created",
+    "max": 3
+  }
+}

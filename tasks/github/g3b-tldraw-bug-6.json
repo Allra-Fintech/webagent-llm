@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about proxy in tldraw/make-real-starter? Link it.",
+  "start_url": "https://github.com/tldraw/make-real-starter",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_issue_search": {
+    "repo": "tldraw/make-real-starter",
+    "query": "proxy",
+    "max": 3
+  }
+}

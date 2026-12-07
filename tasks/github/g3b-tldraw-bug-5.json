@@ -1,0 +1,13 @@
+{
+  "instruction": "Is openai a known issue in make-real-starter? Link the open issues (tldraw/make-real-starter).",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_issue_search": {
+    "repo": "tldraw/make-real-starter",
+    "query": "openai",
+    "max": 3
+  }
+}

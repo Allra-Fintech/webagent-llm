@@ -1,0 +1,13 @@
+{
+  "instruction": "Is handling a known issue in black? Link the open issues (psf/black).",
+  "start_url": "https://github.com/psf/black/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_issue_search": {
+    "repo": "psf/black",
+    "query": "handling",
+    "max": 3
+  }
+}

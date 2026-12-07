@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of oxc-project/tsrs for generic. Link the first 3 matches.",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_issue_search": {
+    "repo": "oxc-project/tsrs",
+    "query": "generic",
+    "max": 3
+  }
+}

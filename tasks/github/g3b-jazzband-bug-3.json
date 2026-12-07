@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of jazzband/django-silk for friendly. Link the first 3 matches.",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_issue_search": {
+    "repo": "jazzband/django-silk",
+    "query": "friendly",
+    "max": 3
+  }
+}

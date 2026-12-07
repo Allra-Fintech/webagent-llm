@@ -1,0 +1,13 @@
+{
+  "instruction": "List the pull requests merged in withastro/astro in the last 5 days.",
+  "start_url": "https://github.com/withastro/astro/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "withastro/astro",
+    "days": 5
+  }
+}

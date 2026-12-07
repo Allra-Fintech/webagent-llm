@@ -1,0 +1,13 @@
+{
+  "instruction": "How many pull requests were merged into jazzband/tablib since 2026-12-02? List them.",
+  "start_url": "https://github.com/jazzband/tablib/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "jazzband/tablib",
+    "since": "2026-12-02"
+  }
+}

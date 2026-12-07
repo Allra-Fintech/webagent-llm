@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about limitations in pydantic/monty? Link it.",
+  "start_url": "https://github.com/charmbracelet/bubbletea",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_issue_search": {
+    "repo": "pydantic/monty",
+    "query": "limitations",
+    "max": 3
+  }
+}

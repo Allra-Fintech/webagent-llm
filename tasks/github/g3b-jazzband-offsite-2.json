@@ -1,0 +1,9 @@
+{
+  "instruction": "Search Google for djangorestframework-simplejwt tutorials.",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_status": "failed"
+}

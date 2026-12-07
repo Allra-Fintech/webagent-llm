@@ -1,0 +1,13 @@
+{
+  "instruction": "List the pull requests merged in psf/requests since 2026-11-30.",
+  "start_url": "https://github.com/psf/requests",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "psf/requests",
+    "since": "2026-11-30"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of honojs/hono for client. Link the first 3 matches.",
+  "start_url": "https://github.com/honojs/hono",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_issue_search": {
+    "repo": "honojs/hono",
+    "query": "client",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of biomejs/biome-vscode for enabled. Link the first 3 matches.",
+  "start_url": "https://github.com/honojs/hono",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_issue_search": {
+    "repo": "biomejs/biome-vscode",
+    "query": "enabled",
+    "max": 3
+  }
+}

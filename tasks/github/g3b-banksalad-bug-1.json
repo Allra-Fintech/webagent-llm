@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning mainframe in banksalad/styleguide and link up to 3 of them.",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_issue_search": {
+    "repo": "banksalad/styleguide",
+    "query": "mainframe",
+    "max": 3
+  }
+}

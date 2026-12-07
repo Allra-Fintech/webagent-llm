@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of toss/suspensive for inject. Link the first 3 matches.",
+  "start_url": "https://github.com/toss/suspensive/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_issue_search": {
+    "repo": "toss/suspensive",
+    "query": "inject",
+    "max": 3
+  }
+}

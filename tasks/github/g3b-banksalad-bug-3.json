@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning initiated in banksalad/K-Format and link up to 3 of them.",
+  "start_url": "https://github.com/woowabros/critical-script",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_issue_search": {
+    "repo": "banksalad/K-Format",
+    "query": "initiated",
+    "max": 3
+  }
+}

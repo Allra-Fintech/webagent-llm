@@ -1,0 +1,13 @@
+{
+  "instruction": "List the pull requests merged in encode/rest-framework-tutorial in the last 5 days.",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "encode/rest-framework-tutorial",
+    "days": 5
+  }
+}

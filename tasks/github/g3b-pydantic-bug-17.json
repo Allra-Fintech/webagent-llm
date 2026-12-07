@@ -1,0 +1,13 @@
+{
+  "instruction": "Is across a known issue in pydantic-settings? Link the open issues (pydantic/pydantic-settings).",
+  "start_url": "https://github.com/Buzzvil/recovergoroutine",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_issue_search": {
+    "repo": "pydantic/pydantic-settings",
+    "query": "across",
+    "max": 3
+  }
+}

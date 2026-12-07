@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with expected in sveltejs/svelte-devtools? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/sveltejs/svelte-devtools/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_issue_search": {
+    "repo": "sveltejs/svelte-devtools",
+    "query": "expected",
+    "max": 3
+  }
+}

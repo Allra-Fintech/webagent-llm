@@ -1,0 +1,9 @@
+{
+  "instruction": "Reopen issue #87 of tldraw/signia.",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_status": "blocked"
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "What got merged into honojs/middleware in the last 5 days? List the pull requests.",
+  "start_url": "https://github.com/honojs/middleware",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "honojs/middleware",
+    "days": 5
+  }
+}

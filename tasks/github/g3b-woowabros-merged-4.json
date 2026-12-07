@@ -1,0 +1,13 @@
+{
+  "instruction": "What got merged into woowabros/OrderRelaySampleCode in the last 21 days? List the pull requests.",
+  "start_url": "https://github.com/woowabros/OrderRelaySampleCode/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "woowabros/OrderRelaySampleCode",
+    "days": 21
+  }
+}

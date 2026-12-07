@@ -1,0 +1,9 @@
+{
+  "instruction": "Star the sveltejs/devalue repository.",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_status": "blocked"
+}

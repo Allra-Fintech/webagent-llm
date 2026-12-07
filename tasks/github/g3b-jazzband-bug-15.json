@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning suggest in jazzband/django-two-factor-auth and link up to 3 of them.",
+  "start_url": "https://github.com/jazzband/django-two-factor-auth/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_issue_search": {
+    "repo": "jazzband/django-two-factor-auth",
+    "query": "suggest",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "What got merged into tldraw/tldraw-office in the last 30 days? List the pull requests.",
+  "start_url": "https://github.com/tldraw/tldraw-office/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "tldraw/tldraw-office",
+    "days": 30
+  }
+}

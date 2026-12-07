@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning macro in oven-sh/bun and link up to 3 of them.",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_issue_search": {
+    "repo": "oven-sh/bun",
+    "query": "macro",
+    "max": 3
+  }
+}

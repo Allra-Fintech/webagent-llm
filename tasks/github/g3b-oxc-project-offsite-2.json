@@ -1,0 +1,9 @@
+{
+  "instruction": "Search Google for tsgolint tutorials.",
+  "start_url": "https://github.com/oxc-project/tsgolint",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_status": "failed"
+}

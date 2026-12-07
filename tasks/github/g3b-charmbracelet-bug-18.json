@@ -1,0 +1,13 @@
+{
+  "instruction": "Is makeslice a known issue in lipgloss? Link the open issues (charmbracelet/lipgloss).",
+  "start_url": "https://github.com/charmbracelet/lipgloss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_issue_search": {
+    "repo": "charmbracelet/lipgloss",
+    "query": "makeslice",
+    "max": 3
+  }
+}

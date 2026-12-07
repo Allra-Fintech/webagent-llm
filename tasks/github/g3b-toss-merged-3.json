@@ -1,0 +1,13 @@
+{
+  "instruction": "How many pull requests were merged into toss/frontend-fundamentals since 2026-11-27? List them.",
+  "start_url": "https://github.com/toss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "toss/frontend-fundamentals",
+    "since": "2026-11-27"
+  }
+}

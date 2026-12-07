@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about mainframe in mui/material-ui-docs? Link it.",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_issue_search": {
+    "repo": "mui/material-ui-docs",
+    "query": "mainframe",
+    "max": 3
+  }
+}

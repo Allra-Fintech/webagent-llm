@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning disable in biomejs/gritql-stdlib and link up to 3 of them.",
+  "start_url": "https://github.com/biomejs/gritql-stdlib/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_issue_search": {
+    "repo": "biomejs/gritql-stdlib",
+    "query": "disable",
+    "max": 3
+  }
+}

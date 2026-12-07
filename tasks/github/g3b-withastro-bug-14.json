@@ -1,0 +1,13 @@
+{
+  "instruction": "Is simple a known issue in storefront? Link the open issues (withastro/storefront).",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_issue_search": {
+    "repo": "withastro/storefront",
+    "query": "simple",
+    "max": 3
+  }
+}

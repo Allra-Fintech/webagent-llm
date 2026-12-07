@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with conversations in mui/mui-x? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/biomejs/biome",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_issue_search": {
+    "repo": "mui/mui-x",
+    "query": "conversations",
+    "max": 3
+  }
+}

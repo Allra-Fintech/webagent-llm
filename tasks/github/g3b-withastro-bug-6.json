@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about banner in withastro/starlight? Link it.",
+  "start_url": "https://github.com/withastro/starlight/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_issue_search": {
+    "repo": "withastro/starlight",
+    "query": "banner",
+    "max": 3
+  }
+}

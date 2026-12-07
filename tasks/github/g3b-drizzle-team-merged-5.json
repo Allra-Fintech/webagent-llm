@@ -1,0 +1,13 @@
+{
+  "instruction": "What got merged into drizzle-team/drizzle-orm-docs in the last 10 days? List the pull requests.",
+  "start_url": "https://github.com/drizzle-team/drizzle-orm-docs/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "drizzle-team/drizzle-orm-docs",
+    "days": 10
+  }
+}

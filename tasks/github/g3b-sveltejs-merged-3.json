@@ -1,0 +1,13 @@
+{
+  "instruction": "Which pull requests were merged into sveltejs/kit since 2026-12-04?",
+  "start_url": "https://github.com/sveltejs/kit",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "sveltejs/kit",
+    "since": "2026-12-04"
+  }
+}

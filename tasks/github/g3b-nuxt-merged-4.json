@@ -1,0 +1,13 @@
+{
+  "instruction": "How many pull requests were merged into nuxt/content in the last 10 days? List them.",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "nuxt/content",
+    "days": 10
+  }
+}

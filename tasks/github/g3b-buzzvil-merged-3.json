@@ -1,0 +1,13 @@
+{
+  "instruction": "List the pull requests merged in Buzzvil/Specs in the last 10 days.",
+  "start_url": "https://github.com/buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "Buzzvil/Specs",
+    "days": 10
+  }
+}

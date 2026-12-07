@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of fastapi/sqlmodel for fortran. Link the first 3 matches.",
+  "start_url": "https://github.com/fastapi/sqlmodel/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_issue_search": {
+    "repo": "fastapi/sqlmodel",
+    "query": "fortran",
+    "max": 3
+  }
+}

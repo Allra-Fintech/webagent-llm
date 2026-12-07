@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning corners in charmbracelet/lipgloss and link up to 3 of them.",
+  "start_url": "https://github.com/hyperconnect/TC-ResNet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_issue_search": {
+    "repo": "charmbracelet/lipgloss",
+    "query": "corners",
+    "max": 3
+  }
+}

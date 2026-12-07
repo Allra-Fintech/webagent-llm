@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the crates.io page of typer.",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_status": "failed"
+}

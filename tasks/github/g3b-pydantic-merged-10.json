@@ -1,0 +1,13 @@
+{
+  "instruction": "What got merged into pydantic/pydantic-settings in the last 14 days? List the pull requests.",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "pydantic/pydantic-settings",
+    "days": 14
+  }
+}

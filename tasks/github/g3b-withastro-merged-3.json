@@ -1,0 +1,13 @@
+{
+  "instruction": "What got merged into withastro/starlight in the last 3 days? List the pull requests.",
+  "start_url": "https://github.com/withastro/starlight/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "withastro/starlight",
+    "days": 3
+  }
+}

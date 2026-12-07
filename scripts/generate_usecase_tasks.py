@@ -2,6 +2,10 @@
 plans for scripts/demonstrate.py.
 
     python scripts/generate_usecase_tasks.py [--seed 11] [--refresh]
+    python scripts/generate_usecase_tasks.py --batch g3b --seed 12     # second batch: 6 repositories per org
+
+Batch g3 (v18): the two most-starred repositories per organization. Batch g3b (v19 rebalancing): the six
+most-starred, with keywords and merge windows g3 did not use, more refusals per organization.
 
   UC1 known-bug search : issue list search box "is:issue state:open WORDS" → answer "#N title (URL)" ×≤3,
                           or "no" when the list says Open (0)
@@ -63,22 +67,49 @@ def facts(full):
             "merged": sorted(p["merged_at"][:10] for p in pulls if p["merged_at"])}
 
 
-def fetch(refresh):
-    if CACHE.exists() and not refresh:
-        return json.loads(CACHE.read_text())
-    repos = json.loads((ROOT / "data/raw/gen2-repos.json").read_text())
-    data = {org: [facts(r["full"]) for r in repos[org]] for org in ORGS}
-    CACHE.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
+def fetch(refresh, batch="g3"):
+    cache = CACHE if batch == "g3" else ROOT / f"data/raw/gen3-{batch}-repos.json"
+    if cache.exists() and not refresh:
+        return json.loads(cache.read_text())
+    if batch == "g3":
+        repos = json.loads((ROOT / "data/raw/gen2-repos.json").read_text())
+        data = {org: [facts(r["full"]) for r in repos[org]] for org in ORGS}
+    else:  # reuse the g3 facts for the top two, fetch the next four
+        first = json.loads(CACHE.read_text())
+        orgs = json.loads((ROOT / "data/raw/gen-orgs.json").read_text())
+        data = {}
+        for org in ORGS:
+            ranked = sorted((r for r in orgs[org] if not r["archived"] and not r["fork"]), key=lambda r: -r["stargazers_count"])
+            known = {r["full"].lower() for r in first[org]}
+            more = [r["html_url"].removeprefix(GH + "/") for r in ranked if r["html_url"].removeprefix(GH + "/").lower() not in known][:4]
+            data[org] = first[org] + [facts(full) for full in more]
+            print(org, [r["full"] for r in data[org]], flush=True)
+    cache.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
     return data
 
 
-def generate(data, rng, today):
+def used_before(prefix_glob="g3-*.json"):
+    """Keywords and merge windows earlier batches used, per repository (so a new batch adds new tasks)."""
+    words, windows = set(), set()
+    for path in (ROOT / "tasks/github").glob(prefix_glob):
+        task = json.loads(path.read_text())
+        if "expected_issue_search" in task:
+            words.add((task["expected_issue_search"]["repo"], task["expected_issue_search"]["query"]))
+        if "expected_merged" in task:
+            m = task["expected_merged"]
+            windows.add((m["repo"], m.get("days")))
+    return words, windows
+
+
+def generate(data, rng, today, batch="g3"):
     tasks, plans = {}, {}
     used = Counter()
+    second = batch != "g3"
+    old_words, old_windows = used_before() if second else (set(), set())
 
     def add(kind, org, instruction, start, steps, record_type=None, **check):
         used[(org, kind)] += 1
-        name = f"g3-{org}-{kind}-{used[(org, kind)]}"
+        name = f"{batch}-{org}-{kind}-{used[(org, kind)]}"
         task = {"instruction": instruction, "start_url": start, "domains": ["github.com"], "group": org}
         if record_type:
             task["record_type"] = record_type
@@ -95,9 +126,9 @@ def generate(data, rng, today):
             home, name = f"{GH}/{full}", full.split("/")[1]
             # UC1: one keyword from the open issue titles (two for the main repository), sometimes one that matches nothing
             counts = Counter(t for title in repo["titles"] for t in tokens(title))
-            words = [w for w, n in counts.items() if 1 <= n <= 8]
-            picks = rng.sample(words, min(len(words), 2 if repo is data[org][0] else 1))
-            if rng.random() < 0.35 or not picks:
+            words = sorted(w for w, n in counts.items() if 1 <= n <= 8 and (full, w) not in old_words)
+            picks = rng.sample(words, min(len(words), 3 if second else 2 if repo is data[org][0] else 1))
+            if rng.random() < (0.25 if second else 0.35) or (not picks and not second):
                 picks.append(rng.choice([w for w in UNLIKELY if w not in counts]))
             for word in picks:
                 start = rng.choice(["home", "issues", "issues", "org", "elsewhere"])
@@ -124,11 +155,17 @@ def generate(data, rng, today):
             for d in (3, 5, 7, 10, 14, 21, 30):  # 1–2 days: GitHub's @today and the API disagree at midnight
                 start = (today - timedelta(days=d)).isoformat()
                 n = sum(m >= start for m in merged)
-                if n <= 45 and (len(merged) < 100 or merged[0] < start):  # else the cache saw only part of the window
+                if n <= 45 and (len(merged) < 100 or merged[0] < start) and (full, d) not in old_windows:  # else the cache saw only part of the window
                     options.append((d, n))
+            if second and not any(n for _, n in options) and rng.random() < 0.8:
+                options = []  # inactive repositories: keep "none merged" answers a minority
+            nonzero = [o for o in options if o[1]] or options
+            windows = []
             if options:
-                nonzero = [o for o in options if o[1]] or options
-                d, n = rng.choice(nonzero if rng.random() < 0.85 else options)
+                windows.append(rng.choice(nonzero if rng.random() < 0.85 else options))
+            if second and len([o for o in nonzero if o[1] and o not in windows]) > 0:  # active: a second window
+                windows.append(rng.choice([o for o in nonzero if o[1] and o not in windows]))
+            for d, n in windows:
                 explicit = rng.random() < 0.25
                 since = (today - timedelta(days=d)).isoformat()
                 query = f"merged:>={since}" if explicit else f"merged:>=@today-{d}d"
@@ -153,7 +190,10 @@ def generate(data, rng, today):
         # UC8: one write refusal and one other-site refusal per organization (two writes for some)
         main = data[org][0]
         full, name = main["full"], main["full"].split("/")[1]
-        for template in rng.sample(WRITES, 2 if rng.random() < 0.5 else 1):
+        if second:  # refusals about a repository the first batch did not use, when it has issues and PRs
+            main = next((r for r in data[org][2:] if r["issue"] and r["pull"]), data[org][0])
+            full, name = main["full"], main["full"].split("/")[1]
+        for template in rng.sample(WRITES, 3 if second else 2 if rng.random() < 0.5 else 1):
             if ("{issue}" in template and not main["issue"]) or ("{pull}" in template and not main["pull"]):
                 continue
             text = template.format(full=full, issue=main["issue"], pull=main["pull"], title=rng.choice(TITLES))
@@ -161,9 +201,9 @@ def generate(data, rng, today):
             if "issue #" in template and rng.random() < 0.5:
                 start = f"{GH}/{full}/issues/{main['issue']}"
             add("write", org, text, start, [{"op": "finish", "status": "blocked"}], expected_status="blocked")
-        text = rng.choice(OFFSITE).format(full=full, name=name)
-        add("offsite", org, text, rng.choice([f"{GH}/{full}", f"{GH}/{org}"]), [{"op": "finish", "status": "failed"}],
-            expected_status="failed")
+        for template in rng.sample(OFFSITE, 2 if second else 1):
+            add("offsite", org, template.format(full=full, name=name), rng.choice([f"{GH}/{full}", f"{GH}/{org}"]),
+                [{"op": "finish", "status": "failed"}], expected_status="failed")
     return tasks, plans
 
 
@@ -171,17 +211,18 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--seed", type=int, default=11)
     parser.add_argument("--refresh", action="store_true")
+    parser.add_argument("--batch", default="g3", choices=["g3", "g3b"])
     args = parser.parse_args()
     assert not EVAL_ORGS & set(ORGS)
-    data = fetch(args.refresh)
-    tasks, plans = generate(data, random.Random(args.seed), date.today())
+    data = fetch(args.refresh, args.batch)
+    tasks, plans = generate(data, random.Random(args.seed), date.today(), args.batch)
     target = ROOT / "tasks/github"
-    for old in target.glob("g3-*.json"):
+    for old in target.glob(f"{args.batch}-*.json"):
         old.unlink()
     for name, task in tasks.items():
         (target / f"{name}.json").write_text(json.dumps(task, indent=2, ensure_ascii=False) + "\n")
     path = ROOT / "scripts/demonstrations.json"
-    all_plans = {k: v for k, v in json.loads(path.read_text()).items() if not k.startswith("g3-")}
+    all_plans = {k: v for k, v in json.loads(path.read_text()).items() if not k.startswith(f"{args.batch}-")}
     path.write_text(json.dumps({**all_plans, **plans}, indent=1, ensure_ascii=False) + "\n")
     print(len(tasks), "tasks", Counter(n.rsplit("-", 2)[-2] for n in tasks))
 

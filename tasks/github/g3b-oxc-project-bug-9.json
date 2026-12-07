@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning whose in oxc-project/tsgolint and link up to 3 of them.",
+  "start_url": "https://github.com/withastro/astro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_issue_search": {
+    "repo": "oxc-project/tsgolint",
+    "query": "whose",
+    "max": 3
+  }
+}

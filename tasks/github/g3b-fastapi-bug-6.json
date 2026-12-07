@@ -1,0 +1,13 @@
+{
+  "instruction": "Is roadmap a known issue in asyncer? Link the open issues (fastapi/asyncer).",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_issue_search": {
+    "repo": "fastapi/asyncer",
+    "query": "roadmap",
+    "max": 3
+  }
+}

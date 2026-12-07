@@ -1,0 +1,13 @@
+{
+  "instruction": "Is svelte a known issue in svelte-devtools? Link the open issues (sveltejs/svelte-devtools).",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_issue_search": {
+    "repo": "sveltejs/svelte-devtools",
+    "query": "svelte",
+    "max": 3
+  }
+}

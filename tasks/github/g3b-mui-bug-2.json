@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning indexes in mui/material-ui and link up to 3 of them.",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_issue_search": {
+    "repo": "mui/material-ui",
+    "query": "indexes",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of hyperconnect/MMNet for inference. Link the first 3 matches.",
+  "start_url": "https://github.com/hyperconnect",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_issue_search": {
+    "repo": "hyperconnect/MMNet",
+    "query": "inference",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Is recipe a known issue in docs? Link the open issues (withastro/docs).",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_issue_search": {
+    "repo": "withastro/docs",
+    "query": "recipe",
+    "max": 3
+  }
+}

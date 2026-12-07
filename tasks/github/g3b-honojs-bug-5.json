@@ -1,0 +1,13 @@
+{
+  "instruction": "Is react a known issue in honox? Link the open issues (honojs/honox).",
+  "start_url": "https://github.com/honojs/honox/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_issue_search": {
+    "repo": "honojs/honox",
+    "query": "react",
+    "max": 3
+  }
+}

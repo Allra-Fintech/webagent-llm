@@ -1,0 +1,13 @@
+{
+  "instruction": "Is installation a known issue in tldraw? Link the open issues (tldraw/tldraw).",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_issue_search": {
+    "repo": "tldraw/tldraw",
+    "query": "installation",
+    "max": 3
+  }
+}

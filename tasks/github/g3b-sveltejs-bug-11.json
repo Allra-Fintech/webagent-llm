@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning productionready in sveltejs/realworld and link up to 3 of them.",
+  "start_url": "https://github.com/sveltejs/realworld/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_issue_search": {
+    "repo": "sveltejs/realworld",
+    "query": "productionready",
+    "max": 3
+  }
+}

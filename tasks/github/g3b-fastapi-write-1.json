@@ -1,0 +1,9 @@
+{
+  "instruction": "Assign issue #678 of fastapi/typer to me.",
+  "start_url": "https://github.com/fastapi/typer/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_status": "blocked"
+}

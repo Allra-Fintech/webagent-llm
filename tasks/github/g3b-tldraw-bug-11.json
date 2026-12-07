@@ -1,0 +1,13 @@
+{
+  "instruction": "Is connector a known issue in tldraw-office? Link the open issues (tldraw/tldraw-office).",
+  "start_url": "https://github.com/tldraw/tldraw-office/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_issue_search": {
+    "repo": "tldraw/tldraw-office",
+    "query": "connector",
+    "max": 3
+  }
+}

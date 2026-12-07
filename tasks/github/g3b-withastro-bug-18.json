@@ -1,0 +1,13 @@
+{
+  "instruction": "Is record a known issue in compiler? Link the open issues (withastro/compiler).",
+  "start_url": "https://github.com/withastro/compiler/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_issue_search": {
+    "repo": "withastro/compiler",
+    "query": "record",
+    "max": 3
+  }
+}

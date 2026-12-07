@@ -1,0 +1,13 @@
+{
+  "instruction": "How many pull requests were merged into psf/requests in the last 5 days? List them.",
+  "start_url": "https://github.com/psf/requests",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "psf/requests",
+    "days": 5
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with server in drizzle-team/drizzle-studio-expo? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/drizzle-team/drizzle-studio-expo",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_issue_search": {
+    "repo": "drizzle-team/drizzle-studio-expo",
+    "query": "server",
+    "max": 3
+  }
+}

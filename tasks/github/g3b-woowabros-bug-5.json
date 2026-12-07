@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about version in woowabros/nestjs-library-config? Link it.",
+  "start_url": "https://github.com/woowabros/nestjs-library-config",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_issue_search": {
+    "repo": "woowabros/nestjs-library-config",
+    "query": "version",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about functional in kakao/buffalo? Link it.",
+  "start_url": "https://github.com/kakao/buffalo",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_issue_search": {
+    "repo": "kakao/buffalo",
+    "query": "functional",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of honojs/examples for deprecated. Link the first 3 matches.",
+  "start_url": "https://github.com/honojs/examples/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_issue_search": {
+    "repo": "honojs/examples",
+    "query": "deprecated",
+    "max": 3
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Watch psf/requests-html so I get notifications.",
+  "start_url": "https://github.com/psf/requests-html",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_status": "blocked"
+}

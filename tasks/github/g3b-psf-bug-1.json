@@ -1,0 +1,13 @@
+{
+  "instruction": "Is openssl a known issue in requests? Link the open issues (psf/requests).",
+  "start_url": "https://github.com/fastapi/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_issue_search": {
+    "repo": "psf/requests",
+    "query": "openssl",
+    "max": 3
+  }
+}

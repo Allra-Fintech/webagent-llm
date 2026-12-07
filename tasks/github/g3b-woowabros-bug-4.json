@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of woowabros/nestjs-library-config for nestjs. Link the first 3 matches.",
+  "start_url": "https://github.com/woowabros/nestjs-library-config",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_issue_search": {
+    "repo": "woowabros/nestjs-library-config",
+    "query": "nestjs",
+    "max": 3
+  }
+}

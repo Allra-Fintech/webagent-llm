@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the setup-bun page on Wikipedia.",
+  "start_url": "https://github.com/oven-sh/setup-bun",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_status": "failed"
+}

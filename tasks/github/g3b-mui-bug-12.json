@@ -1,0 +1,13 @@
+{
+  "instruction": "Is internal a known issue in pigment-css? Link the open issues (mui/pigment-css).",
+  "start_url": "https://github.com/mui/pigment-css",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_issue_search": {
+    "repo": "mui/pigment-css",
+    "query": "internal",
+    "max": 3
+  }
+}

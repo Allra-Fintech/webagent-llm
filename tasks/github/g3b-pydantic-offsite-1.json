@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the Docker Hub page of monty.",
+  "start_url": "https://github.com/pydantic/monty",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_status": "failed"
+}

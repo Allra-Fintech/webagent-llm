@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about source in encode/mkdocs? Link it.",
+  "start_url": "https://github.com/encode/mkdocs/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_issue_search": {
+    "repo": "encode/mkdocs",
+    "query": "source",
+    "max": 3
+  }
+}

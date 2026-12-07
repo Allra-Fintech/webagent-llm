@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with unless in withastro/docs? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_issue_search": {
+    "repo": "withastro/docs",
+    "query": "unless",
+    "max": 3
+  }
+}

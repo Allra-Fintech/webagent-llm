@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about variants in mui/material-ui? Link it.",
+  "start_url": "https://github.com/mui/material-ui/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_issue_search": {
+    "repo": "mui/material-ui",
+    "query": "variants",
+    "max": 3
+  }
+}

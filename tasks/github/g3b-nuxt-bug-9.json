@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about created in nuxt/content? Link it.",
+  "start_url": "https://github.com/nuxt/content",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_issue_search": {
+    "repo": "nuxt/content",
+    "query": "created",
+    "max": 3
+  }
+}

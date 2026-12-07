@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about filebrowser in jazzband/django-tinymce? Link it.",
+  "start_url": "https://github.com/jazzband/django-tinymce",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_issue_search": {
+    "repo": "jazzband/django-tinymce",
+    "query": "filebrowser",
+    "max": 3
+  }
+}

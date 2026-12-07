@@ -1,0 +1,13 @@
+{
+  "instruction": "Which pull requests were merged into honojs/middleware since 2026-11-27?",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "honojs/middleware",
+    "since": "2026-11-27"
+  }
+}

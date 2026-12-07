@@ -1,0 +1,13 @@
+{
+  "instruction": "Is upgrading a known issue in gum? Link the open issues (charmbracelet/gum).",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_issue_search": {
+    "repo": "charmbracelet/gum",
+    "query": "upgrading",
+    "max": 3
+  }
+}

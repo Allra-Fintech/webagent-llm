@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of jazzband/django-tinymce for settings. Link the first 3 matches.",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_issue_search": {
+    "repo": "jazzband/django-tinymce",
+    "query": "settings",
+    "max": 3
+  }
+}

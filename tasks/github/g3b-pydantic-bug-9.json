@@ -1,0 +1,13 @@
+{
+  "instruction": "Is float a known issue in monty? Link the open issues (pydantic/monty).",
+  "start_url": "https://github.com/pydantic/monty/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_issue_search": {
+    "repo": "pydantic/monty",
+    "query": "float",
+    "max": 3
+  }
+}

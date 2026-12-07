@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about current in pydantic/pydantic-ai? Link it.",
+  "start_url": "https://github.com/pydantic/pydantic-ai/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_issue_search": {
+    "repo": "pydantic/pydantic-ai",
+    "query": "current",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about asyncio in encode/httpx? Link it.",
+  "start_url": "https://github.com/encode/httpx/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_issue_search": {
+    "repo": "encode/httpx",
+    "query": "asyncio",
+    "max": 3
+  }
+}

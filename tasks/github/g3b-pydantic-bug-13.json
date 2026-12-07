@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about bluetooth in pydantic/logfire? Link it.",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_issue_search": {
+    "repo": "pydantic/logfire",
+    "query": "bluetooth",
+    "max": 3
+  }
+}

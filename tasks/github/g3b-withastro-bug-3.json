@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning still in withastro/astro and link up to 3 of them.",
+  "start_url": "https://github.com/withastro/astro/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_issue_search": {
+    "repo": "withastro/astro",
+    "query": "still",
+    "max": 3
+  }
+}

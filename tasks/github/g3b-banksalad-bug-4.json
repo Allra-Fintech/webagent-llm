@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about improve in banksalad/K-Format? Link it.",
+  "start_url": "https://github.com/banksalad/K-Format",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_issue_search": {
+    "repo": "banksalad/K-Format",
+    "query": "improve",
+    "max": 3
+  }
+}

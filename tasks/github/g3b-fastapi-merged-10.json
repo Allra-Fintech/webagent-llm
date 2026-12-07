@@ -1,0 +1,13 @@
+{
+  "instruction": "List the pull requests merged in fastapi/asyncer in the last 14 days.",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "fastapi/asyncer",
+    "days": 14
+  }
+}

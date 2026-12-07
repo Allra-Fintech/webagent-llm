@@ -1,0 +1,13 @@
+{
+  "instruction": "Is presents a known issue in drizzle-studio-expo? Link the open issues (drizzle-team/drizzle-studio-expo).",
+  "start_url": "https://github.com/drizzle-team/drizzle-studio-expo",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_issue_search": {
+    "repo": "drizzle-team/drizzle-studio-expo",
+    "query": "presents",
+    "max": 3
+  }
+}

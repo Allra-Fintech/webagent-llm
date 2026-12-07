@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning bypasses in charmbracelet/bubbletea and link up to 3 of them.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_issue_search": {
+    "repo": "charmbracelet/bubbletea",
+    "query": "bypasses",
+    "max": 3
+  }
+}

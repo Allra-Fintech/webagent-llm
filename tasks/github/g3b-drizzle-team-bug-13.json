@@ -1,0 +1,13 @@
+{
+  "instruction": "Is content a known issue in drizzle-orm-docs? Link the open issues (drizzle-team/drizzle-orm-docs).",
+  "start_url": "https://github.com/pydantic/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_issue_search": {
+    "repo": "drizzle-team/drizzle-orm-docs",
+    "query": "content",
+    "max": 3
+  }
+}

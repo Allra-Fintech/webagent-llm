@@ -1,0 +1,13 @@
+{
+  "instruction": "Is class a known issue in K-Format? Link the open issues (banksalad/K-Format).",
+  "start_url": "https://github.com/banksalad/K-Format",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_issue_search": {
+    "repo": "banksalad/K-Format",
+    "query": "class",
+    "max": 3
+  }
+}

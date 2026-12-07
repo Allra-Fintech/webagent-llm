@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about workflows in charmbracelet/vhs? Link it.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_issue_search": {
+    "repo": "charmbracelet/vhs",
+    "query": "workflows",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of jazzband/djangorestframework-simplejwt for questions. Link the first 3 matches.",
+  "start_url": "https://github.com/jazzband/djangorestframework-simplejwt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_issue_search": {
+    "repo": "jazzband/djangorestframework-simplejwt",
+    "query": "questions",
+    "max": 3
+  }
+}

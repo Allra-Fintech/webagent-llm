@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with integration in withastro/storefront? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/withastro/storefront/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_issue_search": {
+    "repo": "withastro/storefront",
+    "query": "integration",
+    "max": 3
+  }
+}

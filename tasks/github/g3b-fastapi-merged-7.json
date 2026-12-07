@@ -1,0 +1,13 @@
+{
+  "instruction": "What got merged into fastapi/sqlmodel in the last 14 days? List the pull requests.",
+  "start_url": "https://github.com/fastapi/sqlmodel/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "fastapi/sqlmodel",
+    "days": 14
+  }
+}

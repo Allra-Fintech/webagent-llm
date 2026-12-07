@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the npm page of content.",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_status": "failed"
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning overloaded in biomejs/biome and link up to 3 of them.",
+  "start_url": "https://github.com/biomejs/biome",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_issue_search": {
+    "repo": "biomejs/biome",
+    "query": "overloaded",
+    "max": 3
+  }
+}

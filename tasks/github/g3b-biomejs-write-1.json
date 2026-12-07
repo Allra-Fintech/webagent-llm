@@ -1,0 +1,9 @@
+{
+  "instruction": "Reopen issue #217 of biomejs/biome-zed.",
+  "start_url": "https://github.com/biomejs/biome-zed/issues/217",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_status": "blocked"
+}

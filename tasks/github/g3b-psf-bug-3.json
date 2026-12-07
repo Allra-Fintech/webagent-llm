@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about repeated in psf/requests? Link it.",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_issue_search": {
+    "repo": "psf/requests",
+    "query": "repeated",
+    "max": 3
+  }
+}

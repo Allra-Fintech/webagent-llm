@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with question in jazzband/django-two-factor-auth? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/jazzband/django-two-factor-auth/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_issue_search": {
+    "repo": "jazzband/django-two-factor-auth",
+    "query": "question",
+    "max": 3
+  }
+}

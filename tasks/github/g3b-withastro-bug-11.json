@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning clarify in withastro/docs and link up to 3 of them.",
+  "start_url": "https://github.com/withastro/docs/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_issue_search": {
+    "repo": "withastro/docs",
+    "query": "clarify",
+    "max": 3
+  }
+}

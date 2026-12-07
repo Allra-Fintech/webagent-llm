@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of oven-sh/homebrew-bun for source. Link the first 3 matches.",
+  "start_url": "https://github.com/oven-sh/homebrew-bun",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_issue_search": {
+    "repo": "oven-sh/homebrew-bun",
+    "query": "source",
+    "max": 3
+  }
+}

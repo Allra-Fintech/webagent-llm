@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with softmax in hyperconnect/LADE? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/hyperconnect/LADE",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_issue_search": {
+    "repo": "hyperconnect/LADE",
+    "query": "softmax",
+    "max": 3
+  }
+}

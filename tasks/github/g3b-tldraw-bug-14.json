@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about renders in tldraw/obsidian-plugin? Link it.",
+  "start_url": "https://github.com/tldraw/obsidian-plugin/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_issue_search": {
+    "repo": "tldraw/obsidian-plugin",
+    "query": "renders",
+    "max": 3
+  }
+}

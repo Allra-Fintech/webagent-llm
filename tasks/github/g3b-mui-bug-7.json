@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of mui/base-ui for kubernetes. Link the first 3 matches.",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_issue_search": {
+    "repo": "mui/base-ui",
+    "query": "kubernetes",
+    "max": 3
+  }
+}

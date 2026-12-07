@@ -1,0 +1,13 @@
+{
+  "instruction": "Is sunsetting a known issue in django-tinymce? Link the open issues (jazzband/django-tinymce).",
+  "start_url": "https://github.com/jazzband/django-tinymce/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_issue_search": {
+    "repo": "jazzband/django-tinymce",
+    "query": "sunsetting",
+    "max": 3
+  }
+}

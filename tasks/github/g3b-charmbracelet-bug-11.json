@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about terminate in charmbracelet/gum? Link it.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_issue_search": {
+    "repo": "charmbracelet/gum",
+    "query": "terminate",
+    "max": 3
+  }
+}

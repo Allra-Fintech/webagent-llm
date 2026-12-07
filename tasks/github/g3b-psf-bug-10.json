@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with statistically in psf/pyperf? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/psf/pyperf/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_issue_search": {
+    "repo": "psf/pyperf",
+    "query": "statistically",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with collections in nuxt/content? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/nuxt/content/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_issue_search": {
+    "repo": "nuxt/content",
+    "query": "collections",
+    "max": 3
+  }
+}

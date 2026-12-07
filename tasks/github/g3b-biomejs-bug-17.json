@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of biomejs/setup-biome for dependency. Link the first 3 matches.",
+  "start_url": "https://github.com/biomejs/setup-biome",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_issue_search": {
+    "repo": "biomejs/setup-biome",
+    "query": "dependency",
+    "max": 3
+  }
+}

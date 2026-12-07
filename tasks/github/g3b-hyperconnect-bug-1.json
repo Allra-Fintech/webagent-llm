@@ -1,0 +1,13 @@
+{
+  "instruction": "Is regarding a known issue in TC-ResNet? Link the open issues (hyperconnect/TC-ResNet).",
+  "start_url": "https://github.com/hyperconnect/TC-ResNet/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_issue_search": {
+    "repo": "hyperconnect/TC-ResNet",
+    "query": "regarding",
+    "max": 3
+  }
+}

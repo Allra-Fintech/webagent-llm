@@ -1,0 +1,13 @@
+{
+  "instruction": "Is workspace a known issue in biome-zed? Link the open issues (biomejs/biome-zed).",
+  "start_url": "https://github.com/biomejs/biome-zed/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_issue_search": {
+    "repo": "biomejs/biome-zed",
+    "query": "workspace",
+    "max": 3
+  }
+}

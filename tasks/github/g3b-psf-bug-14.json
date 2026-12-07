@@ -1,0 +1,13 @@
+{
+  "instruction": "Is library a known issue in cachecontrol? Link the open issues (psf/cachecontrol).",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_issue_search": {
+    "repo": "psf/cachecontrol",
+    "query": "library",
+    "max": 3
+  }
+}

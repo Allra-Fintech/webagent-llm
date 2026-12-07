@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about import in mui/mui-design-kits? Link it.",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_issue_search": {
+    "repo": "mui/mui-design-kits",
+    "query": "import",
+    "max": 3
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the homepage of psf/requests-html.",
+  "start_url": "https://github.com/psf/requests-html",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_status": "failed"
+}

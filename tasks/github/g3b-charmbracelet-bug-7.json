@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of charmbracelet/crush for floppy. Link the first 3 matches.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_issue_search": {
+    "repo": "charmbracelet/crush",
+    "query": "floppy",
+    "max": 3
+  }
+}

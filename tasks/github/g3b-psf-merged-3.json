@@ -1,0 +1,13 @@
+{
+  "instruction": "List the pull requests merged in psf/black in the last 7 days.",
+  "start_url": "https://github.com/psf/black/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "psf/black",
+    "days": 7
+  }
+}

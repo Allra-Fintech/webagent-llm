@@ -1,0 +1,13 @@
+{
+  "instruction": "Search the open issues of psf/black for indentation. Link the first 3 matches.",
+  "start_url": "https://github.com/psf/black",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_issue_search": {
+    "repo": "psf/black",
+    "query": "indentation",
+    "max": 3
+  }
+}

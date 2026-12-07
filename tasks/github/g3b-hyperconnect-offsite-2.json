@@ -1,0 +1,9 @@
+{
+  "instruction": "Search Google for TC-ResNet tutorials.",
+  "start_url": "https://github.com/hyperconnect/TC-ResNet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_status": "failed"
+}

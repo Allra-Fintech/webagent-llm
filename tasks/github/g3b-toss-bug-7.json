@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning amounttohangul in toss/es-hangul and link up to 3 of them.",
+  "start_url": "https://github.com/pydantic/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_issue_search": {
+    "repo": "toss/es-hangul",
+    "query": "amounttohangul",
+    "max": 3
+  }
+}

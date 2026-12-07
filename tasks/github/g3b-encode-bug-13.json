@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning output in encode/mkdocs and link up to 3 of them.",
+  "start_url": "https://github.com/encode/mkdocs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_issue_search": {
+    "repo": "encode/mkdocs",
+    "query": "output",
+    "max": 3
+  }
+}

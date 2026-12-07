@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with decoded in pydantic/pydantic-settings? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_issue_search": {
+    "repo": "pydantic/pydantic-settings",
+    "query": "decoded",
+    "max": 3
+  }
+}

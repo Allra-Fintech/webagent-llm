@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning openai in pydantic/logfire and link up to 3 of them.",
+  "start_url": "https://github.com/pydantic/logfire/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_issue_search": {
+    "repo": "pydantic/logfire",
+    "query": "openai",
+    "max": 3
+  }
+}
