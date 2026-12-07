@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the tag of the latest release of sveltejs/svelte?",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "svelte@5.60.2"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Open issue #8268 of trpc/trpc.",
+  "start_url": "https://github.com/woowabros/critical-script",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_url": "https://github\\.com/trpc/trpc/issues/8268"
+}

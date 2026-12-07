@@ -1,0 +1,10 @@
+{
+  "purpose": "navigate: a GitHub page outside any repository",
+  "instruction": "Go to GitHub's pricing page.",
+  "start_url": "https://github.com/excalidraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/pricing/?(#.*)?"
+}

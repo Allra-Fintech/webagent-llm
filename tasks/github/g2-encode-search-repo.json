@@ -1,0 +1,9 @@
+{
+  "instruction": "Go to the django-rest-framework repository.",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/encode/django\\-rest\\-framework"
+}

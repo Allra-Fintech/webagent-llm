@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the release list of kakao/khaiii.",
+  "start_url": "https://github.com/kakao/khaiii",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github.com/kakao/khaiii/releases/?(\\?.*)?"
+}

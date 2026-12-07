@@ -1,0 +1,9 @@
+{
+  "instruction": "Open pull request #49992 of mui/material-ui.",
+  "start_url": "https://github.com/drizzle-team/drizzle-orm",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_url": "https://github\\.com/mui/material\\-ui/pull/49992"
+}

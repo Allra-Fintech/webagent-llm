@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the PyPI page of tldraw.",
+  "start_url": "https://github.com/tldraw/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_status": "failed"
+}

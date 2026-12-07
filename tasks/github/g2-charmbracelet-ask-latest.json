@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the tag of the latest release of charmbracelet/bubbletea?",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_answer": [
+    "v2.2.0"
+  ]
+}

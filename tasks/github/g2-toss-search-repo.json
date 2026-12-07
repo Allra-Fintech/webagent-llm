@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the frontend-fundamentals repository on GitHub.",
+  "start_url": "https://github.com/nuxt/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_url": "https://github\\.com/toss/frontend\\-fundamentals"
+}

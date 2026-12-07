@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the crush repository on GitHub.",
+  "start_url": "https://github.com/pydantic/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/charmbracelet/crush"
+}

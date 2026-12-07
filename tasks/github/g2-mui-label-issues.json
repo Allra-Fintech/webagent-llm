@@ -1,0 +1,113 @@
+{
+  "instruction": "List the open issues of mui/material-ui labeled \"status: waiting for maintainer\". Extract number, title, URL, and state.",
+  "start_url": "https://github.com/mui/material-ui/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "record_type": "issue",
+  "expected": [
+    {
+      "url": "https://github.com/mui/material-ui/issues/49953",
+      "number": 49953,
+      "title": "[docs] MCP tools",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/mui/material-ui/issues/49940",
+      "number": 49940,
+      "title": "[material-ui][Modal] Invisible root blocks the whole page when `open` goes from true to false before the Portal mounts",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/mui/material-ui/issues/49921",
+      "number": 49921,
+      "title": "[code-infra] Subpath exports that aren't reachable from the package root",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/mui/material-ui/issues/49901",
+      "number": 49901,
+      "title": "[grid] Direction class names use array indexes and ignore custom breakpoints",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/mui/material-ui/issues/49899",
+      "number": 49899,
+      "title": "[system] A theme value of 0 is ignored by sx and style functions",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/mui/material-ui/issues/49897",
+      "number": 49897,
+      "title": "[system] Negative spacing produces invalid CSS for calc() and clamp() values in a spacing array",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/mui/material-ui/issues/49895",
+      "number": 49895,
+      "title": "[system] `maxWidth` throws or returns an invalid value when the theme has no breakpoint unit",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/mui/material-ui/issues/49893",
+      "number": 49893,
+      "title": "[slider] Arrow keys jump to the wrong mark when the value is between two marks with step={null}",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/mui/material-ui/issues/49863",
+      "number": 49863,
+      "title": "[autocomplete] After options change, Enter can select a different option than the highlighted one",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/mui/material-ui/issues/49746",
+      "number": 49746,
+      "title": "Claude Code and Codex plugin marketplace for the existing agent skills",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/mui/material-ui/issues/49517",
+      "number": 49517,
+      "title": "[material-ui][Select] Simplify placeholders, consistent sizing, and styling",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/mui/material-ui/issues/49477",
+      "number": 49477,
+      "title": "[a11y] Follow-ups from the Wave 1 component assessments",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/mui/material-ui/issues/49449",
+      "number": 49449,
+      "title": "[SwipeableDrawer] Taps on drawer items are lost when the finger drifts more than 3px on iOS",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/mui/material-ui/issues/49448",
+      "number": 49448,
+      "title": "[SwipeableDrawer] A tap with slight finger movement on the swipe area opens the drawer and locks scrolling",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/mui/material-ui/issues/47211",
+      "number": 47211,
+      "title": "[docs] Do not encourage downloading the MCP with `npx -y` and `@latest`",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/mui/material-ui/issues/46778",
+      "number": 46778,
+      "title": "mcp tool useMuiDocs returning too many tokens for Claude Code",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/mui/material-ui/issues/46723",
+      "number": 46723,
+      "title": "@mui/mcp Does Not Support HTTP_PROXY and HTTPS_PROXY Environment Variables",
+      "state": "open"
+    }
+  ]
+}

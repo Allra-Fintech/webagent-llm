@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the make-real-starter repository and open its issues.",
+  "start_url": "https://github.com/jazzband/django-silk",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/tldraw/make\\-real\\-starter/issues/?(\\?.*)?"
+}

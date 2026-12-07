@@ -15,10 +15,12 @@ def validate_episode(episode):
     """
     if episode.get("version") not in (2, 3) or not episode.get("group") or not episode.get("task"):
         raise ValueError("Missing episode version 2/3, group or task")
-    if not episode.get("reviewed") or episode.get("status") != "complete":
-        raise ValueError("Training requires human-reviewed complete episodes")
-    if not episode.get("steps") or episode["steps"][-1]["action"] != {"type": "finish", "status": "complete"}:
-        raise ValueError("Complete episode must end with a complete action")
+    # A reviewed refusal (finish blocked/failed where that is the right answer) is training data too.
+    if not episode.get("reviewed") or episode.get("status") not in ("complete", "blocked", "failed"):
+        raise ValueError("Training requires human-reviewed finished episodes")
+    if not episode.get("steps") or {k: v for k, v in episode["steps"][-1]["action"].items() if k != "answer"} \
+            != {"type": "finish", "status": episode["status"]}:
+        raise ValueError("Episode must end with a finish action of its status")
     accumulated, observations = {}, []
     for number, step in enumerate(episode["steps"]):
         if not allowed_url(step["snapshot"]["url"], episode["domains"]):

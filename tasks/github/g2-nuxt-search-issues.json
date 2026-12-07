@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the ui repository and open its issues.",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/nuxt/ui/issues/?(\\?.*)?"
+}

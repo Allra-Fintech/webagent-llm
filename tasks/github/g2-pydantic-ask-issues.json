@@ -1,0 +1,9 @@
+{
+  "instruction": "How many open issues does pydantic/pydantic have?",
+  "start_url": "https://github.com/hyperconnect",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_answer_from_page": true
+}

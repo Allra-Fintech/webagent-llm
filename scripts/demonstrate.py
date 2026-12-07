@@ -15,6 +15,19 @@ first), filter ["prefix"|"contains", text] on the repository name, limit (first 
 in page order), max_pages (1: first page only), goto (URL to navigate to first), release ("owner/repo": first
 release page only), release_nav (true: start on the repository page and click its Releases link).
 
+Generic plans instead give ``steps`` (and ``record_type``; ``org`` for repository descriptions).
+Each step is resolved against the current outline, scrolling down until its target shows:
+  {"op": "navigate", "url": URL}
+  {"op": "click", "target": T}                      T: {"url": regex (full match), "name": regex
+  {"op": "fill", "target": T, "text": s, "submit": b}    (search, case-insensitive), "role": role}
+  {"op": "extract", "target": T, "limit": n, "pages": n, "state": s}   every match, through windows
+                                                    and up to ``pages`` result pages (default 1)
+  {"op": "walk", "url": blob URL}                   click down folders (GitHub joins single-child ones)
+  {"op": "finish", "status": s, "answer": text, "evidence": [texts the page must show],
+   "answer_from": regex}                            answer = the regex's first group on the page
+
+    python scripts/demonstrate.py [--tasks DIR] [--plans FILE] [--out DIR] TASK_NAME ...
+
 Several names can be recorded in parallel by running more than one process.
 """
 import json
@@ -42,6 +55,7 @@ class Oracle:
         self.record_type, self.nav, self.is_item = record_type, list(nav), is_item
         self.max_pages, self.descriptions = max_pages, descriptions or {}
         self.limit, self.goto, self.page, self.notes = limit, goto, 1, []
+        self.state = None
 
     def set_context(self, observation, domains, records, record_type=None):
         self.obs, self.records = observation, records
@@ -104,9 +118,109 @@ class Oracle:
                     self.notes.append(f"description differs from API for {name}: page piece {guess!r}")
                     desc = guess if guess and guess in self.obs["text"] else None
             return {"ref": ref, "description": desc}
-        if self.record_type == "release":
+        if self.record_type in ("issue", "pull_request"):
+            return {"ref": ref, "state": self.state}
+        if self.record_type in ("release", "commit", "changed_file", "project", "file"):
             return {"ref": ref}
         raise ValueError(self.record_type)
+
+
+def matches(target, item, url):
+    return (("url" not in target or re.fullmatch(target["url"], url or "", re.I))
+            and ("name" not in target or re.search(target["name"], item["name"], re.I))
+            and ("role" not in target or item["role"] == target["role"]))
+
+
+class StepOracle(Oracle):
+    """Follows a generic plan (see the module docstring), one action per call."""
+
+    def __init__(self, steps, record_type=None, descriptions=None):
+        super().__init__(record_type or "repository", [], None, descriptions=descriptions)
+        self.steps = [dict(s) for s in steps]
+
+    def _find(self, target):
+        return next((ref for ref, item, url, *_ in self._links() if matches(target, item, url)
+                     and not item["disabled"]), None)
+
+    def predict(self, messages):
+        more_below = self.obs["window"] < self.obs["windows"] - 1
+        while self.steps:
+            step = self.steps[0]
+            op = step["op"]
+            if op == "navigate":
+                self.steps.pop(0)
+                return {"type": "navigate", "url": step["url"]}
+            if op in ("click", "fill"):
+                ref = self._find(step["target"])
+                if ref is None:
+                    if more_below:
+                        return {"type": "scroll", "direction": "down"}
+                    raise RuntimeError(f"{op} target not found: {step['target']}")
+                self.steps.pop(0)
+                if op == "click":
+                    return {"type": "click", "target_id": ref}
+                return {"type": "fill", "target_id": ref, "text": step["text"], "submit": step.get("submit", True)}
+            if op == "extract":
+                self.state = step.get("state")
+                limit, collected = step.get("limit"), {r["url"].rstrip("/") for r in self.records}
+                if limit is None or len(self.records) < limit:
+                    records, seen = [], set()
+                    for ref, item, url, line, index, lines in self._links():
+                        key = (url or "").rstrip("/")
+                        if url and key not in collected and key not in seen and matches(step["target"], item, url):
+                            seen.add(key)
+                            records.append(self._record(ref, item, url, index, lines))
+                    if limit is not None:
+                        records = records[:limit - len(self.records)]
+                    if records:
+                        return {"type": "extract", "records": records}
+                    if more_below and (limit is None or len(self.records) < limit):
+                        return {"type": "scroll", "direction": "down"}
+                    if self.page < step.get("pages", 1) and (limit is None or len(self.records) < limit):
+                        for ref, item, url, *_ in self._links():
+                            if item["role"] == "link" and item["name"].strip().lower() in NEXT and not item["disabled"]:
+                                self.page += 1
+                                return {"type": "click", "target_id": ref}
+                self.steps.pop(0)
+                self.page = 1
+                continue
+            if op == "walk":
+                target, here = step["url"].rstrip("/"), self.obs["url"].rstrip("/")
+                if here == target:
+                    self.steps.pop(0)
+                    continue
+                folder = target.replace("/blob/", "/tree/", 1)
+                best = None
+                for ref, item, url, *_ in self._links():
+                    u = (url or "").rstrip("/")
+                    if (u == target or ("/tree/" in u and folder.startswith(u + "/"))) and len(u) > len(here) \
+                            and (best is None or len(u) > len(best[1])):
+                        best = (ref, u)
+                if best:
+                    return {"type": "click", "target_id": best[0]}
+                if more_below:
+                    return {"type": "scroll", "direction": "down"}
+                raise RuntimeError(f"no folder link toward {target}")
+            if op == "finish":
+                if step.get("answer_from"):
+                    found = re.search(step["answer_from"], self.obs["text"])
+                    if not found:
+                        if more_below:
+                            return {"type": "scroll", "direction": "down"}
+                        raise RuntimeError(f"answer pattern not on the page: {step['answer_from']}")
+                    step["answer"] = step.get("answer_template", "{0}").format(found[1])
+                missing = [t for t in step.get("evidence", []) if t.lower() not in self.obs["text"].lower()]
+                if missing:
+                    if more_below:
+                        return {"type": "scroll", "direction": "down"}
+                    raise RuntimeError(f"answer evidence not on the page: {missing}")
+                self.steps.pop(0)
+                action = {"type": "finish", "status": step.get("status", "complete")}
+                if step.get("answer"):
+                    action["answer"] = step["answer"]
+                return action
+            raise ValueError(f"unknown op {op}")
+        raise RuntimeError("plan ended without finish")
 
 
 def org_repo(org):
@@ -124,6 +238,9 @@ def named(kind, value):
 
 
 def oracle(spec):
+    if "steps" in spec:
+        repo = spec.get("record_type", "repository") == "repository" and "org" in spec
+        return StepOracle(spec["steps"], spec.get("record_type"), api_descriptions(spec["org"]) if repo else None)
     if "release" in spec:
         repo = re.escape(spec["release"])
         nav = [("Releases link", lambda item, url: re.fullmatch(rf"https://github\.com/{repo}/releases", url, re.I))]
@@ -138,15 +255,15 @@ def oracle(spec):
                   goto=spec.get("goto"), max_pages=spec.get("max_pages"), descriptions=api_descriptions(org))
 
 
-def record(name, plans):
-    task = json.loads((ROOT / "tasks/github" / f"{name}.json").read_text())
+def record(name, plans, tasks="tasks/github", out="data/episodes"):
+    task = json.loads((ROOT / tasks / f"{name}.json").read_text())
     policy = oracle(plans[name])
     with Browser(task["domains"]) as browser:
         browser.open(task["start_url"])
         episode = run(browser, policy, task["instruction"], task["domains"], 40, task["group"], task.get("record_type"))
-    episode["task_file"] = f"tasks/github/{name}.json"
+    episode["task_file"] = f"{tasks}/{name}.json"
     episode["recorder"] = "scripted demonstrator (scripts/demonstrate.py); needs review"
-    save_episode(episode, ROOT / "data/episodes" / f"{name}-001.json")
+    save_episode(episode, ROOT / out / f"{name}-001.json")
     actions = " ".join(s["action"]["type"][0] for s in episode["steps"])
     print(json.dumps({"task": name, "status": episode["status"], "error": episode["error"],
                       "records": len(episode["records"]), "actions": actions, "notes": policy.notes},
@@ -154,9 +271,16 @@ def record(name, plans):
 
 
 if __name__ == "__main__":
-    plans = json.loads((ROOT / "scripts/demonstrations.json").read_text())
-    for name in sys.argv[1:]:
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--tasks", default="tasks/github")
+    parser.add_argument("--plans", default="scripts/demonstrations.json")
+    parser.add_argument("--out", default="data/episodes")
+    parser.add_argument("names", nargs="+")
+    args = parser.parse_args()
+    plans = json.loads((ROOT / args.plans).read_text())
+    for name in args.names:
         try:
-            record(name, plans)
+            record(name, plans, args.tasks, args.out)
         except Exception as exc:
             print(json.dumps({"task": name, "status": "script-error", "error": f"{type(exc).__name__}: {exc}"}), flush=True)

@@ -1,0 +1,13 @@
+{
+  "instruction": "List the first 3 commits shown in the commit history of kakao/khaiii.",
+  "start_url": "https://github.com/kakao/khaiii",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "record_type": "commit",
+  "verify_commits": {
+    "repo": "kakao/khaiii",
+    "count": 3
+  }
+}

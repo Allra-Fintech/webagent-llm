@@ -1,0 +1,9 @@
+{
+  "instruction": "Open pull request #39 of Buzzvil/recovergoroutine.",
+  "start_url": "https://github.com/nuxt/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_url": "https://github\\.com/Buzzvil/recovergoroutine/pull/39"
+}

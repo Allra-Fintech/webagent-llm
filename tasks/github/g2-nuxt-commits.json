@@ -1,0 +1,13 @@
+{
+  "instruction": "List the first 5 commits shown in the commit history of nuxt/nuxt.",
+  "start_url": "https://github.com/nuxt/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "record_type": "commit",
+  "verify_commits": {
+    "repo": "nuxt/nuxt",
+    "count": 5
+  }
+}

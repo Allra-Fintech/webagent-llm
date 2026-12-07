@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the Issues tab of kakao/khaiii.",
+  "start_url": "https://github.com/kakao/khaiii",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github.com/kakao/khaiii/issues/?(\\?.*)?"
+}

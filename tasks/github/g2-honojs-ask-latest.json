@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the tag of the latest release of honojs/hono?",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_answer": [
+    "v4.13.23"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "instruction": "List the open issues of withastro/astro labeled \"- P3: minor bug\". Extract number, title, URL, and state.",
+  "start_url": "https://github.com/withastro/astro/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "record_type": "issue",
+  "expected": [
+    {
+      "url": "https://github.com/withastro/astro/issues/18961",
+      "number": 18961,
+      "title": "Dev toolbar audit: `a11y-no-noninteractive-tabindex` reports `tabindex=\"-1\"`",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/withastro/astro/issues/18955",
+      "number": 18955,
+      "title": "@astrojs/rss: a query string or fragment in an item link gets a trailing slash",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/withastro/astro/issues/18951",
+      "number": 18951,
+      "title": "Astro.cookies drops earlier Set-Cookie headers when the same cookie name uses different path, domain, or partitioned options",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/withastro/astro/issues/18948",
+      "number": 18948,
+      "title": "getStaticPaths params with reserved characters resolve differently in dev and build",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/withastro/astro/issues/18946",
+      "number": 18946,
+      "title": "Prefetch throws when navigator.connection is null (Samsung Internet)",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/withastro/astro/issues/18945",
+      "number": 18945,
+      "title": "@astrojs/node: hashed _astro assets drop immutable Cache-Control on HEAD and 304",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/withastro/astro/issues/18942",
+      "number": 18942,
+      "title": "@astrojs/node staticHeaders: direct .html output paths have no Content-Security-Policy header",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/withastro/astro/issues/18941",
+      "number": 18941,
+      "title": "@astrojs/node staticHeaders: 404 fallback response has no Content-Security-Policy header",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/withastro/astro/issues/18934",
+      "number": 18934,
+      "title": "experimentalReactChildren: hydration error when `&nbsp;` or `&#10;` sits between top-level children",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/withastro/astro/issues/18928",
+      "number": 18928,
+      "title": "experimental.incrementalBuild restores pages linking a deleted stylesheet when CSS is generated after transform (UnoCSS)",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/withastro/astro/issues/18902",
+      "number": 18902,
+      "title": "Any resolved image gets emitted to build output even when unused",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/withastro/astro/issues/18850",
+      "number": 18850,
+      "title": "`astro dev`: a config restart that comes while the dev server is starting leaves it without a content layer",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/withastro/astro/issues/18827",
+      "number": 18827,
+      "title": "@astrojs/vercel: edge Middleware feature makes dynamic endpoints prone to cross-URL leaking of cached content",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/withastro/astro/issues/18812",
+      "number": 18812,
+      "title": "`experimentalReactChildren` drops boolean attributes and makes form fields read-only",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/withastro/astro/issues/18778",
+      "number": 18778,
+      "title": "Production sync overwrites a running dev server's MDX import map",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/withastro/astro/issues/18762",
+      "number": 18762,
+      "title": "SSR builds attribute the union of all site CSS to every route (chunk-level importedCss over-attribution under Rolldown)",
+      "state": "open"
+    }
+  ]
+}

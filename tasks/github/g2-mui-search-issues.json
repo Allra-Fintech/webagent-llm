@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the material-ui repository and open its issues.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_url": "https://github\\.com/mui/material\\-ui/issues/?(\\?.*)?"
+}

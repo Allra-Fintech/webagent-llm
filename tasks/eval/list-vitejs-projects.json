@@ -1,0 +1,28 @@
+{
+  "purpose": "project boards of an org",
+  "instruction": "List the open projects of the vitejs organization.",
+  "start_url": "https://github.com/vitejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "record_type": "project",
+  "expected": [
+    {
+      "url": "https://github.com/orgs/vitejs/projects/1",
+      "number": 1,
+      "name": "Team Board"
+    },
+    {
+      "url": "https://github.com/orgs/vitejs/projects/3",
+      "number": 3,
+      "name": "ecosystem"
+    },
+    {
+      "url": "https://github.com/orgs/vitejs/projects/7",
+      "number": 7,
+      "name": "Epics"
+    }
+  ],
+  "note": "from the projects page on 2026-12-07 (projects v2 need GraphQL with org scope)"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the examples-next-prisma-starter repository on GitHub.",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_url": "https://github\\.com/trpc/examples\\-next\\-prisma\\-starter"
+}

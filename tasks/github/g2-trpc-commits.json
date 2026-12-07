@@ -1,0 +1,13 @@
+{
+  "instruction": "List the first 3 commits shown in the commit history of trpc/trpc.",
+  "start_url": "https://github.com/trpc/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "record_type": "commit",
+  "verify_commits": {
+    "repo": "trpc/trpc",
+    "count": 3
+  }
+}

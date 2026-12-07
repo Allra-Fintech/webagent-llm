@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the tag of the latest release of trpc/trpc?",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_answer": [
+    "v11.36.6"
+  ]
+}

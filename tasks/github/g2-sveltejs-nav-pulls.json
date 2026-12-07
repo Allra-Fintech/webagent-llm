@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request list of sveltejs/svelte.",
+  "start_url": "https://github.com/sveltejs/svelte",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github.com/sveltejs/svelte/pulls/?(\\?.*)?"
+}

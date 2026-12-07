@@ -1,0 +1,11 @@
+{
+  "instruction": "Who authored commit 9b97f53 of jazzband/django-silk?",
+  "start_url": "https://github.com/jazzband/django-silk",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer": [
+    "jezdez"
+  ]
+}

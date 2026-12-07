@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the awesome-banksalad repository and open its issues.",
+  "start_url": "https://github.com/oxc-project/oxc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_url": "https://github\\.com/banksalad/awesome\\-banksalad/issues/?(\\?.*)?"
+}

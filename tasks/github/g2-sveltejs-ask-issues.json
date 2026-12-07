@@ -1,0 +1,9 @@
+{
+  "instruction": "How many open issues does sveltejs/svelte have?",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer_from_page": true
+}

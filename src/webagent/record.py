@@ -63,7 +63,8 @@ class GuidedRecorder:
     def _fill(self):
         target = self._element("Input element ID", FILLABLE)
         text = self._field("Text to type", lambda a: a)
-        return {"type": "fill", "target_id": target, "text": text}
+        submit = self._field("Press Enter after typing? y/n", _yes_no, default="n")
+        return {"type": "fill", "target_id": target, "text": text, "submit": submit}
 
     def _navigate(self):
         def check(url):
@@ -97,6 +98,9 @@ class GuidedRecorder:
         status = status or self._field("Status c/b/f", check, default="c")
         if status == "complete":
             self.say(f"  {len(self.records)} records collected. Finish only after every result page was checked.")
+            answer = self._field("Answer, only if the instruction asks a question (Enter: none)", lambda a: a, default="")
+            if answer:
+                return {"type": "finish", "status": status, "answer": answer}
         return {"type": "finish", "status": status}
 
     def _json(self):

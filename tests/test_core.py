@@ -247,6 +247,23 @@ class OutlineTests(unittest.TestCase):
         self.assertRegex(second[1], r"^\d+\. \[e\d+\] link")                                               # starts at an item
         self.assertTrue(lines[-2].startswith("   "))                                                           # ends after one
 
+    def test_nested_lists(self):
+        # Commits grouped by day: the bare day group is not an item, its commits are.
+        commits = "".join(f'      - listitem [ref=c{i}]:\n        - link "Fix {i}" [ref=e{i}]:\n'
+                          f'          - /url: /o/r/commit/{i}\n' for i in range(3))
+        day = '  - listitem [ref=d{d}]:\n    - heading "Commits on Nov {d}" [level=3] [ref=h{d}]\n    - list [ref=l{d}]:\n'
+        aria = "- main:\n" + "".join(day.format(d=d) + commits.replace("ref=", f"ref=x{d}") for d in range(3))
+        lines = render({"url": "https://github.com/o/r/commits", "aria": aria, "blocked": False})["text"].splitlines()
+        self.assertIn("Commits on Nov 0", lines[0])
+        self.assertEqual(lines[1], '1. [x0e0] link "Fix 0" https://github.com/o/r/commit/0')
+        # Bullets inside a release item stay inside it (folded), not separate items.
+        bullets = "".join(f'      - listitem [ref=b{{i}}x{n}]: note {n}\n' for n in range(5))
+        release = '  - region "v{i}" [ref=r{i}]:\n    - link "v{i}" [ref=e{i}]:\n      - /url: /o/r/releases/tag/v{i}\n    - list:\n'
+        aria = "- main:\n" + "".join((release + bullets).format(i=i) for i in range(3))
+        text = render({"url": "https://github.com/o/r/releases", "aria": aria, "blocked": False})["text"]
+        self.assertEqual([l for l in text.splitlines() if not l.startswith("   ")],
+                         [f'{i + 1}. [e{i}] link "v{i}" https://github.com/o/r/releases/tag/v{i}' for i in range(3)])
+
     def test_collected_links_are_marked(self):
         from webagent.contracts import messages
         observation = render(self.snapshot)
@@ -329,8 +346,8 @@ class RecorderTests(unittest.TestCase):
         recorder, said = self.recorder([
             "x", "c", "e99", "e7", "",                 # bad menu key, unknown ID, then click e7
             "e", "3", "1", "9", "2", "y",              # extract: bad link number, bad description number
-            "f", "e7", "e4", "llm", "n",               # fill: link is not fillable; reject at confirm
-            "d", "", "",                               # finish complete
+            "f", "e7", "e4", "llm", "", "n",           # fill: link is not fillable; no Enter; reject at confirm
+            "d", "", "", "",                           # finish complete, no answer
         ])
         self.assertEqual(recorder.predict([]), {"type": "click", "target_id": "e7"})
         self.assertEqual(recorder.predict([]), {"type": "extract", "records": [{
@@ -373,7 +390,7 @@ class RecorderTests(unittest.TestCase):
     def test_recorded_episode_builds(self):
         from webagent.data import validate_episode
         from webagent.record import GuidedRecorder
-        answers = iter(["c", "e3", "", "j", json.dumps(EXTRACT), "", "d", "", ""])
+        answers = iter(["c", "e3", "", "j", json.dumps(EXTRACT), "", "d", "", "", ""])
         episode = run(FixtureBrowser(), GuidedRecorder(ask=lambda p: next(answers), say=lambda *_: None),
                       "List all public repositories for demo", ["github.com"], group="demo")
         self.assertEqual(episode["status"], "complete", episode["error"])
@@ -418,7 +435,7 @@ class RecordTypeTests(unittest.TestCase):
         with self.assertRaises(ValueError):   # repository schema wants description, not state
             validate_action(self.extract, observation, ["github.com"])
         with self.assertRaisesRegex(ValueError, "Unknown record_type"):
-            validate_action(self.extract, observation, ["github.com"], "commit")
+            validate_action(self.extract, observation, ["github.com"], "nope")
 
     def test_collected_records_are_summarized(self):
         from webagent.contracts import collected_summary
@@ -479,3 +496,66 @@ class RecordTypeTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+GENERIC = """- main:
+  - searchbox "Find a repository" [ref=e1]
+  - link "pallets/ click" [ref=e2]:
+    - /url: /pallets/click
+  - link "Team Board" [ref=e3]:
+    - /url: /orgs/vitejs/projects/1
+  - link "Python 3.11 cleanups (" [ref=e4]:
+    - /url: /pallets/click/commit/08b803cf32ceb2ae6a772c62d5da42757a897d44
+  - link "CHANGES.md" [ref=e5]:
+    - /url: /pallets/click/commit/08b803c#diff-d975bf659606195d2165918f93e1cf680ef68ea3c9cab994f033705fea8238b2
+"""
+
+
+class GenericActionTests(unittest.TestCase):
+    observation = render({"url": "https://github.com/search?q=click", "aria": GENERIC, "blocked": False})
+    domains = ["github.com"]
+
+    def check(self, action, record_type=None):
+        return validate_action(action, self.observation, self.domains, record_type)
+
+    def test_fill_requires_boolean_submit(self):
+        self.check({"type": "fill", "target_id": "e1", "text": "click", "submit": True})
+        for bad in ({"type": "fill", "target_id": "e1", "text": "click"},
+                    {"type": "fill", "target_id": "e1", "text": "click", "submit": "yes"}):
+            with self.assertRaises(ValueError, msg=bad):
+                self.check(bad)
+
+    def test_finish_answer_only_on_complete(self):
+        self.check({"type": "finish", "status": "complete", "answer": "76 open issues"})
+        for bad in ({"type": "finish", "status": "failed", "answer": "x"},
+                    {"type": "finish", "status": "complete", "answer": " "},
+                    {"type": "finish", "status": "complete", "answer": None},
+                    {"type": "finish", "status": "complete", "note": "x"}):
+            with self.assertRaises(ValueError, msg=bad):
+                self.check(bad)
+
+    def test_navigate_to_current_url_is_rejected(self):
+        with self.assertRaisesRegex(ValueError, "Already on this URL"):
+            self.check({"type": "navigate", "url": "https://github.com/search?q=click"})
+        self.check({"type": "navigate", "url": "https://github.com/pricing"})
+
+    def test_new_record_types(self):
+        def one(ref, record_type, **model):
+            return resolve_records({"type": "extract", "records": [dict(ref=ref, **model)]},
+                                   self.observation, self.domains, record_type)[0]
+        self.assertEqual(one("e2", None, description=None)["name"], "click")  # from the URL, not "pallets/ click"
+        with self.assertRaisesRegex(ValueError, "not a repository link"):
+            one("e3", None, description=None)                                    # a project board is no repository
+        self.assertEqual({k: one("e3", "project")[k] for k in ("number", "name")}, {"number": 1, "name": "Team Board"})
+        commit = one("e4", "commit")
+        self.assertEqual((commit["sha"][:7], commit["title"]), ("08b803c", "Python 3.11 cleanups"))
+        self.assertEqual(one("e5", "changed_file")["name"], "CHANGES.md")
+        with self.assertRaises(ValueError):
+            one("e2", "changed_file")
+        self.assertEqual(score_records([commit], [dict(commit, title="Python 3.11 cleanups (#3921)")], "commit")["exact_records"], True)
+
+    def test_legacy_fill_gets_submit_false(self):
+        from webagent.legacy import upgrade
+        episode = {"version": 3, "steps": [{"action": {"type": "fill", "target_id": "e1", "text": "x"}}]}
+        self.assertEqual(upgrade(episode)["steps"][0]["action"]["submit"], False)
+        self.assertNotIn("submit", episode["steps"][0]["action"])                # stored episode untouched

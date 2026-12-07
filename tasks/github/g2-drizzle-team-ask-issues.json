@@ -1,0 +1,9 @@
+{
+  "instruction": "What is the number of open issues in drizzle-team/drizzle-orm?",
+  "start_url": "https://github.com/drizzle-team",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_answer_from_page": true
+}

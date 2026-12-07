@@ -1,0 +1,10 @@
+{
+  "purpose": "navigate: repository tab",
+  "instruction": "Open the issues of pallets/click.",
+  "start_url": "https://github.com/pallets/click",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/pallets/click/issues/?(\\?.*)?"
+}

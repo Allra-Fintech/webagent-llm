@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the latest release of kakao/khaiii.",
+  "start_url": "https://github.com/kakao/khaiii",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github\\.com/kakao/khaiii/releases/tag/v0\\.4"
+}

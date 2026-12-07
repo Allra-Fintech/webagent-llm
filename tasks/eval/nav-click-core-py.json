@@ -1,0 +1,10 @@
+{
+  "purpose": "navigate: folders down to a file",
+  "instruction": "Open the file src/click/core.py in pallets/click.",
+  "start_url": "https://github.com/pallets/click",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/pallets/click/blob/[^/]+/src/click/core\\.py"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Go to the black repository.",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_url": "https://github\\.com/psf/black"
+}

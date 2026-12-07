@@ -1,0 +1,9 @@
+{
+  "instruction": "Open pull request #50180 of oven-sh/bun.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_url": "https://github\\.com/oven\\-sh/bun/pull/50180"
+}

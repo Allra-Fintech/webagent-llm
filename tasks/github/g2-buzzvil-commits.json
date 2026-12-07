@@ -1,0 +1,13 @@
+{
+  "instruction": "List the first 8 commits shown in the commit history of Buzzvil/recovergoroutine.",
+  "start_url": "https://github.com/Buzzvil/recovergoroutine",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "record_type": "commit",
+  "verify_commits": {
+    "repo": "Buzzvil/recovergoroutine",
+    "count": 8
+  }
+}

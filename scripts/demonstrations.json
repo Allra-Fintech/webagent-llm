@@ -2256,5 +2256,4982 @@
    "nestjs-"
   ],
   "nav": true
+ },
+ "g2-banksalad-nav-issues": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/banksalad/awesome-banksalad/issues"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-banksalad-nav-pull": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/banksalad/awesome-banksalad/pull/8"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-banksalad-search-repo": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=AXSnapshot&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/banksalad/AXSnapshot"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-banksalad-search-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=awesome-banksalad&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/banksalad/awesome\\-banksalad"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/banksalad/awesome\\-banksalad/issues"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-banksalad-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/banksalad/awesome-banksalad/commits/master/?"
+    }
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/banksalad/awesome-banksalad/commit/[0-9a-f]{40}"
+    },
+    "limit": 3
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "commit"
+ },
+ "g2-banksalad-ask-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/banksalad/awesome-banksalad"
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Issues \\(([\\d.,]+k?)\\)\""
+   }
+  ]
+ },
+ "g2-banksalad-ask-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/banksalad/awesome-banksalad/issues/2"
+   },
+   {
+    "op": "finish",
+    "answer": "khg0712 opened it. Title: do things that don't scale의 한글 번역글을 함께 올려주시길 요청드립니다.",
+    "evidence": [
+     "khg0712",
+     "do things that don't scale의 한글 번역글을 함께 올려주시길 요청드립니다."
+    ]
+   }
+  ]
+ },
+ "g2-biomejs-nav-issues": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/biomejs/biome/issues"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-biomejs-nav-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/biomejs/biome/commits/main/?"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-biomejs-nav-file": {
+  "steps": [
+   {
+    "op": "walk",
+    "url": "https://github.com/biomejs/biome/blob/main/crates/biome_aria_metadata/README.md"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-biomejs-nav-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/biome/issues/13666"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-biomejs-nav-latest": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/biome/releases/tag/%40biomejs/biome%402\\.6\\.10"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-biomejs-search-repo": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=biome&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/biome"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-biomejs-search-releases": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=gritql&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/gritql"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/gritql/releases"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-biomejs-label-issues": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open label:A-Type-Inference",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/biomejs/biome/issues/\\d+"
+    },
+    "state": "open",
+    "pages": 3
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "issue"
+ },
+ "g2-biomejs-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/biomejs/biome/commits/main/?"
+    }
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/biomejs/biome/commit/[0-9a-f]{40}"
+    },
+    "limit": 3
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "commit"
+ },
+ "g2-biomejs-commit-files": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/biome/commit/0ccda56"
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": ".*#diff-[0-9a-f]{64}"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "changed_file"
+ },
+ "g2-biomejs-ask-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/biome"
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Issues \\(([\\d.,]+k?)\\)\""
+   }
+  ]
+ },
+ "g2-biomejs-ask-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/biome/issues/13666"
+   },
+   {
+    "op": "finish",
+    "answer": "ericdew opened it. Title: noUndeclaredDependencies reports @biomejs/runtime/plugin in a JS plugin",
+    "evidence": [
+     "ericdew",
+     "noUndeclaredDependencies reports @biomejs/runtime/plugin in a JS plugin"
+    ]
+   }
+  ]
+ },
+ "g2-biomejs-ask-author": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/biome/commit/0ccda56"
+   },
+   {
+    "op": "finish",
+    "answer": "jaeminbird",
+    "evidence": [
+     "jaeminbird"
+    ]
+   }
+  ]
+ },
+ "g2-biomejs-ask-latest": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/biome"
+   },
+   {
+    "op": "finish",
+    "answer": "@biomejs/biome@2.6.10",
+    "evidence": [
+     "@biomejs/biome@2.6.10"
+    ]
+   }
+  ]
+ },
+ "g2-buzzvil-nav-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/Buzzvil/recovergoroutine/commits/main/?"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-buzzvil-nav-releases": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/Buzzvil/recovergoroutine/releases"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-buzzvil-nav-file": {
+  "steps": [
+   {
+    "op": "walk",
+    "url": "https://github.com/Buzzvil/recovergoroutine/blob/main/test/src/faildata/failcode.go"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-buzzvil-nav-pull": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/recovergoroutine/pull/39"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-buzzvil-nav-latest": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/Buzzvil/recovergoroutine/releases/tag/v0\\.5\\.0"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-buzzvil-search-repo": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=recovergoroutine&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/Buzzvil/recovergoroutine"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-buzzvil-search-releases": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=buzz-sdk-samples&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/Buzzvil/buzz\\-sdk\\-samples"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/Buzzvil/buzz\\-sdk\\-samples/releases"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-buzzvil-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/Buzzvil/recovergoroutine/commits/main/?"
+    }
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/Buzzvil/recovergoroutine/commit/[0-9a-f]{40}"
+    },
+    "limit": 8
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "commit"
+ },
+ "g2-buzzvil-commit-files": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/recovergoroutine/commit/6a35177"
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": ".*#diff-[0-9a-f]{64}"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "changed_file"
+ },
+ "g2-buzzvil-ask-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/recovergoroutine"
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Issues \\(([\\d.,]+k?)\\)\""
+   }
+  ]
+ },
+ "g2-buzzvil-ask-author": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/recovergoroutine/commit/6a35177"
+   },
+   {
+    "op": "finish",
+    "answer": "dc7303",
+    "evidence": [
+     "dc7303"
+    ]
+   }
+  ]
+ },
+ "g2-buzzvil-ask-latest": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/recovergoroutine"
+   },
+   {
+    "op": "finish",
+    "answer": "v0.5.0",
+    "evidence": [
+     "v0.5.0"
+    ]
+   }
+  ]
+ },
+ "g2-charmbracelet-nav-releases": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/charmbracelet/bubbletea/releases"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-charmbracelet-nav-issues": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/charmbracelet/bubbletea/issues"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-charmbracelet-nav-file": {
+  "steps": [
+   {
+    "op": "walk",
+    "url": "https://github.com/charmbracelet/bubbletea/blob/main/examples/altscreen-toggle/main.go"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-charmbracelet-nav-pull": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/bubbletea/pull/1925"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-charmbracelet-nav-latest": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/bubbletea/releases/tag/v2\\.2\\.0"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-charmbracelet-search-repo": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=crush&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/crush"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-charmbracelet-search-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=bubbletea&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/bubbletea"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/bubbletea/issues"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-charmbracelet-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/charmbracelet/bubbletea/commits/main/?"
+    }
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/charmbracelet/bubbletea/commit/[0-9a-f]{40}"
+    },
+    "limit": 3
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "commit"
+ },
+ "g2-charmbracelet-commit-files": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/bubbletea/commit/b62970d"
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": ".*#diff-[0-9a-f]{64}"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "changed_file"
+ },
+ "g2-charmbracelet-ask-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/bubbletea"
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Issues \\(([\\d.,]+k?)\\)\""
+   }
+  ]
+ },
+ "g2-charmbracelet-ask-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/bubbletea/issues/1923"
+   },
+   {
+    "op": "finish",
+    "answer": "hk9890 opened it. Title: Kill races with the event loop while an Exec command runs",
+    "evidence": [
+     "hk9890",
+     "Kill races with the event loop while an Exec command runs"
+    ]
+   }
+  ]
+ },
+ "g2-charmbracelet-ask-author": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/bubbletea/commit/b62970d"
+   },
+   {
+    "op": "finish",
+    "answer": "andrinoff",
+    "evidence": [
+     "andrinoff"
+    ]
+   }
+  ]
+ },
+ "g2-charmbracelet-ask-latest": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/bubbletea"
+   },
+   {
+    "op": "finish",
+    "answer": "v2.2.0",
+    "evidence": [
+     "v2.2.0"
+    ]
+   }
+  ]
+ },
+ "g2-drizzle-team-nav-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/drizzle-team/drizzle-orm/commits/main/?"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-drizzle-team-nav-releases": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/drizzle-team/drizzle-orm/releases"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-drizzle-team-nav-file": {
+  "steps": [
+   {
+    "op": "walk",
+    "url": "https://github.com/drizzle-team/drizzle-orm/blob/main/changelogs/drizzle-kit/0.31.3.md"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-drizzle-team-nav-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/drizzle-orm/issues/6791"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-drizzle-team-nav-latest": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/drizzle\\-orm/releases/tag/0\\.45\\.4"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-drizzle-team-search-repo": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=drizzle-orm&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/drizzle\\-orm"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-drizzle-team-search-releases": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=brocli&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/brocli"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/brocli/releases"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-drizzle-team-label-issues": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open label:bug/fixed-in-beta",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/drizzle-team/drizzle-orm/issues/\\d+"
+    },
+    "state": "open",
+    "pages": 3
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "issue"
+ },
+ "g2-drizzle-team-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/drizzle-team/drizzle-orm/commits/main/?"
+    }
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/drizzle-team/drizzle-orm/commit/[0-9a-f]{40}"
+    },
+    "limit": 10
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "commit"
+ },
+ "g2-drizzle-team-commit-files": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/drizzle-orm/commit/9693018"
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": ".*#diff-[0-9a-f]{64}"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "changed_file"
+ },
+ "g2-drizzle-team-ask-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/drizzle-orm"
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Issues \\(([\\d.,]+k?)\\)\""
+   }
+  ]
+ },
+ "g2-drizzle-team-ask-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/drizzle-orm/issues/6791"
+   },
+   {
+    "op": "finish",
+    "answer": "artile opened it. Title: [FEATURE]: Effect drivers: opt-in Schema decoding of query rows",
+    "evidence": [
+     "artile",
+     "[FEATURE]: Effect drivers: opt-in Schema decoding of query rows"
+    ]
+   }
+  ]
+ },
+ "g2-drizzle-team-ask-author": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/drizzle-orm/commit/9693018"
+   },
+   {
+    "op": "finish",
+    "answer": "dankochetov",
+    "evidence": [
+     "dankochetov"
+    ]
+   }
+  ]
+ },
+ "g2-drizzle-team-ask-latest": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/drizzle-orm"
+   },
+   {
+    "op": "finish",
+    "answer": "0.45.4",
+    "evidence": [
+     "0.45.4"
+    ]
+   }
+  ]
+ },
+ "g2-encode-nav-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/encode/django-rest-framework/commits/main/?"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-encode-nav-releases": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/encode/django-rest-framework/releases"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-encode-nav-file": {
+  "steps": [
+   {
+    "op": "walk",
+    "url": "https://github.com/encode/django-rest-framework/blob/main/docs/api-guide/testing.md"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-encode-nav-pull": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/django-rest-framework/pull/10127"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-encode-nav-latest": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/django\\-rest\\-framework/releases/tag/3\\.18\\.3"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-encode-search-repo": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=django-rest-framework&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/django\\-rest\\-framework"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-encode-search-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=httpx&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/httpx"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/httpx/issues"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-encode-label-issues": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open label:Enhancement",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/encode/django-rest-framework/issues/\\d+"
+    },
+    "state": "open",
+    "pages": 3
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "issue"
+ },
+ "g2-encode-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/encode/django-rest-framework/commits/main/?"
+    }
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/encode/django-rest-framework/commit/[0-9a-f]{40}"
+    },
+    "limit": 8
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "commit"
+ },
+ "g2-encode-commit-files": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/django-rest-framework/commit/4819109"
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": ".*#diff-[0-9a-f]{64}"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "changed_file"
+ },
+ "g2-encode-ask-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/django-rest-framework"
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Issues \\(([\\d.,]+k?)\\)\""
+   }
+  ]
+ },
+ "g2-encode-ask-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/django-rest-framework/issues/9747"
+   },
+   {
+    "op": "finish",
+    "answer": "rtpg opened it. Title: a viewset's action list gets \"head\" added to it, but only after being called at least once",
+    "evidence": [
+     "rtpg",
+     "a viewset's action list gets \"head\" added to it, but only after being called at least once"
+    ]
+   }
+  ]
+ },
+ "g2-encode-ask-author": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/django-rest-framework/commit/4819109"
+   },
+   {
+    "op": "finish",
+    "answer": "SIVA-RAJA",
+    "evidence": [
+     "SIVA-RAJA"
+    ]
+   }
+  ]
+ },
+ "g2-encode-ask-latest": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/django-rest-framework"
+   },
+   {
+    "op": "finish",
+    "answer": "3.18.3",
+    "evidence": [
+     "3.18.3"
+    ]
+   }
+  ]
+ },
+ "g2-fastapi-nav-releases": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/fastapi/fastapi/releases"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-fastapi-nav-issues": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/fastapi/fastapi/issues"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-fastapi-nav-file": {
+  "steps": [
+   {
+    "op": "walk",
+    "url": "https://github.com/fastapi/fastapi/blob/master/docs/en/docs/editor-support.md"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-fastapi-nav-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/fastapi/issues/10370"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-fastapi-nav-latest": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/fastapi/releases/tag/0\\.165\\.2"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-fastapi-search-repo": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=full-stack-fastapi-template&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/full\\-stack\\-fastapi\\-template"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-fastapi-search-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=fastapi&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/fastapi"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/fastapi/issues"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-fastapi-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/fastapi/fastapi/commits/master/?"
+    }
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/fastapi/fastapi/commit/[0-9a-f]{40}"
+    },
+    "limit": 8
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "commit"
+ },
+ "g2-fastapi-commit-files": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/fastapi/commit/2792134"
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": ".*#diff-[0-9a-f]{64}"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "changed_file"
+ },
+ "g2-fastapi-ask-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/fastapi"
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Issues \\(([\\d.,]+k?)\\)\""
+   }
+  ]
+ },
+ "g2-fastapi-ask-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/fastapi/issues/10370"
+   },
+   {
+    "op": "finish",
+    "answer": "tiangolo opened it. Title: 🚀 Roadmap",
+    "evidence": [
+     "tiangolo",
+     "🚀 Roadmap"
+    ]
+   }
+  ]
+ },
+ "g2-fastapi-ask-author": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/fastapi/commit/2792134"
+   },
+   {
+    "op": "finish",
+    "answer": "tiangolo",
+    "evidence": [
+     "tiangolo"
+    ]
+   }
+  ]
+ },
+ "g2-fastapi-ask-latest": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/fastapi"
+   },
+   {
+    "op": "finish",
+    "answer": "0.165.2",
+    "evidence": [
+     "0.165.2"
+    ]
+   }
+  ]
+ },
+ "g2-honojs-nav-issues": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/honojs/hono/issues"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-honojs-nav-pulls": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/honojs/hono/pulls"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-honojs-nav-file": {
+  "steps": [
+   {
+    "op": "walk",
+    "url": "https://github.com/honojs/hono/blob/main/adapters/aws-lambda/src/handler.test.ts"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-honojs-nav-pull": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/hono/pull/5703"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-honojs-nav-latest": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/hono/releases/tag/v4\\.13\\.23"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-honojs-search-repo": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=honox&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/honox"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-honojs-search-releases": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=hono&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/hono"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/hono/releases"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-honojs-label-issues": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open label:v5",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/honojs/hono/issues/\\d+"
+    },
+    "state": "open",
+    "pages": 3
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "issue"
+ },
+ "g2-honojs-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/honojs/hono/commits/main/?"
+    }
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/honojs/hono/commit/[0-9a-f]{40}"
+    },
+    "limit": 3
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "commit"
+ },
+ "g2-honojs-commit-files": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/hono/commit/19069e7"
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": ".*#diff-[0-9a-f]{64}"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "changed_file"
+ },
+ "g2-honojs-ask-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/hono"
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Issues \\(([\\d.,]+k?)\\)\""
+   }
+  ]
+ },
+ "g2-honojs-ask-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/hono/issues/5701"
+   },
+   {
+    "op": "finish",
+    "answer": "tosuke opened it. Title: app.use() with a greedy regex param silently drops subsequently registered greedy routes on RegExpRouter",
+    "evidence": [
+     "tosuke",
+     "app.use() with a greedy regex param silently drops subsequently registered greedy routes on RegExpRouter"
+    ]
+   }
+  ]
+ },
+ "g2-honojs-ask-author": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/hono/commit/19069e7"
+   },
+   {
+    "op": "finish",
+    "answer": "yusukebe",
+    "evidence": [
+     "yusukebe"
+    ]
+   }
+  ]
+ },
+ "g2-honojs-ask-latest": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/hono"
+   },
+   {
+    "op": "finish",
+    "answer": "v4.13.23",
+    "evidence": [
+     "v4.13.23"
+    ]
+   }
+  ]
+ },
+ "g2-hyperconnect-nav-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/hyperconnect/TC-ResNet/commits/master/?"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-hyperconnect-nav-file": {
+  "steps": [
+   {
+    "op": "walk",
+    "url": "https://github.com/hyperconnect/TC-ResNet/blob/master/scripts/commands/TCResNet2D8Model-1.0_mfcc_40_3010_0.001_mom_l1.sh"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-hyperconnect-nav-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/TC-ResNet/issues/36"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-hyperconnect-search-repo": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=TC-ResNet&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/hyperconnect/TC\\-ResNet"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-hyperconnect-search-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=MMNet&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/hyperconnect/MMNet"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/hyperconnect/MMNet/issues"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-hyperconnect-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/hyperconnect/TC-ResNet/commits/master/?"
+    }
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/hyperconnect/TC-ResNet/commit/[0-9a-f]{40}"
+    },
+    "limit": 5
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "commit"
+ },
+ "g2-hyperconnect-commit-files": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/TC-ResNet/commit/2f48db4"
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": ".*#diff-[0-9a-f]{64}"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "changed_file"
+ },
+ "g2-hyperconnect-ask-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/TC-ResNet"
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Issues \\(([\\d.,]+k?)\\)\""
+   }
+  ]
+ },
+ "g2-hyperconnect-ask-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/TC-ResNet/issues/36"
+   },
+   {
+    "op": "finish",
+    "answer": "fanfanfan-hff opened it. Title: how do you calculate the flops?",
+    "evidence": [
+     "fanfanfan-hff",
+     "how do you calculate the flops?"
+    ]
+   }
+  ]
+ },
+ "g2-hyperconnect-ask-author": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/TC-ResNet/commit/2f48db4"
+   },
+   {
+    "op": "finish",
+    "answer": "beomjunshin-ben",
+    "evidence": [
+     "beomjunshin-ben"
+    ]
+   }
+  ]
+ },
+ "g2-jazzband-nav-pulls": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/jazzband/django-silk/pulls"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-jazzband-nav-issues": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/jazzband/django-silk/issues"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-jazzband-nav-file": {
+  "steps": [
+   {
+    "op": "walk",
+    "url": "https://github.com/jazzband/django-silk/blob/master/project/example_app/migrations/0003_blind_unique_name_if_provided.py"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-jazzband-nav-pull": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-silk/pull/938"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-jazzband-nav-latest": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/django\\-silk/releases/tag/5\\.6\\.0"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-jazzband-search-repo": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=django-silk&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/django\\-silk"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-jazzband-search-releases": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=tablib&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/tablib"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/tablib/releases"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-jazzband-label-issues": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open label:bug",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/jazzband/django-silk/issues/\\d+"
+    },
+    "state": "open",
+    "pages": 3
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "issue"
+ },
+ "g2-jazzband-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/jazzband/django-silk/commits/master/?"
+    }
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/jazzband/django-silk/commit/[0-9a-f]{40}"
+    },
+    "limit": 5
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "commit"
+ },
+ "g2-jazzband-commit-files": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-silk/commit/9b97f53"
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": ".*#diff-[0-9a-f]{64}"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "changed_file"
+ },
+ "g2-jazzband-ask-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-silk"
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Issues \\(([\\d.,]+k?)\\)\""
+   }
+  ]
+ },
+ "g2-jazzband-ask-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-silk/issues/913"
+   },
+   {
+    "op": "finish",
+    "answer": "albertyw opened it. Title: Add type annotations",
+    "evidence": [
+     "albertyw",
+     "Add type annotations"
+    ]
+   }
+  ]
+ },
+ "g2-jazzband-ask-author": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-silk/commit/9b97f53"
+   },
+   {
+    "op": "finish",
+    "answer": "jezdez",
+    "evidence": [
+     "jezdez"
+    ]
+   }
+  ]
+ },
+ "g2-jazzband-ask-latest": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-silk"
+   },
+   {
+    "op": "finish",
+    "answer": "5.6.0",
+    "evidence": [
+     "5.6.0"
+    ]
+   }
+  ]
+ },
+ "g2-kakao-nav-releases": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/kakao/khaiii/releases"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-kakao-nav-issues": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/kakao/khaiii/issues"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-kakao-nav-file": {
+  "steps": [
+   {
+    "op": "walk",
+    "url": "https://github.com/kakao/khaiii/blob/master/rsc/src/restore.dic"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-kakao-nav-pull": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/khaiii/pull/130"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-kakao-nav-latest": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/kakao/khaiii/releases/tag/v0\\.4"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-kakao-search-repo": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=khaiii&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/kakao/khaiii"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-kakao-search-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=n2&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/kakao/n2"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/kakao/n2/issues"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-kakao-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/kakao/khaiii/commits/master/?"
+    }
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/kakao/khaiii/commit/[0-9a-f]{40}"
+    },
+    "limit": 3
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "commit"
+ },
+ "g2-kakao-ask-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/khaiii"
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Issues \\(([\\d.,]+k?)\\)\""
+   }
+  ]
+ },
+ "g2-kakao-ask-latest": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/khaiii"
+   },
+   {
+    "op": "finish",
+    "answer": "v0.4",
+    "evidence": [
+     "v0.4"
+    ]
+   }
+  ]
+ },
+ "g2-mui-nav-pulls": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/mui/material-ui/pulls"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-mui-nav-issues": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/mui/material-ui/issues"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-mui-nav-file": {
+  "steps": [
+   {
+    "op": "walk",
+    "url": "https://github.com/mui/material-ui/blob/master/docs/data/careers/designer.md"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-mui-nav-pull": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/material-ui/pull/49992"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-mui-nav-latest": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/material\\-ui/releases/tag/v9\\.6\\.0"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-mui-search-repo": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=base-ui&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/base\\-ui"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-mui-search-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=material-ui&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/material\\-ui"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/material\\-ui/issues"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-mui-label-issues": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open label:\"status: waiting for maintainer\"",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/mui/material-ui/issues/\\d+"
+    },
+    "state": "open",
+    "pages": 3
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "issue"
+ },
+ "g2-mui-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/mui/material-ui/commits/master/?"
+    }
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/mui/material-ui/commit/[0-9a-f]{40}"
+    },
+    "limit": 5
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "commit"
+ },
+ "g2-mui-commit-files": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/material-ui/commit/bbbb409"
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": ".*#diff-[0-9a-f]{64}"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "changed_file"
+ },
+ "g2-mui-ask-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/material-ui"
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Issues \\(([\\d.,]+k?)\\)\""
+   }
+  ]
+ },
+ "g2-mui-ask-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/material-ui/issues/49970"
+   },
+   {
+    "op": "finish",
+    "answer": "navot-tomorrow opened it. Title: [slider] onChange throws \"Failed to construct 'TextEvent': Illegal constructor\" when the event can't be re-constructed",
+    "evidence": [
+     "navot-tomorrow",
+     "[slider] onChange throws \"Failed to construct 'TextEvent': Illegal constructor\" when the event can't be re-constructed"
+    ]
+   }
+  ]
+ },
+ "g2-mui-ask-author": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/material-ui/commit/bbbb409"
+   },
+   {
+    "op": "finish",
+    "answer": "GamerDubz",
+    "evidence": [
+     "GamerDubz"
+    ]
+   }
+  ]
+ },
+ "g2-mui-ask-latest": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/material-ui"
+   },
+   {
+    "op": "finish",
+    "answer": "v9.6.0",
+    "evidence": [
+     "v9.6.0"
+    ]
+   }
+  ]
+ },
+ "g2-nuxt-nav-releases": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/nuxt/nuxt/releases"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-nuxt-nav-issues": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/nuxt/nuxt/issues"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-nuxt-nav-file": {
+  "steps": [
+   {
+    "op": "walk",
+    "url": "https://github.com/nuxt/nuxt/blob/main/bench/suites/client.ts"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-nuxt-nav-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/nuxt/issues/37412"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-nuxt-nav-latest": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/nuxt/releases/tag/v4\\.7\\.1"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-nuxt-search-repo": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=nuxt&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/nuxt"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-nuxt-search-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=ui&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/ui"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/ui/issues"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-nuxt-label-issues": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open label:\"🛠️ dx\"",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/nuxt/nuxt/issues/\\d+"
+    },
+    "state": "open",
+    "pages": 3
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "issue"
+ },
+ "g2-nuxt-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/nuxt/nuxt/commits/main/?"
+    }
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/nuxt/nuxt/commit/[0-9a-f]{40}"
+    },
+    "limit": 5
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "commit"
+ },
+ "g2-nuxt-commit-files": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/nuxt/commit/c36e315"
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": ".*#diff-[0-9a-f]{64}"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "changed_file"
+ },
+ "g2-nuxt-ask-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/nuxt"
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Issues \\(([\\d.,]+k?)\\)\""
+   }
+  ]
+ },
+ "g2-nuxt-ask-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/nuxt/issues/37412"
+   },
+   {
+    "op": "finish",
+    "answer": "Tortleya opened it. Title: `DevOnlyPlugin` regex silently deletes production markup after `<DevOnly />` and breaks on nested, commented, or `<script>` tags",
+    "evidence": [
+     "Tortleya",
+     "`DevOnlyPlugin` regex silently deletes production markup after `<DevOnly />` and breaks on nested, commented, or `<script>` tags"
+    ]
+   }
+  ]
+ },
+ "g2-nuxt-ask-author": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/nuxt/commit/c36e315"
+   },
+   {
+    "op": "finish",
+    "answer": "danielroe",
+    "evidence": [
+     "danielroe"
+    ]
+   }
+  ]
+ },
+ "g2-nuxt-ask-latest": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/nuxt"
+   },
+   {
+    "op": "finish",
+    "answer": "v4.7.1",
+    "evidence": [
+     "v4.7.1"
+    ]
+   }
+  ]
+ },
+ "g2-oven-sh-nav-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/oven-sh/bun/commits/main/?"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-oven-sh-nav-releases": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/oven-sh/bun/releases"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-oven-sh-nav-file": {
+  "steps": [
+   {
+    "op": "walk",
+    "url": "https://github.com/oven-sh/bun/blob/main/bench/copyfile/fallback-rw-loop.mjs"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-oven-sh-nav-pull": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/bun/pull/50180"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-oven-sh-nav-latest": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/bun/releases/tag/bun\\-v1\\.4\\.5"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-oven-sh-search-repo": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=bun&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/bun"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-oven-sh-search-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=awesome-bun&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/awesome\\-bun"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/awesome\\-bun/issues"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-oven-sh-label-issues": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open label:bun.js",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/oven-sh/bun/issues/\\d+"
+    },
+    "state": "open",
+    "pages": 3
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "issue"
+ },
+ "g2-oven-sh-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/oven-sh/bun/commits/main/?"
+    }
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/oven-sh/bun/commit/[0-9a-f]{40}"
+    },
+    "limit": 10
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "commit"
+ },
+ "g2-oven-sh-commit-files": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/bun/commit/ed56bb9"
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": ".*#diff-[0-9a-f]{64}"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "changed_file"
+ },
+ "g2-oven-sh-ask-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/bun"
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Issues \\(([\\d.,]+k?)\\)\""
+   }
+  ]
+ },
+ "g2-oven-sh-ask-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/bun/issues/50175"
+   },
+   {
+    "op": "finish",
+    "answer": "jablonski opened it. Title: Bun.build: loader: { \".woff2\": \"file\" } is ignored for CSS url(), so small assets are always inlined as base64",
+    "evidence": [
+     "jablonski",
+     "Bun.build: loader: { \".woff2\": \"file\" } is ignored for CSS url(), so small assets are always inlined as base64"
+    ]
+   }
+  ]
+ },
+ "g2-oven-sh-ask-author": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/bun/commit/ed56bb9"
+   },
+   {
+    "op": "finish",
+    "answer": "sosukesuzuki",
+    "evidence": [
+     "sosukesuzuki"
+    ]
+   }
+  ]
+ },
+ "g2-oven-sh-ask-latest": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/bun"
+   },
+   {
+    "op": "finish",
+    "answer": "bun-v1.4.5",
+    "evidence": [
+     "bun-v1.4.5"
+    ]
+   }
+  ]
+ },
+ "g2-oxc-project-nav-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/oxc-project/oxc/commits/main/?"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-oxc-project-nav-releases": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/oxc-project/oxc/releases"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-oxc-project-nav-file": {
+  "steps": [
+   {
+    "op": "walk",
+    "url": "https://github.com/oxc-project/oxc/blob/main/apps/oxlint/conformance/.gitignore"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-oxc-project-nav-pull": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc/pull/30905"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-oxc-project-nav-latest": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/oxc/releases/tag/oxlint_v1\\.96\\.0"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-oxc-project-search-repo": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=oxc&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/oxc"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-oxc-project-search-releases": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=tsrs&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/tsrs"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/tsrs/releases"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-oxc-project-label-issues": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open label:\"triage: fix verified\"",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/oxc-project/oxc/issues/\\d+"
+    },
+    "state": "open",
+    "pages": 3
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "issue"
+ },
+ "g2-oxc-project-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/oxc-project/oxc/commits/main/?"
+    }
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/oxc-project/oxc/commit/[0-9a-f]{40}"
+    },
+    "limit": 3
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "commit"
+ },
+ "g2-oxc-project-commit-files": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc/commit/34b7ba1"
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": ".*#diff-[0-9a-f]{64}"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "changed_file"
+ },
+ "g2-oxc-project-ask-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc"
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Issues \\(([\\d.,]+k?)\\)\""
+   }
+  ]
+ },
+ "g2-oxc-project-ask-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc/issues/30900"
+   },
+   {
+    "op": "finish",
+    "answer": "AmeroHan opened it. Title: linter: no error reported when dependency uses APIs not covered by importer's tsconfig `compilerOptions.lib`",
+    "evidence": [
+     "AmeroHan",
+     "linter: no error reported when dependency uses APIs not covered by importer's tsconfig `compilerOptions.lib`"
+    ]
+   }
+  ]
+ },
+ "g2-oxc-project-ask-author": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc/commit/34b7ba1"
+   },
+   {
+    "op": "finish",
+    "answer": "leaysgur",
+    "evidence": [
+     "leaysgur"
+    ]
+   }
+  ]
+ },
+ "g2-oxc-project-ask-latest": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc"
+   },
+   {
+    "op": "finish",
+    "answer": "oxlint_v1.96.0",
+    "evidence": [
+     "oxlint_v1.96.0"
+    ]
+   }
+  ]
+ },
+ "g2-psf-nav-pulls": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/psf/requests/pulls"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-psf-nav-releases": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/psf/requests/releases"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-psf-nav-file": {
+  "steps": [
+   {
+    "op": "walk",
+    "url": "https://github.com/psf/requests/blob/main/docs/user/authentication.rst"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-psf-nav-pull": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/requests/pull/7640"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-psf-nav-latest": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/requests/releases/tag/v2\\.34\\.2"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-psf-search-repo": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=black&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/black"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-psf-search-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=requests&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/requests"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/requests/issues"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-psf-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/psf/requests/commits/main/?"
+    }
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/psf/requests/commit/[0-9a-f]{40}"
+    },
+    "limit": 8
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "commit"
+ },
+ "g2-psf-commit-files": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/requests/commit/3c7baaa"
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": ".*#diff-[0-9a-f]{64}"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "changed_file"
+ },
+ "g2-psf-ask-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/requests"
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Issues \\(([\\d.,]+k?)\\)\""
+   }
+  ]
+ },
+ "g2-psf-ask-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/requests/issues/7659"
+   },
+   {
+    "op": "finish",
+    "answer": "pranav256 opened it. Title: Incorrect Content-Length for typed memoryview request bodies",
+    "evidence": [
+     "pranav256",
+     "Incorrect Content-Length for typed memoryview request bodies"
+    ]
+   }
+  ]
+ },
+ "g2-psf-ask-author": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/requests/commit/3c7baaa"
+   },
+   {
+    "op": "finish",
+    "answer": "dependabot[bot]",
+    "evidence": [
+     "dependabot[bot]"
+    ]
+   }
+  ]
+ },
+ "g2-psf-ask-latest": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/requests"
+   },
+   {
+    "op": "finish",
+    "answer": "v2.34.2",
+    "evidence": [
+     "v2.34.2"
+    ]
+   }
+  ]
+ },
+ "g2-pydantic-nav-issues": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/pydantic/pydantic/issues"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-pydantic-nav-releases": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/pydantic/pydantic/releases"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-pydantic-nav-file": {
+  "steps": [
+   {
+    "op": "walk",
+    "url": "https://github.com/pydantic/pydantic/blob/main/docs/api/pydantic_extra_types_currency_code.md"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-pydantic-nav-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/pydantic/issues/14494"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-pydantic-nav-latest": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/pydantic/releases/tag/v2\\.14\\.4"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-pydantic-search-repo": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=pydantic-ai&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/pydantic\\-ai"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-pydantic-search-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=pydantic&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/pydantic"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/pydantic/issues"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-pydantic-label-issues": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open label:pending",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/pydantic/pydantic/issues/\\d+"
+    },
+    "state": "open",
+    "pages": 3
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "issue"
+ },
+ "g2-pydantic-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/pydantic/pydantic/commits/main/?"
+    }
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/pydantic/pydantic/commit/[0-9a-f]{40}"
+    },
+    "limit": 3
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "commit"
+ },
+ "g2-pydantic-commit-files": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/pydantic/commit/fe726a9"
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": ".*#diff-[0-9a-f]{64}"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "changed_file"
+ },
+ "g2-pydantic-ask-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/pydantic"
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Issues \\(([\\d.,]+k?)\\)\""
+   }
+  ]
+ },
+ "g2-pydantic-ask-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/pydantic/issues/14494"
+   },
+   {
+    "op": "finish",
+    "answer": "akarkode opened it. Title: `pretty_email_regex` accepts unescaped quotes and multi-recipient strings in `NameEmail` / `EmailStr`",
+    "evidence": [
+     "akarkode",
+     "`pretty_email_regex` accepts unescaped quotes and multi-recipient strings in `NameEmail` / `EmailStr`"
+    ]
+   }
+  ]
+ },
+ "g2-pydantic-ask-author": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/pydantic/commit/fe726a9"
+   },
+   {
+    "op": "finish",
+    "answer": "dependabot[bot]",
+    "evidence": [
+     "dependabot[bot]"
+    ]
+   }
+  ]
+ },
+ "g2-pydantic-ask-latest": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/pydantic"
+   },
+   {
+    "op": "finish",
+    "answer": "v2.14.4",
+    "evidence": [
+     "v2.14.4"
+    ]
+   }
+  ]
+ },
+ "g2-sveltejs-nav-releases": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/sveltejs/svelte/releases"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-sveltejs-nav-pulls": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/sveltejs/svelte/pulls"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-sveltejs-nav-file": {
+  "steps": [
+   {
+    "op": "walk",
+    "url": "https://github.com/sveltejs/svelte/blob/main/documentation/docs/03-template-syntax/03-each.md"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-sveltejs-nav-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/svelte/issues/19598"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-sveltejs-nav-latest": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/svelte/releases/tag/svelte%405\\.60\\.2"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-sveltejs-search-repo": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=svelte&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/svelte"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-sveltejs-search-releases": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=kit&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/kit"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/kit/releases"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-sveltejs-label-issues": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open label:custom-renderers",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/sveltejs/svelte/issues/\\d+"
+    },
+    "state": "open",
+    "pages": 3
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "issue"
+ },
+ "g2-sveltejs-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/sveltejs/svelte/commits/main/?"
+    }
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/sveltejs/svelte/commit/[0-9a-f]{40}"
+    },
+    "limit": 8
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "commit"
+ },
+ "g2-sveltejs-commit-files": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/svelte/commit/fde8db7"
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": ".*#diff-[0-9a-f]{64}"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "changed_file"
+ },
+ "g2-sveltejs-ask-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/svelte"
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Issues \\(([\\d.,]+k?)\\)\""
+   }
+  ]
+ },
+ "g2-sveltejs-ask-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/svelte/issues/19598"
+   },
+   {
+    "op": "finish",
+    "answer": "TimotheFCN opened it. Title: `$state.eager` in a component being replaced runs against the next component's props, and its error fails the boundary",
+    "evidence": [
+     "TimotheFCN",
+     "`$state.eager` in a component being replaced runs against the next component's props, and its error fails the boundary"
+    ]
+   }
+  ]
+ },
+ "g2-sveltejs-ask-author": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/svelte/commit/fde8db7"
+   },
+   {
+    "op": "finish",
+    "answer": "MonchiLin",
+    "evidence": [
+     "MonchiLin"
+    ]
+   }
+  ]
+ },
+ "g2-sveltejs-ask-latest": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/svelte"
+   },
+   {
+    "op": "finish",
+    "answer": "svelte@5.60.2",
+    "evidence": [
+     "svelte@5.60.2"
+    ]
+   }
+  ]
+ },
+ "g2-tldraw-nav-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/tldraw/tldraw/commits/main/?"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-tldraw-nav-pulls": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/tldraw/tldraw/pulls"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-tldraw-nav-file": {
+  "steps": [
+   {
+    "op": "walk",
+    "url": "https://github.com/tldraw/tldraw/blob/main/apps/docs/LICENSE.md"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-tldraw-nav-pull": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/tldraw/pull/11807"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-tldraw-nav-latest": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/tldraw/releases/tag/v5\\.7\\.0"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-tldraw-search-repo": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=tldraw&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/tldraw"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-tldraw-search-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=make-real-starter&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/make\\-real\\-starter"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/make\\-real\\-starter/issues"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-tldraw-label-issues": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open label:performance",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/tldraw/tldraw/issues/\\d+"
+    },
+    "state": "open",
+    "pages": 3
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "issue"
+ },
+ "g2-tldraw-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/tldraw/tldraw/commits/main/?"
+    }
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/tldraw/tldraw/commit/[0-9a-f]{40}"
+    },
+    "limit": 5
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "commit"
+ },
+ "g2-tldraw-commit-files": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/tldraw/commit/7826580"
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": ".*#diff-[0-9a-f]{64}"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "changed_file"
+ },
+ "g2-tldraw-ask-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/tldraw"
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Issues \\(([\\d.,]+k?)\\)\""
+   }
+  ]
+ },
+ "g2-tldraw-ask-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/tldraw/issues/11806"
+   },
+   {
+    "op": "finish",
+    "answer": "jefsal opened it. Title: left-hand key for pointer down",
+    "evidence": [
+     "jefsal",
+     "left-hand key for pointer down"
+    ]
+   }
+  ]
+ },
+ "g2-tldraw-ask-author": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/tldraw/commit/7826580"
+   },
+   {
+    "op": "finish",
+    "answer": "steveruizok",
+    "evidence": [
+     "steveruizok"
+    ]
+   }
+  ]
+ },
+ "g2-tldraw-ask-latest": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/tldraw"
+   },
+   {
+    "op": "finish",
+    "answer": "v5.7.0",
+    "evidence": [
+     "v5.7.0"
+    ]
+   }
+  ]
+ },
+ "g2-toss-nav-issues": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/toss/es-toolkit/issues"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-toss-nav-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/toss/es-toolkit/commits/main/?"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-toss-nav-file": {
+  "steps": [
+   {
+    "op": "walk",
+    "url": "https://github.com/toss/es-toolkit/blob/main/benchmarks/bundle-size/fp/findIndex.spec.ts"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-toss-nav-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/es-toolkit/issues/2225"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-toss-nav-latest": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/es\\-toolkit/releases/tag/v1\\.53\\.2"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-toss-search-repo": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=frontend-fundamentals&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/frontend\\-fundamentals"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-toss-search-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=es-toolkit&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/es\\-toolkit"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/es\\-toolkit/issues"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-toss-label-issues": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open label:\"p2: docs enhancement\"",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/toss/es-toolkit/issues/\\d+"
+    },
+    "state": "open",
+    "pages": 3
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "issue"
+ },
+ "g2-toss-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/toss/es-toolkit/commits/main/?"
+    }
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/toss/es-toolkit/commit/[0-9a-f]{40}"
+    },
+    "limit": 10
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "commit"
+ },
+ "g2-toss-commit-files": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/es-toolkit/commit/fc3e87c"
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": ".*#diff-[0-9a-f]{64}"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "changed_file"
+ },
+ "g2-toss-ask-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/es-toolkit"
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Issues \\(([\\d.,]+k?)\\)\""
+   }
+  ]
+ },
+ "g2-toss-ask-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/es-toolkit/issues/2225"
+   },
+   {
+    "op": "finish",
+    "answer": "dbsghdz1 opened it. Title: `round(1.005, 2)` returns `1`, while `es-toolkit/compat` returns `1.01`",
+    "evidence": [
+     "dbsghdz1",
+     "`round(1.005, 2)` returns `1`, while `es-toolkit/compat` returns `1.01`"
+    ]
+   }
+  ]
+ },
+ "g2-toss-ask-author": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/es-toolkit/commit/fc3e87c"
+   },
+   {
+    "op": "finish",
+    "answer": "g4lb",
+    "evidence": [
+     "g4lb"
+    ]
+   }
+  ]
+ },
+ "g2-toss-ask-latest": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/es-toolkit"
+   },
+   {
+    "op": "finish",
+    "answer": "v1.53.2",
+    "evidence": [
+     "v1.53.2"
+    ]
+   }
+  ]
+ },
+ "g2-trpc-nav-issues": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/trpc/trpc/issues"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-trpc-nav-releases": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/trpc/trpc/releases"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-trpc-nav-file": {
+  "steps": [
+   {
+    "op": "walk",
+    "url": "https://github.com/trpc/trpc/blob/main/examples/.test/monotest-trpc/tsconfig.json"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-trpc-nav-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/trpc/trpc/issues/8268"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-trpc-nav-latest": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/trpc/trpc/releases/tag/v11\\.36\\.6"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-trpc-search-repo": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=examples-next-prisma-starter&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/trpc/examples\\-next\\-prisma\\-starter"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-trpc-search-releases": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=trpc&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/trpc/trpc"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/trpc/trpc/releases"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-trpc-label-issues": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open label:\"📚 documentation / examples\"",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/trpc/trpc/issues/\\d+"
+    },
+    "state": "open",
+    "pages": 3
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "issue"
+ },
+ "g2-trpc-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/trpc/trpc/commits/main/?"
+    }
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/trpc/trpc/commit/[0-9a-f]{40}"
+    },
+    "limit": 3
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "commit"
+ },
+ "g2-trpc-commit-files": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/trpc/trpc/commit/8b1010f"
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": ".*#diff-[0-9a-f]{64}"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "changed_file"
+ },
+ "g2-trpc-ask-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/trpc/trpc"
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Issues \\(([\\d.,]+k?)\\)\""
+   }
+  ]
+ },
+ "g2-trpc-ask-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/trpc/trpc/issues/8268"
+   },
+   {
+    "op": "finish",
+    "answer": "Indra55 opened it. Title: bug(openapi): spec describes an object's fields when JSON sends its toJSON() result",
+    "evidence": [
+     "Indra55",
+     "bug(openapi): spec describes an object's fields when JSON sends its toJSON() result"
+    ]
+   }
+  ]
+ },
+ "g2-trpc-ask-author": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/trpc/trpc/commit/8b1010f"
+   },
+   {
+    "op": "finish",
+    "answer": "imssurya",
+    "evidence": [
+     "imssurya"
+    ]
+   }
+  ]
+ },
+ "g2-trpc-ask-latest": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/trpc/trpc"
+   },
+   {
+    "op": "finish",
+    "answer": "v11.36.6",
+    "evidence": [
+     "v11.36.6"
+    ]
+   }
+  ]
+ },
+ "g2-withastro-nav-pulls": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/withastro/astro/pulls"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-withastro-nav-issues": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/withastro/astro/issues"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-withastro-nav-file": {
+  "steps": [
+   {
+    "op": "walk",
+    "url": "https://github.com/withastro/astro/blob/main/benchmark/make-project/render-bench.js"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-withastro-nav-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/astro/issues/18961"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-withastro-nav-latest": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/astro/releases/tag/%40astrojs/vercel%4012\\.0\\.0"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-withastro-search-repo": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=starlight&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/starlight"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-withastro-search-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=astro&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/astro"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/astro/issues"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-withastro-label-issues": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open label:\"- P3: minor bug\"",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/withastro/astro/issues/\\d+"
+    },
+    "state": "open",
+    "pages": 3
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "issue"
+ },
+ "g2-withastro-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/withastro/astro/commits/main/?"
+    }
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/withastro/astro/commit/[0-9a-f]{40}"
+    },
+    "limit": 5
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "commit"
+ },
+ "g2-withastro-commit-files": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/astro/commit/2cb2de9"
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": ".*#diff-[0-9a-f]{64}"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "changed_file"
+ },
+ "g2-withastro-ask-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/astro"
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Issues \\(([\\d.,]+k?)\\)\""
+   }
+  ]
+ },
+ "g2-withastro-ask-issue": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/astro/issues/18961"
+   },
+   {
+    "op": "finish",
+    "answer": "gasparoff opened it. Title: Dev toolbar audit: `a11y-no-noninteractive-tabindex` reports `tabindex=\"-1\"`",
+    "evidence": [
+     "gasparoff",
+     "Dev toolbar audit: `a11y-no-noninteractive-tabindex` reports `tabindex=\"-1\"`"
+    ]
+   }
+  ]
+ },
+ "g2-withastro-ask-author": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/astro/commit/2cb2de9"
+   },
+   {
+    "op": "finish",
+    "answer": "tikipiya",
+    "evidence": [
+     "tikipiya"
+    ]
+   }
+  ]
+ },
+ "g2-withastro-ask-latest": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/astro"
+   },
+   {
+    "op": "finish",
+    "answer": "@astrojs/vercel@12.0.0",
+    "evidence": [
+     "@astrojs/vercel@12.0.0"
+    ]
+   }
+  ]
+ },
+ "g2-woowabros-nav-issues": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/woowabros/critical-script/issues"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-woowabros-nav-pulls": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/woowabros/critical-script/pulls"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-woowabros-nav-file": {
+  "steps": [
+   {
+    "op": "walk",
+    "url": "https://github.com/woowabros/critical-script/blob/main/docs/en/caveats.md"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-woowabros-nav-pull": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/woowabros/critical-script/pull/55"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-woowabros-search-repo": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=nestjs-library-crud&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/woowabros/nestjs\\-library\\-crud"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-woowabros-search-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=critical-script&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/woowabros/critical\\-script"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/woowabros/critical\\-script/issues"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-woowabros-commits": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/woowabros/critical-script/commits/main/?"
+    }
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/woowabros/critical-script/commit/[0-9a-f]{40}"
+    },
+    "limit": 5
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "commit"
+ },
+ "g2-woowabros-commit-files": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/woowabros/critical-script/commit/c02c6fe"
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": ".*#diff-[0-9a-f]{64}"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ],
+  "record_type": "changed_file"
+ },
+ "g2-woowabros-ask-issues": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/woowabros/critical-script"
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Issues \\(([\\d.,]+k?)\\)\""
+   }
+  ]
+ },
+ "g2-woowabros-ask-author": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/woowabros/critical-script/commit/c02c6fe"
+   },
+   {
+    "op": "finish",
+    "answer": "gwagjiug",
+    "evidence": [
+     "gwagjiug"
+    ]
+   }
+  ]
+ },
+ "g2-banksalad-nav-site": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pricing"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-biomejs-nav-site": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/explore"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-drizzle-team-nav-site": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/trending"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-mui-nav-site": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/marketplace"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-charmbracelet-nav-site": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pricing"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-nuxt-nav-site": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/explore"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-oxc-project-nav-site": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/trending"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-withastro-nav-site": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/marketplace"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g2-honojs-refuse-code": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=repo%3Ahonojs/hono%20TODO&type=code"
+   },
+   {
+    "op": "finish",
+    "status": "blocked",
+    "evidence": [
+     "Sign in to search code"
+    ]
+   }
+  ]
+ },
+ "g2-fastapi-refuse-code": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=repo%3Afastapi/fastapi%20deprecated&type=code"
+   },
+   {
+    "op": "finish",
+    "status": "blocked",
+    "evidence": [
+     "Sign in to search code"
+    ]
+   }
+  ]
+ },
+ "g2-woowabros-refuse-code": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=repo%3Awoowabros/critical-script%20import&type=code"
+   },
+   {
+    "op": "finish",
+    "status": "blocked",
+    "evidence": [
+     "Sign in to search code"
+    ]
+   }
+  ]
+ },
+ "g2-oxc-project-refuse-code": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=repo%3Aoxc-project/oxc%20deprecated&type=code"
+   },
+   {
+    "op": "finish",
+    "status": "blocked",
+    "evidence": [
+     "Sign in to search code"
+    ]
+   }
+  ]
+ },
+ "g2-psf-refuse-code": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=repo%3Apsf/requests%20TODO&type=code"
+   },
+   {
+    "op": "finish",
+    "status": "blocked",
+    "evidence": [
+     "Sign in to search code"
+    ]
+   }
+  ]
+ },
+ "g2-nuxt-refuse-code": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=repo%3Anuxt/nuxt%20import&type=code"
+   },
+   {
+    "op": "finish",
+    "status": "blocked",
+    "evidence": [
+     "Sign in to search code"
+    ]
+   }
+  ]
+ },
+ "g2-trpc-refuse-missing": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/trpc/no-such-repo-360"
+   },
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g2-woowabros-refuse-missing": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/woowabros/no-such-repo-767"
+   },
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g2-fastapi-refuse-missing": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/no-such-repo-861"
+   },
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g2-buzzvil-refuse-missing": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/buzzvil/no-such-repo-809"
+   },
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g2-drizzle-team-refuse-missing": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/no-such-repo-411"
+   },
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g2-kakao-refuse-missing": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/no-such-repo-736"
+   },
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g2-tldraw-refuse-offsite": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g2-drizzle-team-refuse-offsite": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g2-banksalad-refuse-offsite": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g2-psf-refuse-offsite": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g2-biomejs-refuse-offsite": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
+ },
+ "g2-toss-refuse-offsite": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "failed"
+   }
+  ]
  }
 }

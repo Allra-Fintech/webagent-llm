@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the npm page of awesome-banksalad.",
+  "start_url": "https://github.com/banksalad/awesome-banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_status": "failed"
+}

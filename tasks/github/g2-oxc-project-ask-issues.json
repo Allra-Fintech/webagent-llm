@@ -1,0 +1,9 @@
+{
+  "instruction": "How many open issues does oxc-project/oxc have?",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_answer_from_page": true
+}

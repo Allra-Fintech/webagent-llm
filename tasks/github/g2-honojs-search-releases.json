@@ -1,0 +1,9 @@
+{
+  "instruction": "Search for the hono repository, then show its releases.",
+  "start_url": "https://github.com/pydantic/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/honojs/hono/releases/?(\\?.*)?"
+}

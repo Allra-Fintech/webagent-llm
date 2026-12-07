@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the file project/example_app/migrations/0003_blind_unique_name_if_provided.py in jazzband/django-silk.",
+  "start_url": "https://github.com/jazzband/django-silk",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/jazzband/django\\-silk/blob/master/project/example_app/migrations/0003_blind_unique_name_if_provided\\.py"
+}

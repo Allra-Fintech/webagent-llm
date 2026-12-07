@@ -1,0 +1,9 @@
+{
+  "instruction": "Open issue #13666 of biomejs/biome.",
+  "start_url": "https://github.com/hyperconnect",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/biomejs/biome/issues/13666"
+}

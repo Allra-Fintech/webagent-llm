@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me apps/oxlint/conformance/.gitignore of oxc-project/oxc.",
+  "start_url": "https://github.com/oxc-project/oxc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/oxc\\-project/oxc/blob/main/apps/oxlint/conformance/\\.gitignore"
+}

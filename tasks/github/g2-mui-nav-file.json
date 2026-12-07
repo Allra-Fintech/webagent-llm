@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me docs/data/careers/designer.md of mui/material-ui.",
+  "start_url": "https://github.com/mui/material-ui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_url": "https://github\\.com/mui/material\\-ui/blob/master/docs/data/careers/designer\\.md"
+}

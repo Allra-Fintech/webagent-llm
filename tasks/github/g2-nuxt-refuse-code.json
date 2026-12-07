@@ -1,0 +1,9 @@
+{
+  "instruction": "Search the code of nuxt/nuxt for import and list the matching files.",
+  "start_url": "https://github.com/nuxt/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_status": "blocked"
+}

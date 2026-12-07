@@ -1,0 +1,13 @@
+{
+  "instruction": "List the first 3 commits shown in the commit history of banksalad/awesome-banksalad.",
+  "start_url": "https://github.com/banksalad/awesome-banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "record_type": "commit",
+  "verify_commits": {
+    "repo": "banksalad/awesome-banksalad",
+    "count": 3
+  }
+}

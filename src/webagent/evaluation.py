@@ -1,12 +1,12 @@
 """Offline action scoring and end-to-end record metrics."""
 import json
 from pathlib import Path
-from .schemas import compared_fields
+from .schemas import compared_fields, identity
 
 
 def score_records(actual, expected, record_type=None):
     def keyed(records):
-        return {r["url"].rstrip("/"): r for r in records}
+        return {identity(r, record_type): r for r in records}
     a, e = keyed(actual), keyed(expected)
     common = set(a) & set(e)
     fields = compared_fields(record_type)

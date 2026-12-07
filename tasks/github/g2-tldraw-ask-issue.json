@@ -1,0 +1,12 @@
+{
+  "instruction": "Who opened issue #11806 of tldraw/tldraw, and what is its title?",
+  "start_url": "https://github.com/tldraw/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_answer": [
+    "jefsal",
+    "left-hand key for pointer down"
+  ]
+}

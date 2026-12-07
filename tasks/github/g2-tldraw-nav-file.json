@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the file apps/docs/LICENSE.md in tldraw/tldraw.",
+  "start_url": "https://github.com/tldraw/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/tldraw/tldraw/blob/main/apps/docs/LICENSE\\.md"
+}

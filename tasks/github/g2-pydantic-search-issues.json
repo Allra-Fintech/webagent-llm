@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the pydantic repository and open its issues.",
+  "start_url": "https://github.com/Buzzvil/recovergoroutine",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_url": "https://github\\.com/pydantic/pydantic/issues/?(\\?.*)?"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the AXSnapshot repository on GitHub.",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_url": "https://github\\.com/banksalad/AXSnapshot"
+}

@@ -1,0 +1,10 @@
+{
+  "purpose": "search: owner not given, pick the exact-name result",
+  "instruction": "Go to the repository named react-router.",
+  "start_url": "https://github.com/vitejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/remix-run/react-router/?"
+}

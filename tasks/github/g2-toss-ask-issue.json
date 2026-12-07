@@ -1,0 +1,12 @@
+{
+  "instruction": "Who opened issue #2225 of toss/es-toolkit, and what is its title?",
+  "start_url": "https://github.com/toss/es-toolkit",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_answer": [
+    "dbsghdz1",
+    "`round(1.005, 2)` returns `1`, while `es-toolkit/compat` returns `1.01`"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Go to GitHub's pricing page.",
+  "start_url": "https://github.com/buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/pricing/?(\\?.*)?"
+}

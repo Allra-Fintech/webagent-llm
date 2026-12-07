@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me crates/biome_aria_metadata/README.md of biomejs/biome.",
+  "start_url": "https://github.com/biomejs/biome",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/biomejs/biome/blob/main/crates/biome_aria_metadata/README\\.md"
+}

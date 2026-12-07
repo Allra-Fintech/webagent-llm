@@ -1,0 +1,9 @@
+{
+  "instruction": "Search for the buzz-sdk-samples repository, then show its releases.",
+  "start_url": "https://github.com/mui/material-ui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_url": "https://github\\.com/Buzzvil/buzz\\-sdk\\-samples/releases/?(\\?.*)?"
+}

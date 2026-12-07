@@ -1,0 +1,9 @@
+{
+  "instruction": "Open pull request #130 of kakao/khaiii.",
+  "start_url": "https://github.com/pydantic/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github\\.com/kakao/khaiii/pull/130"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the npm page of biome.",
+  "start_url": "https://github.com/biomejs/biome",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_status": "failed"
+}

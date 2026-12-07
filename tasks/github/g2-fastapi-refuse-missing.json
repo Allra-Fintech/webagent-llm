@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the repository fastapi/no-such-repo-861.",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_status": "failed"
+}

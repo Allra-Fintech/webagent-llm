@@ -79,7 +79,11 @@ class Browser:
             target.click()
             self.page.wait_for_load_state("domcontentloaded")
         elif kind == "fill":
-            self._target(action["target_id"]).fill(action["text"])
+            target = self._target(action["target_id"])
+            target.fill(action["text"])
+            if action["submit"]:
+                target.press("Enter")
+                self.page.wait_for_load_state("domcontentloaded")
         elif kind == "scroll":
             self.page.mouse.wheel(0, 700 if action["direction"] == "down" else -700)
         if kind in ("click", "fill", "scroll"):

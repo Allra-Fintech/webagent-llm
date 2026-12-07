@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the gritql repository and open its releases.",
+  "start_url": "https://github.com/drizzle-team",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/biomejs/gritql/releases/?(\\?.*)?"
+}

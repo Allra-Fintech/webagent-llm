@@ -1,0 +1,137 @@
+{
+  "instruction": "List the open issues of nuxt/nuxt labeled \"🛠️ dx\". Extract number, title, URL, and state.",
+  "start_url": "https://github.com/nuxt/nuxt/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "record_type": "issue",
+  "expected": [
+    {
+      "url": "https://github.com/nuxt/nuxt/issues/37291",
+      "number": 37291,
+      "title": "Add a glossary to lint Nuxt terminology across docs and code?",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/nuxt/nuxt/issues/36573",
+      "number": 36573,
+      "title": "README.md in `.nuxt`",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/nuxt/nuxt/issues/36475",
+      "number": 36475,
+      "title": "add `defineValidatedHandler` to `nuxt/server`",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/nuxt/nuxt/issues/34682",
+      "number": 34682,
+      "title": "View Transition API \"Race Condition\" with useAsyncData / useSanityQuery",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/nuxt/nuxt/issues/32965",
+      "number": 32965,
+      "title": "Easier way to set up a `src` dir in Nuxt 4",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/nuxt/nuxt/issues/32945",
+      "number": 32945,
+      "title": "Remove Nitro’s global types from the `app` type context",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/nuxt/nuxt/issues/31147",
+      "number": 31147,
+      "title": "[de:translated] Nuxt 3 Module – Debugging stops working when using a module component in the playground (WebStorm)",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/nuxt/nuxt/issues/30798",
+      "number": 30798,
+      "title": "Nuxt deploy on Netlify, server function 500 error _createApp is not a function",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/nuxt/nuxt/issues/30266",
+      "number": 30266,
+      "title": "Deno vscode debug config",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/nuxt/nuxt/issues/28631",
+      "number": 28631,
+      "title": "Default imports from layers on another directory fails",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/nuxt/nuxt/issues/27992",
+      "number": 27992,
+      "title": "`compatibilityDate` added to the wrong nuxt.config.ts when using layers",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/nuxt/nuxt/issues/25709",
+      "number": 25709,
+      "title": "pages patterns overlapping with server routes",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/nuxt/nuxt/issues/24174",
+      "number": 24174,
+      "title": "warn if `pages:extend` adds a route which replaces an existing route",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/nuxt/nuxt/issues/23698",
+      "number": 23698,
+      "title": "transform `navigateTo` in `<script setup>` to provide an early return",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/nuxt/nuxt/issues/21633",
+      "number": 21633,
+      "title": "reload with `ssr: false` when a server error is encountered",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/nuxt/nuxt/issues/20909",
+      "number": 20909,
+      "title": "Throwing an error in a server route causes an infinite loop when fetched inside a server only plugin",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/nuxt/nuxt/issues/20800",
+      "number": 20800,
+      "title": "Invalid prop undefined when using throw createError",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/nuxt/nuxt/issues/20649",
+      "number": 20649,
+      "title": "Form actions for progressive enhancement",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/nuxt/nuxt/issues/20287",
+      "number": 20287,
+      "title": "[types] $fetch.onResponse(ctx)",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/nuxt/nuxt/issues/19525",
+      "number": 19525,
+      "title": "Auto import attempted for linked library",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/nuxt/nuxt/issues/18701",
+      "number": 18701,
+      "title": "built-in Nuxt debug logging function",
+      "state": "open"
+    }
+  ]
+}

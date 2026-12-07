@@ -1,0 +1,9 @@
+{
+  "instruction": "Open issue #37412 of nuxt/nuxt.",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/nuxt/nuxt/issues/37412"
+}

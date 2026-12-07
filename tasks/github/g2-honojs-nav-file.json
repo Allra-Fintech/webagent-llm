@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the file adapters/aws-lambda/src/handler.test.ts in honojs/hono.",
+  "start_url": "https://github.com/honojs/hono",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/honojs/hono/blob/main/adapters/aws\\-lambda/src/handler\\.test\\.ts"
+}

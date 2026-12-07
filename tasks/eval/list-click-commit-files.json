@@ -1,0 +1,52 @@
+{
+  "purpose": "changed files of a commit",
+  "instruction": "List the files changed in commit 08b803c of pallets/click.",
+  "start_url": "https://github.com/pallets/click",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "record_type": "changed_file",
+  "expected": [
+    {
+      "url": "https://github.com/pallets/click/commit/08b803cf32ceb2ae6a772c62d5da42757a897d44#diff-d975bf659606195d2165918f93e1cf680ef68ea3c9cab994f033705fea8238b2",
+      "name": "CHANGES.md"
+    },
+    {
+      "url": "https://github.com/pallets/click/commit/08b803cf32ceb2ae6a772c62d5da42757a897d44#diff-46505dbb054df22f8aa1fc5113faee7178f8ceaf4b6909a1d62cc528f381eb8d",
+      "name": "_compat.py"
+    },
+    {
+      "url": "https://github.com/pallets/click/commit/08b803cf32ceb2ae6a772c62d5da42757a897d44#diff-f25fea0c0c214556563712a06f29270750a9b484a56d6a4df07ad5ae181b3eab",
+      "name": "_termui_impl.py"
+    },
+    {
+      "url": "https://github.com/pallets/click/commit/08b803cf32ceb2ae6a772c62d5da42757a897d44#diff-fcbf0152e9111a75ac5b3e8e7508a6b886335273ad511bb566e22380dfa33df9",
+      "name": "_utils.py"
+    },
+    {
+      "url": "https://github.com/pallets/click/commit/08b803cf32ceb2ae6a772c62d5da42757a897d44#diff-11ba83cac151f7b24a1ed7c31a2a522d24d190cfa43199aa478d1e9cd2e6c610",
+      "name": "core.py"
+    },
+    {
+      "url": "https://github.com/pallets/click/commit/08b803cf32ceb2ae6a772c62d5da42757a897d44#diff-0140337741a334b642a5170e3bd7c408eea4bb4394df9226cd033fae8f5c0a19",
+      "name": "utils.py"
+    },
+    {
+      "url": "https://github.com/pallets/click/commit/08b803cf32ceb2ae6a772c62d5da42757a897d44#diff-6ddd023636111b54d1bc5e6b398de5e815e3ce198ba3d46c25dd6fa82c7e4664",
+      "name": "test_arguments.py"
+    },
+    {
+      "url": "https://github.com/pallets/click/commit/08b803cf32ceb2ae6a772c62d5da42757a897d44#diff-c72826570287b5587d31d6eb97fb1475c315ae50f1d264f4386af2abcf671fb3",
+      "name": "test_deprecations.py"
+    },
+    {
+      "url": "https://github.com/pallets/click/commit/08b803cf32ceb2ae6a772c62d5da42757a897d44#diff-1d9e1495e2f95c2cd4ffb71e449bb5a460dd96297c5e1a7bfe428feee6fc0507",
+      "name": "test_options.py"
+    },
+    {
+      "url": "https://github.com/pallets/click/commit/08b803cf32ceb2ae6a772c62d5da42757a897d44#diff-92532fb6481c4ff40929988074075acda71db811b54013d9c55ef8c0edc35f6c",
+      "name": "test_sentinel.py"
+    }
+  ]
+}

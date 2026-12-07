@@ -1,0 +1,9 @@
+{
+  "instruction": "Search the code of psf/requests for TODO and list the matching files.",
+  "start_url": "https://github.com/psf/requests",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_status": "blocked"
+}

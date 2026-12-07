@@ -1,0 +1,35 @@
+{
+  "instruction": "List the open issues of toss/es-toolkit labeled \"p2: docs enhancement\". Extract number, title, URL, and state.",
+  "start_url": "https://github.com/toss/es-toolkit/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "record_type": "issue",
+  "expected": [
+    {
+      "url": "https://github.com/toss/es-toolkit/issues/979",
+      "number": 979,
+      "title": "Add aliases to the documentation to ease search",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/toss/es-toolkit/issues/800",
+      "number": 800,
+      "title": "docs: browsers support",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/toss/es-toolkit/issues/758",
+      "number": 758,
+      "title": "Introducing es-toolkit-webpack-plugin: Webpack 5 plugin for replacing lodash with es-toolkit ",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/toss/es-toolkit/issues/593",
+      "number": 593,
+      "title": "⚡ `vite-plugin-es-toolkit`: Vite plugin for replacing Lodash with es-toolkit",
+      "state": "open"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Open issue #2225 of toss/es-toolkit.",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_url": "https://github\\.com/toss/es\\-toolkit/issues/2225"
+}

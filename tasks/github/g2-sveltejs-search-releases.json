@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the kit repository and open its releases.",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/kit/releases/?(\\?.*)?"
+}

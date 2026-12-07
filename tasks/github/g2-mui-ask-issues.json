@@ -1,0 +1,9 @@
+{
+  "instruction": "What is the number of open issues in mui/material-ui?",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_answer_from_page": true
+}

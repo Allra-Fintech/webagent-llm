@@ -1,0 +1,12 @@
+{
+  "instruction": "Who opened issue #14494 of pydantic/pydantic, and what is its title?",
+  "start_url": "https://github.com/pydantic/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_answer": [
+    "akarkode",
+    "`pretty_email_regex` accepts unescaped quotes and multi-recipient strings in `NameEmail` / `EmailStr`"
+  ]
+}

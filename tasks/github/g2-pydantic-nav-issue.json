@@ -1,0 +1,9 @@
+{
+  "instruction": "Open issue #14494 of pydantic/pydantic.",
+  "start_url": "https://github.com/banksalad/awesome-banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_url": "https://github\\.com/pydantic/pydantic/issues/14494"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the file scripts/commands/TCResNet2D8Model-1.0_mfcc_40_3010_0.001_mom_l1.sh in hyperconnect/TC-ResNet.",
+  "start_url": "https://github.com/hyperconnect/TC-ResNet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_url": "https://github\\.com/hyperconnect/TC\\-ResNet/blob/master/scripts/commands/TCResNet2D8Model\\-1\\.0_mfcc_40_3010_0\\.001_mom_l1\\.sh"
+}

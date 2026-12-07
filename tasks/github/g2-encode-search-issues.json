@@ -1,0 +1,9 @@
+{
+  "instruction": "Search for the httpx repository, then show its issues.",
+  "start_url": "https://github.com/toss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/encode/httpx/issues/?(\\?.*)?"
+}

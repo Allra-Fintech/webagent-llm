@@ -1,0 +1,9 @@
+{
+  "instruction": "What is the number of open issues in oven-sh/bun?",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_answer_from_page": true
+}

@@ -1,0 +1,53 @@
+{
+  "instruction": "List the open issues of honojs/hono labeled \"v5\". Extract number, title, URL, and state.",
+  "start_url": "https://github.com/honojs/hono/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "record_type": "issue",
+  "expected": [
+    {
+      "url": "https://github.com/honojs/hono/issues/5106",
+      "number": 5106,
+      "title": "v5 features list",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/honojs/hono/issues/5105",
+      "number": 5105,
+      "title": "[Discussion] make Hono ESM only in next major version",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/honojs/hono/issues/4949",
+      "number": 4949,
+      "title": "Feature Request: Split adapters into separate packages",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/honojs/hono/issues/3653",
+      "number": 3653,
+      "title": "v5: Do not include stash in matchResult",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/honojs/hono/issues/3426",
+      "number": 3426,
+      "title": "`ctx.req.query()` should return `Record<string, string | undefined>`",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/honojs/hono/issues/3284",
+      "number": 3284,
+      "title": "Types exports are incorrect in package.json",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/honojs/hono/issues/2343",
+      "number": 2343,
+      "title": "c.json returning empty string for undefined values",
+      "state": "open"
+    }
+  ]
+}

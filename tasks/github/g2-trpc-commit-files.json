@@ -1,0 +1,19 @@
+{
+  "instruction": "List the files changed in commit 8b1010f of trpc/trpc.",
+  "start_url": "https://github.com/trpc/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "record_type": "changed_file",
+  "expected": [
+    {
+      "url": "https://github.com/trpc/trpc/commit/8b1010f6a8426183cd3fa8f83a5494b52d8ba373#diff-5ec5c922797710c164f22c16bfcb26174f38a1476a266e9ce6a1e4eb04e4b4c5",
+      "name": "router.ts"
+    },
+    {
+      "url": "https://github.com/trpc/trpc/commit/8b1010f6a8426183cd3fa8f83a5494b52d8ba373#diff-6f98375cfe86ba063dfb8d42c1f3aed28e7f6967511a2aa909928c3f05792af4",
+      "name": "createCaller.test.ts"
+    }
+  ]
+}

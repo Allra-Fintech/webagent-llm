@@ -1,0 +1,11 @@
+{
+  "instruction": "Who authored commit 7826580 of tldraw/tldraw?",
+  "start_url": "https://github.com/tldraw/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_answer": [
+    "steveruizok"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the tag of the latest release of pydantic/pydantic?",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_answer": [
+    "v2.14.4"
+  ]
+}

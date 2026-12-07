@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull requests of woowabros/critical-script.",
+  "start_url": "https://github.com/woowabros/critical-script",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_url": "https://github.com/woowabros/critical-script/pulls/?(\\?.*)?"
+}

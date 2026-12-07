@@ -1,0 +1,13 @@
+{
+  "instruction": "List the first 3 commits shown in the commit history of biomejs/biome.",
+  "start_url": "https://github.com/biomejs/biome",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "record_type": "commit",
+  "verify_commits": {
+    "repo": "biomejs/biome",
+    "count": 3
+  }
+}

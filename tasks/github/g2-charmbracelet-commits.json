@@ -1,0 +1,13 @@
+{
+  "instruction": "List the first 3 commits shown in the commit history of charmbracelet/bubbletea.",
+  "start_url": "https://github.com/charmbracelet/bubbletea",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "record_type": "commit",
+  "verify_commits": {
+    "repo": "charmbracelet/bubbletea",
+    "count": 3
+  }
+}

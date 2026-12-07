@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the latest release of charmbracelet/bubbletea.",
+  "start_url": "https://github.com/charmbracelet/bubbletea",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/charmbracelet/bubbletea/releases/tag/v2\\.2\\.0"
+}

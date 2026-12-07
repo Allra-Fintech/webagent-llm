@@ -1,0 +1,23 @@
+{
+  "instruction": "List the files changed in commit c02c6fe of woowabros/critical-script.",
+  "start_url": "https://github.com/woowabros/critical-script",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "record_type": "changed_file",
+  "expected": [
+    {
+      "url": "https://github.com/woowabros/critical-script/commit/c02c6fe6cfc19addfeea65a29984ac7171c45640#diff-48cef2bb7c5eab2cf001965d80da09c915f104c4071a5447e589bb057669af97",
+      "name": "sample.ts"
+    },
+    {
+      "url": "https://github.com/woowabros/critical-script/commit/c02c6fe6cfc19addfeea65a29984ac7171c45640#diff-9e3281d93ec75aae9058dcc647f06f7483d39a844df08e20d8a1d03bb06315f6",
+      "name": "index.test.ts"
+    },
+    {
+      "url": "https://github.com/woowabros/critical-script/commit/c02c6fe6cfc19addfeea65a29984ac7171c45640#diff-1e4151a4cd60285283e7f60427fdca489ac68ad3879ba99e33cbffea74a6bd20",
+      "name": "index.ts"
+    }
+  ]
+}

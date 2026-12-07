@@ -1,0 +1,9 @@
+{
+  "instruction": "Go to the nestjs-library-crud repository.",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_url": "https://github\\.com/woowabros/nestjs\\-library\\-crud"
+}

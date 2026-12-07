@@ -1,0 +1,9 @@
+{
+  "instruction": "How many open issues does jazzband/django-silk have?",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer_from_page": true
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the file examples/.test/monotest-trpc/tsconfig.json in trpc/trpc.",
+  "start_url": "https://github.com/trpc/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_url": "https://github\\.com/trpc/trpc/blob/main/examples/\\.test/monotest\\-trpc/tsconfig\\.json"
+}

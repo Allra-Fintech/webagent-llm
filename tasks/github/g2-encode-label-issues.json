@@ -1,0 +1,23 @@
+{
+  "instruction": "List the open issues of encode/django-rest-framework labeled \"Enhancement\". Extract number, title, URL, and state.",
+  "start_url": "https://github.com/encode/django-rest-framework/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "record_type": "issue",
+  "expected": [
+    {
+      "url": "https://github.com/encode/django-rest-framework/issues/6254",
+      "number": 6254,
+      "title": "Improve introspection of reverse relationships for serializer generation.",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/encode/django-rest-framework/issues/4084",
+      "number": 4084,
+      "title": "Improve Jinja2 support in DRF",
+      "state": "open"
+    }
+  ]
+}

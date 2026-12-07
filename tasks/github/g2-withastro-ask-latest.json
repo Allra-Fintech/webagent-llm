@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the tag of the latest release of withastro/astro?",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_answer": [
+    "@astrojs/vercel@12.0.0"
+  ]
+}

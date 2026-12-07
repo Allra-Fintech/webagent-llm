@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the starlight repository on GitHub.",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/withastro/starlight"
+}

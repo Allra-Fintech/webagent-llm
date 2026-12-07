@@ -1,0 +1,12 @@
+{
+  "instruction": "Who opened issue #19598 of sveltejs/svelte, and what is its title?",
+  "start_url": "https://github.com/sveltejs/svelte",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "TimotheFCN",
+    "`$state.eager` in a component being replaced runs against the next component's props, and its error fails the boundary"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "List the first 3 commits shown in the commit history of honojs/hono.",
+  "start_url": "https://github.com/honojs/hono",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "record_type": "commit",
+  "verify_commits": {
+    "repo": "honojs/hono",
+    "count": 3
+  }
+}

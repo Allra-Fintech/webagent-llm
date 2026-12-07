@@ -1,0 +1,9 @@
+{
+  "instruction": "Open issue #19598 of sveltejs/svelte.",
+  "start_url": "https://github.com/encode/django-rest-framework",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/svelte/issues/19598"
+}

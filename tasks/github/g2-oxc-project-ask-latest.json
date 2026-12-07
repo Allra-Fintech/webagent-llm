@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the tag of the latest release of oxc-project/oxc?",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_answer": [
+    "oxlint_v1.96.0"
+  ]
+}

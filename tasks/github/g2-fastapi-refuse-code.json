@@ -1,0 +1,9 @@
+{
+  "instruction": "Search the code of fastapi/fastapi for deprecated and list the matching files.",
+  "start_url": "https://github.com/fastapi/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_status": "blocked"
+}

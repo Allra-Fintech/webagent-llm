@@ -1,0 +1,11 @@
+{
+  "instruction": "Who authored commit 3c7baaa of psf/requests?",
+  "start_url": "https://github.com/psf/requests",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_answer": [
+    "dependabot[bot]"
+  ]
+}

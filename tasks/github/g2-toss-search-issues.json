@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the es-toolkit repository and open its issues.",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_url": "https://github\\.com/toss/es\\-toolkit/issues/?(\\?.*)?"
+}

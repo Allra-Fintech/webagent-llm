@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pydantic-ai repository on GitHub.",
+  "start_url": "https://github.com/buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_url": "https://github\\.com/pydantic/pydantic\\-ai"
+}

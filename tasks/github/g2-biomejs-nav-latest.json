@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the latest release of biomejs/biome.",
+  "start_url": "https://github.com/biomejs/biome",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/biomejs/biome/releases/tag/%40biomejs/biome%402\\.6\\.10"
+}

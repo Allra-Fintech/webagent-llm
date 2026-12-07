@@ -1,0 +1,9 @@
+{
+  "instruction": "How many open issues does fastapi/fastapi have?",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_answer_from_page": true
+}

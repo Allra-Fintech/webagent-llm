@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request list of jazzband/django-silk.",
+  "start_url": "https://github.com/jazzband/django-silk",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github.com/jazzband/django-silk/pulls/?(\\?.*)?"
+}

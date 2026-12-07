@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the repository named nuxt and open it.",
+  "start_url": "https://github.com/woowabros/critical-script",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/nuxt/nuxt"
+}

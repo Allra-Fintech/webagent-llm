@@ -1,0 +1,9 @@
+{
+  "instruction": "Go to the GitHub Marketplace.",
+  "start_url": "https://github.com/banksalad/awesome-banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_url": "https://github\\.com/marketplace/?(\\?.*)?"
+}

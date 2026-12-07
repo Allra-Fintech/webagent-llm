@@ -1,0 +1,27 @@
+{
+  "instruction": "List the files changed in commit 2792134 of fastapi/fastapi.",
+  "start_url": "https://github.com/fastapi/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "record_type": "changed_file",
+  "expected": [
+    {
+      "url": "https://github.com/fastapi/fastapi/commit/2792134bf41f9b7f6ed0d64861f5a00286521059#diff-68201e32179841b6ee91ebc25abe05c271b531e231a2e495164b9b4b0e3b8f46",
+      "name": "_api.py"
+    },
+    {
+      "url": "https://github.com/fastapi/fastapi/commit/2792134bf41f9b7f6ed0d64861f5a00286521059#diff-2d3e1957e5d59ca3e8d6895bc40ea91a437df84f7f3f4251958ccf648cf17dbe",
+      "name": "_asgi.py"
+    },
+    {
+      "url": "https://github.com/fastapi/fastapi/commit/2792134bf41f9b7f6ed0d64861f5a00286521059#diff-87aedb0c445facce8a68246873049957aa8cb9d2e2037f6b88aac4335043014e",
+      "name": "_runtime.py"
+    },
+    {
+      "url": "https://github.com/fastapi/fastapi/commit/2792134bf41f9b7f6ed0d64861f5a00286521059#diff-e38813b011c6ac2b9e2a2a35b3e3a4fdd9bfdbcc0113c2c5f77bd2b1900d2173",
+      "name": "test_runtime.py"
+    }
+  ]
+}

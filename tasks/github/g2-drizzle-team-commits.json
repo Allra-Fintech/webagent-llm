@@ -1,0 +1,13 @@
+{
+  "instruction": "List the first 10 commits shown in the commit history of drizzle-team/drizzle-orm.",
+  "start_url": "https://github.com/drizzle-team/drizzle-orm",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "record_type": "commit",
+  "verify_commits": {
+    "repo": "drizzle-team/drizzle-orm",
+    "count": 10
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the release list of Buzzvil/recovergoroutine.",
+  "start_url": "https://github.com/Buzzvil/recovergoroutine",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_url": "https://github.com/Buzzvil/recovergoroutine/releases/?(\\?.*)?"
+}

@@ -1,0 +1,39 @@
+{
+  "instruction": "List the files changed in commit 0ccda56 of biomejs/biome.",
+  "start_url": "https://github.com/biomejs/biome",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "record_type": "changed_file",
+  "expected": [
+    {
+      "url": "https://github.com/biomejs/biome/commit/0ccda5661afb3199e7066a77fa08dab9b3fbb6ad#diff-d999253b9748f73aa6b89dc960fd8e81f9e589fe11521a57b45237eaa485fd06",
+      "name": "fix-type-alias-union-break-after-operator.md"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/commit/0ccda5661afb3199e7066a77fa08dab9b3fbb6ad#diff-f3ee0ff67315f6e44bfe019d6d3e761e46276cdc6517032e99c7d5cd9281b739",
+      "name": "union_type.rs"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/commit/0ccda5661afb3199e7066a77fa08dab9b3fbb6ad#diff-c919e17ffb84e9374b5baa6458effb0787abe2dd0999d16525730b163287b7b8",
+      "name": "assignment_like.rs"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/commit/0ccda5661afb3199e7066a77fa08dab9b3fbb6ad#diff-530c313e4a888896444f237ab113444413a6a74613f13f3dee432450c957cbaf",
+      "name": "type_alias_break_after_operator.ts"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/commit/0ccda5661afb3199e7066a77fa08dab9b3fbb6ad#diff-1b51c580c2fa427d99c792dd3620fbc5d10255da496e7abdb0022c374eb7c83f",
+      "name": "type_alias_break_after_operator.ts.snap"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/commit/0ccda5661afb3199e7066a77fa08dab9b3fbb6ad#diff-e803b01fa00efa6102ed5485f5b10e936e6ea7c285b863bcf8ebcf8bf9874a97",
+      "name": "workspace.ts"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/commit/0ccda5661afb3199e7066a77fa08dab9b3fbb6ad#diff-9ca7cd4dc428c2d706c1cfff9245aa4ef28c33316c208c945612cbd091dcde3e",
+      "name": "js_ast.d.ts"
+    }
+  ]
+}

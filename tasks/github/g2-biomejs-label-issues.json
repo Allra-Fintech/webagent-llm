@@ -1,0 +1,179 @@
+{
+  "instruction": "List the open issues of biomejs/biome labeled \"A-Type-Inference\". Extract number, title, URL, and state.",
+  "start_url": "https://github.com/biomejs/biome/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "record_type": "issue",
+  "expected": [
+    {
+      "url": "https://github.com/biomejs/biome/issues/13518",
+      "number": 13518,
+      "title": "💅 useRegexpExec misses URL#pathname receivers and optional chaining",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/issues/13391",
+      "number": 13391,
+      "title": "💅 noUnsafeReturn: reports any when a typed let is reassigned with an untyped new Map() in another function",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/issues/13390",
+      "number": 13390,
+      "title": "💅 useAwaitThenable: false positive when a narrowed let is assigned after its declaration",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/issues/13150",
+      "number": 13150,
+      "title": "Type-aware rules: release and promotion",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/issues/13149",
+      "number": 13149,
+      "title": "Type inference: expose assignability and member queries to rules",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/issues/13148",
+      "number": 13148,
+      "title": "Type inference: cover the built-in library, compiler options, and modules",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/issues/13147",
+      "number": 13147,
+      "title": "Type inference: complete flow-sensitive narrowing",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/issues/13146",
+      "number": 13146,
+      "title": "Type inference: infer type arguments of generic calls",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/issues/13145",
+      "number": 13145,
+      "title": "Type inference: support more type-level operators",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/issues/13144",
+      "number": 13144,
+      "title": "Type inference: fix inferred types that differ from TypeScript",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/issues/13143",
+      "number": 13143,
+      "title": "Type inference: infer the syntax that becomes Unknown",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/issues/13142",
+      "number": 13142,
+      "title": "📎 Stabilize type-aware lint rules.",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/issues/12523",
+      "number": 12523,
+      "title": "💅 `noUnsafeUnaryMinus`: false positive when a default value or `??=` removes `undefined`",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/issues/12273",
+      "number": 12273,
+      "title": "🐛 Type-aware rules hang (>120s) on files that import Kysely-derived return types since 2.5.13; 2.5.12 checks the same files in ~15s (still present in 2.5.15)",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/issues/12040",
+      "number": 12040,
+      "title": "💅 `noUnnecessaryConditions`: false positive on an overloaded call with `undefined` as the default argument (Vue `inject`)",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/issues/12026",
+      "number": 12026,
+      "title": "💅 useExhaustiveSwitchCases misses a union derived from an as const array when imported from another workspace package",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/issues/11881",
+      "number": 11881,
+      "title": "💅 `noUnresolvedImports`: a deprecated `@types` stub shadows a package's own `typings`",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/issues/11446",
+      "number": 11446,
+      "title": "💅 `noUnnecessaryConditions`: a generic call's explicit type argument is ignored",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/issues/10609",
+      "number": 10609,
+      "title": "💅 cannot detect that the StrictMode component of React is being exported.",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/issues/10306",
+      "number": 10306,
+      "title": "🐛 Vue noFloatingPromises not \"checked\" in vue script tag with lang=\"ts\"",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/issues/9810",
+      "number": 9810,
+      "title": "📎 noMisleadingReturnType: tracking remaining work",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/issues/8333",
+      "number": 8333,
+      "title": "📎 Implement type narrowing",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/issues/6995",
+      "number": 6995,
+      "title": "💅 noMisusedPromises should detect a promise returned in a function argument where a void return was expected",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/issues/6821",
+      "number": 6821,
+      "title": "💅 Support ` Promisify<T>` mapped type in `noFloatingPromises`",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/issues/6810",
+      "number": 6810,
+      "title": "📎 Infer types of generic iterables",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/issues/6609",
+      "number": 6609,
+      "title": "📎 handle advanced generic use cases",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/issues/6605",
+      "number": 6605,
+      "title": "📎 handle structural sharing",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/biomejs/biome/issues/6603",
+      "number": 6603,
+      "title": "📎 add support for mapped types and template literals",
+      "state": "open"
+    }
+  ]
+}

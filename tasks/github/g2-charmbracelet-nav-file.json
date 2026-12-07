@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the file examples/altscreen-toggle/main.go in charmbracelet/bubbletea.",
+  "start_url": "https://github.com/charmbracelet/bubbletea",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/charmbracelet/bubbletea/blob/main/examples/altscreen\\-toggle/main\\.go"
+}

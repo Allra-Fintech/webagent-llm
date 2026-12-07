@@ -1,0 +1,13 @@
+{
+  "instruction": "List the first 8 commits shown in the commit history of psf/requests.",
+  "start_url": "https://github.com/psf/requests",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "record_type": "commit",
+  "verify_commits": {
+    "repo": "psf/requests",
+    "count": 8
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Who opened issue #9747 of encode/django-rest-framework, and what is its title?",
+  "start_url": "https://github.com/encode/django-rest-framework",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_answer": [
+    "rtpg",
+    "a viewset's action list gets \"head\" added to it, but only after being called at least once"
+  ]
+}

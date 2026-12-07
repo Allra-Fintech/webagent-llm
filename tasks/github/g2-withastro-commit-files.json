@@ -1,0 +1,23 @@
+{
+  "instruction": "List the files changed in commit 2cb2de9 of withastro/astro.",
+  "start_url": "https://github.com/withastro/astro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "record_type": "changed_file",
+  "expected": [
+    {
+      "url": "https://github.com/withastro/astro/commit/2cb2de91e69bf2906c711794c6834ccf40292ac6#diff-c9873ce56f833e8e1e9c339c07985c808bf4c17f425babf71884e4febaf36262",
+      "name": "node-standalone-never-scheme-relative-redirect.md"
+    },
+    {
+      "url": "https://github.com/withastro/astro/commit/2cb2de91e69bf2906c711794c6834ccf40292ac6#diff-867b6a94d71f10420472afd23eedb1ed912505336f406d23ac93e502e0810ad4",
+      "name": "serve-static.ts"
+    },
+    {
+      "url": "https://github.com/withastro/astro/commit/2cb2de91e69bf2906c711794c6834ccf40292ac6#diff-0fc8b2d95341e237359bf63c072ca61a1f4e124ce800393ad0641eb83977213f",
+      "name": "trailing-slash.test.ts"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the tag of the latest release of tldraw/tldraw?",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_answer": [
+    "v5.7.0"
+  ]
+}

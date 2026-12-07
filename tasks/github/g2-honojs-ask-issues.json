@@ -1,0 +1,9 @@
+{
+  "instruction": "How many open issues does honojs/hono have?",
+  "start_url": "https://github.com/charmbracelet/bubbletea",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_answer_from_page": true
+}

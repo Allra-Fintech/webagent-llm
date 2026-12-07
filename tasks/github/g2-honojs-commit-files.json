@@ -1,0 +1,19 @@
+{
+  "instruction": "List the files changed in commit 19069e7 of honojs/hono.",
+  "start_url": "https://github.com/honojs/hono",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "record_type": "changed_file",
+  "expected": [
+    {
+      "url": "https://github.com/honojs/hono/commit/19069e711d0411a36595526234ad1c57a3f9b00d#diff-3a424e2b9464a4dbe53546e0691015c4692eb5d10d8b8ffbb0354450802a087a",
+      "name": "url.test.ts"
+    },
+    {
+      "url": "https://github.com/honojs/hono/commit/19069e711d0411a36595526234ad1c57a3f9b00d#diff-aab4ceb6d3254a7b948f95d8057cd8d91cd43c09f95569885cbce6d8b079d926",
+      "name": "url.ts"
+    }
+  ]
+}

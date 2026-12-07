@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the trpc repository and open its releases.",
+  "start_url": "https://github.com/encode/django-rest-framework",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_url": "https://github\\.com/trpc/trpc/releases/?(\\?.*)?"
+}

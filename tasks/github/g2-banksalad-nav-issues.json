@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the issue list of banksalad/awesome-banksalad.",
+  "start_url": "https://github.com/banksalad/awesome-banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_url": "https://github.com/banksalad/awesome-banksalad/issues/?(\\?.*)?"
+}

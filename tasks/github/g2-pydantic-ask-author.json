@@ -1,0 +1,11 @@
+{
+  "instruction": "Who authored commit fe726a9 of pydantic/pydantic?",
+  "start_url": "https://github.com/pydantic/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_answer": [
+    "dependabot[bot]"
+  ]
+}

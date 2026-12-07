@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the release list of trpc/trpc.",
+  "start_url": "https://github.com/trpc/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_url": "https://github.com/trpc/trpc/releases/?(\\?.*)?"
+}

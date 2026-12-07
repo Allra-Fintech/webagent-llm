@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the file benchmark/make-project/render-bench.js in withastro/astro.",
+  "start_url": "https://github.com/withastro/astro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/withastro/astro/blob/main/benchmark/make\\-project/render\\-bench\\.js"
+}

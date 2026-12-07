@@ -1,0 +1,12 @@
+{
+  "instruction": "Who opened issue #5701 of honojs/hono, and what is its title?",
+  "start_url": "https://github.com/honojs/hono",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_answer": [
+    "tosuke",
+    "app.use() with a greedy regex param silently drops subsequently registered greedy routes on RegExpRouter"
+  ]
+}

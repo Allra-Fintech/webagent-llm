@@ -1,0 +1,10 @@
+{
+  "purpose": "navigate: commit history",
+  "instruction": "Open the commit history of pallets/click.",
+  "start_url": "https://github.com/pallets/click",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/pallets/click/commits/[^?#]*(\\?.*)?"
+}

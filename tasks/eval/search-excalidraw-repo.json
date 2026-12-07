@@ -1,0 +1,10 @@
+{
+  "purpose": "search: reach a repository from an unrelated one (owner not given)",
+  "instruction": "Go to the excalidraw repository.",
+  "start_url": "https://github.com/pallets/click",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/excalidraw/excalidraw/?"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "How many open issues does woowabros/critical-script have?",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_answer_from_page": true
+}

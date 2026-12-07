@@ -1,0 +1,19 @@
+{
+  "instruction": "List the files changed in commit 6a35177 of Buzzvil/recovergoroutine.",
+  "start_url": "https://github.com/Buzzvil/recovergoroutine",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "record_type": "changed_file",
+  "expected": [
+    {
+      "url": "https://github.com/Buzzvil/recovergoroutine/commit/6a35177cd58a63a7cee7bb80ae5ebb246a40eb56#diff-33ef32bf6c23acb95f5902d7097b7a1d5128ca061167ec0716715b0b9eeaa5f6",
+      "name": "go.mod"
+    },
+    {
+      "url": "https://github.com/Buzzvil/recovergoroutine/commit/6a35177cd58a63a7cee7bb80ae5ebb246a40eb56#diff-3295df7234525439d778f1b282d146a4f1ff6b415248aaac074e8042d9f42d63",
+      "name": "go.sum"
+    }
+  ]
+}

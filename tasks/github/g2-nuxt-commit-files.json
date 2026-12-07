@@ -1,0 +1,31 @@
+{
+  "instruction": "List the files changed in commit c36e315 of nuxt/nuxt.",
+  "start_url": "https://github.com/nuxt/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "record_type": "changed_file",
+  "expected": [
+    {
+      "url": "https://github.com/nuxt/nuxt/commit/c36e315e62036a199febc91deebf7255ec38b18e#diff-8f6366fd8e7a5fa30f7f05879999195b7cf5fa1e3d157822eb37f0e91d226cfd",
+      "name": "ARCHITECTURE.md"
+    },
+    {
+      "url": "https://github.com/nuxt/nuxt/commit/c36e315e62036a199febc91deebf7255ec38b18e#diff-5078492a7725cf63ba237d0fd20edf8d0b827834bc2b616214ae031151d1a542",
+      "name": "client.ts"
+    },
+    {
+      "url": "https://github.com/nuxt/nuxt/commit/c36e315e62036a199febc91deebf7255ec38b18e#diff-f0dce52bf579379bba6f085ae17bc5cea05da40e75ef9ede86f95c7ed30f0cba",
+      "name": "server.ts"
+    },
+    {
+      "url": "https://github.com/nuxt/nuxt/commit/c36e315e62036a199febc91deebf7255ec38b18e#diff-b912d1cfd58ea762b909df79af5674b9e3c10b680f348dc22e720e944c2d49ce",
+      "name": "vite.ts"
+    },
+    {
+      "url": "https://github.com/nuxt/nuxt/commit/c36e315e62036a199febc91deebf7255ec38b18e#diff-fcb780b962983aa644aff9278a8c085e16d2d67ea5576987295e9d9bb9ac73f2",
+      "name": "vue.ts"
+    }
+  ]
+}

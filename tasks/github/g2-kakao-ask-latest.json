@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the tag of the latest release of kakao/khaiii?",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "v0.4"
+  ]
+}

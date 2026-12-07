@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the file rsc/src/restore.dic in kakao/khaiii.",
+  "start_url": "https://github.com/kakao/khaiii",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github\\.com/kakao/khaiii/blob/master/rsc/src/restore\\.dic"
+}

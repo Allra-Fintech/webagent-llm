@@ -1,0 +1,27 @@
+{
+  "instruction": "List the files changed in commit 2f48db4 of hyperconnect/TC-ResNet.",
+  "start_url": "https://github.com/hyperconnect/TC-ResNet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "record_type": "changed_file",
+  "expected": [
+    {
+      "url": "https://github.com/hyperconnect/TC-ResNet/commit/2f48db4f366e2f5e8854993a3355ad9facc75e80#diff-b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "name": "README.md"
+    },
+    {
+      "url": "https://github.com/hyperconnect/TC-ResNet/commit/2f48db4f366e2f5e8854993a3355ad9facc75e80#diff-9f4a97c8f8c6cb293bf99780c43cf3e76fdad4031de644b04829e310004d48c2",
+      "name": "data_wrapper_base.py"
+    },
+    {
+      "url": "https://github.com/hyperconnect/TC-ResNet/commit/2f48db4f366e2f5e8854993a3355ad9facc75e80#diff-303e5b4e89839486991e249412f2d4c75579cc613d39a91e65089d91de1272e8",
+      "name": "freeze.py"
+    },
+    {
+      "url": "https://github.com/hyperconnect/TC-ResNet/commit/2f48db4f366e2f5e8854993a3355ad9facc75e80#diff-750ad1d7ea4854929454f0bf59692197d9e0b281a309731ee5399bfc73d617d0",
+      "name": "trainer.py"
+    }
+  ]
+}

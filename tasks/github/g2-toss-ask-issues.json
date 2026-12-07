@@ -1,0 +1,9 @@
+{
+  "instruction": "What is the number of open issues in toss/es-toolkit?",
+  "start_url": "https://github.com/toss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_answer_from_page": true
+}

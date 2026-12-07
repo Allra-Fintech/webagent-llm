@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the releases of pydantic/pydantic.",
+  "start_url": "https://github.com/pydantic/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_url": "https://github.com/pydantic/pydantic/releases/?(\\?.*)?"
+}

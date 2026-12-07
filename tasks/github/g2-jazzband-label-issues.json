@@ -1,0 +1,143 @@
+{
+  "instruction": "List the open issues of jazzband/django-silk labeled \"bug\". Extract number, title, URL, and state.",
+  "start_url": "https://github.com/jazzband/django-silk/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "record_type": "issue",
+  "expected": [
+    {
+      "url": "https://github.com/jazzband/django-silk/issues/594",
+      "number": 594,
+      "title": "Django 4.1 unique constraint failing",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/jazzband/django-silk/issues/573",
+      "number": 573,
+      "title": "Column \"silk_request.path\" must appear in the GROUP BY clause",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/jazzband/django-silk/issues/570",
+      "number": 570,
+      "title": "[BUG] Encoding SQL queries to UTF8",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/jazzband/django-silk/issues/488",
+      "number": 488,
+      "title": "Profiler page is always empty",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/jazzband/django-silk/issues/475",
+      "number": 475,
+      "title": "Error when using profiler",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/jazzband/django-silk/issues/450",
+      "number": 450,
+      "title": "ORA-01400: cannot insert NULL into (\"OT_TOOL_DEV\".\"SILK_REQUEST\".\"PROF_FILE\")",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/jazzband/django-silk/issues/430",
+      "number": 430,
+      "title": "IntegrityError: duplicate key value violates unique constraint \"silk_response_request_id_key\"",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/jazzband/django-silk/issues/421",
+      "number": 421,
+      "title": "Clear DB when use sqlite caused OperationalError: too many SQL variables",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/jazzband/django-silk/issues/401",
+      "number": 401,
+      "title": "Exception when performing meta profiling, dumping trace below error",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/jazzband/django-silk/issues/346",
+      "number": 346,
+      "title": "Sanitizing does not work with Form data",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/jazzband/django-silk/issues/344",
+      "number": 344,
+      "title": "The url path in UI cell should truncated",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/jazzband/django-silk/issues/329",
+      "number": 329,
+      "title": "integration with spyne",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/jazzband/django-silk/issues/323",
+      "number": 323,
+      "title": "django.db.utils.IntegrityError on Oracle for silk.models.Request.",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/jazzband/django-silk/issues/315",
+      "number": 315,
+      "title": "UnicodeEncodeError on model object save",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/jazzband/django-silk/issues/310",
+      "number": 310,
+      "title": "Silk + cacheops not working",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/jazzband/django-silk/issues/294",
+      "number": 294,
+      "title": "MySQL can deadlock on garbage collection",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/jazzband/django-silk/issues/255",
+      "number": 255,
+      "title": "ORA-00932: inconsistent datatypes: expected - got NCLOB",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/jazzband/django-silk/issues/216",
+      "number": 216,
+      "title": "Incompatible with django-channels",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/jazzband/django-silk/issues/157",
+      "number": 157,
+      "title": "raise codec error in execute_sql",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/jazzband/django-silk/issues/153",
+      "number": 153,
+      "title": "cProfile generates only one profile for parallel requests",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/jazzband/django-silk/issues/65",
+      "number": 65,
+      "title": "Weird \"Silk middleware has not been installed correctly\" error",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/jazzband/django-silk/issues/2",
+      "number": 2,
+      "title": "Dynamic profiling using a decorator causes wrapped_target to be profiled?",
+      "state": "open"
+    }
+  ]
+}

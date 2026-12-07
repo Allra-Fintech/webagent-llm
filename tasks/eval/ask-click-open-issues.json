@@ -1,0 +1,13 @@
+{
+  "purpose": "answer: a count shown on the page",
+  "instruction": "How many open issues does pallets/click have?",
+  "start_url": "https://github.com/pallets",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_answer": [
+    "76"
+  ],
+  "note": "search API total on 2026-12-07; volatile"
+}

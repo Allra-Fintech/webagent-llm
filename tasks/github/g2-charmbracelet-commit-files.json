@@ -1,0 +1,19 @@
+{
+  "instruction": "List the files changed in commit b62970d of charmbracelet/bubbletea.",
+  "start_url": "https://github.com/charmbracelet/bubbletea",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "record_type": "changed_file",
+  "expected": [
+    {
+      "url": "https://github.com/charmbracelet/bubbletea/commit/b62970d01df33262129cee074be097e6b38937b7#diff-33ef32bf6c23acb95f5902d7097b7a1d5128ca061167ec0716715b0b9eeaa5f6",
+      "name": "go.mod"
+    },
+    {
+      "url": "https://github.com/charmbracelet/bubbletea/commit/b62970d01df33262129cee074be097e6b38937b7#diff-3295df7234525439d778f1b282d146a4f1ff6b415248aaac074e8042d9f42d63",
+      "name": "go.sum"
+    }
+  ]
+}

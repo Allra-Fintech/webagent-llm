@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the astro repository and open its issues.",
+  "start_url": "https://github.com/Buzzvil/recovergoroutine",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/withastro/astro/issues/?(\\?.*)?"
+}

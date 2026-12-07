@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the latest release of psf/requests.",
+  "start_url": "https://github.com/psf/requests",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_url": "https://github\\.com/psf/requests/releases/tag/v2\\.34\\.2"
+}

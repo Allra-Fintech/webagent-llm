@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the repository drizzle-team/no-such-repo-411.",
+  "start_url": "https://github.com/drizzle-team",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_status": "failed"
+}

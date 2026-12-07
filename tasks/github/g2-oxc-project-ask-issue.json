@@ -1,0 +1,12 @@
+{
+  "instruction": "Who opened issue #30900 of oxc-project/oxc, and what is its title?",
+  "start_url": "https://github.com/oxc-project/oxc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_answer": [
+    "AmeroHan",
+    "linter: no error reported when dependency uses APIs not covered by importer's tsconfig `compilerOptions.lib`"
+  ]
+}

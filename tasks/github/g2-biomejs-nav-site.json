@@ -1,0 +1,9 @@
+{
+  "instruction": "Go to GitHub Explore.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/explore/?(\\?.*)?"
+}

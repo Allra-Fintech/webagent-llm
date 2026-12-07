@@ -1,0 +1,11 @@
+{
+  "instruction": "Who authored commit 6a35177 of Buzzvil/recovergoroutine?",
+  "start_url": "https://github.com/Buzzvil/recovergoroutine",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_answer": [
+    "dc7303"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me docs/en/docs/editor-support.md of fastapi/fastapi.",
+  "start_url": "https://github.com/fastapi/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_url": "https://github\\.com/fastapi/fastapi/blob/master/docs/en/docs/editor\\-support\\.md"
+}

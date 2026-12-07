@@ -1,0 +1,365 @@
+{
+  "instruction": "List the open issues of pydantic/pydantic labeled \"pending\". Extract number, title, URL, and state.",
+  "start_url": "https://github.com/pydantic/pydantic/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "record_type": "issue",
+  "expected": [
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/14304",
+      "number": 14304,
+      "title": "Negative indices in include/exclude fail on Sequence fields",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/14284",
+      "number": 14284,
+      "title": "OpenAPI discriminator in serialization JSON schema does not reflect serialization_alias",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/14269",
+      "number": 14269,
+      "title": "Strict mode on a model-typed field accepts mappings",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/14245",
+      "number": 14245,
+      "title": "`ensure_ascii=True` behaves differently from Python's `json.dumps` for lone Unicode surrogates",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/14243",
+      "number": 14243,
+      "title": "TypedDict config is ignored for a shared TypeAliasType (regex_engine and str_to_upper)",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/14068",
+      "number": 14068,
+      "title": "`BaseModel.__eq__` raises `ValueError` instead of ignoring a `cached_property` whose value is a numpy array / pandas Index",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/13300",
+      "number": 13300,
+      "title": "`__pydantic_init_subclass__` cannot receive custom class keyword arguments without also defining `__init_subclass__`",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/12562",
+      "number": 12562,
+      "title": "Protobuf structs cannot be passed to model_validate in 2.12.4",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/12531",
+      "number": 12531,
+      "title": "CoreSchema for stdlib dataclasses not always respected",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/12394",
+      "number": 12394,
+      "title": "Pydantic schema generation fails with AssertionError when used with langchain",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/12116",
+      "number": 12116,
+      "title": "`model_copy(update=...)` with `extra=allow` places `privateattr` in extra",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/12094",
+      "number": 12094,
+      "title": "Mock of `str` raises `ValidationError`",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/12093",
+      "number": 12093,
+      "title": "Encoding schema $ref with local Path raises exception",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/12081",
+      "number": 12081,
+      "title": "Private attribute access much slower than public attributes",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/12059",
+      "number": 12059,
+      "title": "Memory leaks in TypeAdapter.validate_python() cause cumulative RAM growth during cyclic batch processing",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/11968",
+      "number": 11968,
+      "title": "The JSON schema generated for a flag is not correct.",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/11967",
+      "number": 11967,
+      "title": "JSON schema invalid for an enum used as a key in a dictionary",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/11955",
+      "number": 11955,
+      "title": "model_copy with frozen=True copies cached_property cache, breaking immutability expectations",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/11823",
+      "number": 11823,
+      "title": "Model before validator receives model `dict` representation when validating assignment",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/11794",
+      "number": 11794,
+      "title": "TypeAdapter containing Annotated model does not use ser_json_bytes setting when duck-typing as Any",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/11614",
+      "number": 11614,
+      "title": "Using @model_serializer in a subclass skips the serializer in the parent class",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/11603",
+      "number": 11603,
+      "title": "Pickling does not preserve internal model state",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/11287",
+      "number": 11287,
+      "title": "`.model_dump()` coerces custom types to base class despite custom serializer",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/11101",
+      "number": 11101,
+      "title": "Nested exclude does not work for frozensets containing models",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/11041",
+      "number": 11041,
+      "title": "Error message for return value in `validate_call` says \"input\"",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/10891",
+      "number": 10891,
+      "title": "TypeAdapter fails to serialize np.inf and np.nan when using Annotated type with PlainSerializer",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/10776",
+      "number": 10776,
+      "title": "Calling model_rebuild(force=True, ...) does not rebuild forward annotated fields if their definitions changed",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/10654",
+      "number": 10654,
+      "title": "Custom classes serialization schema not evaluated when specified as an `extra` field / Circular reference error when serializing custom passthrough class",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/10545",
+      "number": 10545,
+      "title": "(🐞) mypy doesn't detect invalid equivenance of `RootModel`s",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/10504",
+      "number": 10504,
+      "title": "pydantic.validate_call has different behavior when type hint union has typing.Iterable",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/10437",
+      "number": 10437,
+      "title": "Discriminated Union with callable discriminator and Django models is invalidly serialized",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/10170",
+      "number": 10170,
+      "title": "model_serializer doesn't return dataclasses as custom type",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/10016",
+      "number": 10016,
+      "title": "np.int64 and np.uint64 casting to int creates an overflow with large numbers",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/9827",
+      "number": 9827,
+      "title": "Non-str `Secret` fields are always str on `json` serialization",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/9544",
+      "number": 9544,
+      "title": "Unable to validate deep JSON data",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/9541",
+      "number": 9541,
+      "title": "Attributes declared as iterables are replaced in the instances by `pydantic-core` `ValidatorIterator` instance",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/9514",
+      "number": 9514,
+      "title": "Random fails in field serialization",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/9429",
+      "number": 9429,
+      "title": "Memory leak in pydantic model_validate from sqlalchemy model",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/9258",
+      "number": 9258,
+      "title": "Python completely freezes when uses Generator(Iterable) and itertools.repeat",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/8871",
+      "number": 8871,
+      "title": "Ad-hoc validators in `Annotated[Generic,AfterValidator]` do not pass class (sub) class checks for nested generic models",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/8401",
+      "number": 8401,
+      "title": "`@property` changes behavior when using dataclass-ish classes",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/8385",
+      "number": 8385,
+      "title": "Bus error when using SQLAlchemy with pytz",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/7507",
+      "number": 7507,
+      "title": "How to do multi field validation?",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/7491",
+      "number": 7491,
+      "title": "OpenAPI Schema Generation is Still Broken for Nested Discriminated Unions",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/7296",
+      "number": 7296,
+      "title": "Default of `allow_inf_nan` for `Decimal` and `float` are inconsistent",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/7295",
+      "number": 7295,
+      "title": "PostgresDsn fails for multiple hosts",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/7261",
+      "number": 7261,
+      "title": "ValidationError message for nestedschema shows class names in loc for union",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/7224",
+      "number": 7224,
+      "title": "ValidationError Include the original model",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/7038",
+      "number": 7038,
+      "title": "field_validator changing validation order",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/7035",
+      "number": 7035,
+      "title": "json dumped datetime behaviour change",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/7009",
+      "number": 7009,
+      "title": "NameError: Field name \"X\" shadows an attribute in parent \"Event\"; you might want to use a different field name with \"alias='X'\"",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/6956",
+      "number": 6956,
+      "title": "Support param `alias` for `PrivateAttr`",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/6916",
+      "number": 6916,
+      "title": "Unexpected behavior on model_dump when replacing type",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/6821",
+      "number": 6821,
+      "title": "API for fetching pydantic field types recursively",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/6718",
+      "number": 6718,
+      "title": "Unlike `dict()` in V1, `model_dump()` is no longer overridable by nested models",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/6624",
+      "number": 6624,
+      "title": "Apply `to_upper`, etc. in  `StringConstraints` before checking for `pattern` (similar to `strip_whitespace`)?",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/6574",
+      "number": 6574,
+      "title": "Migration path for each_item and kwargs",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/6454",
+      "number": 6454,
+      "title": "Issues with FieldInfo",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/issues/6429",
+      "number": 6429,
+      "title": "Introspection of fields during validation",
+      "state": "open"
+    }
+  ]
+}

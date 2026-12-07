@@ -1,0 +1,9 @@
+{
+  "instruction": "What is the number of open issues in tldraw/tldraw?",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_answer_from_page": true
+}

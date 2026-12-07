@@ -1,0 +1,35 @@
+{
+  "instruction": "List the files changed in commit fc3e87c of toss/es-toolkit.",
+  "start_url": "https://github.com/toss/es-toolkit",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "record_type": "changed_file",
+  "expected": [
+    {
+      "url": "https://github.com/toss/es-toolkit/commit/fc3e87c5f5c0d5f58d35a1a7ffb855821b736611#diff-d4a9362de05bb1055bbe7195cc8dee849fa3d04fd6b62a3c29347b474695e34e",
+      "name": "camelCase.spec.ts"
+    },
+    {
+      "url": "https://github.com/toss/es-toolkit/commit/fc3e87c5f5c0d5f58d35a1a7ffb855821b736611#diff-f4e8928783331de27f3ebc06b511b250fa7d4fdd54f824212702c948f503e7cd",
+      "name": "camelCase.ts"
+    },
+    {
+      "url": "https://github.com/toss/es-toolkit/commit/fc3e87c5f5c0d5f58d35a1a7ffb855821b736611#diff-1edb008bd3f3b52f998ad784a4efa281729de630b416f4193fdaa0023b7aafa9",
+      "name": "kebabCase.ts"
+    },
+    {
+      "url": "https://github.com/toss/es-toolkit/commit/fc3e87c5f5c0d5f58d35a1a7ffb855821b736611#diff-c0482fe0ea3cf2add47bfb54e44ed7323f531f59369490f749138422c8816b42",
+      "name": "pascalCase.ts"
+    },
+    {
+      "url": "https://github.com/toss/es-toolkit/commit/fc3e87c5f5c0d5f58d35a1a7ffb855821b736611#diff-a2431b4a550379a14fa7fffe39e6680c9f4a609a837860259d554a88938434de",
+      "name": "snakeCase.ts"
+    },
+    {
+      "url": "https://github.com/toss/es-toolkit/commit/fc3e87c5f5c0d5f58d35a1a7ffb855821b736611#diff-f16d1a84faa234f231709b7b1cf0843d58365d25f998da217812e1b77bd947ff",
+      "name": "words.ts"
+    }
+  ]
+}

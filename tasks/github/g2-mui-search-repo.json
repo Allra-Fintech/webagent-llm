@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the base-ui repository on GitHub.",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_url": "https://github\\.com/mui/base\\-ui"
+}

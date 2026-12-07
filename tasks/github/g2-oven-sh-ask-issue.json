@@ -1,0 +1,12 @@
+{
+  "instruction": "Who opened issue #50175 of oven-sh/bun, and what is its title?",
+  "start_url": "https://github.com/oven-sh/bun",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_answer": [
+    "jablonski",
+    "Bun.build: loader: { \".woff2\": \"file\" } is ignored for CSS url(), so small assets are always inlined as base64"
+  ]
+}

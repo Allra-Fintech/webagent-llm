@@ -1,0 +1,9 @@
+{
+  "instruction": "Open issue #10370 of fastapi/fastapi.",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_url": "https://github\\.com/fastapi/fastapi/issues/10370"
+}

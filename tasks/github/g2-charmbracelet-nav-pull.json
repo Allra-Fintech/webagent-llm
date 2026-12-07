@@ -1,0 +1,9 @@
+{
+  "instruction": "Open pull request #1925 of charmbracelet/bubbletea.",
+  "start_url": "https://github.com/toss/es-toolkit",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/charmbracelet/bubbletea/pull/1925"
+}

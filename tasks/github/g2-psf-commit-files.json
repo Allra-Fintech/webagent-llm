@@ -1,0 +1,19 @@
+{
+  "instruction": "List the files changed in commit 3c7baaa of psf/requests.",
+  "start_url": "https://github.com/psf/requests",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "record_type": "changed_file",
+  "expected": [
+    {
+      "url": "https://github.com/psf/requests/commit/3c7baaa05ab4aa49cc819ce3a819d260de19c157#diff-63bd641104d10e25f141d518a16b22a151d125e12701df2f9e79734b23b90188",
+      "name": "codeql-analysis.yml"
+    },
+    {
+      "url": "https://github.com/psf/requests/commit/3c7baaa05ab4aa49cc819ce3a819d260de19c157#diff-8e6408444d2bf2bed6f02c5dc62a7f1f6ab7337eae098d332986e6a81411aeb7",
+      "name": "zizmor.yml"
+    }
+  ]
+}

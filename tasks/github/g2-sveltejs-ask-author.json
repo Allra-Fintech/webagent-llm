@@ -1,0 +1,11 @@
+{
+  "instruction": "Who authored commit fde8db7 of sveltejs/svelte?",
+  "start_url": "https://github.com/sveltejs/svelte",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "MonchiLin"
+  ]
+}

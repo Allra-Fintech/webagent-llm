@@ -1,0 +1,12 @@
+{
+  "instruction": "Who opened issue #913 of jazzband/django-silk, and what is its title?",
+  "start_url": "https://github.com/jazzband/django-silk",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer": [
+    "albertyw",
+    "Add type annotations"
+  ]
+}

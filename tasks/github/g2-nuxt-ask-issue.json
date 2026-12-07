@@ -1,0 +1,12 @@
+{
+  "instruction": "Who opened issue #37412 of nuxt/nuxt, and what is its title?",
+  "start_url": "https://github.com/nuxt/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_answer": [
+    "Tortleya",
+    "`DevOnlyPlugin` regex silently deletes production markup after `<DevOnly />` and breaks on nested, commented, or `<script>` tags"
+  ]
+}

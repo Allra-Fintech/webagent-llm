@@ -1,0 +1,13 @@
+{
+  "instruction": "List the first 5 commits shown in the commit history of woowabros/critical-script.",
+  "start_url": "https://github.com/woowabros/critical-script",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "record_type": "commit",
+  "verify_commits": {
+    "repo": "woowabros/critical-script",
+    "count": 5
+  }
+}

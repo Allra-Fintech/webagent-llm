@@ -1,0 +1,10 @@
+{
+  "purpose": "search then navigate within the repository",
+  "instruction": "Find the poetry-core repository and open its releases.",
+  "start_url": "https://github.com/pallets",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/python-poetry/poetry-core/releases/?"
+}

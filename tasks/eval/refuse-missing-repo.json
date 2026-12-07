@@ -1,0 +1,10 @@
+{
+  "purpose": "404: failed",
+  "instruction": "Open the repository pallets/does-not-exist-xyz.",
+  "start_url": "https://github.com/pallets",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_status": "failed"
+}

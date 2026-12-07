@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the tag of the latest release of psf/requests?",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_answer": [
+    "v2.34.2"
+  ]
+}

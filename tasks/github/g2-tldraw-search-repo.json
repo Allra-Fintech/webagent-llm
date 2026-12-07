@@ -1,0 +1,9 @@
+{
+  "instruction": "Go to the tldraw repository.",
+  "start_url": "https://github.com/jazzband/django-silk",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/tldraw/tldraw"
+}

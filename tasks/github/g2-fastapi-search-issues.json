@@ -1,0 +1,9 @@
+{
+  "instruction": "Search for the fastapi repository, then show its issues.",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_url": "https://github\\.com/fastapi/fastapi/issues/?(\\?.*)?"
+}

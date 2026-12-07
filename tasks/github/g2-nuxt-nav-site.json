@@ -1,0 +1,9 @@
+{
+  "instruction": "Go to GitHub Explore.",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/explore/?(\\?.*)?"
+}

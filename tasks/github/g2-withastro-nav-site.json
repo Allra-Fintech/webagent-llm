@@ -1,0 +1,9 @@
+{
+  "instruction": "Go to the GitHub Marketplace.",
+  "start_url": "https://github.com/Buzzvil/recovergoroutine",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/marketplace/?(\\?.*)?"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the releases of oven-sh/bun.",
+  "start_url": "https://github.com/oven-sh/bun",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_url": "https://github.com/oven-sh/bun/releases/?(\\?.*)?"
+}

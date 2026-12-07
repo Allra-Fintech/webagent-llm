@@ -1,0 +1,9 @@
+{
+  "instruction": "How many open issues does Buzzvil/recovergoroutine have?",
+  "start_url": "https://github.com/buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_answer_from_page": true
+}

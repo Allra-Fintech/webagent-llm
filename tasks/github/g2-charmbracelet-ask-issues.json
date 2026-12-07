@@ -1,0 +1,9 @@
+{
+  "instruction": "How many open issues does charmbracelet/bubbletea have?",
+  "start_url": "https://github.com/kakao/khaiii",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_answer_from_page": true
+}

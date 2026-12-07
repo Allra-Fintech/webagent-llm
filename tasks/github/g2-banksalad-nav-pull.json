@@ -1,0 +1,9 @@
+{
+  "instruction": "Open pull request #8 of banksalad/awesome-banksalad.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_url": "https://github\\.com/banksalad/awesome\\-banksalad/pull/8"
+}

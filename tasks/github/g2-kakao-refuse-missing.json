@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the repository kakao/no-such-repo-736.",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_status": "failed"
+}

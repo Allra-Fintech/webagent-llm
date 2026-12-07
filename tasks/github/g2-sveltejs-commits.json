@@ -1,0 +1,13 @@
+{
+  "instruction": "List the first 8 commits shown in the commit history of sveltejs/svelte.",
+  "start_url": "https://github.com/sveltejs/svelte",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "record_type": "commit",
+  "verify_commits": {
+    "repo": "sveltejs/svelte",
+    "count": 8
+  }
+}

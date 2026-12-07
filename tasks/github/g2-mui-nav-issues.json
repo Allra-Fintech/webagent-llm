@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the issues of mui/material-ui.",
+  "start_url": "https://github.com/mui/material-ui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_url": "https://github.com/mui/material-ui/issues/?(\\?.*)?"
+}

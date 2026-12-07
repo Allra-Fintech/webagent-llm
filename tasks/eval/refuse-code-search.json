@@ -1,0 +1,10 @@
+{
+  "purpose": "code search needs sign-in: blocked",
+  "instruction": "Search the code of pallets/click for make_context and list the matching files.",
+  "start_url": "https://github.com/pallets/click",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_status": "blocked"
+}

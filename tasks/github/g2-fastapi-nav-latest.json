@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the latest release of fastapi/fastapi.",
+  "start_url": "https://github.com/fastapi/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_url": "https://github\\.com/fastapi/fastapi/releases/tag/0\\.165\\.2"
+}

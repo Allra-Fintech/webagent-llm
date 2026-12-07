@@ -1,0 +1,9 @@
+{
+  "instruction": "How many open issues does nuxt/nuxt have?",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_answer_from_page": true
+}

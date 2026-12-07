@@ -1,0 +1,311 @@
+{
+  "instruction": "List the open issues of oxc-project/oxc labeled \"triage: fix verified\". Extract number, title, URL, and state.",
+  "start_url": "https://github.com/oxc-project/oxc/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "record_type": "issue",
+  "expected": [
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30877",
+      "number": 30877,
+      "title": "linter: valid-title ignores the [pattern, message] form inside a per-function mustMatch / mustNotMatch object",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30876",
+      "number": 30876,
+      "title": "linter: a `Promise` in a JS config field is dropped without an error",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30875",
+      "number": 30875,
+      "title": "linter: vitest/valid-title and vitest/prefer-describe-function-title do not follow settings.vitest.typecheck",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30872",
+      "number": 30872,
+      "title": "oxlint,oxfmt: support a `Promise` default export in JS config files",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30847",
+      "number": 30847,
+      "title": "linter: jsdoc/check-access, require-property, require-throws-type, require-yields-description and require-yields-type report inside the block instead of at its start",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30843",
+      "number": 30843,
+      "title": "linter: jsdoc/check-property-names reports properties of different @typedef tags in one block as duplicates",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30836",
+      "number": 30836,
+      "title": "linter: vitest rules skip `.test-d.ts` type test files without a `vitest` import",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30823",
+      "number": 30823,
+      "title": "oxc-parser: an unknown file extension is parsed as an ES module instead of returning `from_path`'s `UnknownExtension` error",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30802",
+      "number": 30802,
+      "title": "linter: unicorn/no-useless-promise-resolve-reject fix drops parentheses for `{...} as T`",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30743",
+      "number": 30743,
+      "title": "linter: promise/valid-params treats a namespace import's `.catch()` as Promise#catch",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30720",
+      "number": 30720,
+      "title": "linter: import/extensions doesn't check dynamic import()",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30700",
+      "number": 30700,
+      "title": "linter: `jsx-a11y/no-noninteractive-tabindex` with `allowExpressionValues: false` reports interactive elements and components",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30690",
+      "number": 30690,
+      "title": "linter: eslint/max-lines and eslint/max-lines-per-function count blank lines inside block comments twice when skipBlankLines and skipComments are both on",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30678",
+      "number": 30678,
+      "title": "linter: JS plugins get `null` where `typescript-eslint` gives `undefined` for missing optional nodes",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30594",
+      "number": 30594,
+      "title": "oxc-transform-react: comments inside expressions are dropped from files where the React Compiler compiled a component (breaks bundler magic comments)",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30574",
+      "number": 30574,
+      "title": "linter: promise/prefer-catch incorrect assumption",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30526",
+      "number": 30526,
+      "title": "linter: `unicorn/prefer-regexp-test` fix makes a stored `g` regex stateful",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30524",
+      "number": 30524,
+      "title": "linter: arrow-body-style: label only => { instead of the whole body",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30522",
+      "number": 30522,
+      "title": "linter: LSP runs JS plugin rules on another workspace folder's AST when buffer ids collide",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30517",
+      "number": 30517,
+      "title": "linter: `no-useless-return` reports depends on switch fall through",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30501",
+      "number": 30501,
+      "title": "linter: `vitest/expect-expect`: false positive when the test callback is a reference to an arrow function",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30480",
+      "number": 30480,
+      "title": "linter: four unicorn rules apply safe fixes that change runtime behavior",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30478",
+      "number": 30478,
+      "title": "linter: a disable directive above the line oxlint prints does not suppress the diagnostic when its primary label is not the first label",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30459",
+      "number": 30459,
+      "title": "linter: registering the same JS plugin under two aliases fails config loading",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30423",
+      "number": 30423,
+      "title": "linter: react/display-name false negative for `export default memo(() => ...)`",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30422",
+      "number": 30422,
+      "title": "parser: `<!--` at the start of a line in a module is rejected as an HTML comment",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30388",
+      "number": 30388,
+      "title": "Parser: In unambiguous mode, `<!--` mid-line is a comment even when the source is a module",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30335",
+      "number": 30335,
+      "title": "styled-components plugin: componentId depends on the absolute path the project is built from",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30331",
+      "number": 30331,
+      "title": "minifier: `#__PURE__` before `(a().b)` is applied to `a()`",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30325",
+      "number": 30325,
+      "title": "transformer: legacy decorator metadata panics on a negative bigint literal type",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30240",
+      "number": 30240,
+      "title": "oxc_traverse: traverse_mut_with_ctx / ReusableTraverseCtx unwind safety hazard on panic.",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30164",
+      "number": 30164,
+      "title": "oxlint 1.95.0 crashes with SIGILL (rorx / BMI2) on Linux x86-64 CPUs without BMI2/AVX2",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30152",
+      "number": 30152,
+      "title": "linter: .vue files are not linted when the <script> tag spans several lines",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30135",
+      "number": 30135,
+      "title": "linter: type-aware rules do not run on the `<script>` block of a `.vue` file",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/30118",
+      "number": 30118,
+      "title": "linter: no-useless-assignment misses overwritten function initializers",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/29883",
+      "number": 29883,
+      "title": "linter: Absolute globs in overrides[].files don't match files under the config file's directory",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/29876",
+      "number": 29876,
+      "title": "linter: `import/consistent-type-specifier-style` fix copies import attributes onto the new `import type`, which TypeScript rejects",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/29834",
+      "number": 29834,
+      "title": "linter: recognize `@rstest/core` in the jest and vitest rules",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/29826",
+      "number": 29826,
+      "title": "linter: treat `no-unused-private-class-members` as TypeScript-compatible",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/29825",
+      "number": 29825,
+      "title": "linter: jsx-a11y `alt-text` and `aria-proptypes` pass invalid cases from eslint-plugin-jsx-a11y's tests",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/29824",
+      "number": 29824,
+      "title": "linter: four react ports miss cases from eslint-plugin-react 7.37.5's tests",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/29823",
+      "number": 29823,
+      "title": "linter: react `rules-of-hooks` and `exhaustive-deps` miss cases from eslint-plugin-react-hooks' own tests",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/29786",
+      "number": 29786,
+      "title": "linter: `jsx-a11y/no-redundant-roles` safe fix can change rendered roles",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/29785",
+      "number": 29785,
+      "title": "linter: `jsx-a11y/scope` safe fix removes observable attributes",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/29781",
+      "number": 29781,
+      "title": "linter: `eslint/prefer-object-spread` safe fix emits TypeScript errors",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/29777",
+      "number": 29777,
+      "title": "linter: `jsx-a11y/aria-unsupported-elements` safe fix exposes an ARIA attribute from an earlier spread",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/29775",
+      "number": 29775,
+      "title": "linter: distinguish unknown rule IDs from unused disable directives",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/29773",
+      "number": 29773,
+      "title": "linter: jsx-a11y/no-noninteractive-element-to-interactive-role flags li role=separator",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/29594",
+      "number": 29594,
+      "title": "minifier: Support `/*#__PURE__*/` annotations on tagged template expressions",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/issues/29586",
+      "number": 29586,
+      "title": "transformer: object spread lowering drops a `__proto__:` entry that follows a spread",
+      "state": "open"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Search for the n2 repository, then show its issues.",
+  "start_url": "https://github.com/withastro/astro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github\\.com/kakao/n2/issues/?(\\?.*)?"
+}

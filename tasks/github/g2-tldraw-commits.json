@@ -1,0 +1,13 @@
+{
+  "instruction": "List the first 5 commits shown in the commit history of tldraw/tldraw.",
+  "start_url": "https://github.com/tldraw/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "record_type": "commit",
+  "verify_commits": {
+    "repo": "tldraw/tldraw",
+    "count": 5
+  }
+}

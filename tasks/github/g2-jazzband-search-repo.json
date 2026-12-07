@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the repository named django-silk and open it.",
+  "start_url": "https://github.com/hyperconnect",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/jazzband/django\\-silk"
+}

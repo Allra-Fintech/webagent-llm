@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the tag of the latest release of Buzzvil/recovergoroutine?",
+  "start_url": "https://github.com/buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_answer": [
+    "v0.5.0"
+  ]
+}

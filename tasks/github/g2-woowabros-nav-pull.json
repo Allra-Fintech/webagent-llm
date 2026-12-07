@@ -1,0 +1,9 @@
+{
+  "instruction": "Open pull request #55 of woowabros/critical-script.",
+  "start_url": "https://github.com/withastro/astro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_url": "https://github\\.com/woowabros/critical\\-script/pull/55"
+}

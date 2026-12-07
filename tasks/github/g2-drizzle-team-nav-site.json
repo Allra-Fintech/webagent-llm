@@ -1,0 +1,9 @@
+{
+  "instruction": "Go to the GitHub trending repositories page.",
+  "start_url": "https://github.com/pydantic/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_url": "https://github\\.com/trending/?(\\?.*)?"
+}

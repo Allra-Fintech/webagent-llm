@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the tag of the latest release of biomejs/biome?",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_answer": [
+    "@biomejs/biome@2.6.10"
+  ]
+}

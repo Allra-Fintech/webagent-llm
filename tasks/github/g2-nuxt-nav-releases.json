@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the release list of nuxt/nuxt.",
+  "start_url": "https://github.com/nuxt/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github.com/nuxt/nuxt/releases/?(\\?.*)?"
+}

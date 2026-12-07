@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the tag of the latest release of jazzband/django-silk?",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer": [
+    "5.6.0"
+  ]
+}

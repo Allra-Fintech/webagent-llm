@@ -1,0 +1,12 @@
+{
+  "instruction": "Who opened issue #8268 of trpc/trpc, and what is its title?",
+  "start_url": "https://github.com/trpc/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_answer": [
+    "Indra55",
+    "bug(openapi): spec describes an object's fields when JSON sends its toJSON() result"
+  ]
+}

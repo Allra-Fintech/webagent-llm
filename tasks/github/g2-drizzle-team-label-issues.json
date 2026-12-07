@@ -1,0 +1,611 @@
+{
+  "instruction": "List the open issues of drizzle-team/drizzle-orm labeled \"bug/fixed-in-beta\". Extract number, title, URL, and state.",
+  "start_url": "https://github.com/drizzle-team/drizzle-orm/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "record_type": "issue",
+  "expected": [
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/6749",
+      "number": 6749,
+      "title": "[BUG]: PostgreSQL pull omits a standalone unique index referenced by a foreign key on 0.31.11",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/6633",
+      "number": 6633,
+      "title": "[BUG]: node-postgres transaction() never releases the pool client when begin fails",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/6622",
+      "number": 6622,
+      "title": "[BUG]: node-postgres transaction() still returns the client to the pool when BEGIN times out",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/6603",
+      "number": 6603,
+      "title": "[BUG]: `is()` re-walks the class chain on every call that misses `instanceof`",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/6600",
+      "number": 6600,
+      "title": "[BUG]: bun-sql (PostgreSQL): json/jsonb values are double-encoded, or throw for numbers and booleans, proposed fix included",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/6599",
+      "number": 6599,
+      "title": "[BUG]: .offset(0) writes no offset, so a subquery fenced with offset 0 is merged into its outer query",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/6591",
+      "number": 6591,
+      "title": "[BUG]: bun-sql: top-level number/boolean values fail to insert into jsonb columns in 1.0.0-rc.5",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/6580",
+      "number": 6580,
+      "title": "[BUG]: Relational query uses original table name in correlated exists condition",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/6386",
+      "number": 6386,
+      "title": "[BUG]: drizzle-kit push (pg): index mixing columns and an expression is dropped/recreated on every push (is_expression introspected per index, not per column)",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/6256",
+      "number": 6256,
+      "title": "[BUG]: PostgreSQL push re-diffs its generated composite FK, expression indexes and empty text[] defaults",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/6193",
+      "number": 6193,
+      "title": "[BUG]: push — composite PK column order lost on introspection causes permanent phantom drift, and the statement it emits is two commands in one string",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/6192",
+      "number": 6192,
+      "title": "[BUG]: drizzle-kit push swallows every execution error and exits 0, silently skipping the remaining statements",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/6179",
+      "number": 6179,
+      "title": "[FEATURE]: record the migration name in `__drizzle_migrations`",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/6147",
+      "number": 6147,
+      "title": "[Pg-kit]: aws-data-api adapter forwards $N placeholders untranslated (no known Studio trigger on 1.0.0-rc.4)",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/6121",
+      "number": 6121,
+      "title": "[BUG]: drizzle-kit migrate exits 1 with no visible error message — progress spinner overwrites the real error",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/6119",
+      "number": 6119,
+      "title": "[FYI]: a workaround for default(') by drizzle-kit <1.0.0",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/6079",
+      "number": 6079,
+      "title": "[BUG]: drizzle-kit push (pg): numeric index .with() params never match text reloptions — index dropped and rebuilt on every push",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/6078",
+      "number": 6078,
+      "title": "[BUG]: drizzle-kit push (pg): composite-PK column order introspected non-deterministically — PK dropped/recreated on random pushes",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/6062",
+      "number": 6062,
+      "title": "[BUG]: [SQLite/Turso] Expression indexes containing a comma generate invalid SQL",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5987",
+      "number": 5987,
+      "title": "Set-operation orderBy() ignores casing config (pg + sqlite), producing a non-existent column reference",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5957",
+      "number": 5957,
+      "title": "MySQL enum values containing commas are corrupted by Drizzle Kit enum type splitting",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5955",
+      "number": 5955,
+      "title": "[BUG]: `drizzle:push` repeatedly prompts to truncate table for `unique()` constraint that already exists in the database",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5952",
+      "number": 5952,
+      "title": "[BUG]: drizzle-kit migrate fails on Cloudflare D1 (d1-http) — up-migrations reads proxy rows positionally, breaking any non-empty __drizzle_migrations",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5941",
+      "number": 5941,
+      "title": "[BUG]: drizzle-kit introspection emits unknown() for PostgreSQL bytea without importing it; drizzle-orm 0.45.x has no unknown export",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5911",
+      "number": 5911,
+      "title": "[BUG]: mysql default is not recognized for float type",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5879",
+      "number": 5879,
+      "title": "[BUG]: drizzle-kit push keeps re-adding an existing UNIQUE NULLS NOT DISTINCT constraint (introspection ignores nullsNotDistinct)",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5869",
+      "number": 5869,
+      "title": "[BUG]: drizzle-kit pull assigns wrong operator classes to columns of multi-column indexes with mixed opclasses",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5822",
+      "number": 5822,
+      "title": "[BUG]: Sqlite Migration broken when adding column",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5792",
+      "number": 5792,
+      "title": "drizzle-kit push generates HNSW index DDL without operator class, causing migration failure on pgvector",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5763",
+      "number": 5763,
+      "title": "[BUG]: `durable-sqlite` Rollback exception hides migration failure exception",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5761",
+      "number": 5761,
+      "title": "[BUG]: drizzle-kit generate crashes when a table with a partial index changes schema from \"\" to \"public\"",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5760",
+      "number": 5760,
+      "title": "[BUG]: Precision loss of bigints when including relations in postgres",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5669",
+      "number": 5669,
+      "title": "[BUG]: SERIAL type (postgress) is used in the libsql migrator script.",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5626",
+      "number": 5626,
+      "title": "[BUG]:Drizzle-kit pull: default(') is an unterminated string.",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5619",
+      "number": 5619,
+      "title": "[BUG]: SQLite ALTER TABLE ADD COLUMN omits ON DELETE / ON UPDATE from REFERENCES clause",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5609",
+      "number": 5609,
+      "title": "[BUG]: pgSchema enum names starting with native type prefixes lose schema qualifier in generated SQL",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5571",
+      "number": 5571,
+      "title": "[BUG]: Introspecting MySQL views generates invalid TypeScript for varchar columns (missing length)",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5564",
+      "number": 5564,
+      "title": "[BUG]: [SQLite/Turso] LibSQLModifyColumn generates duplicate DROP INDEX (without IF EXISTS) causing \"no such index\" on db:push",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5561",
+      "number": 5561,
+      "title": "[BUG]: Upstash cache broken with libSQL driver — Row objects lose numeric indices after JSON roundtrip",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5546",
+      "number": 5546,
+      "title": "[BUG]: MySQL introspection crashes on functional/expression indexes (COLUMN_NAME is null)",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5521",
+      "number": 5521,
+      "title": "[BUG]: drizzle-kit migrate CLI silently fails with exit code 1 - SQL errors not printed",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5502",
+      "number": 5502,
+      "title": "[BUG]: Prepared statements don't work with postgres.js",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5499",
+      "number": 5499,
+      "title": "[BUG]: When renaming a varchar column and changing its length, drizzle generate only detect the name change and ignore the length change",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5485",
+      "number": 5485,
+      "title": "[BUG]: node-postgres driver implicitly converts numeric looking strings to numbers",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5402",
+      "number": 5402,
+      "title": "[BUG]: drizzle-seed generates invalid RFC 4122 UUID v4 (wrong variant bits)",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5360",
+      "number": 5360,
+      "title": "[BUG]: SQLite migration table rebuild treats new column as string literal instead of default in INSERT INTO ... SELECT during push",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5294",
+      "number": 5294,
+      "title": "[BUG]:Drizzle Kit pull get wrong schema.ts",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5282",
+      "number": 5282,
+      "title": "[BUG]: Case preference not honored in column name",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5241",
+      "number": 5241,
+      "title": "[BUG]: Expo SQLite generatedAlwaysAs wrong migration",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5156",
+      "number": 5156,
+      "title": "[BUG]: drizzle-kit push making multiple `DROP CONSTRAINT NOT NULL`'s - PostgreSQL",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5139",
+      "number": 5139,
+      "title": "JSONB double-encoding with postgres-js driver",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5112",
+      "number": 5112,
+      "title": "[BUG]: view with `join` in the query builder generate invalid SQL",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5068",
+      "number": 5068,
+      "title": "[BUG]: duable-sqlite migrate should be sync",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5062",
+      "number": 5062,
+      "title": "[BUG]: When querying PostgreSQL with the Bun driver, the milliseconds in timestamp fields are truncated.",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5056",
+      "number": 5056,
+      "title": "[BUG]: `drizzle-kit pull` - Composite Index Operator Classes in Wrong Order",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5055",
+      "number": 5055,
+      "title": "[BUG]: PostgresError: malformed array literal: \"{date_trunc('month'::text, \"eventAt\")}\"",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5049",
+      "number": 5049,
+      "title": "[BUG]: Drizzle Doesn't Disambiguate column names (specifically subqueries, and CTEs)",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/5013",
+      "number": 5013,
+      "title": "[BUG]: notNull() constraint on array field not reflected in generated SQL",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/4969",
+      "number": 4969,
+      "title": "[BUG]: Non-default schemas in Postgres lead to incorrect sequence alterations",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/4962",
+      "number": 4962,
+      "title": "[BUG]: functional index generated incorrectly for MySQL",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/4956",
+      "number": 4956,
+      "title": "[BUG]: drizzle-kit pull default functions not handled in postgreSQL",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/4953",
+      "number": 4953,
+      "title": "[BUG]: Drizzle-Kit Push errors with generation expression is not immutable",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/4917",
+      "number": 4917,
+      "title": "[BUG]: Selecting from view results in undefined column names when the underlying tables are defined with column builder and name unspecified",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/4885",
+      "number": 4885,
+      "title": "[BUG]: drizzle-kit pull for mysql infers boolean as tinyint",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/4814",
+      "number": 4814,
+      "title": "[BUG]: Invalid SQL generated for unique indexes, missing newline before statement-breakpoint",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/4809",
+      "number": 4809,
+      "title": "[BUG]: drizzle-kit push fails to recognize the existence of a default value with notNull'd columns",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/4790",
+      "number": 4790,
+      "title": "[BUG]: `eq()` function in partial unique index WHERE clause generates parameterized query instead of literal value",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/4705",
+      "number": 4705,
+      "title": "[BUG]: drizzle-zod schema methods incorrectly set the field types to `Buffer` instead of correct types",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/4688",
+      "number": 4688,
+      "title": "[BUG]: `drizzle-kit` push on D1 database or sqlite does not respect `where` part of partial index",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/4645",
+      "number": 4645,
+      "title": "[BUG]: drizzle-kit will incorrectly apply constraints if names are too long without warning",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/4632",
+      "number": 4632,
+      "title": "[BUG]: drizzle-kit pull generates incorrect schemas.ts for 'auth' Supabase schema",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/4574",
+      "number": 4574,
+      "title": "[BUG]: `drizzle-kit push` with SQLite and check constraints always applies a change and errors if theres an index",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/4549",
+      "number": 4549,
+      "title": "[BUG]: `drizzle-kit generate` creates invalid migration for primary key addition in SQLite",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/4539",
+      "number": 4539,
+      "title": "[BUG]: Inconsistent parsing of TIME column between join() and with: queries",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/4520",
+      "number": 4520,
+      "title": "[BUG]: Creating a Materialized View that depends on another fails because of creation order",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/4518",
+      "number": 4518,
+      "title": "[BUG]: retrieved JSONB value has wrong type",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/4499",
+      "number": 4499,
+      "title": "[BUG]: Introspecting Functional indexes leads to error",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/4497",
+      "number": 4497,
+      "title": "[BUG]: Wrong introspection of column name on drizzle-kit pull",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/4350",
+      "number": 4350,
+      "title": "[BUG]: running bunx --bun drizzle-kit <pull/studio> fails to detect bun:sqlite driver",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/4311",
+      "number": 4311,
+      "title": "[BUG]: Wrong timezone conversion and mode not working when using Bun SQL",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/4231",
+      "number": 4231,
+      "title": "[BUG]: Default values for columns with arrays are broken with drizzle-kit push",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/4189",
+      "number": 4189,
+      "title": "[BUG]: Union doesn't respect date modes",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/4181",
+      "number": 4181,
+      "title": "[BUG]: Inconsistency in PgView Casing",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/4169",
+      "number": 4169,
+      "title": "[BUG]: Table names not referenced correctly in WHERE clause",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/4157",
+      "number": 4157,
+      "title": "[BUG]: Parse error in migration file generated with introspect",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/4091",
+      "number": 4091,
+      "title": "[BUG]: Query with relations containing numeric fields are cast to numbers in PostgreSQL",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/3971",
+      "number": 3971,
+      "title": "[BUG]: `INSERT INTO … SELECT` does not work with generated columns",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/3943",
+      "number": 3943,
+      "title": "[BUG]: decimal fields serialize to number (instead of string) when added in a `with` query",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/3856",
+      "number": 3856,
+      "title": "[BUG]: \"undefined\" column from a materialized view",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/3826",
+      "number": 3826,
+      "title": "[BUG]:drizzle-kit generate: migration.sql is missing renamed column's changes",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/3820",
+      "number": 3820,
+      "title": "[BUG]: Introspection from PostgreSQL Supabase creates invalid Schema involving double single quotes",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/3736",
+      "number": 3736,
+      "title": "[BUG]: Wrong operator for index with multiple keys in 0.31.0",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/3713",
+      "number": 3713,
+      "title": "[BUG]: Substitution of $1, $2, ... in place of enum values in CHECK constraint when running drizzle-kit generate",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/3632",
+      "number": 3632,
+      "title": "[BUG]: Cannot use SQL.Aliased from SubQuery in GroupBy",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/3620",
+      "number": 3620,
+      "title": "[BUG]: PgInsertValue regression in 0.36.4",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/3609",
+      "number": 3609,
+      "title": "[BUG]: Default values for BigInt column causes do not know how to serialize a bigint when generating migration",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/3608",
+      "number": 3608,
+      "title": "[BUG]: \"Insert into ... select\" expects all columns",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/3576",
+      "number": 3576,
+      "title": "[BUG]: postgres insert and generatedAlwaysAsIdentity tries to insert null value",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/3493",
+      "number": 3493,
+      "title": "[BUG]: db.$count inside relational query \"extras\" generates SQL with incorrect table names",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/3400",
+      "number": 3400,
+      "title": "[BUG]: Timestamp formatting inconsistent in nested queries",
+      "state": "open"
+    }
+  ]
+}

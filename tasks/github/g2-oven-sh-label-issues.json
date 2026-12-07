@@ -1,0 +1,521 @@
+{
+  "instruction": "List the open issues of oven-sh/bun labeled \"bun.js\". Extract number, title, URL, and state.",
+  "start_url": "https://github.com/oven-sh/bun/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "record_type": "issue",
+  "expected": [
+    {
+      "url": "https://github.com/oven-sh/bun/issues/50156",
+      "number": 50156,
+      "title": "Add Zstandard (.tar.zst) support to Bun.Archive",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/50155",
+      "number": 50155,
+      "title": "Bun.markdown: hardSoftBreaks and collapseWhitespace have no effect",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/49960",
+      "number": 49960,
+      "title": "Bun.inflateSync / Bun.gunzipSync have no output size limit (maxOutputLength silently ignored)",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/49443",
+      "number": 49443,
+      "title": "Bun.WebView (webkit, macOS): the 71st view in a process never loads, even with every earlier view closed",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/49293",
+      "number": 49293,
+      "title": "`Bun.JSONC.parse` and `bun install --frozen-lockfile` accept text after the root JSON value",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/49251",
+      "number": 49251,
+      "title": "Bun.WebView (chrome): alert/confirm/prompt/beforeunload block the view forever",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/49029",
+      "number": 49029,
+      "title": "`Bun.XML.parse`: say where in the document a `SyntaxError` occurred",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/43980",
+      "number": 43980,
+      "title": "URL with path wrapped in ** renders to broken link",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/43450",
+      "number": 43450,
+      "title": "`Bun.Terminal` on Windows swallows mouse-tracking escape sequences (`?1000h`/`?1006h`) via ConPTY — request configurable ConPTY DLL like node-pty",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/43416",
+      "number": 43416,
+      "title": "Bun.WebView (chrome): per-view browser contexts, for isolated cookies and a per-view proxy",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/43414",
+      "number": 43414,
+      "title": "Bun.WebView (webkit): expose the navigation's HTTP response, and allow setting the user agent",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/43412",
+      "number": 43412,
+      "title": "Bun.WebView (webkit): an evaluate() overtaken by a navigation never settles and wedges the view",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/42147",
+      "number": 42147,
+      "title": "Bun.WebView: \"Chrome process closed the pipe\" on Windows when the parent process is elevated",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/41852",
+      "number": 41852,
+      "title": "Add GIF encoding support to Bun.image",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/41523",
+      "number": 41523,
+      "title": "Bun.markdown.react() fails in development React Server Components",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/41451",
+      "number": 41451,
+      "title": "Add blur (Gaussian) filter support to Bun.Image pipeline",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/41410",
+      "number": 41410,
+      "title": "Bun.Terminal: no way to apply backpressure to the pty read — add Terminal.pause()/resume(), or expose the master fd",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/41201",
+      "number": 41201,
+      "title": "Bun.plugin onResolve changes import.meta.resolve and can recurse to stack overflow",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/41037",
+      "number": 41037,
+      "title": "Bun.CookieMap.get() silently selects one duplicate cookie with no ambiguity-safe lookup",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/26605",
+      "number": 26605,
+      "title": "Markdown YAML frontmatter is rendered as HTML instead of being parsed as metadata",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/25912",
+      "number": 25912,
+      "title": "Bun.Terminal PTY allocation fails after extended runtime/sleep on macOS",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/24135",
+      "number": 24135,
+      "title": "Bun.secrets.get from Windows Credential Provider returns null byte after every character",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/24032",
+      "number": 24032,
+      "title": "await writer.end() crashes with ENOSPC instead of throwing a catchable error",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/21261",
+      "number": 21261,
+      "title": "`type: \"text\"` should be statically-known for macros",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/19909",
+      "number": 19909,
+      "title": "Out-of-the-box support for a low-level, in-process key-value store like LMDB",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/19574",
+      "number": 19574,
+      "title": "Incremental input for Bun.hash",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/19573",
+      "number": 19573,
+      "title": "xxHash3 128-bit variant",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/19337",
+      "number": 19337,
+      "title": "Native Kafka support",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/19286",
+      "number": 19286,
+      "title": "cookie.expires is wrong -- measured in seconds not ms",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/19216",
+      "number": 19216,
+      "title": "Bun.CookieMap & Bun.Cookie are 1.5x+ slower than pure js libraries",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/19115",
+      "number": 19115,
+      "title": "localStorage",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/18853",
+      "number": 18853,
+      "title": "Bun.readableStreamToFormData return malformed formdata",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/18806",
+      "number": 18806,
+      "title": "Introduce `CookieMap.toCookieRequestHeader()` to simplify handling of cookies across multiple `fetch()` requests",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/18597",
+      "number": 18597,
+      "title": "Add time utilities like `Bun.ms` or `Bun.duration`",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/18169",
+      "number": 18169,
+      "title": "provide helpful error for incorrectly-formatted hashes passed to `Bun.password.verify`",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/17807",
+      "number": 17807,
+      "title": "How to reset (ansi) color to default with `Bun.color`?",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/17140",
+      "number": 17140,
+      "title": "--silent doesn't work together with --filter",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/16921",
+      "number": 16921,
+      "title": "bun build chokes on rooted references",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/16873",
+      "number": 16873,
+      "title": "static site with headers",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/16665",
+      "number": 16665,
+      "title": "Bun.postgres: postgres.js compatibility issue",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/15589",
+      "number": 15589,
+      "title": "Bun.serve expects idleTimeout to be 255 or less",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/15193",
+      "number": 15193,
+      "title": "`Bun.inspect()` with `depth: Infinity` truncates arrays",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/15087",
+      "number": 15087,
+      "title": "Implement case-changing utility methods",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/14789",
+      "number": 14789,
+      "title": "Bun.transpiler JSX empty result",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/14723",
+      "number": 14723,
+      "title": "Bun.serve() binding hostname with ip-address is slow",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/14545",
+      "number": 14545,
+      "title": "Unable to compile `c` file with system headers without including `tinycc`'s `win32` headers on windows",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/13817",
+      "number": 13817,
+      "title": "can't set statusText",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/13539",
+      "number": 13539,
+      "title": "Bun does not terminate the process when `Bun.spawn` and `--watch` mode are running",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/12986",
+      "number": 12986,
+      "title": "built-in web server",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/12206",
+      "number": 12206,
+      "title": "Bun.FileSystemRouter router match unknown behaviour",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/11397",
+      "number": 11397,
+      "title": "Add SQLcipher to SQLite implementation",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/11383",
+      "number": 11383,
+      "title": "Support behind-proxy rewriting of request based on X-Forwarded-* headers (similar to express's \"trust proxy\" feature)",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/11382",
+      "number": 11382,
+      "title": "websocket server.upgrade fails if Request is not original request",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/11368",
+      "number": 11368,
+      "title": "Additional non standard parameter to pass an JA3 in bun fetch request",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/10931",
+      "number": 10931,
+      "title": "Builtin queue support",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/9987",
+      "number": 9987,
+      "title": "SyntaxError: Missing 'default' export in module... [`yaml` loader - example Runtime plugins]",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/9894",
+      "number": 9894,
+      "title": "Add native object hashing",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/9654",
+      "number": 9654,
+      "title": "Add option for pepper/secret for argon2id hash",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/9353",
+      "number": 9353,
+      "title": "More detailed sqlite syntax error messages",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/9094",
+      "number": 9094,
+      "title": "Make bun:ffi `ptr` function safer",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/8384",
+      "number": 8384,
+      "title": "`Bun.FileSystemRouter` treating %3F param encoding as ?",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/8156",
+      "number": 8156,
+      "title": "Support transferrable objects with Bun.spawn IPC (\"Unable to deserialize data\" when sending `MessagePort`)",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/7293",
+      "number": 7293,
+      "title": "[plugin] get import attributes/assertions in plugin",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/6797",
+      "number": 6797,
+      "title": "Integration of a Validation Library into Bun",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/6795",
+      "number": 6795,
+      "title": "Support setting bunfig.toml programatically",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/6722",
+      "number": 6722,
+      "title": "Import CSV files",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/6404",
+      "number": 6404,
+      "title": "Allow Build API `define` to map to non strings",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/6139",
+      "number": 6139,
+      "title": "Add support for C structs in the FFI",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/6104",
+      "number": 6104,
+      "title": "Default hostname of \"0.0.0.0\" is displayed as \"localhost\".",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/5866",
+      "number": 5866,
+      "title": "Support `watch: true` in `Bun.build()`",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/5678",
+      "number": 5678,
+      "title": "`bun:sqlite`: replacer and reviver functions",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/5490",
+      "number": 5490,
+      "title": "Non blocking FFI",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/5105",
+      "number": 5105,
+      "title": "Add Bun.eval",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/4930",
+      "number": 4930,
+      "title": "Calling `BunFile.exists` makes `Bun.write` write nothing",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/4609",
+      "number": 4609,
+      "title": "Bun plugin can't load files with number in the file extension",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/4202",
+      "number": 4202,
+      "title": "support open uri in bun:sqlite (and load vfs extension)",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/3888",
+      "number": 3888,
+      "title": "Automatically create directories for the path passed to `new Database` ",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/3011",
+      "number": 3011,
+      "title": "Set `ETag` header from `BuildArtifact` in `new Request`",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/2798",
+      "number": 2798,
+      "title": "Add TOML support to BunFile interface",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/1652",
+      "number": 1652,
+      "title": "Standard library support for sending email via SMTP",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/1577",
+      "number": 1577,
+      "title": "Improve test coverage for sending files over HTTPS with Bun.serve",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/1527",
+      "number": 1527,
+      "title": "Custom export conditions for Bun.resolveSync",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/984",
+      "number": 984,
+      "title": "Have a new own template engine as a core, or built in support for one like pug",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/978",
+      "number": 978,
+      "title": "Asynchronous SQLite API",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/issues/977",
+      "number": 977,
+      "title": "Dynamically link or load libsqlite3.so?",
+      "state": "open"
+    }
+  ]
+}

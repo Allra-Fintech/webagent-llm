@@ -1,0 +1,35 @@
+{
+  "instruction": "List the open issues of trpc/trpc labeled \"📚 documentation / examples\". Extract number, title, URL, and state.",
+  "start_url": "https://github.com/trpc/trpc/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "record_type": "issue",
+  "expected": [
+    {
+      "url": "https://github.com/trpc/trpc/issues/5883",
+      "number": 5883,
+      "title": "docs: WebSocket docs improvements",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/trpc/trpc/issues/5625",
+      "number": 5625,
+      "title": "docs: Current cacheing docs are invalid for NextJS App Router ",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/trpc/trpc/issues/4448",
+      "number": 4448,
+      "title": "docs: useQuery abortOnUnmount has more effects than the name and documentation suggest",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/trpc/trpc/issues/3958",
+      "number": 3958,
+      "title": "docs: recommendations on how to handle \"dependency injection\"",
+      "state": "open"
+    }
+  ]
+}

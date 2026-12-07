@@ -1,0 +1,12 @@
+{
+  "instruction": "Who opened issue #7659 of psf/requests, and what is its title?",
+  "start_url": "https://github.com/psf/requests",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_answer": [
+    "pranav256",
+    "Incorrect Content-Length for typed memoryview request bodies"
+  ]
+}

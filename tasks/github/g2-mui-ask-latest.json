@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the tag of the latest release of mui/material-ui?",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_answer": [
+    "v9.6.0"
+  ]
+}

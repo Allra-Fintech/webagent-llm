@@ -1,0 +1,12 @@
+{
+  "instruction": "Who opened issue #1923 of charmbracelet/bubbletea, and what is its title?",
+  "start_url": "https://github.com/charmbracelet/bubbletea",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_answer": [
+    "hk9890",
+    "Kill races with the event loop while an Exec command runs"
+  ]
+}

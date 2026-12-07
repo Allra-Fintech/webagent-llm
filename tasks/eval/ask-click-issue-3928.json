@@ -1,0 +1,13 @@
+{
+  "purpose": "answer: detail page fields",
+  "instruction": "Who opened issue #3928 of pallets/click, and what is its title?",
+  "start_url": "https://github.com/pallets/click",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_answer": [
+    "Rowlando13",
+    "variadatics"
+  ]
+}

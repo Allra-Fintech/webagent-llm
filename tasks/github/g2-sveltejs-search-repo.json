@@ -1,0 +1,9 @@
+{
+  "instruction": "Go to the svelte repository.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/svelte"
+}

@@ -1,0 +1,12 @@
+{
+  "purpose": "answer: commit detail",
+  "instruction": "Who authored commit 08b803c of pallets/click?",
+  "start_url": "https://github.com/pallets/click/commits/main",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_answer": [
+    "Rowlando13"
+  ]
+}

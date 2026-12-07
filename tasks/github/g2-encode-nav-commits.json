@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit history of encode/django-rest-framework.",
+  "start_url": "https://github.com/encode/django-rest-framework",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github.com/encode/django-rest-framework/commits/main/?/?(\\?.*)?"
+}

@@ -10,3 +10,5 @@ artifacts/
 runs/
 *.tar.gz
 .DS_Store
+data/rejected/
+data/processed-*/

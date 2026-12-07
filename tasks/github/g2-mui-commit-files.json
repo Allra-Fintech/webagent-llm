@@ -1,0 +1,55 @@
+{
+  "instruction": "List the files changed in commit bbbb409 of mui/material-ui.",
+  "start_url": "https://github.com/mui/material-ui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "record_type": "changed_file",
+  "expected": [
+    {
+      "url": "https://github.com/mui/material-ui/commit/bbbb409e23107d3fe15b57915c8dbc7fdf826825#diff-607182263023ff5be1fa77727d4e7b7d13bf947cb5d7c37b19f507c264a15642",
+      "name": "marketplace.json"
+    },
+    {
+      "url": "https://github.com/mui/material-ui/commit/bbbb409e23107d3fe15b57915c8dbc7fdf826825#diff-5352ee4067f17e7948e1425843f0a454e045bc8edf338f0bcf75c6804ddabd9a",
+      "name": "marketplace.json"
+    },
+    {
+      "url": "https://github.com/mui/material-ui/commit/bbbb409e23107d3fe15b57915c8dbc7fdf826825#diff-27a595eabc2a1832c85809517d1783eea1f894a6fb149d1158ba2680119472e5",
+      "name": "coding-agents.md"
+    },
+    {
+      "url": "https://github.com/mui/material-ui/commit/bbbb409e23107d3fe15b57915c8dbc7fdf826825#diff-44f514910e88924fef6382c9477b5b2e3af1bab25a56d1bfbf780c65ff00b421",
+      "name": "pages.ts"
+    },
+    {
+      "url": "https://github.com/mui/material-ui/commit/bbbb409e23107d3fe15b57915c8dbc7fdf826825#diff-b9db8c881f635456a995a17434299b25ab28edeaf547582d8aae8b1f424030cb",
+      "name": "coding-agents.js"
+    },
+    {
+      "url": "https://github.com/mui/material-ui/commit/bbbb409e23107d3fe15b57915c8dbc7fdf826825#diff-af85d1cb6bb16be6b9e99b908695cfcbeff5bd62bb32d71b31f2f904ae606541",
+      "name": "translations.json"
+    },
+    {
+      "url": "https://github.com/mui/material-ui/commit/bbbb409e23107d3fe15b57915c8dbc7fdf826825#diff-29d5e5dcdddda9f40b8d4639428ec168053a7e69c58678e64ea1f4336583f25d",
+      "name": "parseMarkdown.mjs"
+    },
+    {
+      "url": "https://github.com/mui/material-ui/commit/bbbb409e23107d3fe15b57915c8dbc7fdf826825#diff-8a381b95d561d9443742c4a2f9f9c339e9f37f3983977a5d63318a57153bea2f",
+      "name": "parseMarkdown.test.mjs"
+    },
+    {
+      "url": "https://github.com/mui/material-ui/commit/bbbb409e23107d3fe15b57915c8dbc7fdf826825#diff-3423cc71d6773ef3be5908de53f275d61b8333108a7cca6400ec44facbd51b4c",
+      "name": "plugin.json"
+    },
+    {
+      "url": "https://github.com/mui/material-ui/commit/bbbb409e23107d3fe15b57915c8dbc7fdf826825#diff-9b45ce0dcc310061f071ac99991a32c5eb20f7298e8d79c8b352875bde430d37",
+      "name": "plugin.json"
+    },
+    {
+      "url": "https://github.com/mui/material-ui/commit/bbbb409e23107d3fe15b57915c8dbc7fdf826825#diff-6372ffe903ad417a6888f7aac3d9eee453f3a727e6f47eba782dd90c208cefe2",
+      "name": "logo.svg"
+    }
+  ]
+}

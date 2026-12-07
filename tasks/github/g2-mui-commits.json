@@ -1,0 +1,13 @@
+{
+  "instruction": "List the first 5 commits shown in the commit history of mui/material-ui.",
+  "start_url": "https://github.com/mui/material-ui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "record_type": "commit",
+  "verify_commits": {
+    "repo": "mui/material-ui",
+    "count": 5
+  }
+}

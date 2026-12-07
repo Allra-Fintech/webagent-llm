@@ -1,0 +1,9 @@
+{
+  "instruction": "Go to GitHub's pricing page.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_url": "https://github\\.com/pricing/?(\\?.*)?"
+}

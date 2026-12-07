@@ -1,0 +1,12 @@
+{
+  "instruction": "Who opened issue #2 of banksalad/awesome-banksalad, and what is its title?",
+  "start_url": "https://github.com/banksalad/awesome-banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_answer": [
+    "khg0712",
+    "do things that don't scale의 한글 번역글을 함께 올려주시길 요청드립니다."
+  ]
+}

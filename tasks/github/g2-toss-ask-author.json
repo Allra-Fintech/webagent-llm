@@ -1,0 +1,11 @@
+{
+  "instruction": "Who authored commit fc3e87c of toss/es-toolkit?",
+  "start_url": "https://github.com/toss/es-toolkit",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_answer": [
+    "g4lb"
+  ]
+}

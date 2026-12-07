@@ -1,0 +1,9 @@
+{
+  "instruction": "Open issue #36 of hyperconnect/TC-ResNet.",
+  "start_url": "https://github.com/sveltejs/svelte",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_url": "https://github\\.com/hyperconnect/TC\\-ResNet/issues/36"
+}

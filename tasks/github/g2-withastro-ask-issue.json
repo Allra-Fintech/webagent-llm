@@ -1,0 +1,12 @@
+{
+  "instruction": "Who opened issue #18961 of withastro/astro, and what is its title?",
+  "start_url": "https://github.com/withastro/astro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_answer": [
+    "gasparoff",
+    "Dev toolbar audit: `a11y-no-noninteractive-tabindex` reports `tabindex=\"-1\"`"
+  ]
+}

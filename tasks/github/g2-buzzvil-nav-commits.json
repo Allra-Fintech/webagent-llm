@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit history of Buzzvil/recovergoroutine.",
+  "start_url": "https://github.com/Buzzvil/recovergoroutine",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_url": "https://github.com/Buzzvil/recovergoroutine/commits/main/?/?(\\?.*)?"
+}

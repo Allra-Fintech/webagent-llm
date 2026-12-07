@@ -1,0 +1,12 @@
+{
+  "instruction": "Who opened issue #36 of hyperconnect/TC-ResNet, and what is its title?",
+  "start_url": "https://github.com/hyperconnect/TC-ResNet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_answer": [
+    "fanfanfan-hff",
+    "how do you calculate the flops?"
+  ]
+}

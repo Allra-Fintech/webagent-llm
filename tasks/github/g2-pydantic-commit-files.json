@@ -1,0 +1,23 @@
+{
+  "instruction": "List the files changed in commit fe726a9 of pydantic/pydantic.",
+  "start_url": "https://github.com/pydantic/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "record_type": "changed_file",
+  "expected": [
+    {
+      "url": "https://github.com/pydantic/pydantic/commit/fe726a9923f361e52b389a91a506868b0bb21d33#diff-1b2ad8b0da1ad4fac7eb4ef8cdeed82b48d00a80eb531a6f31db11f73182f491",
+      "name": "backport.yml"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/commit/fe726a9923f361e52b389a91a506868b0bb21d33#diff-b803fcb7f17ed9235f1e5cb1fcd2f5d3b2838429d4368ae4c57ce4436577f03f",
+      "name": "ci.yml"
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic/commit/fe726a9923f361e52b389a91a506868b0bb21d33#diff-c000942819e4a628a11f470eb18ab6e1347b6e64db7639477aeae2de37d79e47",
+      "name": "docs-navigation.yml"
+    }
+  ]
+}

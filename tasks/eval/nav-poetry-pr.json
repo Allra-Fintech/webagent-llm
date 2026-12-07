@@ -1,0 +1,10 @@
+{
+  "purpose": "navigate: a pull request by number from the org page",
+  "instruction": "Open pull request #11314 of python-poetry/poetry.",
+  "start_url": "https://github.com/python-poetry",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/python-poetry/poetry/pull/11314/?"
+}

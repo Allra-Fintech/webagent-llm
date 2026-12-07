@@ -1,0 +1,9 @@
+{
+  "instruction": "Go to the full-stack-fastapi-template repository.",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_url": "https://github\\.com/fastapi/full\\-stack\\-fastapi\\-template"
+}

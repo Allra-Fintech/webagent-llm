@@ -1,0 +1,11 @@
+{
+  "instruction": "Who authored commit 19069e7 of honojs/hono?",
+  "start_url": "https://github.com/honojs/hono",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_answer": [
+    "yusukebe"
+  ]
+}

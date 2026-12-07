@@ -1,0 +1,13 @@
+{
+  "instruction": "List the first 3 commits shown in the commit history of pydantic/pydantic.",
+  "start_url": "https://github.com/pydantic/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "record_type": "commit",
+  "verify_commits": {
+    "repo": "pydantic/pydantic",
+    "count": 3
+  }
+}

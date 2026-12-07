@@ -1,0 +1,19 @@
+{
+  "instruction": "List the files changed in commit 9693018 of drizzle-team/drizzle-orm.",
+  "start_url": "https://github.com/drizzle-team/drizzle-orm",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "record_type": "changed_file",
+  "expected": [
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/commit/9693018e691b7ebd59e20ded69bcbdca60a68f19#diff-af1f74f083c49c32849e43313a5b48958d394f8bec536d62e868bfd9bb849015",
+      "name": "drizzle-pulse-publish.yml"
+    },
+    {
+      "url": "https://github.com/drizzle-team/drizzle-orm/commit/9693018e691b7ebd59e20ded69bcbdca60a68f19#diff-70a3f140989fc907de5e5ae32a4eebb00783d28d928132f995102f8aef519741",
+      "name": "postgres-publish.yml"
+    }
+  ]
+}

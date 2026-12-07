@@ -1,0 +1,47 @@
+{
+  "instruction": "List the files changed in commit fde8db7 of sveltejs/svelte.",
+  "start_url": "https://github.com/sveltejs/svelte",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "record_type": "changed_file",
+  "expected": [
+    {
+      "url": "https://github.com/sveltejs/svelte/commit/fde8db7436c3a43eb3fa3f69de4e3cdee7409d62#diff-daa025bde4cac0bc59033af5d9943b0dd9bde9b5134f5ca7962cacaf51cdb37e",
+      "name": "effect-root-teardown.md"
+    },
+    {
+      "url": "https://github.com/sveltejs/svelte/commit/fde8db7436c3a43eb3fa3f69de4e3cdee7409d62#diff-ab612deebea288d0abdb63f1d8553dd58ecdd634a817a207a3adda695103e38a",
+      "name": "effects.js"
+    },
+    {
+      "url": "https://github.com/sveltejs/svelte/commit/fde8db7436c3a43eb3fa3f69de4e3cdee7409d62#diff-85655021a8b0798a5f6d8e4c07c0503353edb8feb81f5e4df7a67cfcb3575a81",
+      "name": "runtime.js"
+    },
+    {
+      "url": "https://github.com/sveltejs/svelte/commit/fde8db7436c3a43eb3fa3f69de4e3cdee7409d62#diff-e336393905f8c75bcf8ddce8bcb7930fb6d666c1c30527fbc9baf003a184807e",
+      "name": "_config.js"
+    },
+    {
+      "url": "https://github.com/sveltejs/svelte/commit/fde8db7436c3a43eb3fa3f69de4e3cdee7409d62#diff-cf036d6d4816032f3bbb4676c6e8351412a454b6b9f6082f3d11887e298bc695",
+      "name": "main.svelte"
+    },
+    {
+      "url": "https://github.com/sveltejs/svelte/commit/fde8db7436c3a43eb3fa3f69de4e3cdee7409d62#diff-9b7476f23e73ba48522e3c449ca02fb01e93e238fa4a00a56fa46bf46aa92401",
+      "name": "Child.svelte"
+    },
+    {
+      "url": "https://github.com/sveltejs/svelte/commit/fde8db7436c3a43eb3fa3f69de4e3cdee7409d62#diff-c35cd7d8847d8ecd5eae2e1681d031a58d7c268a36055b0fbb7d45880db466a5",
+      "name": "_config.js"
+    },
+    {
+      "url": "https://github.com/sveltejs/svelte/commit/fde8db7436c3a43eb3fa3f69de4e3cdee7409d62#diff-0f02887e870afcd343adb469ae38ad5f8fba2fd7dccdfb3d887f2a8ac980f701",
+      "name": "main.svelte"
+    },
+    {
+      "url": "https://github.com/sveltejs/svelte/commit/fde8db7436c3a43eb3fa3f69de4e3cdee7409d62#diff-7f4c680ec3bb66dcec4940a168f41675367ff9cff0bd3e3e4997c33f2f4b6269",
+      "name": "test.ts"
+    }
+  ]
+}

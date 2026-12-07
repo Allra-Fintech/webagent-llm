@@ -1,0 +1,9 @@
+{
+  "instruction": "Open pull request #10127 of encode/django-rest-framework.",
+  "start_url": "https://github.com/drizzle-team",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/encode/django\\-rest\\-framework/pull/10127"
+}

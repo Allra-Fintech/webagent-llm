@@ -1,0 +1,11 @@
+{
+  "instruction": "Who authored commit 2cb2de9 of withastro/astro?",
+  "start_url": "https://github.com/withastro/astro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_answer": [
+    "tikipiya"
+  ]
+}

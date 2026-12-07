@@ -24,6 +24,13 @@ SCHEMAS = {
                                                   "state": ["open", "closed", "merged"]}, "model": ["state"]},
     "release": {"label": "tag", "fields": {"url": "url", "tag": "text", "title": "text?"}, "model": []},
     "file": {"label": "name", "fields": {"url": "url", "name": "text", "type": ["file", "folder"]}, "model": []},
+    # Commit titles are split into several links around "(#123)"; only the SHA is scored.
+    "commit": {"label": "sha", "fields": {"url": "url", "sha": "text", "title": "text"}, "model": [],
+               "compare": ["sha"]},
+    # A file in a commit or pull request diff; its link is the file tree's "#diff-<sha256(path)>" anchor.
+    "changed_file": {"label": "name", "fields": {"url": "url", "name": "text"}, "model": [],
+                     "identity": r"#diff-[0-9a-f]{64}$"},  # the commit may be in the URL as a short or full SHA
+    "project": {"label": "name", "fields": {"url": "url", "number": "int", "name": "text"}, "model": []},
 }
 DEFAULT = "repository"
 
@@ -50,7 +57,11 @@ def from_link(link, given, record_type=None):
         raise ValueError("ref is not a link with a URL")
     record = {"url": url}
     if kind == "repository":
-        record.update(name=name, description=given["description"])
+        # The name comes from the URL: search results split link names at highlights ("pallets/ click").
+        path = re.fullmatch(r"https?://[^/]+/([^/?#]+)/([^/?#]+)/?", url)
+        if not path or path[1] in ("orgs", "users", "search", "topics", "settings", "sponsors"):
+            raise ValueError("ref is not a repository link")
+        record.update(name=unquote(path[2]), description=given["description"])
     elif kind == "release":
         tag = re.search(r"/releases/tag/([^/?#]+)", url)
         if not tag:
@@ -61,6 +72,20 @@ def from_link(link, given, record_type=None):
         if not number:
             raise ValueError(f"ref is not a numbered {kind.replace('_', ' ')} link")
         record.update(number=int(number[1]), title=name, state=given["state"])
+    elif kind == "commit":
+        sha = re.search(r"/commit/([0-9a-f]{7,40})(?:[/?#]|$)", url)
+        if not sha:
+            raise ValueError("ref is not a commit link")
+        record.update(sha=sha[1], title=name.strip().removesuffix("(").strip() or sha[1][:7])
+    elif kind == "changed_file":
+        if not re.search(r"/(commit/[0-9a-f]+|pull/\d+/files)#diff-[0-9a-f]{64}$", url):
+            raise ValueError("ref is not a changed-file link")
+        record.update(name=name)
+    elif kind == "project":
+        number = re.search(r"/projects/(\d+)/?$", url)
+        if not number:
+            raise ValueError("ref is not a project link")
+        record.update(number=int(number[1]), name=name)
     elif kind == "file":
         base, hint = strip_kind(name)
         if not hint:
@@ -115,6 +140,15 @@ def check_record(record, record_type, allowed_url):
         raise ValueError("Missing evidence")
 
 
+def identity(record, record_type=None):
+    """What makes two records the same item when scoring: the URL, or the part of it a schema names."""
+    url = record["url"].rstrip("/")
+    pattern = schema(record_type).get("identity")
+    match = pattern and re.search(pattern, url)
+    return match[0] if match else url
+
+
 def compared_fields(record_type=None):
     """Fields scored against expected records (identity is the URL)."""
-    return [f for f in schema(record_type)["fields"] if f != "url"]
+    spec = schema(record_type)
+    return spec.get("compare") or [f for f in spec["fields"] if f != "url"]

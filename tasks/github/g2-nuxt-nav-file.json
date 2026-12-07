@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me bench/suites/client.ts of nuxt/nuxt.",
+  "start_url": "https://github.com/nuxt/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/nuxt/nuxt/blob/main/bench/suites/client\\.ts"
+}

@@ -1,0 +1,63 @@
+{
+  "purpose": "commit list: first 10 on main",
+  "instruction": "List the first 10 commits shown in the commit history of the main branch of pallets/click.",
+  "start_url": "https://github.com/pallets/click",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "record_type": "commit",
+  "expected": [
+    {
+      "url": "https://github.com/pallets/click/commit/08b803cf32ceb2ae6a772c62d5da42757a897d44",
+      "sha": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+      "title": "Python 3.11 cleanups"
+    },
+    {
+      "url": "https://github.com/pallets/click/commit/884772088134d701385458a99bb6da0a5bb80d42",
+      "sha": "884772088134d701385458a99bb6da0a5bb80d42",
+      "title": "Use t.Self and catch_warnings() filter arguments"
+    },
+    {
+      "url": "https://github.com/pallets/click/commit/e38188e9e205005d5af5f9e59df51904c984586a",
+      "sha": "e38188e9e205005d5af5f9e59df51904c984586a",
+      "title": "Drop support for Python 3.10"
+    },
+    {
+      "url": "https://github.com/pallets/click/commit/8d0cd41bb5c36b792cc3a22d2c668472b8b9b079",
+      "sha": "8d0cd41bb5c36b792cc3a22d2c668472b8b9b079",
+      "title": "The parameter receives an open file object, not a path"
+    },
+    {
+      "url": "https://github.com/pallets/click/commit/a46a95c733d0ed72f63cd2915f2bc4a09a7179f9",
+      "sha": "a46a95c733d0ed72f63cd2915f2bc4a09a7179f9",
+      "title": "Help pages no longer break a line within a hyphenated word"
+    },
+    {
+      "url": "https://github.com/pallets/click/commit/a2b9b2f29580aa253fdbc210718f047a1e98b916",
+      "sha": "a2b9b2f29580aa253fdbc210718f047a1e98b916",
+      "title": "Drop support for Python 3.10"
+    },
+    {
+      "url": "https://github.com/pallets/click/commit/cad975587f91ca2c9dde0ccaaaa75aa33a39554c",
+      "sha": "cad975587f91ca2c9dde0ccaaaa75aa33a39554c",
+      "title": "The parameter receives an open file object, not a path"
+    },
+    {
+      "url": "https://github.com/pallets/click/commit/7996a89c5a4ce1c451e2e1c9c5a00eb0c844d4ce",
+      "sha": "7996a89c5a4ce1c451e2e1c9c5a00eb0c844d4ce",
+      "title": "Help pages no longer break a line within a hyphenated word"
+    },
+    {
+      "url": "https://github.com/pallets/click/commit/8abb77a8432e03ed14a95f972b44f905279415a7",
+      "sha": "8abb77a8432e03ed14a95f972b44f905279415a7",
+      "title": "Merge stable into main"
+    },
+    {
+      "url": "https://github.com/pallets/click/commit/2e2fcd59e6873d9eb6f302b93f951f276634f76b",
+      "sha": "2e2fcd59e6873d9eb6f302b93f951f276634f76b",
+      "title": "Document Click UI scope and direction"
+    }
+  ],
+  "note": "from the commit history page on 2026-12-07 (the page order differs from the API's); volatile: regenerate when pallets/click gets new commits"
+}

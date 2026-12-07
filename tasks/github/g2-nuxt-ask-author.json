@@ -1,0 +1,11 @@
+{
+  "instruction": "Who authored commit c36e315 of nuxt/nuxt?",
+  "start_url": "https://github.com/nuxt/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_answer": [
+    "danielroe"
+  ]
+}

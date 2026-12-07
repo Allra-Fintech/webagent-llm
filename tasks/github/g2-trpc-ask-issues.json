@@ -1,0 +1,9 @@
+{
+  "instruction": "What is the number of open issues in trpc/trpc?",
+  "start_url": "https://github.com/mui/material-ui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_answer_from_page": true
+}

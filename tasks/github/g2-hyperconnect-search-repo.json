@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the TC-ResNet repository on GitHub.",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_url": "https://github\\.com/hyperconnect/TC\\-ResNet"
+}

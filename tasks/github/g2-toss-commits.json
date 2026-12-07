@@ -1,0 +1,13 @@
+{
+  "instruction": "List the first 10 commits shown in the commit history of toss/es-toolkit.",
+  "start_url": "https://github.com/toss/es-toolkit",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "record_type": "commit",
+  "verify_commits": {
+    "repo": "toss/es-toolkit",
+    "count": 10
+  }
+}

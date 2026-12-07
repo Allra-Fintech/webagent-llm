@@ -1,0 +1,9 @@
+{
+  "instruction": "Open issue #18961 of withastro/astro.",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/withastro/astro/issues/18961"
+}

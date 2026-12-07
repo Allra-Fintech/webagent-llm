@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the latest release of honojs/hono.",
+  "start_url": "https://github.com/honojs/hono",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/honojs/hono/releases/tag/v4\\.13\\.23"
+}

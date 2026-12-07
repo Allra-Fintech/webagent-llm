@@ -1,0 +1,12 @@
+{
+  "instruction": "Who opened issue #13666 of biomejs/biome, and what is its title?",
+  "start_url": "https://github.com/biomejs/biome",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_answer": [
+    "ericdew",
+    "noUndeclaredDependencies reports @biomejs/runtime/plugin in a JS plugin"
+  ]
+}

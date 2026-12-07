@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the repository buzzvil/no-such-repo-809.",
+  "start_url": "https://github.com/buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_status": "failed"
+}

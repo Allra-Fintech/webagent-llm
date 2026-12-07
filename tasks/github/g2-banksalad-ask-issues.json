@@ -1,0 +1,9 @@
+{
+  "instruction": "How many open issues does banksalad/awesome-banksalad have?",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_answer_from_page": true
+}

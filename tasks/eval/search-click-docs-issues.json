@@ -1,0 +1,78 @@
+{
+  "purpose": "search box: issue list filtered by label",
+  "instruction": "List the open issues of pallets/click labeled \"docs\". Extract number, title, URL, and state.",
+  "start_url": "https://github.com/pallets/click/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "record_type": "issue",
+  "expected": [
+    {
+      "url": "https://github.com/pallets/click/issues/3927",
+      "number": 3927,
+      "title": "Document about optional argument before variadatics",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pallets/click/issues/3696",
+      "number": 3696,
+      "title": "Increasing utilities quality and documentation",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pallets/click/issues/3081",
+      "number": 3081,
+      "title": "Add Screenshot workflow",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pallets/click/issues/3077",
+      "number": 3077,
+      "title": "Add glossary of terms to click reference docs",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pallets/click/issues/3076",
+      "number": 3076,
+      "title": "Introduction to the command line tutorial",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pallets/click/issues/2835",
+      "number": 2835,
+      "title": "Document existing parser fully",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pallets/click/issues/2834",
+      "number": 2834,
+      "title": "Meta Issue for Future Parser Changes",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pallets/click/issues/2823",
+      "number": 2823,
+      "title": "Meta Issue for Project Opinions",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pallets/click/issues/2801",
+      "number": 2801,
+      "title": "Invoking a command does not fail on missing arguments",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pallets/click/issues/2299",
+      "number": 2299,
+      "title": "missing documentation: testing of shell completion",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/pallets/click/issues/2154",
+      "number": 2154,
+      "title": "xdg-open zombie process remains by default in WSL2 after click.launch()",
+      "state": "open"
+    }
+  ]
+}

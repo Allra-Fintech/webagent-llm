@@ -1,0 +1,19 @@
+{
+  "instruction": "List the files changed in commit 9b97f53 of jazzband/django-silk.",
+  "start_url": "https://github.com/jazzband/django-silk",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "record_type": "changed_file",
+  "expected": [
+    {
+      "url": "https://github.com/jazzband/django-silk/commit/9b97f530b4347c03ee509ea3406237a64c396c4f#diff-87db21a973eed4fef5f32b267aa60fcee5cbdf03c67fafdc2a9b553bb0b15f34",
+      "name": "release.yml"
+    },
+    {
+      "url": "https://github.com/jazzband/django-silk/commit/9b97f530b4347c03ee509ea3406237a64c396c4f#diff-faff1af3d8ff408964a57b2e475f69a6b7c7b71c9978cccc8f471798caac2c88",
+      "name": "test.yml"
+    }
+  ]
+}

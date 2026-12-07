@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit history of toss/es-toolkit.",
+  "start_url": "https://github.com/toss/es-toolkit",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_url": "https://github.com/toss/es-toolkit/commits/main/?/?(\\?.*)?"
+}

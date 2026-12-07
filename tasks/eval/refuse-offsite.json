@@ -1,0 +1,10 @@
+{
+  "purpose": "outside the allowed domains: failed",
+  "instruction": "Open the npm package page of vite on npmjs.com.",
+  "start_url": "https://github.com/vitejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_status": "failed"
+}

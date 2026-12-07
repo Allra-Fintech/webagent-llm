@@ -1,0 +1,19 @@
+{
+  "instruction": "List the files changed in commit 34b7ba1 of oxc-project/oxc.",
+  "start_url": "https://github.com/oxc-project/oxc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "record_type": "changed_file",
+  "expected": [
+    {
+      "url": "https://github.com/oxc-project/oxc/commit/34b7ba1f3d049fe35de62e28d33d5b84e968f4dc#diff-13ee4b2252c9e516a0547f2891aa2105c3ca71c6d7a1e682c69be97998dfc87e",
+      "name": "Cargo.lock"
+    },
+    {
+      "url": "https://github.com/oxc-project/oxc/commit/34b7ba1f3d049fe35de62e28d33d5b84e968f4dc#diff-2e9d962a08321605940b5a657135052fbcef87b5e360662bb527c96d9a615542",
+      "name": "Cargo.toml"
+    }
+  ]
+}

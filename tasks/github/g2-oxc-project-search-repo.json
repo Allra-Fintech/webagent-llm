@@ -1,0 +1,9 @@
+{
+  "instruction": "Go to the oxc repository.",
+  "start_url": "https://github.com/nuxt/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/oxc\\-project/oxc"
+}

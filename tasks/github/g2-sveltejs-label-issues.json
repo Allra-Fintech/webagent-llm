@@ -1,0 +1,23 @@
+{
+  "instruction": "List the open issues of sveltejs/svelte labeled \"custom-renderers\". Extract number, title, URL, and state.",
+  "start_url": "https://github.com/sveltejs/svelte/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "record_type": "issue",
+  "expected": [
+    {
+      "url": "https://github.com/sveltejs/svelte/issues/19466",
+      "number": 19466,
+      "title": "`customRenderer`: `<svelte:head>`, `<svelte:window>`, `<svelte:body>`, `<svelte:document>` and `{@html}` are rejected, a renderer can't opt in",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/sveltejs/svelte/issues/19464",
+      "number": 19464,
+      "title": "`transition:` / `in:` / `out:` (and `animate:`) with a custom renderer",
+      "state": "open"
+    }
+  ]
+}

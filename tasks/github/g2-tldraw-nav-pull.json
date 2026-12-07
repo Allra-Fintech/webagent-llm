@@ -1,0 +1,9 @@
+{
+  "instruction": "Open pull request #11807 of tldraw/tldraw.",
+  "start_url": "https://github.com/encode/django-rest-framework",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/tldraw/tldraw/pull/11807"
+}

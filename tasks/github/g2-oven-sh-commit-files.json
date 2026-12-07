@@ -1,0 +1,27 @@
+{
+  "instruction": "List the files changed in commit ed56bb9 of oven-sh/bun.",
+  "start_url": "https://github.com/oven-sh/bun",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "record_type": "changed_file",
+  "expected": [
+    {
+      "url": "https://github.com/oven-sh/bun/commit/ed56bb904c2980177de3375ba99b1283bf8922fe#diff-b6e0cc26fbc3402a9cdcef185f486280752ccdd996675d587338acf1514214c6",
+      "name": "node_fs.rs"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/commit/ed56bb904c2980177de3375ba99b1283bf8922fe#diff-3d2bb6d7db2062ec52ba5c86d0a2de4191441bbfba921b04aa81334d44d1f1d1",
+      "name": "node_fs_stat_watcher.rs"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/commit/ed56bb904c2980177de3375ba99b1283bf8922fe#diff-bf8dc482ac791669d219ba02f293a77ffe1e869222c48eb2ed97d023b1360388",
+      "name": "heapStats-mimalloc.test.ts"
+    },
+    {
+      "url": "https://github.com/oven-sh/bun/commit/ed56bb904c2980177de3375ba99b1283bf8922fe#diff-56172be67851b1b21b102d1d0fc365901cc51734cfa204278197aca10a20c991",
+      "name": "fs.watchFile.test.ts"
+    }
+  ]
+}

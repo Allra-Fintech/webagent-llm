@@ -1,0 +1,9 @@
+{
+  "instruction": "Search for the requests repository, then show its issues.",
+  "start_url": "https://github.com/sveltejs/svelte",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_url": "https://github\\.com/psf/requests/issues/?(\\?.*)?"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Open pull request #30905 of oxc-project/oxc.",
+  "start_url": "https://github.com/fastapi/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/oxc\\-project/oxc/pull/30905"
+}

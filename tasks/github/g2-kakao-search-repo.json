@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the repository named khaiii and open it.",
+  "start_url": "https://github.com/fastapi/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github\\.com/kakao/khaiii"
+}

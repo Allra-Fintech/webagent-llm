@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the repository woowabros/no-such-repo-767.",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_status": "failed"
+}

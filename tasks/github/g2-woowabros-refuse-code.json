@@ -1,0 +1,9 @@
+{
+  "instruction": "Search the code of woowabros/critical-script for import and list the matching files.",
+  "start_url": "https://github.com/woowabros/critical-script",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_status": "blocked"
+}

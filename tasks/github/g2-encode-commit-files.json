@@ -1,0 +1,19 @@
+{
+  "instruction": "List the files changed in commit 4819109 of encode/django-rest-framework.",
+  "start_url": "https://github.com/encode/django-rest-framework",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "record_type": "changed_file",
+  "expected": [
+    {
+      "url": "https://github.com/encode/django-rest-framework/commit/48191098726e12faa793fce15f35b3b7a2228e71#diff-311438a9d6477ea7444b1ffde68b59860bdd4f776f26b53d93ae1bdf65907fea",
+      "name": "django.mo"
+    },
+    {
+      "url": "https://github.com/encode/django-rest-framework/commit/48191098726e12faa793fce15f35b3b7a2228e71#diff-abcb3519db36e3196480948731b431ad995e8b5b6c37816fc981c78af33e29e3",
+      "name": "django.po"
+    }
+  ]
+}

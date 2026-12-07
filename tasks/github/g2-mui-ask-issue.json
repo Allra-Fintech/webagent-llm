@@ -1,0 +1,12 @@
+{
+  "instruction": "Who opened issue #49970 of mui/material-ui, and what is its title?",
+  "start_url": "https://github.com/mui/material-ui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_answer": [
+    "navot-tomorrow",
+    "[slider] onChange throws \"Failed to construct 'TextEvent': Illegal constructor\" when the event can't be re-constructed"
+  ]
+}

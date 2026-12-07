@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the repository named bun and open it.",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_url": "https://github\\.com/oven\\-sh/bun"
+}

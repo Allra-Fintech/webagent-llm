@@ -1,0 +1,9 @@
+{
+  "instruction": "Search for the awesome-bun repository, then show its issues.",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_url": "https://github\\.com/oven\\-sh/awesome\\-bun/issues/?(\\?.*)?"
+}

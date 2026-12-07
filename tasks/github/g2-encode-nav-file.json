@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me docs/api-guide/testing.md of encode/django-rest-framework.",
+  "start_url": "https://github.com/encode/django-rest-framework",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/encode/django\\-rest\\-framework/blob/main/docs/api\\-guide/testing\\.md"
+}

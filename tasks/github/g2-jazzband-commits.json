@@ -1,0 +1,13 @@
+{
+  "instruction": "List the first 5 commits shown in the commit history of jazzband/django-silk.",
+  "start_url": "https://github.com/jazzband/django-silk",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "record_type": "commit",
+  "verify_commits": {
+    "repo": "jazzband/django-silk",
+    "count": 5
+  }
+}

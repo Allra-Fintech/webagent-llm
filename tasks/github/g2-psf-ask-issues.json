@@ -1,0 +1,9 @@
+{
+  "instruction": "What is the number of open issues in psf/requests?",
+  "start_url": "https://github.com/fastapi/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_answer_from_page": true
+}

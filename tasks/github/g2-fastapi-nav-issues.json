@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the issue list of fastapi/fastapi.",
+  "start_url": "https://github.com/fastapi/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_url": "https://github.com/fastapi/fastapi/issues/?(\\?.*)?"
+}

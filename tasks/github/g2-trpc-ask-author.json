@@ -1,0 +1,11 @@
+{
+  "instruction": "Who authored commit 8b1010f of trpc/trpc?",
+  "start_url": "https://github.com/trpc/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_answer": [
+    "imssurya"
+  ]
+}

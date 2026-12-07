@@ -6,9 +6,10 @@ from .schemas import check_record, describe, from_link, schema
 
 ACTIONS = {
     "navigate": {"type", "url"}, "click": {"type", "target_id"},
-    "fill": {"type", "target_id", "text"}, "scroll": {"type", "direction"},
+    "fill": {"type", "target_id", "text", "submit"}, "scroll": {"type", "direction"},
     "extract": {"type", "records"}, "finish": {"type", "status"},
 }
+OPTIONAL = {"finish": {"answer"}}  # an answer only when the instruction asks a question
 
 
 def allowed_url(url, domains):
@@ -22,22 +23,28 @@ def validate_action(action, observation, domains, record_type=None):
     if not isinstance(action, dict) or action.get("type") not in ACTIONS:
         raise ValueError("Unknown action")
     kind = action["type"]
-    if set(action) != ACTIONS[kind]:
+    if not ACTIONS[kind] <= set(action) <= ACTIONS[kind] | OPTIONAL.get(kind, set()):
         raise ValueError("Incorrect action fields")
     if kind == "navigate" and not allowed_url(action["url"], domains):
         raise ValueError("Navigation outside allowed domains")
+    if kind == "navigate" and action["url"].rstrip("/") == observation["url"].rstrip("/"):
+        raise ValueError("Already on this URL; act on the page or finish")  # v16 repeated it 10 times
     if kind in ("click", "fill"):
         target = elements(observation).get(action["target_id"])
         if target is None:
             raise ValueError("Unknown or stale element ID")
         if target["disabled"]:
             raise ValueError("Element is disabled")
-        if kind == "fill" and (target["role"] not in FILLABLE or not isinstance(action["text"], str)):
-            raise ValueError("Invalid fill target or text")
+        if kind == "fill" and (target["role"] not in FILLABLE or not isinstance(action["text"], str)
+                               or not isinstance(action["submit"], bool)):
+            raise ValueError("Invalid fill target, text or submit")
     if kind == "scroll" and action["direction"] not in ("up", "down"):
         raise ValueError("Invalid scroll direction")
     if kind == "finish" and action["status"] not in ("complete", "blocked", "failed"):
         raise ValueError("Invalid terminal status")
+    if kind == "finish" and "answer" in action and not (
+            action["status"] == "complete" and isinstance(action["answer"], str) and action["answer"].strip()):
+        raise ValueError("answer must be nonempty text on a complete finish")
     if kind == "extract":
         resolve_records(action, observation, domains, record_type)
     return action
@@ -88,13 +95,16 @@ A numbered line ("3. [e40] link ...") starts a list item; the indented lines und
 Return exactly one JSON object, no prose. Actions:
 {{"type":"navigate","url":"https://..."}}
 {{"type":"click","target_id":"e12"}}
-{{"type":"fill","target_id":"e12","text":"..."}}
+{{"type":"fill","target_id":"e12","text":"...","submit":true}} (submit presses Enter after typing)
 {{"type":"scroll","direction":"down"}} (or up; moves the outline when more lines are above/below)
 {extract}
 {{"type":"finish","status":"complete"}} (or blocked, failed)
+{{"type":"finish","status":"complete","answer":"..."}} (when the instruction asks a question: a short answer from the page)
 {fields} Do not invent missing values.
 Extract every matching item visible in the view in one action, in page order.
 Finish only after requested records have been extracted and all relevant pages checked.
+When the instruction only asks to open a page, finish once that page is shown.
+To search GitHub, navigate to https://github.com/search?q=WORDS&type=repositories (or issues, pullrequests, commits).
 """
 
 

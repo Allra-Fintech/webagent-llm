@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the repository named honox and open it.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/honojs/honox"
+}

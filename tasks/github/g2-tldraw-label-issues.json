@@ -1,0 +1,209 @@
+{
+  "instruction": "List the open issues of tldraw/tldraw labeled \"performance\". Extract number, title, URL, and state.",
+  "start_url": "https://github.com/tldraw/tldraw/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "record_type": "issue",
+  "expected": [
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/11774",
+      "number": 11774,
+      "title": "Reduce style and rendering work when zooming large boards",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/11773",
+      "number": 11773,
+      "title": "Update shape culling incrementally as the viewport moves",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/11772",
+      "number": 11772,
+      "title": "Reduce reactive work during canvas interactions",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/11771",
+      "number": 11771,
+      "title": "Avoid rebuilding the whole canvas when dragging shapes",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/11770",
+      "number": 11770,
+      "title": "Camera goes idle too early during slow zoom frames",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/11379",
+      "number": 11379,
+      "title": "TldrawImage leaks its temporary editor and container element",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/10938",
+      "number": 10938,
+      "title": "Let connect-path Postgres queries run concurrently with the room boot",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/10891",
+      "number": 10891,
+      "title": "Consider a notifications table instead of querying comments for the notifications feed",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/10886",
+      "number": 10886,
+      "title": "Zero view-syncer session affinity doesn't work in Safari and iOS browsers",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/10883",
+      "number": 10883,
+      "title": "Render a board-view tile alongside the full-size board thumbnail",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/10726",
+      "number": 10726,
+      "title": "Production zero-cache resets pipelines with advancement-timeout continuously",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/10677",
+      "number": 10677,
+      "title": "SVG export recomputes every element's full computed style on every call",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/10658",
+      "number": 10658,
+      "title": "Show the fill preview live for draw strokes split past maxPointsPerShape",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/10572",
+      "number": 10572,
+      "title": "Reduce the tldraw bundle size",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/10281",
+      "number": 10281,
+      "title": "Deep review of the docs app for correctness bugs",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/9928",
+      "number": 9928,
+      "title": "Cut tldraw.com canvas load time with low-risk serialization fixes",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/9927",
+      "number": 9927,
+      "title": "Cache file documents locally and hydrate incrementally for instant reload on tldraw.com",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/9926",
+      "number": 9926,
+      "title": "tldraw.com file load serializes 8–10 network round trips before canvas content renders",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/9923",
+      "number": 9923,
+      "title": "Make new file creation feel instant when signed in on tldraw.com",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/9919",
+      "number": 9919,
+      "title": "Track Cloudflare Kitesurf viability for thumbnail and OG rendering",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/9438",
+      "number": 9438,
+      "title": "Move pressure simulation from the ink algorithm into the drawing gesture",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/9346",
+      "number": 9346,
+      "title": "Reconsider raster pattern-fill generation: up front, lazy, or vector SVG",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/9344",
+      "number": 9344,
+      "title": "Optimize useScreenBounds to reduce getBoundingClientRect calls",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/9149",
+      "number": 9149,
+      "title": "Avoid recalculating freehand geometries during resize",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/9128",
+      "number": 9128,
+      "title": "Add a high performance mode that skips expensive work during interactions to preserve fps",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/9111",
+      "number": 9111,
+      "title": "Sync worker Durable Object exceeds its CPU time limit and is reset",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/8889",
+      "number": 8889,
+      "title": "ScribbleManager.tick routes per-frame writes through history batching",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/8678",
+      "number": 8678,
+      "title": "Changing the theme recomputes text size for all shapes",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/8307",
+      "number": 8307,
+      "title": "Add first-class LOD abstraction for shape rendering at different zoom levels",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/8244",
+      "number": 8244,
+      "title": "Improve binding system performance and clean up dead code",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/8242",
+      "number": 8242,
+      "title": "Clean up Brushing state for performance and readability",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/8241",
+      "number": 8241,
+      "title": "Clean up Erasing state for performance and correctness",
+      "state": "open"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/issues/7794",
+      "number": 7794,
+      "title": "Pass common shape props down instead of using per-shape hooks",
+      "state": "open"
+    }
+  ]
+}

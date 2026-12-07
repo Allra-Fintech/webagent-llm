@@ -1,0 +1,9 @@
+{
+  "instruction": "What is the number of open issues in withastro/astro?",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_answer_from_page": true
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Search for the tablib repository, then show its releases.",
+  "start_url": "https://github.com/nuxt/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/jazzband/tablib/releases/?(\\?.*)?"
+}

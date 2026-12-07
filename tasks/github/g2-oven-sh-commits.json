@@ -1,0 +1,13 @@
+{
+  "instruction": "List the first 10 commits shown in the commit history of oven-sh/bun.",
+  "start_url": "https://github.com/oven-sh/bun",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "record_type": "commit",
+  "verify_commits": {
+    "repo": "oven-sh/bun",
+    "count": 10
+  }
+}

@@ -41,6 +41,19 @@ def _same(derived, recorded, record_type):
 
 
 def upgrade(episode):
+    """Current form of a stored episode: version 2 re-planned (``_replan``), and ``fill``
+    actions recorded before ``submit`` existed get ``"submit": false`` (they typed, then
+    clicked a Search button)."""
+    episode = _replan(episode)
+    if any(s["action"].get("type") == "fill" and "submit" not in s["action"] for s in episode.get("steps", [])):
+        episode = copy.deepcopy(episode)
+        for step in episode["steps"]:
+            if step["action"].get("type") == "fill":
+                step["action"].setdefault("submit", False)
+    return episode
+
+
+def _replan(episode):
     """Version 3 copy of a reviewed, complete version 2 episode; anything else is returned as is."""
     if episode.get("version") != 2 or not episode.get("reviewed") or episode.get("status") != "complete":
         return episode

@@ -1,0 +1,9 @@
+{
+  "instruction": "Search for the MMNet repository, then show its issues.",
+  "start_url": "https://github.com/sveltejs/svelte",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_url": "https://github\\.com/hyperconnect/MMNet/issues/?(\\?.*)?"
+}

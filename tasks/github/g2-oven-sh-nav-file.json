@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me bench/copyfile/fallback-rw-loop.mjs of oven-sh/bun.",
+  "start_url": "https://github.com/oven-sh/bun",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_url": "https://github\\.com/oven\\-sh/bun/blob/main/bench/copyfile/fallback\\-rw\\-loop\\.mjs"
+}

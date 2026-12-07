@@ -12,7 +12,7 @@ from functools import lru_cache
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
-VERSION = 4  # bump whenever rendering changes what the model sees
+VERSION = 5  # bump whenever rendering changes what the model sees
 INTERACTIVE = {"link", "button", "textbox", "searchbox", "combobox", "checkbox", "radio",
                "switch", "tab", "menuitem", "option", "spinbutton", "slider"}
 FILLABLE = {"textbox", "searchbox", "combobox", "spinbutton"}
@@ -164,7 +164,10 @@ def _lines(node, rules, base_url, out, in_nav=False):
         if child["role"] in item_roles:
             inner = []
             _lines(child, rules, base_url, inner)
-            if inner:
+            if any(k == "item" for k, _ in inner) and not any(k == "element" for k, _ in inner):
+                # A bare group of items (commits of one day under a heading): its items are the items.
+                out.extend(inner)
+            elif inner:
                 number += 1
                 out.append(("item", (number, inner)))
         else:
@@ -181,6 +184,14 @@ def _merge(entries):
     return merged
 
 
+def _flatten(entries):
+    """Lists inside an item (bullets in release notes) become the item's own lines."""
+    out = []
+    for kind, value in entries:
+        out.extend(_flatten(value[1]) if kind == "item" else [(kind, value)])
+    return out
+
+
 def _item_block(number, entries, rules):
     """One list item as a numbered block: first line numbered, the rest indented.
 
@@ -189,6 +200,7 @@ def _item_block(number, entries, rules):
     link and the text right after it, while release notes and the like only push the next
     items out of the window.
     """
+    entries = _flatten(entries)
     names = {m["name"] for kind, line in entries if kind == "element" for m in [_ELEMENT.match(line)] if m}
     lines = [line for kind, line in _merge(entries)
              if not (kind == "heading" and json.dumps(line[2:], ensure_ascii=False)[1:-1] in names)]

@@ -1,0 +1,13 @@
+{
+  "instruction": "List the first 5 commits shown in the commit history of hyperconnect/TC-ResNet.",
+  "start_url": "https://github.com/hyperconnect/TC-ResNet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "record_type": "commit",
+  "verify_commits": {
+    "repo": "hyperconnect/TC-ResNet",
+    "count": 5
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "instruction": "List the files changed in commit 7826580 of tldraw/tldraw.",
+  "start_url": "https://github.com/tldraw/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "record_type": "changed_file",
+  "expected": [
+    {
+      "url": "https://github.com/tldraw/tldraw/commit/78265805a43a8fd0c8b5309c6e3bf3312e1de19f#diff-df2383079d53a6b62ad5317d2b205cab1764a994031e98d71e5d1b70d18fce86",
+      "name": "SPEC.md"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/commit/78265805a43a8fd0c8b5309c6e3bf3312e1de19f#diff-a6cfc8c1627bb660ad34d907182d48bb59f4ed54e14f6c4c27cd2c40000fad02",
+      "name": "api-report.api.md"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/commit/78265805a43a8fd0c8b5309c6e3bf3312e1de19f#diff-afff94483020ad1a27b56db7b118863102335da7366e4510d2f312d88d3a6342",
+      "name": "Computed.ts"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/commit/78265805a43a8fd0c8b5309c6e3bf3312e1de19f#diff-f6f96d49de17913f866038eabcbaa5826214414536630f0694318f183dfae32a",
+      "name": "EffectScheduler.ts"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/commit/78265805a43a8fd0c8b5309c6e3bf3312e1de19f#diff-dfa8bf51f9d8a008901c8ca30d9a8539f30d2f36297eccc8ce8fa30522eff0b6",
+      "name": "capture.test.ts"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/commit/78265805a43a8fd0c8b5309c6e3bf3312e1de19f#diff-bf68a89e79df1cfa1a6f3d2b957c5623ba13fbef9e1cfade4ce80acd406f9ffd",
+      "name": "helpers.test.ts"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/commit/78265805a43a8fd0c8b5309c6e3bf3312e1de19f#diff-51041249c04a80a06f41dd8bbb16cc707afbe9b6b1d120c80fa169bc8c25a4f8",
+      "name": "capture.ts"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/commit/78265805a43a8fd0c8b5309c6e3bf3312e1de19f#diff-8972180e9427aa376e703eac66ba80b93727ebcdf76fb5254a8ac93fe13ad1d6",
+      "name": "helpers.ts"
+    },
+    {
+      "url": "https://github.com/tldraw/tldraw/commit/78265805a43a8fd0c8b5309c6e3bf3312e1de19f#diff-db648707a9979c42c95bec93e358b0d71f061082371ab1e1f8ca5e1fcfb72531",
+      "name": "types.ts"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "What is the number of open issues in kakao/khaiii?",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer_from_page": true
+}

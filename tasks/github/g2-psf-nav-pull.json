@@ -1,0 +1,9 @@
+{
+  "instruction": "Open pull request #7640 of psf/requests.",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_url": "https://github\\.com/psf/requests/pull/7640"
+}

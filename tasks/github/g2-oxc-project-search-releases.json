@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the tsrs repository and open its releases.",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/oxc\\-project/tsrs/releases/?(\\?.*)?"
+}

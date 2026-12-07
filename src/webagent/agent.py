@@ -17,7 +17,7 @@ def run(browser, policy, task, domains, max_steps=30, group="unknown", record_ty
     schema(record_type)  # fail fast on an unknown type
     records, steps = {}, []
     started = time.monotonic()
-    status, error = "budget_exhausted", None
+    status, error, answer = "budget_exhausted", None, None
     last_snapshot, window = None, 0
     for _ in range(max_steps):
         try:
@@ -36,7 +36,7 @@ def run(browser, policy, task, domains, max_steps=30, group="unknown", record_ty
                           "records_before": list(records.values())})
             validate_action(action, observation, domains, record_type)
             if action["type"] == "finish":
-                status = action["status"]
+                status, answer = action["status"], action.get("answer")
                 break
             if action["type"] == "extract":
                 extracted = resolve_records(action, observation, domains, record_type)
@@ -54,7 +54,7 @@ def run(browser, policy, task, domains, max_steps=30, group="unknown", record_ty
             break
     return {"version": 3, "outline_hash": rules_hash(), "created_at": datetime.now(timezone.utc).isoformat(),
             "last_snapshot": last_snapshot, "task": task, "record_type": record_type or DEFAULT, "group": group, "domains": domains,
-            "steps": steps, "records": list(records.values()), "status": status,
+            "steps": steps, "records": list(records.values()), "answer": answer, "status": status,
             "error": error, "elapsed_seconds": time.monotonic() - started, "reviewed": False}
 
 

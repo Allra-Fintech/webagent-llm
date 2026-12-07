@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the bubbletea repository and open its issues.",
+  "start_url": "https://github.com/jazzband/django-silk",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/charmbracelet/bubbletea/issues/?(\\?.*)?"
+}

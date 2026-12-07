@@ -1,0 +1,13 @@
+{
+  "purpose": "answer: latest release tag",
+  "instruction": "What is the tag of the latest release of vitejs/vite?",
+  "start_url": "https://github.com/vitejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_answer": [
+    "v8.4.1"
+  ],
+  "note": "update when vite releases"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the repository named biome and open it.",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/biomejs/biome"
+}
