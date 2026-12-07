@@ -252,6 +252,26 @@ def elements(observation):
     return found
 
 
+def item_pieces(observation, ref):
+    """Text pieces of the list item holding element ref (its lines split at " · "); for an
+    element outside a list, the line after it."""
+    lines = observation["text"].splitlines()
+    at = next((n for n, l in enumerate(lines) if re.match(rf"^(?:\d+\. |   )?\[{re.escape(ref)}\] ", l)), None)
+    if at is None:
+        return []
+    if lines[at].startswith("   ") or re.match(r"^\d+\. ", lines[at]):
+        start = at
+        while start > 0 and lines[start].startswith("   "):
+            start -= 1
+        end = start + 1
+        while end < len(lines) and lines[end].startswith("   "):
+            end += 1
+        block = [l.strip() for l in lines[start:end]]
+    else:
+        block = lines[at + 1:at + 2]
+    return [piece for line in block for piece in line.split(" · ") if piece]
+
+
 def mark_collected(text, urls):
     """Append " (collected)" to element lines whose URL is a collected record's."""
     def mark(m):

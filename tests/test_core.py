@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from webagent.agent import run
-from webagent.contracts import allowed_url, validate_action
+from webagent.contracts import allowed_url, resolve_records, validate_action
 from webagent.data import build
 from webagent.demo import demo, EXTRACT, FixtureBrowser, RECORD
 from webagent.evaluation import score_records, offline
@@ -45,6 +45,18 @@ class CoreTests(unittest.TestCase):
                 validate_action({"type": "extract", "records": [record]}, observation, ["github.com"])
         with self.assertRaisesRegex(ValueError, "Duplicate"):
             validate_action({"type": "extract", "records": EXTRACT["records"] * 2}, observation, ["github.com"])
+
+    def test_near_copied_text_snaps_to_the_item(self):
+        observation = {"url": "https://github.com/o", "text":
+                       '1. [e1] link "a" https://github.com/o/a\n   Public · \U0001F934 Embed diagrams · JavaScript\n'
+                       '2. [e2] link "b" https://github.com/o/b\n   Public · Other tool · Python'}
+        action = {"type": "extract", "records": [{"ref": "e1", "description": "\U0001F974 Embed diagrams"}]}
+        record, = resolve_records(action, observation, ["github.com"])
+        self.assertEqual(record["description"], "\U0001F934 Embed diagrams")
+        for wrong in ("Other tool!", "Something else entirely"):   # another item's text, or invented
+            with self.assertRaises(ValueError):
+                resolve_records({"type": "extract", "records": [{"ref": "e1", "description": wrong}]},
+                                observation, ["github.com"])
 
     def test_failed_action_and_budget(self):
         episode = run(FixtureBrowser(), ScriptPolicy([{"type": "click", "target_id": "bad"}]), "task", ["github.com"])
