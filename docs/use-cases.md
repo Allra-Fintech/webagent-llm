@@ -62,4 +62,4 @@ regress (v17: 25/27).
 |---|---|---|---|---|---|---|
 | v17 | 2026-12-07 | 1/8 | 0/6 | 5/8 | 25/27 | trained before this plan; UC1 extracts issues as repositories, UC3 never filters by merge date |
 | v18 | 2026-12-07 | (2/8) | (0/6) | (6/8) | (25/27) | **not v18**: `train_and_select.sh` also scored v17's leftover checkpoint-964 and exported it, so this measured v17's weights with the new prompt. v18's own checkpoints were overwritten by v19's (only its final step remains) |
-| v19 | 2026-12-08 | | | | | +568 g3b demos: UC 32 % of 6027 rows; checkpoint-1080 picked from its own checkpoints only |
+| v19 | 2026-12-08 | 7/8 | 6/6 | 8/8 | 26/27 | **phase-1 bar met** (UC 21/22). Misses: werkzeug without an owner → guessed `github.com/werkzeug` and answered from GitHub-wide search; a 404 repo page finished `complete` instead of `failed`. +568 g3b demos: UC 32 % of 6027 rows; checkpoint-1080 picked from its own checkpoints only |
