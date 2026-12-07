@@ -61,5 +61,5 @@ regress (v17: 25/27).
 | Version | Date | UC1 | UC3 | UC8 | Existing 27 | Notes |
 |---|---|---|---|---|---|---|
 | v17 | 2026-12-07 | 1/8 | 0/6 | 5/8 | 25/27 | trained before this plan; UC1 extracts issues as repositories, UC3 never filters by merge date |
-| v18 | 2026-12-07 | 2/8 | 0/6 | 6/8 | 25/27 | +172 verified use-case demos, +51 first-item filter episodes (UC 10 % of rows). UC1 still extracts issues as repositories; UC3 writes `merged:>=DATE-7d` or `state:merged` and finishes without an answer; comment/merge emit unknown action types |
-| v19 | training | | | | | +568 g3b demos: UC 32 % of 6027 rows |
+| v18 | 2026-12-07 | (2/8) | (0/6) | (6/8) | (25/27) | **not v18**: `train_and_select.sh` also scored v17's leftover checkpoint-964 and exported it, so this measured v17's weights with the new prompt. v18's own checkpoints were overwritten by v19's (only its final step remains) |
+| v19 | 2026-12-08 | | | | | +568 g3b demos: UC 32 % of 6027 rows; checkpoint-1080 picked from its own checkpoints only |
