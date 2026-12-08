@@ -1,0 +1,17 @@
+{
+  "instruction": "For oxc-project/eslint-plugin-oxlint and tldraw/make-real-starter, give open pull request count.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_compare": {
+    "repos": [
+      "oxc-project/eslint-plugin-oxlint",
+      "tldraw/make-real-starter"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

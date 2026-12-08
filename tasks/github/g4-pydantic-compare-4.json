@@ -1,0 +1,18 @@
+{
+  "instruction": "Show open issue count for pydantic/monty, pydantic/pydantic-settings and pydantic/httpx2 side by side.",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_compare": {
+    "repos": [
+      "pydantic/monty",
+      "pydantic/pydantic-settings",
+      "pydantic/httpx2"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

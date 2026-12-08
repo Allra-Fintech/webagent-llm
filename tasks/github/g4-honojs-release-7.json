@@ -1,0 +1,11 @@
+{
+  "instruction": "I'm upgrading honojs/node-server. What is in its latest release? Link it.",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_release_notes": {
+    "repo": "honojs/node-server"
+  }
+}

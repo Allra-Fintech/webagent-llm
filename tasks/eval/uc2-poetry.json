@@ -1,0 +1,12 @@
+{
+  "instruction": "I'm upgrading python-poetry/poetry. What is in its latest release? Link it.",
+  "start_url": "https://github.com/python-poetry/poetry",
+  "domains": [
+    "github.com"
+  ],
+  "group": "python-poetry",
+  "purpose": "UC2 upgrade check: open the latest release, answer with tag, URL and note items",
+  "expected_release_notes": {
+    "repo": "python-poetry/poetry"
+  }
+}

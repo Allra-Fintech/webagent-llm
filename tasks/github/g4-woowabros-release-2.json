@@ -1,0 +1,11 @@
+{
+  "instruction": "What's new in woowabros/nestjs-library-crud's most recent release?",
+  "start_url": "https://github.com/woowabros/nestjs-library-crud/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_release_notes": {
+    "repo": "woowabros/nestjs-library-crud"
+  }
+}

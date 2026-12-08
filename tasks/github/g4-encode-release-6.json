@@ -1,0 +1,11 @@
+{
+  "instruction": "What changed in the latest release of encode/httpcore?",
+  "start_url": "https://github.com/encode/httpcore/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_release_notes": {
+    "repo": "encode/httpcore"
+  }
+}

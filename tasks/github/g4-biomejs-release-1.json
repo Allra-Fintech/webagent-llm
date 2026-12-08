@@ -1,0 +1,11 @@
+{
+  "instruction": "Give me the release notes of the latest biomejs/biome release.",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_release_notes": {
+    "repo": "biomejs/biome"
+  }
+}

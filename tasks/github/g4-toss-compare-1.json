@@ -1,0 +1,18 @@
+{
+  "instruction": "Compare toss/technical-writing and toss/es-hangul: star count and open issue count.",
+  "start_url": "https://github.com/toss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_compare": {
+    "repos": [
+      "toss/technical-writing",
+      "toss/es-hangul"
+    ],
+    "facts": [
+      "stars",
+      "issues"
+    ]
+  }
+}

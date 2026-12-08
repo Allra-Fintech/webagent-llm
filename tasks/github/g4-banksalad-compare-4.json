@@ -1,0 +1,18 @@
+{
+  "instruction": "Compare banksalad/K-Format, banksalad/scala.g8 and banksalad/awesome-banksalad: open pull request count.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_compare": {
+    "repos": [
+      "banksalad/K-Format",
+      "banksalad/scala.g8",
+      "banksalad/awesome-banksalad"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "instruction": "What's new in fastapi/fastapi-cli's most recent release?",
+  "start_url": "https://github.com/fastapi/fastapi-cli/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_release_notes": {
+    "repo": "fastapi/fastapi-cli"
+  }
+}

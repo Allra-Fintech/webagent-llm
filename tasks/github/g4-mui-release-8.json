@@ -1,0 +1,11 @@
+{
+  "instruction": "What's new in mui/pigment-css's most recent release?",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_release_notes": {
+    "repo": "mui/pigment-css"
+  }
+}

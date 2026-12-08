@@ -1,0 +1,17 @@
+{
+  "instruction": "For withastro/flue and withastro/docs, give open pull request count.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_compare": {
+    "repos": [
+      "withastro/flue",
+      "withastro/docs"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

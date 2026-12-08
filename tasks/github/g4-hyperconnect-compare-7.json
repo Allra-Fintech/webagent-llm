@@ -1,0 +1,18 @@
+{
+  "instruction": "Show star count and open issue count for hyperconnect/LADE and honojs/examples side by side.",
+  "start_url": "https://github.com/hyperconnect/LADE",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_compare": {
+    "repos": [
+      "hyperconnect/LADE",
+      "honojs/examples"
+    ],
+    "facts": [
+      "stars",
+      "issues"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "instruction": "How do nuxt/movies and nuxt/ui compare on open issue count?",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_compare": {
+    "repos": [
+      "nuxt/movies",
+      "nuxt/ui"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

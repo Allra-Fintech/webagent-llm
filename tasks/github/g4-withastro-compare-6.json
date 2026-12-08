@@ -1,0 +1,20 @@
+{
+  "instruction": "Show latest release, open issue count and open pull request count for withastro/flue, withastro/starlight and withastro/compiler side by side.",
+  "start_url": "https://github.com/withastro/flue",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_compare": {
+    "repos": [
+      "withastro/flue",
+      "withastro/starlight",
+      "withastro/compiler"
+    ],
+    "facts": [
+      "release",
+      "issues",
+      "pulls"
+    ]
+  }
+}

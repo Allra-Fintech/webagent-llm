@@ -1,0 +1,18 @@
+{
+  "instruction": "Show star count and open issue count for psf/black and psf/cachecontrol side by side.",
+  "start_url": "https://github.com/psf/black",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_compare": {
+    "repos": [
+      "psf/black",
+      "psf/cachecontrol"
+    ],
+    "facts": [
+      "stars",
+      "issues"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "instruction": "For honojs/cli and honojs/hono, give star count.",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_compare": {
+    "repos": [
+      "honojs/cli",
+      "honojs/hono"
+    ],
+    "facts": [
+      "stars"
+    ]
+  }
+}

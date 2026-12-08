@@ -1,0 +1,17 @@
+{
+  "instruction": "Compare Buzzvil/Specs and banksalad/styleguide: open pull request count.",
+  "start_url": "https://github.com/buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_compare": {
+    "repos": [
+      "Buzzvil/Specs",
+      "banksalad/styleguide"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

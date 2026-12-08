@@ -1,0 +1,11 @@
+{
+  "instruction": "Give me the release notes of the latest mui/mui-x release.",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_release_notes": {
+    "repo": "mui/mui-x"
+  }
+}

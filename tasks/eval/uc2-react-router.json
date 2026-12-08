@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in the latest release of remix-run/react-router?",
+  "start_url": "https://github.com/remix-run",
+  "domains": [
+    "github.com"
+  ],
+  "group": "remix-run",
+  "purpose": "UC2 upgrade check: open the latest release, answer with tag, URL and note items",
+  "expected_release_notes": {
+    "repo": "remix-run/react-router"
+  }
+}

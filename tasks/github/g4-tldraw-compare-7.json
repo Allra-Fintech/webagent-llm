@@ -1,0 +1,17 @@
+{
+  "instruction": "How do tldraw/make-real-starter and psf/pyperf compare on open issue count?",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_compare": {
+    "repos": [
+      "tldraw/make-real-starter",
+      "psf/pyperf"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

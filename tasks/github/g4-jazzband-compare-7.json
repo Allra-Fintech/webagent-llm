@@ -1,0 +1,17 @@
+{
+  "instruction": "Show star count for jazzband/tablib and sveltejs/kit side by side.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_compare": {
+    "repos": [
+      "jazzband/tablib",
+      "sveltejs/kit"
+    ],
+    "facts": [
+      "stars"
+    ]
+  }
+}

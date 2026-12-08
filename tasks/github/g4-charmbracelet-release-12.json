@@ -1,0 +1,11 @@
+{
+  "instruction": "What changed in the latest release of charmbracelet/lipgloss?",
+  "start_url": "https://github.com/charmbracelet/lipgloss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_release_notes": {
+    "repo": "charmbracelet/lipgloss"
+  }
+}

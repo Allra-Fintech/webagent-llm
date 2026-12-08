@@ -1,0 +1,19 @@
+{
+  "instruction": "Show star count and open issue count for remix-run/react-router and remix-run/remix side by side.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "remix-run",
+  "purpose": "UC4 comparison: note facts on each repository page, answer from the notes",
+  "expected_compare": {
+    "repos": [
+      "remix-run/react-router",
+      "remix-run/remix"
+    ],
+    "facts": [
+      "stars",
+      "issues"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "instruction": "Compare kakao/n2 and kakao/khaiii: latest release and open issue count.",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_compare": {
+    "repos": [
+      "kakao/n2",
+      "kakao/khaiii"
+    ],
+    "facts": [
+      "release",
+      "issues"
+    ]
+  }
+}

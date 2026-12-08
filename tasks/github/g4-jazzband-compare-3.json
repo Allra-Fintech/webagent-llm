@@ -1,0 +1,19 @@
+{
+  "instruction": "Compare jazzband/django-silk and jazzband/djangorestframework-simplejwt: latest release, open issue count and open pull request count.",
+  "start_url": "https://github.com/jazzband/django-silk",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_compare": {
+    "repos": [
+      "jazzband/django-silk",
+      "jazzband/djangorestframework-simplejwt"
+    ],
+    "facts": [
+      "release",
+      "issues",
+      "pulls"
+    ]
+  }
+}

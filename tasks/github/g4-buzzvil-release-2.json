@@ -1,0 +1,11 @@
+{
+  "instruction": "Give me the release notes of the latest Buzzvil/recovergoroutine release.",
+  "start_url": "https://github.com/Buzzvil/recovergoroutine",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_release_notes": {
+    "repo": "Buzzvil/recovergoroutine"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "instruction": "How do tldraw/tldraw-office and tldraw/obsidian-plugin compare on latest release and open issue count?",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_compare": {
+    "repos": [
+      "tldraw/tldraw-office",
+      "tldraw/obsidian-plugin"
+    ],
+    "facts": [
+      "release",
+      "issues"
+    ]
+  }
+}

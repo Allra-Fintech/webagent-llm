@@ -1,0 +1,11 @@
+{
+  "instruction": "Give me the release notes of the latest drizzle-team/waddler release.",
+  "start_url": "https://github.com/drizzle-team",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_release_notes": {
+    "repo": "drizzle-team/waddler"
+  }
+}

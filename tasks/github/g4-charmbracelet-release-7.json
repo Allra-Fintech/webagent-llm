@@ -1,0 +1,11 @@
+{
+  "instruction": "What's new in charmbracelet/gum's most recent release?",
+  "start_url": "https://github.com/charmbracelet/gum/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_release_notes": {
+    "repo": "charmbracelet/gum"
+  }
+}

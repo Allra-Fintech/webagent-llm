@@ -1,0 +1,17 @@
+{
+  "instruction": "How do hyperconnect/MMNet and hyperconnect/pseudo-dialog-prompting compare on open pull request count?",
+  "start_url": "https://github.com/hyperconnect/MMNet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_compare": {
+    "repos": [
+      "hyperconnect/MMNet",
+      "hyperconnect/pseudo-dialog-prompting"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

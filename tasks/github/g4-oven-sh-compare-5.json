@@ -1,0 +1,17 @@
+{
+  "instruction": "How do oven-sh/setup-bun and oven-sh/homebrew-bun compare on open pull request count?",
+  "start_url": "https://github.com/oven-sh/setup-bun",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_compare": {
+    "repos": [
+      "oven-sh/setup-bun",
+      "oven-sh/homebrew-bun"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

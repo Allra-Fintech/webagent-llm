@@ -56,10 +56,28 @@ regress (v17: 25/27).
 - Demos: `scripts/generate_usecase_tasks.py` (g3-*), checked by `verify_generic.py` with the same live judge as the eval.
   1–2 day windows are not generated: GitHub's `@today` and the API disagree near midnight.
 
+## How phase 2 is taught
+
+- **`note` action** (`{"type":"note","text":"..."}`, at most 300 characters): keeps facts from the current page.
+  Every later prompt lists the notes (`Note: …`) under the record count; a note may only link URLs already
+  seen and may not repeat an earlier one. The page does not change. Episodes do not store notes: `data build`
+  replays them from the note actions.
+- **UC2**: navigate to `OWNER/REPO/releases/latest`, finish with "TAG (URL). Changes: item; item; …" (the
+  first five numbered note items, or the notes' text when they are not a list).
+  Judge (`release_check`): tag and release URL in the answer; every answer piece of 2+ words has 60 % of its
+  words in the API release body (a short SHA matches its full form), at least 5 words copied.
+- **UC4**: for each repository open its page (`releases/latest` when the latest release is asked: it also
+  shows the Issues and Pull requests counts), note "OWNER/REPO: N open issues, …", then answer with the
+  notes. Judge (`compare_check`): each repository's part of the answer holds each fact as the tabs show it
+  (`76`, `2.2k`; ±2 for counts that move during the run).
+- Demos: `scripts/generate_phase2_tasks.py` (g4-*: 190 UC2, 155 UC4 over the six most-starred repositories
+  of each training organization), 343 verified.
+
 ## Status
 
-| Version | Date | UC1 | UC3 | UC8 | Existing 27 | Notes |
-|---|---|---|---|---|---|---|
-| v17 | 2026-12-07 | 1/8 | 0/6 | 5/8 | 25/27 | trained before this plan; UC1 extracts issues as repositories, UC3 never filters by merge date |
-| v18 | 2026-12-07 | (2/8) | (0/6) | (6/8) | (25/27) | **not v18**: `train_and_select.sh` also scored v17's leftover checkpoint-964 and exported it, so this measured v17's weights with the new prompt. v18's own checkpoints were overwritten by v19's (only its final step remains) |
-| v19 | 2026-12-08 | 7/8 | 6/6 | 8/8 | 26/27 | **phase-1 bar met** (UC 21/22). Misses: werkzeug without an owner → guessed `github.com/werkzeug` and answered from GitHub-wide search; a 404 repo page finished `complete` instead of `failed`. +568 g3b demos: UC 32 % of 6027 rows; checkpoint-1080 picked from its own checkpoints only |
+| Version | Date | UC1 | UC3 | UC8 | UC2 | UC4 | Existing 27 | Notes |
+|---|---|---|---|---|---|---|---|---|
+| v17 | 2026-12-07 | 1/8 | 0/6 | 5/8 | | | 25/27 | trained before this plan; UC1 extracts issues as repositories, UC3 never filters by merge date |
+| v18 | 2026-12-07 | (2/8) | (0/6) | (6/8) | | | (25/27) | **not v18**: `train_and_select.sh` also scored v17's leftover checkpoint-964 and exported it, so this measured v17's weights with the new prompt. v18's own checkpoints were overwritten by v19's (only its final step remains) |
+| v19 | 2026-12-08 | 7/8 | 6/6 | 8/8 | 0/6 | 0/6 | 26/27 | **phase-1 bar met** (UC 21/22). Misses: werkzeug without an owner → guessed `github.com/werkzeug` and answered from GitHub-wide search; a 404 repo page finished `complete` instead of `failed`. Phase 2 (no `note` yet): UC2 answers miss the tag/URL or paraphrase; UC4 loops or extracts repositories. +568 g3b demos: UC 32 % of 6027 rows; checkpoint-1080 picked from its own checkpoints only |
+| v20 | training | | | | | | | `note` action; +343 g4 demos (UC2 5 %, UC4 10 % of 7190 rows) |

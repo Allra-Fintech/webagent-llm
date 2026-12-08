@@ -1,0 +1,11 @@
+{
+  "instruction": "What's new in jazzband/django-two-factor-auth's most recent release?",
+  "start_url": "https://github.com/jazzband/django-two-factor-auth/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_release_notes": {
+    "repo": "jazzband/django-two-factor-auth"
+  }
+}

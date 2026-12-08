@@ -1,0 +1,19 @@
+{
+  "instruction": "Compare pallets/click and pallets/flask: open issue count and open pull request count.",
+  "start_url": "https://github.com/pallets",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pallets",
+  "purpose": "UC4 comparison: note facts on each repository page, answer from the notes",
+  "expected_compare": {
+    "repos": [
+      "pallets/click",
+      "pallets/flask"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

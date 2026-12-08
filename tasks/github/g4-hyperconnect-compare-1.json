@@ -1,0 +1,18 @@
+{
+  "instruction": "Show open issue count and open pull request count for hyperconnect/TC-ResNet and hyperconnect/MMNet side by side.",
+  "start_url": "https://github.com/hyperconnect",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_compare": {
+    "repos": [
+      "hyperconnect/TC-ResNet",
+      "hyperconnect/MMNet"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

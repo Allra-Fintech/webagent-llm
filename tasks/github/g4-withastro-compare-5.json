@@ -1,0 +1,17 @@
+{
+  "instruction": "How do withastro/flue and withastro/storefront compare on star count?",
+  "start_url": "https://github.com/withastro/flue",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_compare": {
+    "repos": [
+      "withastro/flue",
+      "withastro/storefront"
+    ],
+    "facts": [
+      "stars"
+    ]
+  }
+}

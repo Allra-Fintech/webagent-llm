@@ -1,0 +1,17 @@
+{
+  "instruction": "Compare sveltejs/svelte-devtools and sveltejs/realworld: open pull request count.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_compare": {
+    "repos": [
+      "sveltejs/svelte-devtools",
+      "sveltejs/realworld"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

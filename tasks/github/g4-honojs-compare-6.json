@@ -1,0 +1,20 @@
+{
+  "instruction": "For honojs/middleware, honojs/honox and honojs/cli, give latest release, open issue count and open pull request count.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_compare": {
+    "repos": [
+      "honojs/middleware",
+      "honojs/honox",
+      "honojs/cli"
+    ],
+    "facts": [
+      "release",
+      "issues",
+      "pulls"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "instruction": "How do trpc/trpc and banksalad/K-Format compare on star count and open issue count?",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_compare": {
+    "repos": [
+      "trpc/trpc",
+      "banksalad/K-Format"
+    ],
+    "facts": [
+      "stars",
+      "issues"
+    ]
+  }
+}

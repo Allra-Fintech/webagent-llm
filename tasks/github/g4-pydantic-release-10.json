@@ -1,0 +1,11 @@
+{
+  "instruction": "What's new in pydantic/httpx2's most recent release?",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_release_notes": {
+    "repo": "pydantic/httpx2"
+  }
+}

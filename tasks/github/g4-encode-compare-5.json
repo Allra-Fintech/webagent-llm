@@ -1,0 +1,18 @@
+{
+  "instruction": "Compare encode/httpcore, encode/rest-framework-tutorial and encode/django-vanilla-views: open issue count.",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_compare": {
+    "repos": [
+      "encode/httpcore",
+      "encode/rest-framework-tutorial",
+      "encode/django-vanilla-views"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

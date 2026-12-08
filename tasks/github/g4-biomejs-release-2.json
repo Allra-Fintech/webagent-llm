@@ -1,0 +1,11 @@
+{
+  "instruction": "What's new in biomejs/biome's most recent release?",
+  "start_url": "https://github.com/biomejs/biome",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_release_notes": {
+    "repo": "biomejs/biome"
+  }
+}

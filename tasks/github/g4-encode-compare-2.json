@@ -1,0 +1,18 @@
+{
+  "instruction": "For encode/httpcore and encode/httpx, give latest release and open issue count.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_compare": {
+    "repos": [
+      "encode/httpcore",
+      "encode/httpx"
+    ],
+    "facts": [
+      "release",
+      "issues"
+    ]
+  }
+}

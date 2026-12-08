@@ -1,0 +1,17 @@
+{
+  "instruction": "For toss/es-hangul and toss/es-toolkit, give open pull request count.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_compare": {
+    "repos": [
+      "toss/es-hangul",
+      "toss/es-toolkit"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

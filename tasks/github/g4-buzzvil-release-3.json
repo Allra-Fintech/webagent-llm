@@ -1,0 +1,11 @@
+{
+  "instruction": "What changed in the latest release of Buzzvil/buzz-sdk-samples?",
+  "start_url": "https://github.com/Buzzvil/buzz-sdk-samples/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_release_notes": {
+    "repo": "Buzzvil/buzz-sdk-samples"
+  }
+}

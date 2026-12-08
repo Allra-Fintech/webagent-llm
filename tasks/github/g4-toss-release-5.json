@@ -1,0 +1,11 @@
+{
+  "instruction": "I'm upgrading toss/suspensive. What is in its latest release? Link it.",
+  "start_url": "https://github.com/toss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_release_notes": {
+    "repo": "toss/suspensive"
+  }
+}

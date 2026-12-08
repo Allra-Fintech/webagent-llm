@@ -1,0 +1,11 @@
+{
+  "instruction": "Summarize the newest honojs/node-server release.",
+  "start_url": "https://github.com/honojs/node-server/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_release_notes": {
+    "repo": "honojs/node-server"
+  }
+}

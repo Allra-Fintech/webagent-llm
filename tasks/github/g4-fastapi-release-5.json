@@ -1,0 +1,11 @@
+{
+  "instruction": "I'm upgrading fastapi/typer. What is in its latest release? Link it.",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_release_notes": {
+    "repo": "fastapi/typer"
+  }
+}

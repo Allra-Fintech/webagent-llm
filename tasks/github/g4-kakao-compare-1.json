@@ -1,0 +1,19 @@
+{
+  "instruction": "How do kakao/kanana, kakao/n2 and kakao/buffalo compare on star count and open issue count?",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_compare": {
+    "repos": [
+      "kakao/kanana",
+      "kakao/n2",
+      "kakao/buffalo"
+    ],
+    "facts": [
+      "stars",
+      "issues"
+    ]
+  }
+}

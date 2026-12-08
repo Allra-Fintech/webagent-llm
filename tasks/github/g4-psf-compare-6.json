@@ -1,0 +1,17 @@
+{
+  "instruction": "For psf/cachecontrol and psf/pyperf, give star count.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_compare": {
+    "repos": [
+      "psf/cachecontrol",
+      "psf/pyperf"
+    ],
+    "facts": [
+      "stars"
+    ]
+  }
+}

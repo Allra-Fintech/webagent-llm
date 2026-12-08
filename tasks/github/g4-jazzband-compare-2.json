@@ -1,0 +1,17 @@
+{
+  "instruction": "For jazzband/tablib and jazzband/django-two-factor-auth, give star count.",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_compare": {
+    "repos": [
+      "jazzband/tablib",
+      "jazzband/django-two-factor-auth"
+    ],
+    "facts": [
+      "stars"
+    ]
+  }
+}

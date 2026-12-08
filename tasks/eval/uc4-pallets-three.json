@@ -1,0 +1,19 @@
+{
+  "instruction": "Compare pallets/jinja, pallets/werkzeug and pallets/markupsafe: open pull request count.",
+  "start_url": "https://github.com/pallets/jinja",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pallets",
+  "purpose": "UC4 comparison: note facts on each repository page, answer from the notes",
+  "expected_compare": {
+    "repos": [
+      "pallets/jinja",
+      "pallets/werkzeug",
+      "pallets/markupsafe"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

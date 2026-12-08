@@ -90,6 +90,82 @@ def named_issues(answer, repo):
     return linked, bare - linked
 
 
+def words(text):
+    """Lowercase words of 3+ letters or digits (any script): markdown, code marks and " · " joins vanish."""
+    return re.findall(r"[^\W_]{3,}", text.lower())
+
+
+def release_check(repo, answer):
+    """UC2: the answer names the latest release (tag and URL) and copies its notes, inventing nothing.
+
+    Answer pieces (split on ; and line breaks) of 2+ words, other than the one with the URL, must have
+    60 % of their words in the notes (a short commit SHA matches its full form: the page shortens them),
+    and together copy at least 5 words of the notes (none when the notes have fewer than 3 words).
+    Releases whose API body is empty (notes from the tag message) only need the tag and URL."""
+    rel = gh_api(f"repos/{repo}/releases/latest")
+    body = set(words(rel.get("body") or ""))
+    urls = {rel["html_url"], rel["html_url"].replace("%40", "@")}
+
+    def known(w):
+        return w in body or (re.fullmatch(r"[0-9a-f]{7,}", w) is not None and any(b.startswith(w) for b in body))
+    pieces = [words(p.split("…")[0]) for p in re.split(r";|\n|Changes:", answer)
+              if not any(u in p for u in urls)]
+    content = [p for p in pieces if len(p) >= 2] if body else []
+    copied = [p for p in content if sum(map(known, p)) >= 0.6 * len(p)]
+    copied_words = {w for p in copied for w in p if known(w)}
+    need = min(5, len(body)) if len(body) >= 3 else 0  # notes like "bunbunbun" have nothing to copy
+    ok = (rel["tag_name"] in answer and any(u in answer for u in urls) and len(copied) == len(content)
+          and len(copied_words) >= need)
+    return ok, (f"latest {rel['tag_name']}; tag {'in' if rel['tag_name'] in answer else 'NOT in'} answer, "
+                f"url {'in' if any(u in answer for u in urls) else 'NOT in'} answer, {len(copied)}/{len(content)} pieces "
+                f"from the notes, {len(copied_words)} words copied (need {need})\n   answer: {answer!r}")
+
+
+def page_counts(n):
+    """How GitHub's tabs show a count: 76, or 1.2k / 17.9k above 999 (accepting rounding either way)."""
+    if n < 1000:
+        return {str(m) for m in range(max(0, n - 2), n + 3)} | {f"{m:,}" for m in range(max(0, n - 2), n + 3)}
+    out = set()
+    for v in (round(n / 1000, 1), int(n / 100) / 10):
+        out.add(f"{v:.1f}".rstrip("0").rstrip(".") + "k")
+    return out
+
+
+def compare_facts(repo, facts):
+    """UC4 values per fact: issues/pulls (open counts as tabs show them), stars, release (latest tag)."""
+    want = {}
+    for fact in facts:
+        if fact in ("issues", "pulls"):
+            kind = "issue" if fact == "issues" else "pr"
+            total = gh_api(f"search/issues?q={quote(f'repo:{repo} is:{kind} is:open')}&per_page=1")["total_count"]
+            want[fact] = page_counts(total)
+        elif fact == "stars":
+            want[fact] = page_counts(gh_api(f"repos/{repo}")["stargazers_count"])
+        elif fact == "release":
+            want[fact] = {gh_api(f"repos/{repo}/releases/latest")["tag_name"]}
+    return want
+
+
+def compare_check(spec, answer):
+    """Each repository's part of the answer (from its owner/name to the next one) holds each fact's value."""
+    def at(repo):  # whole name: fastapi/fastapi is not inside fastapi/fastapi-cli
+        m = re.search(rf"(?<![\w.-]){re.escape(repo)}(?![\w-]|\.\w)", answer, re.I)
+        return m.start() if m else -1
+    found = {r: at(r) for r in spec["repos"]}
+    if min(found.values()) < 0:
+        return False, f"repositories not named: {[r for r, i in found.items() if i < 0]}\n   answer: {answer!r}"
+    order = sorted(found, key=found.get)
+    report, ok = [], True
+    for i, repo in enumerate(order):
+        part = answer[found[repo]:found[order[i + 1]] if i + 1 < len(order) else len(answer)]
+        tokens = set(re.findall(r"\d[\d,.]*k?|[\w.@/-]+", part))
+        for fact, values in compare_facts(repo, spec["facts"]).items():
+            hit = bool(values & tokens) if fact != "release" else any(v in part for v in values)
+            ok &= hit
+            report.append(f"{repo} {fact} {'ok' if hit else 'want ' + '/'.join(sorted(values)[:3])}")
+    return ok, "; ".join(report) + f"\n   answer: {answer!r}"
+
+
 NO = re.compile(r"\b(no|none|not any|0)\b", re.I)
 
 
@@ -107,6 +183,12 @@ def judge_live(task, episode):
         ok = status == "complete" and bool(linked) and not wrong and not unlinked and len(linked) <= spec.get("max", 3)
         return ok, (f"{len(matches)} open matches; answer links {sorted(linked)}" + (f"  not matches {wrong}" if wrong else "")
                     + (f"  without link {sorted(unlinked)}" if unlinked else "") + f"\n   answer: {answer!r}")
+    if "expected_release_notes" in task:
+        ok, report = release_check(task["expected_release_notes"]["repo"], answer)
+        return status == "complete" and ok, report
+    if "expected_compare" in task:
+        ok, report = compare_check(task["expected_compare"], answer)
+        return status == "complete" and ok, report
     if "expected_merged" in task:
         spec = task["expected_merged"]
         want = merged_prs(spec["repo"], since_date(spec))
@@ -160,7 +242,8 @@ def judge(task, episode):
                      + (f"\n   missed:    {', '.join(missed)}" if missed else ""))
 
 
-CHECKS = ("expected", "expected_url", "expected_answer", "expected_status", "expected_issue_search", "expected_merged")
+CHECKS = ("expected", "expected_url", "expected_answer", "expected_status", "expected_issue_search", "expected_merged",
+          "expected_release_notes", "expected_compare")
 
 
 def main():

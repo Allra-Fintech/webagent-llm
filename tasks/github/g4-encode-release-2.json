@@ -1,0 +1,11 @@
+{
+  "instruction": "Summarize the newest encode/django-rest-framework release.",
+  "start_url": "https://github.com/encode/django-rest-framework/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_release_notes": {
+    "repo": "encode/django-rest-framework"
+  }
+}

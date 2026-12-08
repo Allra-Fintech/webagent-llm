@@ -1,0 +1,18 @@
+{
+  "instruction": "Show star count for encode/django-vanilla-views, encode/mkdocs and encode/httpcore side by side.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_compare": {
+    "repos": [
+      "encode/django-vanilla-views",
+      "encode/mkdocs",
+      "encode/httpcore"
+    ],
+    "facts": [
+      "stars"
+    ]
+  }
+}

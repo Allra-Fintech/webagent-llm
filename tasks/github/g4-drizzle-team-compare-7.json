@@ -1,0 +1,18 @@
+{
+  "instruction": "How do drizzle-team/drizzle-orm-docs and biomejs/gritql compare on open issue count and open pull request count?",
+  "start_url": "https://github.com/drizzle-team/drizzle-orm-docs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_compare": {
+    "repos": [
+      "drizzle-team/drizzle-orm-docs",
+      "biomejs/gritql"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

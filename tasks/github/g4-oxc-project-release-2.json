@@ -1,0 +1,11 @@
+{
+  "instruction": "Summarize the newest oxc-project/oxc release.",
+  "start_url": "https://github.com/oxc-project/oxc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_release_notes": {
+    "repo": "oxc-project/oxc"
+  }
+}

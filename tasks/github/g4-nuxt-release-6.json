@@ -1,0 +1,11 @@
+{
+  "instruction": "What's new in nuxt/content's most recent release?",
+  "start_url": "https://github.com/nuxt/content/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_release_notes": {
+    "repo": "nuxt/content"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "instruction": "Compare excalidraw/excalidraw and excalidraw/mermaid-to-excalidraw: latest release.",
+  "start_url": "https://github.com/excalidraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "excalidraw",
+  "purpose": "UC4 comparison: note facts on each repository page, answer from the notes",
+  "expected_compare": {
+    "repos": [
+      "excalidraw/excalidraw",
+      "excalidraw/mermaid-to-excalidraw"
+    ],
+    "facts": [
+      "release"
+    ]
+  }
+}

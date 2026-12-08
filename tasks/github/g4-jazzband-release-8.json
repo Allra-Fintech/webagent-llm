@@ -1,0 +1,11 @@
+{
+  "instruction": "What's new in jazzband/django-redis's most recent release?",
+  "start_url": "https://github.com/jazzband/django-redis",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_release_notes": {
+    "repo": "jazzband/django-redis"
+  }
+}

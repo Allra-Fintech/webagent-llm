@@ -1,0 +1,11 @@
+{
+  "instruction": "I'm upgrading toss/es-hangul. What is in its latest release? Link it.",
+  "start_url": "https://github.com/toss/es-hangul/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_release_notes": {
+    "repo": "toss/es-hangul"
+  }
+}

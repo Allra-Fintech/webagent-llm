@@ -1,0 +1,18 @@
+{
+  "instruction": "Show latest release and open pull request count for jazzband/django-tinymce and jazzband/django-redis side by side.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_compare": {
+    "repos": [
+      "jazzband/django-tinymce",
+      "jazzband/django-redis"
+    ],
+    "facts": [
+      "release",
+      "pulls"
+    ]
+  }
+}

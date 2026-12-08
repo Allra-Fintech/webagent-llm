@@ -1,0 +1,18 @@
+{
+  "instruction": "For mui/base-ui and mui/mui-design-kits, give star count and open issue count.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_compare": {
+    "repos": [
+      "mui/base-ui",
+      "mui/mui-design-kits"
+    ],
+    "facts": [
+      "stars",
+      "issues"
+    ]
+  }
+}

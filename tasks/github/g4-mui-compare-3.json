@@ -1,0 +1,18 @@
+{
+  "instruction": "For mui/mui-x and mui/material-ui, give latest release and open pull request count.",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_compare": {
+    "repos": [
+      "mui/mui-x",
+      "mui/material-ui"
+    ],
+    "facts": [
+      "release",
+      "pulls"
+    ]
+  }
+}

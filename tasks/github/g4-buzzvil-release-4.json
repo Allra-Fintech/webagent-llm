@@ -1,0 +1,11 @@
+{
+  "instruction": "I'm upgrading Buzzvil/buzz-sdk-samples. What is in its latest release? Link it.",
+  "start_url": "https://github.com/Buzzvil/buzz-sdk-samples",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_release_notes": {
+    "repo": "Buzzvil/buzz-sdk-samples"
+  }
+}

@@ -27,7 +27,9 @@ Each step is resolved against the current outline, scrolling down until its targ
    "answer_from": regex}                            answer = the regex's first group on the page
      also "links": {"target": T, "max": n} ({items}: "#N title (URL)" of the first matching links),
      "from_records": true ({n}: records collected), "answer_template", and "none_if" (regex the page
-     must show) + "none_answer" for an empty result
+     must show) + "none_answer" for an empty result, "release_notes": n ({list}: a release page's first
+     n note items, "; "-joined, or its notes text) and "from_notes": true ({notes}: the notes kept so far, " "-joined)
+  {"op": "note", "answer_from": regex, "template": s}  note = template.format(regex groups; a missing one is 0)
 
     python scripts/demonstrate.py [--tasks DIR] [--plans FILE] [--out DIR] TASK_NAME ...
 
@@ -134,12 +136,59 @@ def matches(target, item, url):
             and ("role" not in target or item["role"] == target["role"]))
 
 
+def list_items(text, limit, width=160):
+    """The first ``limit`` numbered list items of an outline: their text, element lines reduced to names."""
+    items = []
+    for line in text.splitlines():
+        top = re.match(r"(\d+)\. (.*)", line)
+        if top:
+            if len(items) == limit:
+                break
+            items.append([])
+            line = top.group(2)
+        elif not (items and line.startswith("   ")) or line.strip().startswith("…"):
+            if items and not line.startswith("   "):
+                break
+            continue
+        element = re.match(r"\s*\[\w+\] \w+ \"(.*)\"(?: https?://\S+)?(?: \(disabled\))?$", line)
+        items[-1].append(element.group(1) if element else line.strip())
+    out = []
+    for pieces in items:
+        joined = re.sub(r"\s+", " ", " ".join(pieces).replace(" · ", " ")).strip()
+        if len(joined) > width:
+            joined = joined[:width].rsplit(" ", 1)[0] + " …"
+        out.append(joined)
+    return out
+
+
+def release_body(text, limit=5, width=400):
+    """A release page's notes (between the "Commit abc1234" link and the Assets button): its first
+    ``limit`` numbered items when the notes are a list, else the notes' text (links by name)."""
+    lines = text.splitlines()
+    start = next((i + 1 for i, l in enumerate(lines) if re.search(r'link "Commit [0-9a-f]{7}"', l)), None)
+    if start is None:
+        return []
+    end = next((i for i in range(start, len(lines)) if re.search(r'button "Assets', lines[i])), len(lines))
+    region = "\n".join(lines[start:end])
+    if re.search(r"^\d+\. ", region, re.M):
+        return list_items(region, limit)
+    pieces = []
+    for line in lines[start:end]:
+        element = re.match(r"\s*\[\w+\] \w+ \"(.*)\"(?: https?://\S+)?(?: \(disabled\))?$", line)
+        pieces.append(element.group(1) if element else line.strip())
+    joined = re.sub(r"\s+", " ", " ".join(pieces).replace(" · ", " ")).strip()
+    if len(joined) > width:
+        joined = joined[:width].rsplit(" ", 1)[0] + " …"
+    return [joined] if joined else []
+
+
 class StepOracle(Oracle):
     """Follows a generic plan (see the module docstring), one action per call."""
 
     def __init__(self, steps, record_type=None, descriptions=None):
         super().__init__(record_type or "repository", [], None, descriptions=descriptions)
         self.steps = [dict(s) for s in steps]
+        self.kept = []  # texts of the note actions taken
 
     def _find(self, target):
         return next((ref for ref, item, url, *_ in self._links() if matches(target, item, url)
@@ -204,8 +253,18 @@ class StepOracle(Oracle):
                 if more_below:
                     return {"type": "scroll", "direction": "down"}
                 raise RuntimeError(f"no folder link toward {target}")
+            if op == "note":
+                found = re.search(step["answer_from"], self.obs["text"])
+                if not found:
+                    if more_below:
+                        return {"type": "scroll", "direction": "down"}
+                    raise RuntimeError(f"note pattern not on the page: {step['answer_from']}")
+                self.steps.pop(0)
+                self.kept.append(step["template"].format(*(g if g is not None else "0" for g in found.groups())))
+                return {"type": "note", "text": self.kept[-1]}
             if op == "finish":
-                if step.get("answer_from") or step.get("links") or "from_records" in step:
+                if step.get("answer_from") or step.get("links") or "from_records" in step \
+                        or step.get("release_notes") or step.get("from_notes"):
                     groups, fmt = [], {"n": len(self.records)}
                     if step.get("answer_from"):
                         found = re.search(step["answer_from"], self.obs["text"])
@@ -225,6 +284,13 @@ class StepOracle(Oracle):
                         empty = not items
                     if "from_records" in step:
                         empty = not self.records
+                    if step.get("release_notes"):
+                        listed = release_body(self.obs["text"], step["release_notes"])
+                        if not listed:
+                            raise RuntimeError("no release notes on the page")
+                        fmt["list"] = "; ".join(listed)
+                    if step.get("from_notes"):
+                        fmt["notes"] = " ".join(self.kept)
                     if empty:  # only when the page says so (a list still loading also has no links)
                         if not re.search(step["none_if"], self.obs["text"]):
                             if more_below:

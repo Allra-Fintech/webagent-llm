@@ -1,0 +1,17 @@
+{
+  "instruction": "How do kakao/buffalo and kakao/actionbase compare on star count?",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_compare": {
+    "repos": [
+      "kakao/buffalo",
+      "kakao/actionbase"
+    ],
+    "facts": [
+      "stars"
+    ]
+  }
+}

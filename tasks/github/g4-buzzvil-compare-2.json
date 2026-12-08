@@ -1,0 +1,18 @@
+{
+  "instruction": "Show star count for Buzzvil/buzz-sdk-samples, Buzzvil/Specs and Buzzvil/recovergoroutine side by side.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_compare": {
+    "repos": [
+      "Buzzvil/buzz-sdk-samples",
+      "Buzzvil/Specs",
+      "Buzzvil/recovergoroutine"
+    ],
+    "facts": [
+      "stars"
+    ]
+  }
+}

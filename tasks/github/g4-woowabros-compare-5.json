@@ -1,0 +1,18 @@
+{
+  "instruction": "Show star count and open issue count for woowabros/tomcat-jdbc-pool-sql-caller-info-comment and woowabros/ramo-harness side by side.",
+  "start_url": "https://github.com/woowabros/tomcat-jdbc-pool-sql-caller-info-comment",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_compare": {
+    "repos": [
+      "woowabros/tomcat-jdbc-pool-sql-caller-info-comment",
+      "woowabros/ramo-harness"
+    ],
+    "facts": [
+      "stars",
+      "issues"
+    ]
+  }
+}

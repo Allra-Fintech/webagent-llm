@@ -1,0 +1,19 @@
+{
+  "instruction": "How do biomejs/biome and biomejs/gritql compare on latest release, open issue count and open pull request count?",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_compare": {
+    "repos": [
+      "biomejs/biome",
+      "biomejs/gritql"
+    ],
+    "facts": [
+      "release",
+      "issues",
+      "pulls"
+    ]
+  }
+}

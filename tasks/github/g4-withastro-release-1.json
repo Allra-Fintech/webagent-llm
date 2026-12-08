@@ -1,0 +1,11 @@
+{
+  "instruction": "Summarize the newest withastro/astro release.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_release_notes": {
+    "repo": "withastro/astro"
+  }
+}

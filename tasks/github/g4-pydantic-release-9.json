@@ -1,0 +1,11 @@
+{
+  "instruction": "Summarize the newest pydantic/httpx2 release.",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_release_notes": {
+    "repo": "pydantic/httpx2"
+  }
+}

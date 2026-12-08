@@ -1,0 +1,11 @@
+{
+  "instruction": "Summarize the newest toss/overlay-kit release.",
+  "start_url": "https://github.com/toss/overlay-kit",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_release_notes": {
+    "repo": "toss/overlay-kit"
+  }
+}

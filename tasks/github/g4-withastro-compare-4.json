@@ -1,0 +1,17 @@
+{
+  "instruction": "Show star count for withastro/storefront and withastro/starlight side by side.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_compare": {
+    "repos": [
+      "withastro/storefront",
+      "withastro/starlight"
+    ],
+    "facts": [
+      "stars"
+    ]
+  }
+}

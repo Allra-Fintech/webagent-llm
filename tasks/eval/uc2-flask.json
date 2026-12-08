@@ -1,0 +1,12 @@
+{
+  "instruction": "Give me the release notes of the latest pallets/flask release.",
+  "start_url": "https://github.com/pallets/flask/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pallets",
+  "purpose": "UC2 upgrade check: open the latest release, answer with tag, URL and note items",
+  "expected_release_notes": {
+    "repo": "pallets/flask"
+  }
+}

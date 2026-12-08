@@ -1,0 +1,17 @@
+{
+  "instruction": "How do woowabros/OrderRelaySampleCode and trpc/trpc compare on star count?",
+  "start_url": "https://github.com/woowabros/OrderRelaySampleCode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_compare": {
+    "repos": [
+      "woowabros/OrderRelaySampleCode",
+      "trpc/trpc"
+    ],
+    "facts": [
+      "stars"
+    ]
+  }
+}

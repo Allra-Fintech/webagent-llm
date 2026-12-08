@@ -1,0 +1,11 @@
+{
+  "instruction": "Summarize the newest pydantic/pydantic-ai release.",
+  "start_url": "https://github.com/pydantic/pydantic-ai/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_release_notes": {
+    "repo": "pydantic/pydantic-ai"
+  }
+}

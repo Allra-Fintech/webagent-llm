@@ -1,0 +1,11 @@
+{
+  "instruction": "Summarize the newest banksalad/AXSnapshot release.",
+  "start_url": "https://github.com/banksalad/AXSnapshot/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_release_notes": {
+    "repo": "banksalad/AXSnapshot"
+  }
+}

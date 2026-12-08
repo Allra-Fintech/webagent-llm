@@ -3,7 +3,7 @@ import json
 import time
 from datetime import datetime, timezone
 from pathlib import Path
-from .contracts import check_answer_urls, messages, page_urls, require_progress, resolve_records, validate_action
+from .contracts import check_answer_urls, check_note, messages, page_urls, require_progress, resolve_records, validate_action
 from .outline import render, rules_hash
 from .schemas import DEFAULT, schema
 
@@ -17,7 +17,7 @@ def run(browser, policy, task, domains, max_steps=30, group="unknown", record_ty
     schema(record_type)  # fail fast on an unknown type
     today = today or datetime.now().astimezone().date().isoformat()
     seen = set()  # URLs shown so far; an answer may only link these
-    records, steps = {}, []
+    records, steps, notes = {}, [], []  # notes: texts of note actions, shown in later prompts
     started = time.monotonic()
     status, error, answer = "budget_exhausted", None, None
     last_snapshot, window = None, 0
@@ -31,7 +31,7 @@ def run(browser, policy, task, domains, max_steps=30, group="unknown", record_ty
             observation = render(snapshot, window)
             window = observation["window"]
             seen |= page_urls(observation)
-            prompt = messages(task, observation, list(records.values()), domains, record_type, today)
+            prompt = messages(task, observation, list(records.values()), domains, record_type, today, notes)
             if hasattr(policy, "set_context"):  # interactive recorder needs the structured view
                 policy.set_context(observation, domains, list(records.values()), record_type)
             action = policy.predict(prompt)
@@ -42,6 +42,10 @@ def run(browser, policy, task, domains, max_steps=30, group="unknown", record_ty
                 check_answer_urls(action.get("answer"), seen)
                 status, answer = action["status"], action.get("answer")
                 break
+            if action["type"] == "note":  # memory only: the page does not change
+                check_note(action["text"], notes, seen)
+                notes.append(action["text"])
+                continue
             if action["type"] == "extract":
                 extracted = resolve_records(action, observation, domains, record_type)
                 require_progress(extracted, list(records.values()))

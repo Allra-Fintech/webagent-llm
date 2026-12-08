@@ -1,0 +1,17 @@
+{
+  "instruction": "Compare charmbracelet/glow and charmbracelet/lipgloss: star count.",
+  "start_url": "https://github.com/charmbracelet/glow",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_compare": {
+    "repos": [
+      "charmbracelet/glow",
+      "charmbracelet/lipgloss"
+    ],
+    "facts": [
+      "stars"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "instruction": "Show latest release and open issue count for toss/es-hangul and toss/overlay-kit side by side.",
+  "start_url": "https://github.com/toss/es-hangul",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_compare": {
+    "repos": [
+      "toss/es-hangul",
+      "toss/overlay-kit"
+    ],
+    "facts": [
+      "release",
+      "issues"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "instruction": "I'm upgrading pydantic/pydantic-settings. What is in its latest release? Link it.",
+  "start_url": "https://github.com/pydantic/pydantic-settings",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_release_notes": {
+    "repo": "pydantic/pydantic-settings"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "instruction": "How do charmbracelet/lipgloss and charmbracelet/vhs compare on latest release, open issue count and open pull request count?",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_compare": {
+    "repos": [
+      "charmbracelet/lipgloss",
+      "charmbracelet/vhs"
+    ],
+    "facts": [
+      "release",
+      "issues",
+      "pulls"
+    ]
+  }
+}

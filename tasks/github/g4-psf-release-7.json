@@ -1,0 +1,11 @@
+{
+  "instruction": "Give me the release notes of the latest psf/pyperf release.",
+  "start_url": "https://github.com/psf/pyperf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_release_notes": {
+    "repo": "psf/pyperf"
+  }
+}

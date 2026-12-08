@@ -1,0 +1,17 @@
+{
+  "instruction": "For toss/es-hangul and toss/suspensive, give latest release.",
+  "start_url": "https://github.com/toss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_compare": {
+    "repos": [
+      "toss/es-hangul",
+      "toss/suspensive"
+    ],
+    "facts": [
+      "release"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "instruction": "How do sveltejs/realworld and nuxt/movies compare on star count?",
+  "start_url": "https://github.com/sveltejs/realworld",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_compare": {
+    "repos": [
+      "sveltejs/realworld",
+      "nuxt/movies"
+    ],
+    "facts": [
+      "stars"
+    ]
+  }
+}

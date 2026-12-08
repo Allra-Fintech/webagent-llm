@@ -1,0 +1,11 @@
+{
+  "instruction": "What changed in the latest release of sveltejs/devalue?",
+  "start_url": "https://github.com/sveltejs/devalue/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_release_notes": {
+    "repo": "sveltejs/devalue"
+  }
+}

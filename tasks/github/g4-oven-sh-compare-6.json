@@ -1,0 +1,18 @@
+{
+  "instruction": "Compare oven-sh/setup-bun and oven-sh/bun-dependencies: star count and open issue count.",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_compare": {
+    "repos": [
+      "oven-sh/setup-bun",
+      "oven-sh/bun-dependencies"
+    ],
+    "facts": [
+      "stars",
+      "issues"
+    ]
+  }
+}

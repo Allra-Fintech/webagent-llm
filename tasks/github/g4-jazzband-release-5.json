@@ -1,0 +1,11 @@
+{
+  "instruction": "What changed in the latest release of jazzband/djangorestframework-simplejwt?",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_release_notes": {
+    "repo": "jazzband/djangorestframework-simplejwt"
+  }
+}

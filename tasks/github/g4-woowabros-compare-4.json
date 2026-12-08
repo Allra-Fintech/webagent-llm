@@ -1,0 +1,18 @@
+{
+  "instruction": "For woowabros/nestjs-library-config, woowabros/ramo-harness and woowabros/tomcat-jdbc-pool-sql-caller-info-comment, give star count.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_compare": {
+    "repos": [
+      "woowabros/nestjs-library-config",
+      "woowabros/ramo-harness",
+      "woowabros/tomcat-jdbc-pool-sql-caller-info-comment"
+    ],
+    "facts": [
+      "stars"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "instruction": "What changed in the latest release of tldraw/signia?",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_release_notes": {
+    "repo": "tldraw/signia"
+  }
+}

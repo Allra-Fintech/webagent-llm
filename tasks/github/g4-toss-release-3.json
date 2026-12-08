@@ -1,0 +1,11 @@
+{
+  "instruction": "What changed in the latest release of toss/es-hangul?",
+  "start_url": "https://github.com/toss/es-hangul",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_release_notes": {
+    "repo": "toss/es-hangul"
+  }
+}

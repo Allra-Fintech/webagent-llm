@@ -1,0 +1,11 @@
+{
+  "instruction": "What changed in the latest release of kakao/n2?",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_release_notes": {
+    "repo": "kakao/n2"
+  }
+}

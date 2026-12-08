@@ -1,0 +1,11 @@
+{
+  "instruction": "I'm upgrading mui/base-ui. What is in its latest release? Link it.",
+  "start_url": "https://github.com/mui/base-ui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_release_notes": {
+    "repo": "mui/base-ui"
+  }
+}

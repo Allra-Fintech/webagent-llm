@@ -1,0 +1,11 @@
+{
+  "instruction": "Give me the release notes of the latest charmbracelet/vhs release.",
+  "start_url": "https://github.com/charmbracelet/vhs/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_release_notes": {
+    "repo": "charmbracelet/vhs"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "instruction": "Summarize the newest sveltejs/svelte release.",
+  "start_url": "https://github.com/sveltejs/svelte/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_release_notes": {
+    "repo": "sveltejs/svelte"
+  }
+}

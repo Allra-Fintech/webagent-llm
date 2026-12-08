@@ -1,0 +1,17 @@
+{
+  "instruction": "For tldraw/make-real-starter and tldraw/signia, give open pull request count.",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_compare": {
+    "repos": [
+      "tldraw/make-real-starter",
+      "tldraw/signia"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

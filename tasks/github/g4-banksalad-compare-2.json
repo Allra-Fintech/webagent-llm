@@ -1,0 +1,18 @@
+{
+  "instruction": "For banksalad/scala.g8 and banksalad/K-Format, give star count and open issue count.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_compare": {
+    "repos": [
+      "banksalad/scala.g8",
+      "banksalad/K-Format"
+    ],
+    "facts": [
+      "stars",
+      "issues"
+    ]
+  }
+}

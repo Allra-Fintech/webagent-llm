@@ -1,0 +1,11 @@
+{
+  "instruction": "What changed in the latest release of mui/mui-design-kits?",
+  "start_url": "https://github.com/mui/mui-design-kits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_release_notes": {
+    "repo": "mui/mui-design-kits"
+  }
+}

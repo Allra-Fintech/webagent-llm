@@ -1,0 +1,17 @@
+{
+  "instruction": "How do banksalad/awesome-banksalad and banksalad/scala.g8 compare on open issue count?",
+  "start_url": "https://github.com/banksalad/awesome-banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_compare": {
+    "repos": [
+      "banksalad/awesome-banksalad",
+      "banksalad/scala.g8"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

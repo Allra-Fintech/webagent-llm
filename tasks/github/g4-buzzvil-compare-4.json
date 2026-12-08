@@ -1,0 +1,17 @@
+{
+  "instruction": "How do Buzzvil/bibirab-campaign-report-260511 and Buzzvil/Specs compare on open pull request count?",
+  "start_url": "https://github.com/buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_compare": {
+    "repos": [
+      "Buzzvil/bibirab-campaign-report-260511",
+      "Buzzvil/Specs"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

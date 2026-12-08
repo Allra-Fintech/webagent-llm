@@ -64,6 +64,25 @@ class CoreTests(unittest.TestCase):
         episode = run(FixtureBrowser(), ScriptPolicy([]), "task", ["github.com"], max_steps=0)
         self.assertEqual(episode["status"], "budget_exhausted")
 
+    def test_notes_are_shown_on_later_steps(self):
+        class Seen(ScriptPolicy):
+            prompts = []
+
+            def predict(self, messages):
+                self.prompts.append(messages[-1]["content"])
+                return super().predict(messages)
+        note = {"type": "note", "text": "pallets/click: 76 open issues."}
+        policy = Seen([note, {"type": "finish", "status": "complete", "answer": "pallets/click: 76 open issues."}])
+        episode = run(FixtureBrowser(), policy, "task", ["github.com"])
+        self.assertEqual(episode["status"], "complete")
+        self.assertNotIn("Note:", policy.prompts[0])
+        self.assertIn("Note: pallets/click: 76 open issues.", policy.prompts[1])
+        repeated = run(FixtureBrowser(), ScriptPolicy([note, note]), "task", ["github.com"])
+        self.assertIn("repeats an earlier note", repeated["error"])
+        unseen = run(FixtureBrowser(), ScriptPolicy([{"type": "note", "text": "see https://github.com/nowhere/x"}]),
+                     "task", ["github.com"])
+        self.assertIn("not seen on any page", unseen["error"])
+
     def test_repeated_extract_fails_fast(self):
         episode = run(FixtureBrowser(), ScriptPolicy([{"type": "click", "target_id": "e3"}, EXTRACT, EXTRACT]),
                       "task", ["github.com"], max_steps=10)
@@ -531,6 +550,13 @@ class GenericActionTests(unittest.TestCase):
                     {"type": "finish", "status": "complete", "answer": " "},
                     {"type": "finish", "status": "complete", "answer": None},
                     {"type": "finish", "status": "complete", "note": "x"}):
+            with self.assertRaises(ValueError, msg=bad):
+                self.check(bad)
+
+    def test_note_needs_short_text(self):
+        self.check({"type": "note", "text": "pallets/click: 76 open issues."})
+        for bad in ({"type": "note", "text": " "}, {"type": "note", "text": "x" * 301}, {"type": "note"},
+                    {"type": "note", "text": "x", "answer": "y"}):
             with self.assertRaises(ValueError, msg=bad):
                 self.check(bad)
 

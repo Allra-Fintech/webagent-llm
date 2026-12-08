@@ -1,0 +1,11 @@
+{
+  "instruction": "Give me the release notes of the latest honojs/middleware release.",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_release_notes": {
+    "repo": "honojs/middleware"
+  }
+}

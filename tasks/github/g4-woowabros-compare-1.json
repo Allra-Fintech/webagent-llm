@@ -1,0 +1,18 @@
+{
+  "instruction": "Show star count and open issue count for woowabros/critical-script and woowabros/nestjs-library-config side by side.",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_compare": {
+    "repos": [
+      "woowabros/critical-script",
+      "woowabros/nestjs-library-config"
+    ],
+    "facts": [
+      "stars",
+      "issues"
+    ]
+  }
+}

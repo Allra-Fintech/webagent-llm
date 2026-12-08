@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in the latest release of pallets/click?",
+  "start_url": "https://github.com/pallets",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pallets",
+  "purpose": "UC2 upgrade check: open the latest release, answer with tag, URL and note items",
+  "expected_release_notes": {
+    "repo": "pallets/click"
+  }
+}

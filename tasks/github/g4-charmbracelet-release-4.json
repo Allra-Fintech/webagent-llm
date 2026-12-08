@@ -1,0 +1,11 @@
+{
+  "instruction": "What's new in charmbracelet/crush's most recent release?",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_release_notes": {
+    "repo": "charmbracelet/crush"
+  }
+}

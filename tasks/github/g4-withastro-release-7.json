@@ -1,0 +1,11 @@
+{
+  "instruction": "I'm upgrading withastro/compiler. What is in its latest release? Link it.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_release_notes": {
+    "repo": "withastro/compiler"
+  }
+}

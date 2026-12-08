@@ -1,0 +1,11 @@
+{
+  "instruction": "Summarize the newest charmbracelet/glow release.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_release_notes": {
+    "repo": "charmbracelet/glow"
+  }
+}

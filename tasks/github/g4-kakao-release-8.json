@@ -1,0 +1,11 @@
+{
+  "instruction": "Summarize the newest kakao/actionbase release.",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_release_notes": {
+    "repo": "kakao/actionbase"
+  }
+}

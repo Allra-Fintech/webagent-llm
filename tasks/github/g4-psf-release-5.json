@@ -1,0 +1,11 @@
+{
+  "instruction": "Give me the release notes of the latest psf/requests-html release.",
+  "start_url": "https://github.com/psf/requests-html",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_release_notes": {
+    "repo": "psf/requests-html"
+  }
+}

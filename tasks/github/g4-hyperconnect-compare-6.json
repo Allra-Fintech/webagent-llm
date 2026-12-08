@@ -1,0 +1,17 @@
+{
+  "instruction": "Compare hyperconnect/LADE and hyperconnect/pseudo-dialog-prompting: star count.",
+  "start_url": "https://github.com/hyperconnect",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_compare": {
+    "repos": [
+      "hyperconnect/LADE",
+      "hyperconnect/pseudo-dialog-prompting"
+    ],
+    "facts": [
+      "stars"
+    ]
+  }
+}

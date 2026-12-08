@@ -1,0 +1,18 @@
+{
+  "instruction": "For psf/cachecontrol and psf/pypistats.org, give star count and open issue count.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_compare": {
+    "repos": [
+      "psf/cachecontrol",
+      "psf/pypistats.org"
+    ],
+    "facts": [
+      "stars",
+      "issues"
+    ]
+  }
+}

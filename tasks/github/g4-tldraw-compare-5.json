@@ -1,0 +1,18 @@
+{
+  "instruction": "Show star count and open issue count for tldraw/obsidian-plugin and tldraw/make-real-starter side by side.",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_compare": {
+    "repos": [
+      "tldraw/obsidian-plugin",
+      "tldraw/make-real-starter"
+    ],
+    "facts": [
+      "stars",
+      "issues"
+    ]
+  }
+}

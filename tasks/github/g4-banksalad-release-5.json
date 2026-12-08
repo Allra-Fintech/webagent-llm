@@ -1,0 +1,11 @@
+{
+  "instruction": "Give me the release notes of the latest banksalad/K-Format release.",
+  "start_url": "https://github.com/banksalad/K-Format/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_release_notes": {
+    "repo": "banksalad/K-Format"
+  }
+}

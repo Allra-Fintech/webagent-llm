@@ -1,0 +1,18 @@
+{
+  "instruction": "How do banksalad/styleguide, banksalad/scala.g8 and banksalad/rrn compare on star count?",
+  "start_url": "https://github.com/banksalad/styleguide",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_compare": {
+    "repos": [
+      "banksalad/styleguide",
+      "banksalad/scala.g8",
+      "banksalad/rrn"
+    ],
+    "facts": [
+      "stars"
+    ]
+  }
+}

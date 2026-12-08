@@ -1,0 +1,11 @@
+{
+  "instruction": "What's new in honojs/honox's most recent release?",
+  "start_url": "https://github.com/honojs/honox",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_release_notes": {
+    "repo": "honojs/honox"
+  }
+}

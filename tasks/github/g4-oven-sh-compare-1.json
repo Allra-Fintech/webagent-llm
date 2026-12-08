@@ -1,0 +1,18 @@
+{
+  "instruction": "For oven-sh/awesome-bun and oven-sh/setup-bun, give open issue count and open pull request count.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_compare": {
+    "repos": [
+      "oven-sh/awesome-bun",
+      "oven-sh/setup-bun"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

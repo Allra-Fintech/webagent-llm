@@ -1,0 +1,17 @@
+{
+  "instruction": "How do toss/technical-writing and encode/httpcore compare on open pull request count?",
+  "start_url": "https://github.com/toss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_compare": {
+    "repos": [
+      "toss/technical-writing",
+      "encode/httpcore"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

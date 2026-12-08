@@ -1,0 +1,11 @@
+{
+  "instruction": "What's new in kakao/buffalo's most recent release?",
+  "start_url": "https://github.com/kakao/buffalo/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_release_notes": {
+    "repo": "kakao/buffalo"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "instruction": "Show open issue count and open pull request count for pydantic/httpx2 and pydantic/logfire side by side.",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_compare": {
+    "repos": [
+      "pydantic/httpx2",
+      "pydantic/logfire"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "instruction": "Compare biomejs/biome-zed and biomejs/setup-biome: open issue count and open pull request count.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_compare": {
+    "repos": [
+      "biomejs/biome-zed",
+      "biomejs/setup-biome"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

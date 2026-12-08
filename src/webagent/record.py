@@ -11,7 +11,7 @@ from .contracts import allowed_url, require_progress, resolve_records, validate_
 from .outline import FILLABLE, elements
 from .schemas import schema
 
-MENU = "[c]lick  [f]ill  [n]avigate  [s]croll  [e]xtract  [d]one  [q]uit  [j]son"
+MENU = "[c]lick  [f]ill  [n]avigate  [s]croll  [e]xtract  [m]emo note  [d]one  [q]uit  [j]son"
 
 
 class Retry(Exception):
@@ -88,6 +88,9 @@ class GuidedRecorder:
             if not self._field("Scroll anyway, only to load lazy content? (y/N)", _yes_no, default="n"):
                 raise Retry("scroll cancelled")
         return {"type": "scroll", "direction": direction}
+
+    def _note(self):
+        return {"type": "note", "text": self._field("Note (facts from this page for the answer)", lambda a: a)}
 
     def _finish(self, status=None):
         def check(answer):
@@ -210,7 +213,7 @@ class GuidedRecorder:
         self.say(self.observation["text"])
         self.say(f"--- {len(self.records)} records collected so far")
         handlers = {"c": self._click, "f": self._fill, "n": self._navigate, "s": self._scroll,
-                    "e": self._extract, "d": self._finish, "j": self._json,
+                    "e": self._extract, "m": self._note, "d": self._finish, "j": self._json,
                     "q": lambda: self._finish("failed")}
         while True:
             key = self._field(MENU, lambda a: a[:1].lower() if a[:1].lower() in handlers else _retry("unknown choice"))

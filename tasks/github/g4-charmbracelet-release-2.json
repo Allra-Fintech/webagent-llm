@@ -1,0 +1,11 @@
+{
+  "instruction": "Summarize the newest charmbracelet/bubbletea release.",
+  "start_url": "https://github.com/charmbracelet/bubbletea/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_release_notes": {
+    "repo": "charmbracelet/bubbletea"
+  }
+}

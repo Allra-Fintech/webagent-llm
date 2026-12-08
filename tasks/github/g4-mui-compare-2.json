@@ -1,0 +1,19 @@
+{
+  "instruction": "Compare mui/pigment-css and mui/mui-x: latest release, open issue count and open pull request count.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_compare": {
+    "repos": [
+      "mui/pigment-css",
+      "mui/mui-x"
+    ],
+    "facts": [
+      "release",
+      "issues",
+      "pulls"
+    ]
+  }
+}

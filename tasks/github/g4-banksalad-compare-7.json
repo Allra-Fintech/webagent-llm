@@ -1,0 +1,17 @@
+{
+  "instruction": "Show open issue count for banksalad/awesome-banksalad and encode/django-rest-framework side by side.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_compare": {
+    "repos": [
+      "banksalad/awesome-banksalad",
+      "encode/django-rest-framework"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

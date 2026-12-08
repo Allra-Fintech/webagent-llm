@@ -1,0 +1,17 @@
+{
+  "instruction": "Compare oxc-project/eslint-plugin-oxlint and oxc-project/oxc-resolver: open issue count.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_compare": {
+    "repos": [
+      "oxc-project/eslint-plugin-oxlint",
+      "oxc-project/oxc-resolver"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

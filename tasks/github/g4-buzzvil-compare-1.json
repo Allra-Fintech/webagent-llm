@@ -1,0 +1,17 @@
+{
+  "instruction": "For Buzzvil/buzz-sdk-samples and Buzzvil/Specs, give open issue count.",
+  "start_url": "https://github.com/Buzzvil/buzz-sdk-samples",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_compare": {
+    "repos": [
+      "Buzzvil/buzz-sdk-samples",
+      "Buzzvil/Specs"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

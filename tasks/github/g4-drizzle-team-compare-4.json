@@ -1,0 +1,17 @@
+{
+  "instruction": "Show star count for drizzle-team/brocli and drizzle-team/drizzle-orm-docs side by side.",
+  "start_url": "https://github.com/drizzle-team/brocli",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_compare": {
+    "repos": [
+      "drizzle-team/brocli",
+      "drizzle-team/drizzle-orm-docs"
+    ],
+    "facts": [
+      "stars"
+    ]
+  }
+}

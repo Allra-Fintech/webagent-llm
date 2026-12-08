@@ -1,0 +1,11 @@
+{
+  "instruction": "I'm upgrading honojs/cli. What is in its latest release? Link it.",
+  "start_url": "https://github.com/honojs/cli",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_release_notes": {
+    "repo": "honojs/cli"
+  }
+}

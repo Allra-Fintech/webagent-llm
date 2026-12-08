@@ -1,0 +1,17 @@
+{
+  "instruction": "How do psf/black and psf/pyperf compare on star count?",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_compare": {
+    "repos": [
+      "psf/black",
+      "psf/pyperf"
+    ],
+    "facts": [
+      "stars"
+    ]
+  }
+}

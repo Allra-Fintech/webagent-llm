@@ -1,0 +1,17 @@
+{
+  "instruction": "How do psf/pypistats.org and psf/cachecontrol compare on open issue count?",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_compare": {
+    "repos": [
+      "psf/pypistats.org",
+      "psf/cachecontrol"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

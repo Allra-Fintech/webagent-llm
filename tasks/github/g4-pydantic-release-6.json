@@ -1,0 +1,11 @@
+{
+  "instruction": "Summarize the newest pydantic/monty release.",
+  "start_url": "https://github.com/pydantic/monty",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_release_notes": {
+    "repo": "pydantic/monty"
+  }
+}

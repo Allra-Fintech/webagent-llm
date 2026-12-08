@@ -1,0 +1,19 @@
+{
+  "instruction": "For tldraw/obsidian-plugin, tldraw/tldraw-office and tldraw/signia, give star count and open issue count.",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_compare": {
+    "repos": [
+      "tldraw/obsidian-plugin",
+      "tldraw/tldraw-office",
+      "tldraw/signia"
+    ],
+    "facts": [
+      "stars",
+      "issues"
+    ]
+  }
+}

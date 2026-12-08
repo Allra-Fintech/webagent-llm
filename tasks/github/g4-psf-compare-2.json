@@ -1,0 +1,19 @@
+{
+  "instruction": "How do psf/requests-html and psf/cachecontrol compare on latest release, open issue count and open pull request count?",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_compare": {
+    "repos": [
+      "psf/requests-html",
+      "psf/cachecontrol"
+    ],
+    "facts": [
+      "release",
+      "issues",
+      "pulls"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "instruction": "Summarize the newest psf/requests release.",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_release_notes": {
+    "repo": "psf/requests"
+  }
+}

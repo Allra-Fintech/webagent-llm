@@ -1,0 +1,17 @@
+{
+  "instruction": "For encode/httpx and encode/httpcore, give open issue count.",
+  "start_url": "https://github.com/encode/httpx",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_compare": {
+    "repos": [
+      "encode/httpx",
+      "encode/httpcore"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

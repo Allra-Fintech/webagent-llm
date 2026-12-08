@@ -1,0 +1,17 @@
+{
+  "instruction": "Show open pull request count for honojs/examples and honojs/hono side by side.",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_compare": {
+    "repos": [
+      "honojs/examples",
+      "honojs/hono"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

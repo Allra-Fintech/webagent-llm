@@ -1,0 +1,11 @@
+{
+  "instruction": "What's new in honojs/cli's most recent release?",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_release_notes": {
+    "repo": "honojs/cli"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "instruction": "Give me the release notes of the latest pydantic/logfire release.",
+  "start_url": "https://github.com/pydantic/logfire/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_release_notes": {
+    "repo": "pydantic/logfire"
+  }
+}

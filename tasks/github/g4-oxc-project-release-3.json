@@ -1,0 +1,11 @@
+{
+  "instruction": "Give me the release notes of the latest oxc-project/tsrs release.",
+  "start_url": "https://github.com/oxc-project/tsrs/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_release_notes": {
+    "repo": "oxc-project/tsrs"
+  }
+}

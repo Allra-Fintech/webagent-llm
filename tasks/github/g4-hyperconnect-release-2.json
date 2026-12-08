@@ -1,0 +1,11 @@
+{
+  "instruction": "What changed in the latest release of hyperconnect/HypeUI?",
+  "start_url": "https://github.com/hyperconnect/HypeUI/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_release_notes": {
+    "repo": "hyperconnect/HypeUI"
+  }
+}

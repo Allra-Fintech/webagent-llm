@@ -1,0 +1,11 @@
+{
+  "instruction": "Give me the release notes of the latest woowabros/nestjs-library-config release.",
+  "start_url": "https://github.com/woowabros/nestjs-library-config",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_release_notes": {
+    "repo": "woowabros/nestjs-library-config"
+  }
+}

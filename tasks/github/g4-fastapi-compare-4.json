@@ -1,0 +1,17 @@
+{
+  "instruction": "Show open issue count for fastapi/fastapi-cli and fastapi/typer side by side.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_compare": {
+    "repos": [
+      "fastapi/fastapi-cli",
+      "fastapi/typer"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

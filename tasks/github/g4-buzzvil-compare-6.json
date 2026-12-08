@@ -1,0 +1,18 @@
+{
+  "instruction": "Show open pull request count for Buzzvil/bibirab-campaign-report-260511, Buzzvil/buzzvil-python-styleguide and Buzzvil/recovergoroutine side by side.",
+  "start_url": "https://github.com/buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_compare": {
+    "repos": [
+      "Buzzvil/bibirab-campaign-report-260511",
+      "Buzzvil/buzzvil-python-styleguide",
+      "Buzzvil/recovergoroutine"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

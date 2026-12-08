@@ -1,0 +1,18 @@
+{
+  "instruction": "For hyperconnect/MarioNETte and hyperconnect/HypeUI, give star count and open issue count.",
+  "start_url": "https://github.com/hyperconnect/MarioNETte",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_compare": {
+    "repos": [
+      "hyperconnect/MarioNETte",
+      "hyperconnect/HypeUI"
+    ],
+    "facts": [
+      "stars",
+      "issues"
+    ]
+  }
+}

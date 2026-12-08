@@ -1,0 +1,17 @@
+{
+  "instruction": "Compare pydantic/httpx2 and pydantic/pydantic-ai: latest release.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_compare": {
+    "repos": [
+      "pydantic/httpx2",
+      "pydantic/pydantic-ai"
+    ],
+    "facts": [
+      "release"
+    ]
+  }
+}

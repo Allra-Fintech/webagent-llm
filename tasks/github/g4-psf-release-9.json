@@ -1,0 +1,11 @@
+{
+  "instruction": "Give me the release notes of the latest psf/cachecontrol release.",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_release_notes": {
+    "repo": "psf/cachecontrol"
+  }
+}

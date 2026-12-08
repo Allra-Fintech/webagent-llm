@@ -1,0 +1,11 @@
+{
+  "instruction": "What changed in the latest release of Buzzvil/Specs?",
+  "start_url": "https://github.com/Buzzvil/Specs/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_release_notes": {
+    "repo": "Buzzvil/Specs"
+  }
+}

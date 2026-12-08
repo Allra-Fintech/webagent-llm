@@ -1,0 +1,11 @@
+{
+  "instruction": "What's new in jazzband/django-silk's most recent release?",
+  "start_url": "https://github.com/jazzband/django-silk/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_release_notes": {
+    "repo": "jazzband/django-silk"
+  }
+}

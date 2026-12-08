@@ -1,0 +1,17 @@
+{
+  "instruction": "Compare encode/django-vanilla-views and oxc-project/oxc-zed: star count.",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_compare": {
+    "repos": [
+      "encode/django-vanilla-views",
+      "oxc-project/oxc-zed"
+    ],
+    "facts": [
+      "stars"
+    ]
+  }
+}

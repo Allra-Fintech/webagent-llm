@@ -1,0 +1,12 @@
+{
+  "instruction": "What's new in excalidraw/excalidraw's most recent release?",
+  "start_url": "https://github.com/excalidraw/excalidraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "excalidraw",
+  "purpose": "UC2 upgrade check: open the latest release, answer with tag, URL and note items",
+  "expected_release_notes": {
+    "repo": "excalidraw/excalidraw"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "instruction": "Show open pull request count for nuxt/nuxt and oven-sh/bun-dependencies side by side.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_compare": {
+    "repos": [
+      "nuxt/nuxt",
+      "oven-sh/bun-dependencies"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

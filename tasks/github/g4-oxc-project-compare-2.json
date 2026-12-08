@@ -1,0 +1,17 @@
+{
+  "instruction": "How do oxc-project/oxc and oxc-project/oxc-zed compare on open issue count?",
+  "start_url": "https://github.com/oxc-project/oxc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_compare": {
+    "repos": [
+      "oxc-project/oxc",
+      "oxc-project/oxc-zed"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

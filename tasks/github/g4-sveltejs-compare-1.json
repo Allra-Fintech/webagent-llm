@@ -1,0 +1,18 @@
+{
+  "instruction": "For sveltejs/devalue and sveltejs/svelte-preprocess, give latest release and open pull request count.",
+  "start_url": "https://github.com/sveltejs/devalue",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_compare": {
+    "repos": [
+      "sveltejs/devalue",
+      "sveltejs/svelte-preprocess"
+    ],
+    "facts": [
+      "release",
+      "pulls"
+    ]
+  }
+}

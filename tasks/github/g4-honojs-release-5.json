@@ -1,0 +1,11 @@
+{
+  "instruction": "Summarize the newest honojs/middleware release.",
+  "start_url": "https://github.com/honojs/middleware/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_release_notes": {
+    "repo": "honojs/middleware"
+  }
+}

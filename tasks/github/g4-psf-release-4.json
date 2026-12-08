@@ -1,0 +1,11 @@
+{
+  "instruction": "What's new in psf/black's most recent release?",
+  "start_url": "https://github.com/psf/black",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_release_notes": {
+    "repo": "psf/black"
+  }
+}

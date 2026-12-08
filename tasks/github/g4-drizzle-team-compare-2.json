@@ -1,0 +1,17 @@
+{
+  "instruction": "For drizzle-team/fastabase and drizzle-team/drizzle-studio-expo, give star count.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_compare": {
+    "repos": [
+      "drizzle-team/fastabase",
+      "drizzle-team/drizzle-studio-expo"
+    ],
+    "facts": [
+      "stars"
+    ]
+  }
+}

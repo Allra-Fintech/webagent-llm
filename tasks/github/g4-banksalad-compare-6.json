@@ -1,0 +1,17 @@
+{
+  "instruction": "Compare banksalad/rrn and banksalad/awesome-banksalad: open pull request count.",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_compare": {
+    "repos": [
+      "banksalad/rrn",
+      "banksalad/awesome-banksalad"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

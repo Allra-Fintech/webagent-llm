@@ -1,0 +1,17 @@
+{
+  "instruction": "For fastapi/fastapi-cli and fastapi/full-stack-fastapi-template, give star count.",
+  "start_url": "https://github.com/fastapi/fastapi-cli",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_compare": {
+    "repos": [
+      "fastapi/fastapi-cli",
+      "fastapi/full-stack-fastapi-template"
+    ],
+    "facts": [
+      "stars"
+    ]
+  }
+}

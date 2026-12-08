@@ -1,0 +1,17 @@
+{
+  "instruction": "How do pydantic/pydantic-settings and pydantic/monty compare on latest release?",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_compare": {
+    "repos": [
+      "pydantic/pydantic-settings",
+      "pydantic/monty"
+    ],
+    "facts": [
+      "release"
+    ]
+  }
+}

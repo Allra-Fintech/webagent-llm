@@ -1,0 +1,11 @@
+{
+  "instruction": "What's new in biomejs/biome-vscode's most recent release?",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_release_notes": {
+    "repo": "biomejs/biome-vscode"
+  }
+}

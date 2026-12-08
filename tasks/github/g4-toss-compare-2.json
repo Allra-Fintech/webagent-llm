@@ -1,0 +1,17 @@
+{
+  "instruction": "Show open issue count for toss/technical-writing and toss/es-toolkit side by side.",
+  "start_url": "https://github.com/toss/technical-writing",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_compare": {
+    "repos": [
+      "toss/technical-writing",
+      "toss/es-toolkit"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

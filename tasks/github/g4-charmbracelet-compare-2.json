@@ -1,0 +1,19 @@
+{
+  "instruction": "For charmbracelet/crush and charmbracelet/lipgloss, give latest release, open issue count and open pull request count.",
+  "start_url": "https://github.com/charmbracelet/crush",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_compare": {
+    "repos": [
+      "charmbracelet/crush",
+      "charmbracelet/lipgloss"
+    ],
+    "facts": [
+      "release",
+      "issues",
+      "pulls"
+    ]
+  }
+}

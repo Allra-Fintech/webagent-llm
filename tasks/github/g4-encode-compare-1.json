@@ -1,0 +1,18 @@
+{
+  "instruction": "How do encode/mkdocs and encode/rest-framework-tutorial compare on open issue count and open pull request count?",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_compare": {
+    "repos": [
+      "encode/mkdocs",
+      "encode/rest-framework-tutorial"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

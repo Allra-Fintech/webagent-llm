@@ -1,0 +1,17 @@
+{
+  "instruction": "For charmbracelet/bubbletea and charmbracelet/crush, give open pull request count.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_compare": {
+    "repos": [
+      "charmbracelet/bubbletea",
+      "charmbracelet/crush"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

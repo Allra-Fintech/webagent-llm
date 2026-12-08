@@ -25605,5 +25605,6921 @@
     "status": "failed"
    }
   ]
+ },
+ "g4-banksalad-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/banksalad/AXSnapshot/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/banksalad/AXSnapshot/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-banksalad-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/banksalad/AXSnapshot/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/banksalad/AXSnapshot/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-banksalad-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/banksalad/rrn/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/banksalad/rrn/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-banksalad-release-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/banksalad/rrn/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/banksalad/rrn/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-banksalad-release-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/banksalad/K-Format/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/banksalad/K\\-Format/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-banksalad-release-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/banksalad/K-Format/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/banksalad/K\\-Format/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-banksalad-compare-1": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "banksalad/awesome-banksalad: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/banksalad/scala.g8"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "banksalad/scala.g8: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-banksalad-compare-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/banksalad/scala.g8"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "banksalad/scala.g8: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/banksalad/K-Format"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "banksalad/K-Format: {} open issues, {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-banksalad-compare-3": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "banksalad/styleguide: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/banksalad/scala.g8"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "banksalad/scala.g8: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/banksalad/rrn"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "banksalad/rrn: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-banksalad-compare-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/banksalad/K-Format"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "banksalad/K-Format: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/banksalad/scala.g8"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "banksalad/scala.g8: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/banksalad/awesome-banksalad"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "banksalad/awesome-banksalad: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-banksalad-compare-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/banksalad/scala.g8"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "banksalad/scala.g8: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/banksalad/K-Format"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "banksalad/K-Format: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-banksalad-compare-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/banksalad/rrn"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "banksalad/rrn: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/banksalad/awesome-banksalad"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "banksalad/awesome-banksalad: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-banksalad-compare-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/banksalad/awesome-banksalad"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "banksalad/awesome-banksalad: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/django-rest-framework"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "encode/django-rest-framework: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-biomejs-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/biome/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/biomejs/biome/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-biomejs-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/biome/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/biomejs/biome/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-biomejs-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/gritql/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/biomejs/gritql/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-biomejs-release-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/gritql/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/biomejs/gritql/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-biomejs-release-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/biome-zed/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/biomejs/biome\\-zed/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-biomejs-release-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/biome-zed/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/biomejs/biome\\-zed/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-biomejs-release-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/biome-vscode/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/biomejs/biome\\-vscode/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-biomejs-release-8": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/biome-vscode/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/biomejs/biome\\-vscode/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-biomejs-release-9": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/setup-biome/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/biomejs/setup\\-biome/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-biomejs-release-10": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/setup-biome/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/biomejs/setup\\-biome/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-biomejs-compare-1": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "biomejs/setup-biome: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/gritql-stdlib"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "biomejs/gritql-stdlib: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/gritql"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "biomejs/gritql: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-biomejs-compare-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/biome-zed"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "biomejs/biome-zed: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/setup-biome"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "biomejs/setup-biome: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-biomejs-compare-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/biome/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/biomejs/biome/releases/tag/\\S+)\\n# ",
+    "template": "biomejs/biome: {} open issues, {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/gritql/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/biomejs/gritql/releases/tag/\\S+)\\n# ",
+    "template": "biomejs/gritql: {} open issues, {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-biomejs-compare-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/gritql-stdlib"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "biomejs/gritql-stdlib: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/biome-zed"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "biomejs/biome-zed: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-biomejs-compare-5": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "biomejs/biome-zed: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/gritql-stdlib"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "biomejs/gritql-stdlib: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-biomejs-compare-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/biome-zed"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "biomejs/biome-zed: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/gritql"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "biomejs/gritql: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-biomejs-compare-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/gritql/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/biomejs/gritql/releases/tag/\\S+)\\n# ",
+    "template": "biomejs/gritql: {} open issues, {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/drizzle-orm/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/drizzle\\-team/drizzle\\-orm/releases/tag/\\S+)\\n# ",
+    "template": "drizzle-team/drizzle-orm: {} open issues, {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-buzzvil-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/recovergoroutine/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/Buzzvil/recovergoroutine/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-buzzvil-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/recovergoroutine/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/Buzzvil/recovergoroutine/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-buzzvil-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/buzz-sdk-samples/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/Buzzvil/buzz\\-sdk\\-samples/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-buzzvil-release-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/buzz-sdk-samples/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/Buzzvil/buzz\\-sdk\\-samples/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-buzzvil-release-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/buzzvil-python-styleguide/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/Buzzvil/buzzvil\\-python\\-styleguide/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-buzzvil-release-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/buzzvil-python-styleguide/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/Buzzvil/buzzvil\\-python\\-styleguide/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-buzzvil-release-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/Specs/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/Buzzvil/Specs/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-buzzvil-release-8": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/Specs/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/Buzzvil/Specs/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-buzzvil-compare-1": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "Buzzvil/buzz-sdk-samples: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/Specs"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "Buzzvil/Specs: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-buzzvil-compare-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/buzz-sdk-samples"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "Buzzvil/buzz-sdk-samples: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/Specs"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "Buzzvil/Specs: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/recovergoroutine"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "Buzzvil/recovergoroutine: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-buzzvil-compare-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/buzzvil-python-styleguide"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "Buzzvil/buzzvil-python-styleguide: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/buzz-sdk-samples"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "Buzzvil/buzz-sdk-samples: {} open issues, {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-buzzvil-compare-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/bibirab-campaign-report-260511"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "Buzzvil/bibirab-campaign-report-260511: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/Specs"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "Buzzvil/Specs: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-buzzvil-compare-5": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "Buzzvil/Specs: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/buzzvil-python-styleguide"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "Buzzvil/buzzvil-python-styleguide: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-buzzvil-compare-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/bibirab-campaign-report-260511"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "Buzzvil/bibirab-campaign-report-260511: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/buzzvil-python-styleguide"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "Buzzvil/buzzvil-python-styleguide: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/recovergoroutine"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "Buzzvil/recovergoroutine: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-buzzvil-compare-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/Specs"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "Buzzvil/Specs: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/banksalad/styleguide"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "banksalad/styleguide: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-charmbracelet-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/bubbletea/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/charmbracelet/bubbletea/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-charmbracelet-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/bubbletea/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/charmbracelet/bubbletea/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-charmbracelet-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/crush/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/charmbracelet/crush/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-charmbracelet-release-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/crush/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/charmbracelet/crush/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-charmbracelet-release-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/glow/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/charmbracelet/glow/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-charmbracelet-release-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/glow/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/charmbracelet/glow/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-charmbracelet-release-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/gum/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/charmbracelet/gum/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-charmbracelet-release-8": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/gum/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/charmbracelet/gum/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-charmbracelet-release-9": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/vhs/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/charmbracelet/vhs/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-charmbracelet-release-10": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/vhs/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/charmbracelet/vhs/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-charmbracelet-release-11": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/lipgloss/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/charmbracelet/lipgloss/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-charmbracelet-release-12": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/lipgloss/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/charmbracelet/lipgloss/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-charmbracelet-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/bubbletea"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "charmbracelet/bubbletea: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/gum"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "charmbracelet/gum: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-charmbracelet-compare-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/crush/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/charmbracelet/crush/releases/tag/\\S+)\\n# ",
+    "template": "charmbracelet/crush: {} open issues, {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/lipgloss/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/charmbracelet/lipgloss/releases/tag/\\S+)\\n# ",
+    "template": "charmbracelet/lipgloss: {} open issues, {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-charmbracelet-compare-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/lipgloss/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/charmbracelet/lipgloss/releases/tag/\\S+)\\n# ",
+    "template": "charmbracelet/lipgloss: {} open issues, {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/vhs/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/charmbracelet/vhs/releases/tag/\\S+)\\n# ",
+    "template": "charmbracelet/vhs: {} open issues, {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-charmbracelet-compare-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/bubbletea"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "charmbracelet/bubbletea: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/crush"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "charmbracelet/crush: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-charmbracelet-compare-5": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "charmbracelet/glow: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/lipgloss"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "charmbracelet/lipgloss: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-charmbracelet-compare-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/vhs/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/charmbracelet/vhs/releases/tag/\\S+)\\n# ",
+    "template": "charmbracelet/vhs: latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/gum/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/charmbracelet/gum/releases/tag/\\S+)\\n# ",
+    "template": "charmbracelet/gum: latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-charmbracelet-compare-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/bubbletea"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "charmbracelet/bubbletea: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/suspensive"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "toss/suspensive: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-drizzle-team-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/drizzle-orm/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/drizzle\\-team/drizzle\\-orm/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-drizzle-team-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/drizzle-orm/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/drizzle\\-team/drizzle\\-orm/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-drizzle-team-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/brocli/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/drizzle\\-team/brocli/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-drizzle-team-release-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/brocli/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/drizzle\\-team/brocli/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-drizzle-team-release-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/waddler/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/drizzle\\-team/waddler/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-drizzle-team-release-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/waddler/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/drizzle\\-team/waddler/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-drizzle-team-compare-1": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "drizzle-team/fastabase: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/drizzle-orm-docs"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "drizzle-team/drizzle-orm-docs: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/drizzle-orm"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "drizzle-team/drizzle-orm: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-drizzle-team-compare-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/fastabase"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "drizzle-team/fastabase: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/drizzle-studio-expo"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "drizzle-team/drizzle-studio-expo: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-drizzle-team-compare-3": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "drizzle-team/fastabase: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/drizzle-orm-docs"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "drizzle-team/drizzle-orm-docs: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-drizzle-team-compare-4": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "drizzle-team/brocli: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/drizzle-orm-docs"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "drizzle-team/drizzle-orm-docs: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-drizzle-team-compare-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/drizzle-orm-docs"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "drizzle-team/drizzle-orm-docs: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/brocli"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "drizzle-team/brocli: {} open issues, {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-drizzle-team-compare-6": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "drizzle-team/fastabase: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/drizzle-orm"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "drizzle-team/drizzle-orm: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-drizzle-team-compare-7": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "drizzle-team/drizzle-orm-docs: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/gritql"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "biomejs/gritql: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-encode-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/django-rest-framework/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/encode/django\\-rest\\-framework/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-encode-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/django-rest-framework/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/encode/django\\-rest\\-framework/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-encode-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/httpx/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/encode/httpx/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-encode-release-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/httpx/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/encode/httpx/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-encode-release-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/httpcore/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/encode/httpcore/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-encode-release-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/httpcore/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/encode/httpcore/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-encode-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/mkdocs"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "encode/mkdocs: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/rest-framework-tutorial"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "encode/rest-framework-tutorial: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-encode-compare-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/httpcore/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/encode/httpcore/releases/tag/\\S+)\\n# ",
+    "template": "encode/httpcore: {} open issues, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/httpx/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/encode/httpx/releases/tag/\\S+)\\n# ",
+    "template": "encode/httpx: {} open issues, latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-encode-compare-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/django-rest-framework"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "encode/django-rest-framework: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/rest-framework-tutorial"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "encode/rest-framework-tutorial: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-encode-compare-4": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "encode/httpx: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/httpcore"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "encode/httpcore: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-encode-compare-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/httpcore"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "encode/httpcore: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/rest-framework-tutorial"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "encode/rest-framework-tutorial: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/django-vanilla-views"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "encode/django-vanilla-views: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-encode-compare-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/django-vanilla-views"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "encode/django-vanilla-views: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/mkdocs"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "encode/mkdocs: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/httpcore"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "encode/httpcore: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-encode-compare-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/django-vanilla-views"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "encode/django-vanilla-views: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc-zed"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "oxc-project/oxc-zed: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-fastapi-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/fastapi/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/fastapi/fastapi/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-fastapi-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/fastapi/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/fastapi/fastapi/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-fastapi-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/full-stack-fastapi-template/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/fastapi/full\\-stack\\-fastapi\\-template/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-fastapi-release-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/full-stack-fastapi-template/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/fastapi/full\\-stack\\-fastapi\\-template/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-fastapi-release-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/typer/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/fastapi/typer/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-fastapi-release-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/typer/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/fastapi/typer/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-fastapi-release-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/sqlmodel/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/fastapi/sqlmodel/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-fastapi-release-8": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/sqlmodel/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/fastapi/sqlmodel/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-fastapi-release-9": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/asyncer/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/fastapi/asyncer/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-fastapi-release-10": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/asyncer/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/fastapi/asyncer/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-fastapi-release-11": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/fastapi-cli/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/fastapi/fastapi\\-cli/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-fastapi-release-12": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/fastapi-cli/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/fastapi/fastapi\\-cli/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-fastapi-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/fastapi"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "fastapi/fastapi: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/sqlmodel"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "fastapi/sqlmodel: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-fastapi-compare-2": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "fastapi/fastapi-cli: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/full-stack-fastapi-template"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "fastapi/full-stack-fastapi-template: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-fastapi-compare-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/sqlmodel/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/fastapi/sqlmodel/releases/tag/\\S+)\\n# ",
+    "template": "fastapi/sqlmodel: latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/asyncer/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/fastapi/asyncer/releases/tag/\\S+)\\n# ",
+    "template": "fastapi/asyncer: latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/fastapi-cli/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/fastapi/fastapi\\-cli/releases/tag/\\S+)\\n# ",
+    "template": "fastapi/fastapi-cli: latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-fastapi-compare-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/fastapi-cli"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "fastapi/fastapi-cli: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/typer"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "fastapi/typer: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-fastapi-compare-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/full-stack-fastapi-template"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "fastapi/full-stack-fastapi-template: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/typer"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "fastapi/typer: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/asyncer"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "fastapi/asyncer: {} open issues, {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-fastapi-compare-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/fastapi-cli"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "fastapi/fastapi-cli: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/fastapi"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "fastapi/fastapi: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-fastapi-compare-7": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "fastapi/fastapi-cli: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/recovergoroutine"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "Buzzvil/recovergoroutine: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-honojs-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/hono/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/honojs/hono/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-honojs-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/hono/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/honojs/hono/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-honojs-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/honox/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/honojs/honox/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-honojs-release-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/honox/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/honojs/honox/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-honojs-release-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/middleware/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/honojs/middleware/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-honojs-release-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/middleware/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/honojs/middleware/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-honojs-release-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/node-server/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/honojs/node\\-server/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-honojs-release-8": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/node-server/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/honojs/node\\-server/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-honojs-release-9": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/cli/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/honojs/cli/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-honojs-release-10": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/cli/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/honojs/cli/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-honojs-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/examples"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "honojs/examples: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/hono"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "honojs/hono: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-honojs-compare-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/cli"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "honojs/cli: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/hono"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "honojs/hono: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-honojs-compare-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/cli/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/honojs/cli/releases/tag/\\S+)\\n# ",
+    "template": "honojs/cli: {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/node-server/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/honojs/node\\-server/releases/tag/\\S+)\\n# ",
+    "template": "honojs/node-server: {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-honojs-compare-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/hono"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "honojs/hono: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/middleware"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "honojs/middleware: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-honojs-compare-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/examples"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "honojs/examples: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/middleware"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "honojs/middleware: {} open issues, {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-honojs-compare-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/middleware/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/honojs/middleware/releases/tag/\\S+)\\n# ",
+    "template": "honojs/middleware: {} open issues, {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/honox/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/honojs/honox/releases/tag/\\S+)\\n# ",
+    "template": "honojs/honox: {} open issues, {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/cli/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/honojs/cli/releases/tag/\\S+)\\n# ",
+    "template": "honojs/cli: {} open issues, {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-honojs-compare-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/hono"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "honojs/hono: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/trpc/trpc"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "trpc/trpc: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-hyperconnect-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/HypeUI/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/hyperconnect/HypeUI/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-hyperconnect-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/HypeUI/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/hyperconnect/HypeUI/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-hyperconnect-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/TC-ResNet"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "hyperconnect/TC-ResNet: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/MMNet"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "hyperconnect/MMNet: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-hyperconnect-compare-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/MarioNETte"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "hyperconnect/MarioNETte: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/HypeUI"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "hyperconnect/HypeUI: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-hyperconnect-compare-3": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "hyperconnect/MarioNETte: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/HypeUI"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "hyperconnect/HypeUI: {} open issues, {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-hyperconnect-compare-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/MMNet"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "hyperconnect/MMNet: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/LADE"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "hyperconnect/LADE: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/MarioNETte"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "hyperconnect/MarioNETte: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-hyperconnect-compare-5": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "hyperconnect/MMNet: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/pseudo-dialog-prompting"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "hyperconnect/pseudo-dialog-prompting: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-hyperconnect-compare-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/LADE"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "hyperconnect/LADE: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/pseudo-dialog-prompting"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "hyperconnect/pseudo-dialog-prompting: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-hyperconnect-compare-7": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "hyperconnect/LADE: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/examples"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "honojs/examples: {} open issues, {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-jazzband-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-silk/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/jazzband/django\\-silk/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-jazzband-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-silk/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/jazzband/django\\-silk/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-jazzband-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/tablib/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/jazzband/tablib/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-jazzband-release-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/tablib/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/jazzband/tablib/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-jazzband-release-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/djangorestframework-simplejwt/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/jazzband/djangorestframework\\-simplejwt/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-jazzband-release-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/djangorestframework-simplejwt/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/jazzband/djangorestframework\\-simplejwt/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-jazzband-release-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-redis/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/jazzband/django\\-redis/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-jazzband-release-8": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-redis/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/jazzband/django\\-redis/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-jazzband-release-9": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-two-factor-auth/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/jazzband/django\\-two\\-factor\\-auth/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-jazzband-release-10": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-two-factor-auth/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/jazzband/django\\-two\\-factor\\-auth/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-jazzband-release-11": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-tinymce/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/jazzband/django\\-tinymce/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-jazzband-release-12": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-tinymce/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/jazzband/django\\-tinymce/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-jazzband-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-tinymce/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/jazzband/django\\-tinymce/releases/tag/\\S+)\\n# ",
+    "template": "jazzband/django-tinymce: {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-redis/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/jazzband/django\\-redis/releases/tag/\\S+)\\n# ",
+    "template": "jazzband/django-redis: {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-jazzband-compare-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/tablib"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "jazzband/tablib: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-two-factor-auth"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "jazzband/django-two-factor-auth: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-jazzband-compare-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-silk/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/jazzband/django\\-silk/releases/tag/\\S+)\\n# ",
+    "template": "jazzband/django-silk: {} open issues, {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/djangorestframework-simplejwt/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/jazzband/djangorestframework\\-simplejwt/releases/tag/\\S+)\\n# ",
+    "template": "jazzband/djangorestframework-simplejwt: {} open issues, {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-jazzband-compare-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/tablib"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "jazzband/tablib: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-tinymce"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "jazzband/django-tinymce: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-jazzband-compare-5": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "jazzband/djangorestframework-simplejwt: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-silk"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "jazzband/django-silk: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-jazzband-compare-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/djangorestframework-simplejwt"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "jazzband/djangorestframework-simplejwt: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/tablib"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "jazzband/tablib: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-jazzband-compare-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/tablib"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "jazzband/tablib: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/kit"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "sveltejs/kit: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-kakao-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/khaiii/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/kakao/khaiii/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-kakao-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/khaiii/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/kakao/khaiii/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-kakao-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/n2/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/kakao/n2/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-kakao-release-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/n2/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/kakao/n2/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-kakao-release-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/buffalo/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/kakao/buffalo/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-kakao-release-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/buffalo/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/kakao/buffalo/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-kakao-release-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/actionbase/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/kakao/actionbase/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-kakao-release-8": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/actionbase/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/kakao/actionbase/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-kakao-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/kanana"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "kakao/kanana: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/n2"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "kakao/n2: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/buffalo"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "kakao/buffalo: {} open issues, {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-kakao-compare-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/khaiii/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/kakao/khaiii/releases/tag/\\S+)\\n# ",
+    "template": "kakao/khaiii: {} open issues, {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/buffalo/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/kakao/buffalo/releases/tag/\\S+)\\n# ",
+    "template": "kakao/buffalo: {} open issues, {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-kakao-compare-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/n2/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/kakao/n2/releases/tag/\\S+)\\n# ",
+    "template": "kakao/n2: {} open issues, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/khaiii/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/kakao/khaiii/releases/tag/\\S+)\\n# ",
+    "template": "kakao/khaiii: {} open issues, latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-kakao-compare-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/buffalo"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "kakao/buffalo: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/actionbase"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "kakao/actionbase: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-kakao-compare-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/khaiii"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "kakao/khaiii: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/kanana"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "kakao/kanana: {} open issues, {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-kakao-compare-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/n2"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "kakao/n2: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/khaiii"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "kakao/khaiii: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/buffalo"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "kakao/buffalo: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-kakao-compare-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/n2"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "kakao/n2: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/httpx"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "encode/httpx: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-mui-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/material-ui/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/mui/material\\-ui/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-mui-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/material-ui/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/mui/material\\-ui/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-mui-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/base-ui/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/mui/base\\-ui/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-mui-release-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/base-ui/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/mui/base\\-ui/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-mui-release-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/mui-x/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/mui/mui\\-x/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-mui-release-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/mui-x/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/mui/mui\\-x/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-mui-release-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/pigment-css/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/mui/pigment\\-css/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-mui-release-8": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/pigment-css/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/mui/pigment\\-css/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-mui-release-9": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/mui-design-kits/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/mui/mui\\-design\\-kits/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-mui-release-10": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/mui-design-kits/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/mui/mui\\-design\\-kits/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-mui-compare-1": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "mui/base-ui: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/mui-x"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "mui/mui-x: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-mui-compare-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/pigment-css/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/mui/pigment\\-css/releases/tag/\\S+)\\n# ",
+    "template": "mui/pigment-css: {} open issues, {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/mui-x/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/mui/mui\\-x/releases/tag/\\S+)\\n# ",
+    "template": "mui/mui-x: {} open issues, {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-mui-compare-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/mui-x/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/mui/mui\\-x/releases/tag/\\S+)\\n# ",
+    "template": "mui/mui-x: {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/material-ui/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/mui/material\\-ui/releases/tag/\\S+)\\n# ",
+    "template": "mui/material-ui: {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-mui-compare-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/mui-design-kits"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "mui/mui-design-kits: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/material-ui"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "mui/material-ui: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/base-ui"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "mui/base-ui: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-mui-compare-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/base-ui"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "mui/base-ui: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/mui-design-kits"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "mui/mui-design-kits: {} open issues, {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-mui-compare-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/pigment-css/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/mui/pigment\\-css/releases/tag/\\S+)\\n# ",
+    "template": "mui/pigment-css: {} open issues, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/material-ui/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/mui/material\\-ui/releases/tag/\\S+)\\n# ",
+    "template": "mui/material-ui: {} open issues, latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-mui-compare-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/pigment-css"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "mui/pigment-css: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/MMNet"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "hyperconnect/MMNet: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-nuxt-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/nuxt/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/nuxt/nuxt/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-nuxt-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/nuxt/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/nuxt/nuxt/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-nuxt-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/ui/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/nuxt/ui/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-nuxt-release-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/ui/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/nuxt/ui/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-nuxt-release-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/content/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/nuxt/content/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-nuxt-release-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/content/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/nuxt/content/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-nuxt-release-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/devtools/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/nuxt/devtools/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-nuxt-release-8": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/devtools/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/nuxt/devtools/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-nuxt-compare-1": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "nuxt/ui: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/awesome"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "nuxt/awesome: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-nuxt-compare-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/awesome"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "nuxt/awesome: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/movies"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "nuxt/movies: {} open issues, {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-nuxt-compare-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/movies"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "nuxt/movies: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/ui"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "nuxt/ui: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-nuxt-compare-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/movies"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "nuxt/movies: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/nuxt"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "nuxt/nuxt: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-nuxt-compare-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/ui"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "nuxt/ui: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/awesome"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "nuxt/awesome: {} open issues, {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-nuxt-compare-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/content/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/nuxt/content/releases/tag/\\S+)\\n# ",
+    "template": "nuxt/content: {} open issues, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/ui/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/nuxt/ui/releases/tag/\\S+)\\n# ",
+    "template": "nuxt/ui: {} open issues, latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-nuxt-compare-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/nuxt"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "nuxt/nuxt: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/bun-dependencies"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oven-sh/bun-dependencies: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-oven-sh-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/bun/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oven\\-sh/bun/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-oven-sh-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/bun/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oven\\-sh/bun/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-oven-sh-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/setup-bun/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oven\\-sh/setup\\-bun/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-oven-sh-release-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/setup-bun/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oven\\-sh/setup\\-bun/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-oven-sh-release-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/bun-releases-for-updater/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oven\\-sh/bun\\-releases\\-for\\-updater/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-oven-sh-release-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/bun-releases-for-updater/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oven\\-sh/bun\\-releases\\-for\\-updater/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-oven-sh-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/awesome-bun"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oven-sh/awesome-bun: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/setup-bun"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oven-sh/setup-bun: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-oven-sh-compare-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/setup-bun"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oven-sh/setup-bun: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/homebrew-bun"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oven-sh/homebrew-bun: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-oven-sh-compare-3": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oven-sh/bun-dependencies: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/bun"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oven-sh/bun: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-oven-sh-compare-4": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oven-sh/bun: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/homebrew-bun"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oven-sh/homebrew-bun: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-oven-sh-compare-5": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oven-sh/setup-bun: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/homebrew-bun"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oven-sh/homebrew-bun: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-oven-sh-compare-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/setup-bun"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "oven-sh/setup-bun: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/bun-dependencies"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "oven-sh/bun-dependencies: {} open issues, {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-oven-sh-compare-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/awesome-bun"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oven-sh/awesome-bun: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/mui-design-kits"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "mui/mui-design-kits: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-oxc-project-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oxc\\-project/oxc/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-oxc-project-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oxc\\-project/oxc/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-oxc-project-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/tsrs/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oxc\\-project/tsrs/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-oxc-project-release-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/tsrs/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oxc\\-project/tsrs/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-oxc-project-release-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/tsgolint/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oxc\\-project/tsgolint/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-oxc-project-release-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/tsgolint/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oxc\\-project/tsgolint/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-oxc-project-release-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/eslint-plugin-oxlint/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oxc\\-project/eslint\\-plugin\\-oxlint/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-oxc-project-release-8": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/eslint-plugin-oxlint/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oxc\\-project/eslint\\-plugin\\-oxlint/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-oxc-project-release-9": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc-zed/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oxc\\-project/oxc\\-zed/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-oxc-project-release-10": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc-zed/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oxc\\-project/oxc\\-zed/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-oxc-project-release-11": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc-resolver/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oxc\\-project/oxc\\-resolver/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-oxc-project-release-12": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc-resolver/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oxc\\-project/oxc\\-resolver/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-oxc-project-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/eslint-plugin-oxlint/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oxc\\-project/eslint\\-plugin\\-oxlint/releases/tag/\\S+)\\n# ",
+    "template": "oxc-project/eslint-plugin-oxlint: {} open issues, {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/tsrs/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oxc\\-project/tsrs/releases/tag/\\S+)\\n# ",
+    "template": "oxc-project/tsrs: {} open issues, {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-oxc-project-compare-2": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oxc-project/oxc: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc-zed"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oxc-project/oxc-zed: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-oxc-project-compare-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/eslint-plugin-oxlint"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oxc-project/eslint-plugin-oxlint: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc-resolver"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oxc-project/oxc-resolver: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-oxc-project-compare-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/tsrs/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oxc\\-project/tsrs/releases/tag/\\S+)\\n# ",
+    "template": "oxc-project/tsrs: {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc-resolver/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oxc\\-project/oxc\\-resolver/releases/tag/\\S+)\\n# ",
+    "template": "oxc-project/oxc-resolver: {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-oxc-project-compare-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/eslint-plugin-oxlint/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oxc\\-project/eslint\\-plugin\\-oxlint/releases/tag/\\S+)\\n# ",
+    "template": "oxc-project/eslint-plugin-oxlint: latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oxc\\-project/oxc/releases/tag/\\S+)\\n# ",
+    "template": "oxc-project/oxc: latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-oxc-project-compare-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/eslint-plugin-oxlint/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oxc\\-project/eslint\\-plugin\\-oxlint/releases/tag/\\S+)\\n# ",
+    "template": "oxc-project/eslint-plugin-oxlint: {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oxc\\-project/oxc/releases/tag/\\S+)\\n# ",
+    "template": "oxc-project/oxc: {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-oxc-project-compare-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/eslint-plugin-oxlint"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oxc-project/eslint-plugin-oxlint: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/make-real-starter"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "tldraw/make-real-starter: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-psf-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/requests/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/psf/requests/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-psf-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/requests/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/psf/requests/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-psf-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/black/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/psf/black/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-psf-release-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/black/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/psf/black/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-psf-release-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/requests-html/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/psf/requests\\-html/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-psf-release-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/requests-html/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/psf/requests\\-html/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-psf-release-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/pyperf/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/psf/pyperf/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-psf-release-8": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/pyperf/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/psf/pyperf/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-psf-release-9": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/cachecontrol/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/psf/cachecontrol/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-psf-release-10": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/cachecontrol/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/psf/cachecontrol/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-psf-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/black"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "psf/black: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/pyperf"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "psf/pyperf: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-psf-compare-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/requests-html/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/psf/requests\\-html/releases/tag/\\S+)\\n# ",
+    "template": "psf/requests-html: {} open issues, {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/cachecontrol/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/psf/cachecontrol/releases/tag/\\S+)\\n# ",
+    "template": "psf/cachecontrol: {} open issues, {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-psf-compare-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/pypistats.org"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "psf/pypistats.org: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/cachecontrol"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "psf/cachecontrol: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-psf-compare-4": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "psf/black: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/cachecontrol"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "psf/cachecontrol: {} open issues, {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-psf-compare-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/cachecontrol"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "psf/cachecontrol: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/pypistats.org"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "psf/pypistats.org: {} open issues, {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-psf-compare-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/cachecontrol"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "psf/cachecontrol: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/pyperf"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "psf/pyperf: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-psf-compare-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/pypistats.org"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "psf/pypistats.org: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/middleware"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "honojs/middleware: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-pydantic-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/pydantic/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/pydantic/pydantic/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-pydantic-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/pydantic/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/pydantic/pydantic/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-pydantic-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/pydantic-ai/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/pydantic/pydantic\\-ai/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-pydantic-release-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/pydantic-ai/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/pydantic/pydantic\\-ai/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-pydantic-release-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/monty/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/pydantic/monty/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-pydantic-release-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/monty/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/pydantic/monty/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-pydantic-release-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/logfire/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/pydantic/logfire/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-pydantic-release-8": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/logfire/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/pydantic/logfire/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-pydantic-release-9": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/httpx2/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/pydantic/httpx2/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-pydantic-release-10": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/httpx2/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/pydantic/httpx2/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-pydantic-release-11": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/pydantic-settings/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/pydantic/pydantic\\-settings/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-pydantic-release-12": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/pydantic-settings/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/pydantic/pydantic\\-settings/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-pydantic-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/pydantic-settings/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/pydantic/pydantic\\-settings/releases/tag/\\S+)\\n# ",
+    "template": "pydantic/pydantic-settings: latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/monty/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/pydantic/monty/releases/tag/\\S+)\\n# ",
+    "template": "pydantic/monty: latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-pydantic-compare-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/pydantic-settings"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "pydantic/pydantic-settings: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/logfire"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "pydantic/logfire: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-pydantic-compare-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/httpx2/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/pydantic/httpx2/releases/tag/\\S+)\\n# ",
+    "template": "pydantic/httpx2: latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/pydantic-ai/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/pydantic/pydantic\\-ai/releases/tag/\\S+)\\n# ",
+    "template": "pydantic/pydantic-ai: latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-pydantic-compare-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/monty"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "pydantic/monty: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/pydantic-settings"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "pydantic/pydantic-settings: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/httpx2"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "pydantic/httpx2: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-pydantic-compare-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/httpx2"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "pydantic/httpx2: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/logfire"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "pydantic/logfire: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-pydantic-compare-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/monty/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/pydantic/monty/releases/tag/\\S+)\\n# ",
+    "template": "pydantic/monty: {} open issues, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/pydantic-ai/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/pydantic/pydantic\\-ai/releases/tag/\\S+)\\n# ",
+    "template": "pydantic/pydantic-ai: {} open issues, latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-pydantic-compare-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/pydantic-ai"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "pydantic/pydantic-ai: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/hono"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "honojs/hono: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-sveltejs-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/svelte/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/sveltejs/svelte/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-sveltejs-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/svelte/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/sveltejs/svelte/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-sveltejs-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/kit/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/sveltejs/kit/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-sveltejs-release-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/kit/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/sveltejs/kit/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-sveltejs-release-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/devalue/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/sveltejs/devalue/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-sveltejs-release-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/devalue/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/sveltejs/devalue/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-sveltejs-release-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/svelte-preprocess/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/sveltejs/svelte\\-preprocess/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-sveltejs-release-8": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/svelte-preprocess/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/sveltejs/svelte\\-preprocess/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-sveltejs-release-9": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/svelte-devtools/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/sveltejs/svelte\\-devtools/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-sveltejs-release-10": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/svelte-devtools/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/sveltejs/svelte\\-devtools/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-sveltejs-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/devalue/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/sveltejs/devalue/releases/tag/\\S+)\\n# ",
+    "template": "sveltejs/devalue: {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/svelte-preprocess/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/sveltejs/svelte\\-preprocess/releases/tag/\\S+)\\n# ",
+    "template": "sveltejs/svelte-preprocess: {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-sveltejs-compare-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/svelte-devtools"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "sveltejs/svelte-devtools: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/realworld"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "sveltejs/realworld: {} open issues, {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-sveltejs-compare-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/svelte-devtools"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "sveltejs/svelte-devtools: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/realworld"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "sveltejs/realworld: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-sveltejs-compare-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/svelte-preprocess"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "sveltejs/svelte-preprocess: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/svelte-devtools"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "sveltejs/svelte-devtools: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/devalue"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "sveltejs/devalue: {} open issues, {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-sveltejs-compare-5": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "sveltejs/svelte-preprocess: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/realworld"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "sveltejs/realworld: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/svelte"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "sveltejs/svelte: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-sveltejs-compare-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/svelte"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "sveltejs/svelte: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/realworld"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "sveltejs/realworld: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-sveltejs-compare-7": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "sveltejs/realworld: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/movies"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "nuxt/movies: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-tldraw-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/tldraw/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/tldraw/tldraw/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-tldraw-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/tldraw/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/tldraw/tldraw/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-tldraw-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/signia/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/tldraw/signia/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-tldraw-release-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/signia/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/tldraw/signia/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-tldraw-release-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/tldraw-office/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/tldraw/tldraw\\-office/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-tldraw-release-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/tldraw-office/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/tldraw/tldraw\\-office/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-tldraw-release-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/obsidian-plugin/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/tldraw/obsidian\\-plugin/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-tldraw-release-8": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/obsidian-plugin/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/tldraw/obsidian\\-plugin/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-tldraw-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/make-real-starter"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "tldraw/make-real-starter: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/signia"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "tldraw/signia: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-tldraw-compare-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/make-real-starter"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "tldraw/make-real-starter: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/obsidian-plugin"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "tldraw/obsidian-plugin: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/signia"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "tldraw/signia: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-tldraw-compare-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/tldraw"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "tldraw/tldraw: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/make-real-starter"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "tldraw/make-real-starter: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-tldraw-compare-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/tldraw-office/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/tldraw/tldraw\\-office/releases/tag/\\S+)\\n# ",
+    "template": "tldraw/tldraw-office: {} open issues, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/obsidian-plugin/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/tldraw/obsidian\\-plugin/releases/tag/\\S+)\\n# ",
+    "template": "tldraw/obsidian-plugin: {} open issues, latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-tldraw-compare-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/obsidian-plugin"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "tldraw/obsidian-plugin: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/make-real-starter"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "tldraw/make-real-starter: {} open issues, {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-tldraw-compare-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/obsidian-plugin"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "tldraw/obsidian-plugin: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/tldraw-office"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "tldraw/tldraw-office: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/signia"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "tldraw/signia: {} open issues, {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-tldraw-compare-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/make-real-starter"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "tldraw/make-real-starter: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/pyperf"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "psf/pyperf: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-toss-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/es-toolkit/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/toss/es\\-toolkit/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-toss-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/es-toolkit/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/toss/es\\-toolkit/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-toss-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/es-hangul/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/toss/es\\-hangul/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-toss-release-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/es-hangul/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/toss/es\\-hangul/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-toss-release-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/suspensive/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/toss/suspensive/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-toss-release-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/suspensive/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/toss/suspensive/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-toss-release-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/overlay-kit/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/toss/overlay\\-kit/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-toss-release-8": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/overlay-kit/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/toss/overlay\\-kit/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-toss-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/technical-writing"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "toss/technical-writing: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/es-hangul"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "toss/es-hangul: {} open issues, {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-toss-compare-2": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "toss/technical-writing: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/es-toolkit"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "toss/es-toolkit: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-toss-compare-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/es-hangul"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "toss/es-hangul: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/es-toolkit"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "toss/es-toolkit: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-toss-compare-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/es-hangul/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/toss/es\\-hangul/releases/tag/\\S+)\\n# ",
+    "template": "toss/es-hangul: {} open issues, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/overlay-kit/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/toss/overlay\\-kit/releases/tag/\\S+)\\n# ",
+    "template": "toss/overlay-kit: {} open issues, latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-toss-compare-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/es-toolkit"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "toss/es-toolkit: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/frontend-fundamentals"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "toss/frontend-fundamentals: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/suspensive"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "toss/suspensive: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-toss-compare-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/es-hangul/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/toss/es\\-hangul/releases/tag/\\S+)\\n# ",
+    "template": "toss/es-hangul: latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/suspensive/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/toss/suspensive/releases/tag/\\S+)\\n# ",
+    "template": "toss/suspensive: latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-toss-compare-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/technical-writing"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "toss/technical-writing: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/httpcore"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "encode/httpcore: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-trpc-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/trpc/trpc/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/trpc/trpc/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-trpc-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/trpc/trpc/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/trpc/trpc/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-trpc-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/trpc/trpc"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "trpc/trpc: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/banksalad/K-Format"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "banksalad/K-Format: {} open issues, {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-withastro-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/astro/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/withastro/astro/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-withastro-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/astro/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/withastro/astro/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-withastro-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/starlight/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/withastro/starlight/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-withastro-release-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/starlight/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/withastro/starlight/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-withastro-release-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/flue/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/withastro/flue/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-withastro-release-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/flue/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/withastro/flue/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-withastro-release-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/compiler/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/withastro/compiler/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-withastro-release-8": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/compiler/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/withastro/compiler/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-withastro-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/flue"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "withastro/flue: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/docs"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "withastro/docs: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-withastro-compare-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/flue/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/withastro/flue/releases/tag/\\S+)\\n# ",
+    "template": "withastro/flue: latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/compiler/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/withastro/compiler/releases/tag/\\S+)\\n# ",
+    "template": "withastro/compiler: latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-withastro-compare-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/flue"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "withastro/flue: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/starlight"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "withastro/starlight: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-withastro-compare-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/storefront"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "withastro/storefront: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/starlight"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "withastro/starlight: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-withastro-compare-5": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "withastro/flue: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/storefront"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "withastro/storefront: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-withastro-compare-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/flue/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/withastro/flue/releases/tag/\\S+)\\n# ",
+    "template": "withastro/flue: {} open issues, {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/starlight/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/withastro/starlight/releases/tag/\\S+)\\n# ",
+    "template": "withastro/starlight: {} open issues, {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/compiler/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/withastro/compiler/releases/tag/\\S+)\\n# ",
+    "template": "withastro/compiler: {} open issues, {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-withastro-compare-7": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/storefront"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "withastro/storefront: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/trpc/trpc"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "trpc/trpc: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-woowabros-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/woowabros/nestjs-library-crud/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/woowabros/nestjs\\-library\\-crud/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-woowabros-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/woowabros/nestjs-library-crud/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/woowabros/nestjs\\-library\\-crud/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-woowabros-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/woowabros/nestjs-library-config/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/woowabros/nestjs\\-library\\-config/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-woowabros-release-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/woowabros/nestjs-library-config/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/woowabros/nestjs\\-library\\-config/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g4-woowabros-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/woowabros/critical-script"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "woowabros/critical-script: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/woowabros/nestjs-library-config"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "woowabros/nestjs-library-config: {} open issues, {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-woowabros-compare-2": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "woowabros/nestjs-library-config: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/woowabros/nestjs-library-crud"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "woowabros/nestjs-library-crud: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-woowabros-compare-3": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "woowabros/tomcat-jdbc-pool-sql-caller-info-comment: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/woowabros/nestjs-library-crud"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "woowabros/nestjs-library-crud: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-woowabros-compare-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/woowabros/nestjs-library-config"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "woowabros/nestjs-library-config: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/woowabros/ramo-harness"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "woowabros/ramo-harness: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/woowabros/tomcat-jdbc-pool-sql-caller-info-comment"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "woowabros/tomcat-jdbc-pool-sql-caller-info-comment: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-woowabros-compare-5": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "woowabros/tomcat-jdbc-pool-sql-caller-info-comment: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/woowabros/ramo-harness"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "woowabros/ramo-harness: {} open issues, {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-woowabros-compare-6": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/woowabros/ramo-harness"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "woowabros/ramo-harness: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/woowabros/nestjs-library-crud"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "woowabros/nestjs-library-crud: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g4-woowabros-compare-7": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "woowabros/OrderRelaySampleCode: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/trpc/trpc"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "trpc/trpc: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
  }
 }

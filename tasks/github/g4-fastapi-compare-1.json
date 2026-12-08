@@ -1,0 +1,18 @@
+{
+  "instruction": "Compare fastapi/fastapi and fastapi/sqlmodel: open issue count and open pull request count.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_compare": {
+    "repos": [
+      "fastapi/fastapi",
+      "fastapi/sqlmodel"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

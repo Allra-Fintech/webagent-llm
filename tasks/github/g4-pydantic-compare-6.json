@@ -1,0 +1,18 @@
+{
+  "instruction": "Show latest release and open issue count for pydantic/monty and pydantic/pydantic-ai side by side.",
+  "start_url": "https://github.com/pydantic/monty",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_compare": {
+    "repos": [
+      "pydantic/monty",
+      "pydantic/pydantic-ai"
+    ],
+    "facts": [
+      "release",
+      "issues"
+    ]
+  }
+}

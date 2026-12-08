@@ -1,0 +1,11 @@
+{
+  "instruction": "Summarize the newest sveltejs/kit release.",
+  "start_url": "https://github.com/sveltejs/kit",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_release_notes": {
+    "repo": "sveltejs/kit"
+  }
+}

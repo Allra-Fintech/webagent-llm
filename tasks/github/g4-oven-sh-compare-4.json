@@ -1,0 +1,17 @@
+{
+  "instruction": "Compare oven-sh/bun and oven-sh/homebrew-bun: open issue count.",
+  "start_url": "https://github.com/oven-sh/bun",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_compare": {
+    "repos": [
+      "oven-sh/bun",
+      "oven-sh/homebrew-bun"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "instruction": "How do biomejs/biome-zed and biomejs/gritql compare on star count?",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_compare": {
+    "repos": [
+      "biomejs/biome-zed",
+      "biomejs/gritql"
+    ],
+    "facts": [
+      "stars"
+    ]
+  }
+}

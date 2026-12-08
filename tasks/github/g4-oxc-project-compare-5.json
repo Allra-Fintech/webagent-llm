@@ -1,0 +1,17 @@
+{
+  "instruction": "Show latest release for oxc-project/eslint-plugin-oxlint and oxc-project/oxc side by side.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_compare": {
+    "repos": [
+      "oxc-project/eslint-plugin-oxlint",
+      "oxc-project/oxc"
+    ],
+    "facts": [
+      "release"
+    ]
+  }
+}

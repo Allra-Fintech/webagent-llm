@@ -1,0 +1,11 @@
+{
+  "instruction": "Give me the release notes of the latest sveltejs/svelte-preprocess release.",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_release_notes": {
+    "repo": "sveltejs/svelte-preprocess"
+  }
+}

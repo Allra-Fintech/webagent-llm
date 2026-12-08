@@ -1,0 +1,17 @@
+{
+  "instruction": "Show latest release for charmbracelet/vhs and charmbracelet/gum side by side.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_compare": {
+    "repos": [
+      "charmbracelet/vhs",
+      "charmbracelet/gum"
+    ],
+    "facts": [
+      "release"
+    ]
+  }
+}

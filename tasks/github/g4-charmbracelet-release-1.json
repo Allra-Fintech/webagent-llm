@@ -1,0 +1,11 @@
+{
+  "instruction": "I'm upgrading charmbracelet/bubbletea. What is in its latest release? Link it.",
+  "start_url": "https://github.com/charmbracelet/bubbletea",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_release_notes": {
+    "repo": "charmbracelet/bubbletea"
+  }
+}

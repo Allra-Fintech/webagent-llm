@@ -1,0 +1,19 @@
+{
+  "instruction": "Compare oxc-project/eslint-plugin-oxlint and oxc-project/tsrs: latest release, open issue count and open pull request count.",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_compare": {
+    "repos": [
+      "oxc-project/eslint-plugin-oxlint",
+      "oxc-project/tsrs"
+    ],
+    "facts": [
+      "release",
+      "issues",
+      "pulls"
+    ]
+  }
+}

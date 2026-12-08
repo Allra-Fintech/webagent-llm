@@ -1,0 +1,11 @@
+{
+  "instruction": "I'm upgrading encode/httpx. What is in its latest release? Link it.",
+  "start_url": "https://github.com/encode/httpx/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_release_notes": {
+    "repo": "encode/httpx"
+  }
+}

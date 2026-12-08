@@ -1,0 +1,11 @@
+{
+  "instruction": "What's new in tldraw/obsidian-plugin's most recent release?",
+  "start_url": "https://github.com/tldraw/obsidian-plugin",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_release_notes": {
+    "repo": "tldraw/obsidian-plugin"
+  }
+}

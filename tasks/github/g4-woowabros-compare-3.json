@@ -1,0 +1,17 @@
+{
+  "instruction": "How do woowabros/tomcat-jdbc-pool-sql-caller-info-comment and woowabros/nestjs-library-crud compare on open issue count?",
+  "start_url": "https://github.com/woowabros/tomcat-jdbc-pool-sql-caller-info-comment",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_compare": {
+    "repos": [
+      "woowabros/tomcat-jdbc-pool-sql-caller-info-comment",
+      "woowabros/nestjs-library-crud"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

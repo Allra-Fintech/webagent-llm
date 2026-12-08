@@ -1,0 +1,17 @@
+{
+  "instruction": "Show open issue count for jazzband/djangorestframework-simplejwt and jazzband/django-silk side by side.",
+  "start_url": "https://github.com/jazzband/djangorestframework-simplejwt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_compare": {
+    "repos": [
+      "jazzband/djangorestframework-simplejwt",
+      "jazzband/django-silk"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

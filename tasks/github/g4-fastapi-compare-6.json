@@ -1,0 +1,18 @@
+{
+  "instruction": "Compare fastapi/fastapi-cli and fastapi/fastapi: open issue count and open pull request count.",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_compare": {
+    "repos": [
+      "fastapi/fastapi-cli",
+      "fastapi/fastapi"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

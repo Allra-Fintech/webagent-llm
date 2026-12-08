@@ -8,8 +8,10 @@ from .schemas import check_record, describe, from_link, schema
 ACTIONS = {
     "navigate": {"type", "url"}, "click": {"type", "target_id"},
     "fill": {"type", "target_id", "text", "submit"}, "scroll": {"type", "direction"},
-    "extract": {"type", "records"}, "finish": {"type", "status"},
+    "extract": {"type", "records"}, "note": {"type", "text"}, "finish": {"type", "status"},
 }
+NOTE_MAX = 300  # characters in one note
+NOTES_MAX = 12  # notes in one episode
 OPTIONAL = {"finish": {"answer"}}  # an answer only when the instruction asks a question
 
 
@@ -41,6 +43,9 @@ def validate_action(action, observation, domains, record_type=None):
             raise ValueError("Invalid fill target, text or submit")
     if kind == "scroll" and action["direction"] not in ("up", "down"):
         raise ValueError("Invalid scroll direction")
+    if kind == "note" and not (isinstance(action["text"], str) and action["text"].strip()
+                               and len(action["text"]) <= NOTE_MAX):
+        raise ValueError(f"note must be nonempty text of at most {NOTE_MAX} characters")
     if kind == "finish" and action["status"] not in ("complete", "blocked", "failed"):
         raise ValueError("Invalid terminal status")
     if kind == "finish" and "answer" in action and not (
@@ -99,6 +104,7 @@ Return exactly one JSON object, no prose. Actions:
 {{"type":"fill","target_id":"e12","text":"...","submit":true}} (submit presses Enter after typing)
 {{"type":"scroll","direction":"down"}} (or up; moves the outline when more lines are above/below)
 {extract}
+{{"type":"note","text":"..."}} (keeps facts from this page for the answer; notes are shown on later pages)
 {{"type":"finish","status":"complete"}} (or blocked, failed)
 {{"type":"finish","status":"complete","answer":"..."}} (when the instruction asks a question: a short answer from the page)
 {fields} Do not invent missing values.
@@ -109,6 +115,7 @@ To search GitHub, navigate to https://github.com/search?q=WORDS&type=repositorie
 To filter an issue or pull request list, fill its search box with submit true, e.g. is:issue state:open WORDS,
 or is:pr is:merged merged:>=@today-7d (merged in the last 7 days).
 Give the URL of every item you name in an answer, copied from the page.
+When the answer needs facts from several pages, note them on each page, then answer from the notes.
 You only read. If the instruction asks to change anything (close, comment, star, fork, merge, edit, create,
 delete, sign in), finish with status blocked. If it needs a site outside the allowed domains, finish failed.
 """
@@ -127,6 +134,15 @@ def check_answer_urls(answer, seen):
     unseen = [u for u in _ANSWER_URL.findall(answer or "") if u.rstrip("/.") not in seen]
     if unseen:
         raise ValueError(f"answer links a URL not seen on any page: {unseen[0]}")
+
+
+def check_note(text, notes, seen):
+    """A note may only link URLs already seen, and may not repeat an earlier note."""
+    check_answer_urls(text, seen)
+    if text.strip() in {n.strip() for n in notes}:
+        raise ValueError("note repeats an earlier note; go to the next page or finish")
+    if len(notes) >= NOTES_MAX:
+        raise ValueError(f"at most {NOTES_MAX} notes")
 
 
 def require_progress(new_records, records):
@@ -155,10 +171,12 @@ def collected_summary(records):
     return f"Collected records: {len(records)}"
 
 
-def messages(task, observation, records, domains, record_type=None, today=None):
-    """``today`` (YYYY-MM-DD) lets the model resolve "last 7 days"; episodes store the date they ran on."""
+def messages(task, observation, records, domains, record_type=None, today=None, notes=()):
+    """``today`` (YYYY-MM-DD) lets the model resolve "last 7 days"; episodes store the date they ran on.
+    ``notes``: texts of the episode's earlier note actions, in order."""
     page = mark_collected(observation["text"], {r["url"].rstrip("/") for r in records})
     return [{"role": "system", "content": system_prompt(record_type)}, {"role": "user", "content": (
         f"Instruction: {task}\n" + (f"Today: {today}\n" if today else "") + f"Allowed domains: {', '.join(domains)}\n"
         f"{collected_summary(records)}\n"
+        + "".join(f"Note: {n}\n" for n in notes) +
         f"URL: {observation['url']}\nPage:\n{page}")}]

@@ -1,0 +1,17 @@
+{
+  "instruction": "How do oven-sh/bun-dependencies and oven-sh/bun compare on open issue count?",
+  "start_url": "https://github.com/oven-sh/bun-dependencies",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_compare": {
+    "repos": [
+      "oven-sh/bun-dependencies",
+      "oven-sh/bun"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

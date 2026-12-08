@@ -1,0 +1,18 @@
+{
+  "instruction": "How do fastapi/sqlmodel, fastapi/asyncer and fastapi/fastapi-cli compare on latest release?",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_compare": {
+    "repos": [
+      "fastapi/sqlmodel",
+      "fastapi/asyncer",
+      "fastapi/fastapi-cli"
+    ],
+    "facts": [
+      "release"
+    ]
+  }
+}

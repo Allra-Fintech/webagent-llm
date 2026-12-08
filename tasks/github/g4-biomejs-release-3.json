@@ -1,0 +1,11 @@
+{
+  "instruction": "Summarize the newest biomejs/gritql release.",
+  "start_url": "https://github.com/biomejs/gritql",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_release_notes": {
+    "repo": "biomejs/gritql"
+  }
+}

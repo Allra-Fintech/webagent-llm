@@ -1,0 +1,11 @@
+{
+  "instruction": "Give me the release notes of the latest toss/es-toolkit release.",
+  "start_url": "https://github.com/toss/es-toolkit",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_release_notes": {
+    "repo": "toss/es-toolkit"
+  }
+}

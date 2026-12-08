@@ -1,0 +1,11 @@
+{
+  "instruction": "I'm upgrading kakao/khaiii. What is in its latest release? Link it.",
+  "start_url": "https://github.com/kakao/khaiii/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_release_notes": {
+    "repo": "kakao/khaiii"
+  }
+}

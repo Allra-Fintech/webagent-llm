@@ -1,0 +1,18 @@
+{
+  "instruction": "How do pydantic/pydantic-settings and pydantic/logfire compare on open issue count and open pull request count?",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_compare": {
+    "repos": [
+      "pydantic/pydantic-settings",
+      "pydantic/logfire"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

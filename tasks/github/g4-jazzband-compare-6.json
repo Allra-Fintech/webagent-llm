@@ -1,0 +1,17 @@
+{
+  "instruction": "Compare jazzband/djangorestframework-simplejwt and jazzband/tablib: open issue count.",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_compare": {
+    "repos": [
+      "jazzband/djangorestframework-simplejwt",
+      "jazzband/tablib"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

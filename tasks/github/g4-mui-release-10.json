@@ -1,0 +1,11 @@
+{
+  "instruction": "I'm upgrading mui/mui-design-kits. What is in its latest release? Link it.",
+  "start_url": "https://github.com/mui/mui-design-kits/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_release_notes": {
+    "repo": "mui/mui-design-kits"
+  }
+}

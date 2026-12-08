@@ -1,0 +1,17 @@
+{
+  "instruction": "How do pydantic/pydantic-ai and honojs/hono compare on open issue count?",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_compare": {
+    "repos": [
+      "pydantic/pydantic-ai",
+      "honojs/hono"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

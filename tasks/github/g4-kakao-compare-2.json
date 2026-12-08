@@ -1,0 +1,19 @@
+{
+  "instruction": "Compare kakao/khaiii and kakao/buffalo: latest release, open issue count and open pull request count.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_compare": {
+    "repos": [
+      "kakao/khaiii",
+      "kakao/buffalo"
+    ],
+    "facts": [
+      "release",
+      "issues",
+      "pulls"
+    ]
+  }
+}

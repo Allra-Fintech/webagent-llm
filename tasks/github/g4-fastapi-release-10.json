@@ -1,0 +1,11 @@
+{
+  "instruction": "Give me the release notes of the latest fastapi/asyncer release.",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_release_notes": {
+    "repo": "fastapi/asyncer"
+  }
+}

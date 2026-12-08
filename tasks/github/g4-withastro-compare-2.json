@@ -1,0 +1,17 @@
+{
+  "instruction": "Compare withastro/flue and withastro/compiler: latest release.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_compare": {
+    "repos": [
+      "withastro/flue",
+      "withastro/compiler"
+    ],
+    "facts": [
+      "release"
+    ]
+  }
+}

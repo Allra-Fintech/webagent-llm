@@ -1,0 +1,11 @@
+{
+  "instruction": "I'm upgrading sveltejs/svelte-devtools. What is in its latest release? Link it.",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_release_notes": {
+    "repo": "sveltejs/svelte-devtools"
+  }
+}

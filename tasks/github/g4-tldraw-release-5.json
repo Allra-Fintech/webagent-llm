@@ -1,0 +1,11 @@
+{
+  "instruction": "I'm upgrading tldraw/tldraw-office. What is in its latest release? Link it.",
+  "start_url": "https://github.com/tldraw/tldraw-office/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_release_notes": {
+    "repo": "tldraw/tldraw-office"
+  }
+}

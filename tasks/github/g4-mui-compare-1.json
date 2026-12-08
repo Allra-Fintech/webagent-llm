@@ -1,0 +1,17 @@
+{
+  "instruction": "Show open issue count for mui/base-ui and mui/mui-x side by side.",
+  "start_url": "https://github.com/mui/base-ui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_compare": {
+    "repos": [
+      "mui/base-ui",
+      "mui/mui-x"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

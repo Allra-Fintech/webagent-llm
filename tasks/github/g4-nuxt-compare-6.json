@@ -1,0 +1,18 @@
+{
+  "instruction": "For nuxt/content and nuxt/ui, give latest release and open issue count.",
+  "start_url": "https://github.com/nuxt/content",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_compare": {
+    "repos": [
+      "nuxt/content",
+      "nuxt/ui"
+    ],
+    "facts": [
+      "release",
+      "issues"
+    ]
+  }
+}

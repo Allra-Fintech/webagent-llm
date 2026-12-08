@@ -1,0 +1,11 @@
+{
+  "instruction": "What's new in jazzband/tablib's most recent release?",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_release_notes": {
+    "repo": "jazzband/tablib"
+  }
+}

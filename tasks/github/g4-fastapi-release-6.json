@@ -1,0 +1,11 @@
+{
+  "instruction": "Summarize the newest fastapi/typer release.",
+  "start_url": "https://github.com/fastapi/typer/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_release_notes": {
+    "repo": "fastapi/typer"
+  }
+}

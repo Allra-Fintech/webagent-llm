@@ -1,0 +1,11 @@
+{
+  "instruction": "What's new in trpc/trpc's most recent release?",
+  "start_url": "https://github.com/trpc/trpc/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_release_notes": {
+    "repo": "trpc/trpc"
+  }
+}

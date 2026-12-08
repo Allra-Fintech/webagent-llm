@@ -1,0 +1,19 @@
+{
+  "instruction": "Show star count and open issue count for sveltejs/svelte-preprocess, sveltejs/svelte-devtools and sveltejs/devalue side by side.",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_compare": {
+    "repos": [
+      "sveltejs/svelte-preprocess",
+      "sveltejs/svelte-devtools",
+      "sveltejs/devalue"
+    ],
+    "facts": [
+      "stars",
+      "issues"
+    ]
+  }
+}

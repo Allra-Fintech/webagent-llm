@@ -1,0 +1,11 @@
+{
+  "instruction": "What changed in the latest release of mui/material-ui?",
+  "start_url": "https://github.com/mui/material-ui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_release_notes": {
+    "repo": "mui/material-ui"
+  }
+}

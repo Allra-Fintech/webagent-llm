@@ -1,0 +1,18 @@
+{
+  "instruction": "How do drizzle-team/fastabase, drizzle-team/drizzle-orm-docs and drizzle-team/drizzle-orm compare on star count?",
+  "start_url": "https://github.com/drizzle-team/fastabase",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_compare": {
+    "repos": [
+      "drizzle-team/fastabase",
+      "drizzle-team/drizzle-orm-docs",
+      "drizzle-team/drizzle-orm"
+    ],
+    "facts": [
+      "stars"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "instruction": "For fastapi/fastapi-cli and Buzzvil/recovergoroutine, give star count.",
+  "start_url": "https://github.com/fastapi/fastapi-cli",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_compare": {
+    "repos": [
+      "fastapi/fastapi-cli",
+      "Buzzvil/recovergoroutine"
+    ],
+    "facts": [
+      "stars"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "instruction": "For honojs/cli and honojs/node-server, give latest release and open pull request count.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_compare": {
+    "repos": [
+      "honojs/cli",
+      "honojs/node-server"
+    ],
+    "facts": [
+      "release",
+      "pulls"
+    ]
+  }
+}

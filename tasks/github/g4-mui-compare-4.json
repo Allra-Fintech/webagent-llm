@@ -1,0 +1,18 @@
+{
+  "instruction": "Show star count for mui/mui-design-kits, mui/material-ui and mui/base-ui side by side.",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_compare": {
+    "repos": [
+      "mui/mui-design-kits",
+      "mui/material-ui",
+      "mui/base-ui"
+    ],
+    "facts": [
+      "stars"
+    ]
+  }
+}

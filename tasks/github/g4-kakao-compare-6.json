@@ -1,0 +1,18 @@
+{
+  "instruction": "Compare kakao/n2, kakao/khaiii and kakao/buffalo: star count.",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_compare": {
+    "repos": [
+      "kakao/n2",
+      "kakao/khaiii",
+      "kakao/buffalo"
+    ],
+    "facts": [
+      "stars"
+    ]
+  }
+}

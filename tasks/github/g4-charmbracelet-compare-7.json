@@ -1,0 +1,17 @@
+{
+  "instruction": "Compare charmbracelet/bubbletea and toss/suspensive: open pull request count.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_compare": {
+    "repos": [
+      "charmbracelet/bubbletea",
+      "toss/suspensive"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

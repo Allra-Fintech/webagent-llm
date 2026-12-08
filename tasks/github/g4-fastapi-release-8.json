@@ -1,0 +1,11 @@
+{
+  "instruction": "What changed in the latest release of fastapi/sqlmodel?",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_release_notes": {
+    "repo": "fastapi/sqlmodel"
+  }
+}
