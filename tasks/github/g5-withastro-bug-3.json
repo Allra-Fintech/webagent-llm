@@ -1,0 +1,13 @@
+{
+  "instruction": "Is matches a known bug in flue? Link the open issues.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_issue_search": {
+    "repo": "withastro/flue",
+    "query": "matches",
+    "max": 3
+  }
+}

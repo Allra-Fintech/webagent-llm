@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported romanization problems in es-hangul? Link up to 3 open issues.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_issue_search": {
+    "repo": "toss/es-hangul",
+    "query": "romanization",
+    "max": 3
+  }
+}

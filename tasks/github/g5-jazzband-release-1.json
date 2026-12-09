@@ -1,0 +1,11 @@
+{
+  "instruction": "What changed in the latest django-tinymce release?",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_release_notes": {
+    "repo": "jazzband/django-tinymce"
+  }
+}

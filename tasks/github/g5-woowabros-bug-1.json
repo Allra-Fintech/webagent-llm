@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported version problems in nestjs-library-config? Link up to 3 open issues.",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_issue_search": {
+    "repo": "woowabros/nestjs-library-config",
+    "query": "version",
+    "max": 3
+  }
+}

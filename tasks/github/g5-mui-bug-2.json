@@ -1,0 +1,13 @@
+{
+  "instruction": "Search material-ui's open issues for tests and link the first 3.",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_issue_search": {
+    "repo": "mui/material-ui",
+    "query": "tests",
+    "max": 3
+  }
+}

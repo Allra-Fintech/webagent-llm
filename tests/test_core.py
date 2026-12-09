@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 from webagent.agent import run
 from webagent.contracts import allowed_url, resolve_records, validate_action
-from webagent.data import build
+from webagent.data import build, held_out
 from webagent.demo import demo, EXTRACT, FixtureBrowser, RECORD
 from webagent.evaluation import score_records, offline
 from webagent.outline import elements, render, rules_for, rules_hash
@@ -559,6 +559,13 @@ class GenericActionTests(unittest.TestCase):
                     {"type": "note", "text": "x", "answer": "y"}):
             with self.assertRaises(ValueError, msg=bad):
                 self.check(bad)
+
+    def test_use_case_holdout_is_stable_and_only_use_cases(self):
+        names = [f"g4-org-compare-{i}-001.json" for i in range(400)]
+        held = [n for n in names if held_out(n)]
+        self.assertTrue(3 <= len(held) <= 25, len(held))
+        self.assertEqual(held, [n for n in names if held_out(n)])
+        self.assertFalse(any(held_out(n.replace("g4-", "gen-")) for n in names))
 
     def test_navigate_to_current_url_is_rejected(self):
         with self.assertRaisesRegex(ValueError, "Already on this URL"):

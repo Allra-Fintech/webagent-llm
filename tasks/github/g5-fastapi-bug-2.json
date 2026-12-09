@@ -1,0 +1,13 @@
+{
+  "instruction": "Search full-stack-fastapi-template's open issues for traefik and link the first 3.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_issue_search": {
+    "repo": "fastapi/full-stack-fastapi-template",
+    "query": "traefik",
+    "max": 3
+  }
+}

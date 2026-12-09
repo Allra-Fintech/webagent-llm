@@ -1,0 +1,11 @@
+{
+  "instruction": "Summarize the newest astro release.",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_release_notes": {
+    "repo": "withastro/astro"
+  }
+}

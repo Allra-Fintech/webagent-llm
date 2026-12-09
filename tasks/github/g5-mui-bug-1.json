@@ -1,0 +1,13 @@
+{
+  "instruction": "Search mui-design-kits's open issues for updating and link the first 3.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_issue_search": {
+    "repo": "mui/mui-design-kits",
+    "query": "updating",
+    "max": 3
+  }
+}

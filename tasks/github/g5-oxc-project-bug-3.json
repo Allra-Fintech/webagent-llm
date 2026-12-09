@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open tsrs issue about every? Link it.",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_issue_search": {
+    "repo": "oxc-project/tsrs",
+    "query": "every",
+    "max": 3
+  }
+}

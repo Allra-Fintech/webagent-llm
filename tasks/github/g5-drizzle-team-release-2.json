@@ -1,0 +1,11 @@
+{
+  "instruction": "What's new in the most recent drizzle-orm release?",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_release_notes": {
+    "repo": "drizzle-team/drizzle-orm"
+  }
+}

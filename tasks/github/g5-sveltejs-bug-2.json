@@ -1,0 +1,13 @@
+{
+  "instruction": "Search svelte-devtools's open issues for string and link the first 3.",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_issue_search": {
+    "repo": "sveltejs/svelte-devtools",
+    "query": "string",
+    "max": 3
+  }
+}

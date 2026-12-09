@@ -1,0 +1,17 @@
+{
+  "instruction": "Compare rest-framework-tutorial and django-vanilla-views: open issue count.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_compare": {
+    "repos": [
+      "encode/rest-framework-tutorial",
+      "encode/django-vanilla-views"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

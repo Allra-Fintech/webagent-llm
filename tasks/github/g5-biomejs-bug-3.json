@@ -1,0 +1,13 @@
+{
+  "instruction": "Search biome's open issues for files and link the first 3.",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_issue_search": {
+    "repo": "biomejs/biome",
+    "query": "files",
+    "max": 3
+  }
+}

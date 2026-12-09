@@ -1,0 +1,11 @@
+{
+  "instruction": "I'm upgrading glow. What is in its latest release? Link it.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_release_notes": {
+    "repo": "charmbracelet/glow"
+  }
+}

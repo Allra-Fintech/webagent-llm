@@ -1,0 +1,11 @@
+{
+  "instruction": "Summarize the newest mui-design-kits release.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_release_notes": {
+    "repo": "mui/mui-design-kits"
+  }
+}

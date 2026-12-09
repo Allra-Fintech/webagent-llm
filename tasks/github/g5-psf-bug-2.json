@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported depend problems in cachecontrol? Link up to 3 open issues.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_issue_search": {
+    "repo": "psf/cachecontrol",
+    "query": "depend",
+    "max": 3
+  }
+}

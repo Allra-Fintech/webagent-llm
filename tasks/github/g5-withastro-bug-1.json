@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open astro issue about domain? Link it.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_issue_search": {
+    "repo": "withastro/astro",
+    "query": "domain",
+    "max": 3
+  }
+}

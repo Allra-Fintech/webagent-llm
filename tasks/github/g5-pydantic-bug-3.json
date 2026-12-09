@@ -1,0 +1,13 @@
+{
+  "instruction": "Is description a known bug in pydantic? Link the open issues.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_issue_search": {
+    "repo": "pydantic/pydantic",
+    "query": "description",
+    "max": 3
+  }
+}

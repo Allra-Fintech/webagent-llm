@@ -1,0 +1,11 @@
+{
+  "instruction": "Summarize the newest honox release.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_release_notes": {
+    "repo": "honojs/honox"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported roadmap problems in fastapi? Link up to 3 open issues.",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_issue_search": {
+    "repo": "fastapi/fastapi",
+    "query": "roadmap",
+    "max": 3
+  }
+}

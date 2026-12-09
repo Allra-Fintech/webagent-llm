@@ -1,0 +1,18 @@
+{
+  "instruction": "Show latest release and open pull request count for django-tinymce and django-silk side by side.",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_compare": {
+    "repos": [
+      "jazzband/django-tinymce",
+      "jazzband/django-silk"
+    ],
+    "facts": [
+      "release",
+      "pulls"
+    ]
+  }
+}

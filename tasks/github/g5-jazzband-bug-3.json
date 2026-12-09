@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open tablib issue about ignore? Link it.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_issue_search": {
+    "repo": "jazzband/tablib",
+    "query": "ignore",
+    "max": 3
+  }
+}

@@ -143,13 +143,25 @@ def main():
         lead = [c for c in candidates(names, first_rng) if (first.startswith(c[1]) if c[0] == "prefix" else c[1] in first)
                 and c[2] >= 2 and c not in picks]
         first_pick = first_rng.choice(sorted(lead)) if lead else None
+        # v20: "react" missed custom-react-router-framework-example (match mid-name) and "excalidraw-"
+        # missed excalidraw-libraries next to excalidraw-libraries-server (one match a prefix of another).
+        nested_rng = random.Random(args.seed + 4)
+        taken = set(picks) | {first_pick}
+        all_c = candidates(names, nested_rng)
+        mid = [c for c in all_c if c[0] == "contains" and c[2] >= 2 and c not in taken
+               and any(c[1] in n and not n.startswith(c[1]) for n in lower)
+               and any(n.startswith(c[1]) for n in lower)]
+        nested = [c for c in all_c if c[0] == "prefix" and c[2] >= 2 and c not in taken
+                  and any(a != b and b.startswith(a) for a in lower for b in lower if a.startswith(c[1]) and b.startswith(c[1]))]
+        mid_pick = nested_rng.choice(sorted(mid)) if mid else None
+        nested_pick = nested_rng.choice(sorted(nested)) if nested else None
         source = path.stem.removesuffix("-001")
-        for i, pick in [*enumerate(picks), (9, first_pick)]:
+        for i, pick in [*enumerate(picks), (9, first_pick), (7, mid_pick), (8, nested_pick)]:
             if pick is None:
                 continue
             kind, value, hits = pick
             pick_rng = (rng if i < args.per_episode else whole_rng if i == args.per_episode else
-                        first_rng if i == 9 else sep_rng)
+                        first_rng if i == 9 else nested_rng if i in (7, 8) else sep_rng)
             template = pick_rng.choice(PREFIX if kind == "prefix" else CONTAINS)
             instruction = template.format(org=org, v=value) + " " + pick_rng.choice(FIELDS)
             derived = derive(episode, org, kind, value, instruction)

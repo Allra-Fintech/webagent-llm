@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported download problems in django-silk? Link up to 3 open issues.",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_issue_search": {
+    "repo": "jazzband/django-silk",
+    "query": "download",
+    "max": 3
+  }
+}

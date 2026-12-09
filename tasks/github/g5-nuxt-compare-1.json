@@ -1,0 +1,17 @@
+{
+  "instruction": "For movies and nuxt, give star count.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_compare": {
+    "repos": [
+      "nuxt/movies",
+      "nuxt/nuxt"
+    ],
+    "facts": [
+      "stars"
+    ]
+  }
+}

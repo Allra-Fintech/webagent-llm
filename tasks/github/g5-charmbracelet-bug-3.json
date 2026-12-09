@@ -1,0 +1,13 @@
+{
+  "instruction": "Is release a known bug in glow? Link the open issues.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_issue_search": {
+    "repo": "charmbracelet/glow",
+    "query": "release",
+    "max": 3
+  }
+}

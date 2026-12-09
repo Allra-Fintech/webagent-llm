@@ -1,0 +1,17 @@
+{
+  "instruction": "Compare setup-bun and awesome-bun: open issue count.",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_compare": {
+    "repos": [
+      "oven-sh/setup-bun",
+      "oven-sh/awesome-bun"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

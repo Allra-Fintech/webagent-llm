@@ -1,0 +1,11 @@
+{
+  "instruction": "What changed in the latest full-stack-fastapi-template release?",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_release_notes": {
+    "repo": "fastapi/full-stack-fastapi-template"
+  }
+}

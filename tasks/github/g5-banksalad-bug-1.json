@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open awesome-banksalad issue about scale? Link it.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_issue_search": {
+    "repo": "banksalad/awesome-banksalad",
+    "query": "scale",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Search drizzle-orm-docs's open issues for generating and link the first 3.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_issue_search": {
+    "repo": "drizzle-team/drizzle-orm-docs",
+    "query": "generating",
+    "max": 3
+  }
+}

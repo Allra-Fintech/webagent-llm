@@ -1,0 +1,11 @@
+{
+  "instruction": "I'm upgrading es-hangul. What is in its latest release? Link it.",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_release_notes": {
+    "repo": "toss/es-hangul"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Search devalue's open issues for symbol and link the first 3.",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_issue_search": {
+    "repo": "sveltejs/devalue",
+    "query": "symbol",
+    "max": 3
+  }
+}

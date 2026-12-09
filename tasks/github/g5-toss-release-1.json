@@ -1,0 +1,11 @@
+{
+  "instruction": "What changed in the latest suspensive release?",
+  "start_url": "https://github.com/toss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_release_notes": {
+    "repo": "toss/suspensive"
+  }
+}

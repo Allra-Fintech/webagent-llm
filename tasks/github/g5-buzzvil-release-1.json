@@ -1,0 +1,11 @@
+{
+  "instruction": "I'm upgrading buzzvil-python-styleguide. What is in its latest release? Link it.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_release_notes": {
+    "repo": "Buzzvil/buzzvil-python-styleguide"
+  }
+}

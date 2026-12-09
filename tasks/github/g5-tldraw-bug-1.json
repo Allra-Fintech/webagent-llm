@@ -1,0 +1,13 @@
+{
+  "instruction": "Is extensible a known bug in signia? Link the open issues.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_issue_search": {
+    "repo": "tldraw/signia",
+    "query": "extensible",
+    "max": 3
+  }
+}

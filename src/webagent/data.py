@@ -53,6 +53,19 @@ def validate_episode(episode):
     return observations
 
 
+# Use-case demos come only from training organizations, so the group split left validation with 18
+# steps and none of them use cases: v20's selection could not tell checkpoint-780 (existing 22/27)
+# from checkpoint-1798 (25/27). One in HOLDOUT_EVERY use-case episodes (by file name) moves to
+# validation. They share organizations with training, so validation only ranks checkpoints;
+# tasks/eval stays the honest check.
+HOLDOUT_PREFIXES = ("g3-", "g3b-", "g4-", "g5-")
+HOLDOUT_EVERY = 40
+
+
+def held_out(name, seed="42"):
+    return name.startswith(HOLDOUT_PREFIXES) and int(hashlib.sha256((seed + name).encode()).hexdigest(), 16) % HOLDOUT_EVERY == 0
+
+
 def build(source, output, seed="42"):
     # version 2 episodes (records copied by the model) are re-planned into ref extracts
     episodes = [(p, upgrade(json.loads(p.read_text()))) for p in sorted(Path(source).glob("*.json"))]
@@ -71,7 +84,11 @@ def build(source, output, seed="42"):
     manifest = []
     for path, episode in episodes:
         split = assignment[episode["group"]]
-        manifest.append({"file": str(path), "sha256": hashlib.sha256(path.read_bytes()).hexdigest(), "group": episode["group"], "split": split})
+        held = split == "train" and held_out(path.name, seed)
+        if held:
+            split = "validation"
+        manifest.append({"file": str(path), "sha256": hashlib.sha256(path.read_bytes()).hexdigest(), "group": episode["group"],
+                         "split": split, **({"holdout": True} if held else {})})
         for step, (observation, notes) in zip(episode["steps"], observations[str(path)]):
             prompt = messages(episode["task"], observation, step["records_before"], episode["domains"],
                               episode.get("record_type"), episode.get("today"), notes)

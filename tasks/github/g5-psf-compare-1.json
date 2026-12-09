@@ -1,0 +1,17 @@
+{
+  "instruction": "For pypistats.org and cachecontrol, give star count.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_compare": {
+    "repos": [
+      "psf/pypistats.org",
+      "psf/cachecontrol"
+    ],
+    "facts": [
+      "stars"
+    ]
+  }
+}

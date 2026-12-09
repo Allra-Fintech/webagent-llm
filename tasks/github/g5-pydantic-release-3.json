@@ -1,0 +1,11 @@
+{
+  "instruction": "What changed in the latest pydantic release?",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_release_notes": {
+    "repo": "pydantic/pydantic"
+  }
+}

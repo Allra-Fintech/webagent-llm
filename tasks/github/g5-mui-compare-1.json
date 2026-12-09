@@ -1,0 +1,18 @@
+{
+  "instruction": "Show star count and open issue count for mui-design-kits and material-ui side by side.",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_compare": {
+    "repos": [
+      "mui/mui-design-kits",
+      "mui/material-ui"
+    ],
+    "facts": [
+      "stars",
+      "issues"
+    ]
+  }
+}

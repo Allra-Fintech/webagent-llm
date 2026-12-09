@@ -1,0 +1,17 @@
+{
+  "instruction": "Compare honox and hono: open issue count.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_compare": {
+    "repos": [
+      "honojs/honox",
+      "honojs/hono"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

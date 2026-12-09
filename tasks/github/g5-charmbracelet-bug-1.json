@@ -1,0 +1,13 @@
+{
+  "instruction": "Is failing a known bug in crush? Link the open issues.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_issue_search": {
+    "repo": "charmbracelet/crush",
+    "query": "failing",
+    "max": 3
+  }
+}

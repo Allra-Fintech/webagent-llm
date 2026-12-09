@@ -1,0 +1,19 @@
+{
+  "instruction": "Show latest release, open issue count and open pull request count for typer and full-stack-fastapi-template side by side.",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_compare": {
+    "repos": [
+      "fastapi/typer",
+      "fastapi/full-stack-fastapi-template"
+    ],
+    "facts": [
+      "release",
+      "issues",
+      "pulls"
+    ]
+  }
+}

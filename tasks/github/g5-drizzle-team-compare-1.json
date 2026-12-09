@@ -1,0 +1,18 @@
+{
+  "instruction": "Compare brocli and drizzle-orm-docs: star count and open issue count.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_compare": {
+    "repos": [
+      "drizzle-team/brocli",
+      "drizzle-team/drizzle-orm-docs"
+    ],
+    "facts": [
+      "stars",
+      "issues"
+    ]
+  }
+}

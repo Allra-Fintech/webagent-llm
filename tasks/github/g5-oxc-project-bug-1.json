@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported oxc_language_server problems in oxc-zed? Link up to 3 open issues.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_issue_search": {
+    "repo": "oxc-project/oxc-zed",
+    "query": "oxc_language_server",
+    "max": 3
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "instruction": "Show star count for biome-vscode and biome-zed side by side.",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_compare": {
+    "repos": [
+      "biomejs/biome-vscode",
+      "biomejs/biome-zed"
+    ],
+    "facts": [
+      "stars"
+    ]
+  }
+}

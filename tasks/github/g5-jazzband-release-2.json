@@ -1,0 +1,11 @@
+{
+  "instruction": "I'm upgrading django-silk. What is in its latest release? Link it.",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_release_notes": {
+    "repo": "jazzband/django-silk"
+  }
+}

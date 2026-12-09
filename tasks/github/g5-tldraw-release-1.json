@@ -1,0 +1,11 @@
+{
+  "instruction": "I'm upgrading signia. What is in its latest release? Link it.",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_release_notes": {
+    "repo": "tldraw/signia"
+  }
+}

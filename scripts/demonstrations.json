@@ -32521,5 +32521,3992 @@
     "answer_template": "{notes}"
    }
   ]
+ },
+ "g5-banksalad-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=AXSnapshot&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/banksalad/AXSnapshot"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/banksalad/AXSnapshot/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/banksalad/AXSnapshot/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-banksalad-bug-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=awesome-banksalad&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/banksalad/awesome-banksalad"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/banksalad/awesome-banksalad/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open scale",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/banksalad/awesome-banksalad/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in banksalad/awesome-banksalad matches scale."
+   }
+  ]
+ },
+ "g5-biomejs-bug-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=biome-vscode&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/biome-vscode"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/biomejs/biome-vscode/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open saved",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/biomejs/biome-vscode/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in biomejs/biome-vscode matches saved."
+   }
+  ]
+ },
+ "g5-biomejs-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=biome-vscode&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/biome-vscode"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/biome-vscode/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/biomejs/biome-vscode/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-biomejs-bug-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=biome-zed&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/biome-zed"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/biomejs/biome-zed/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open codeactionkind",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/biomejs/biome-zed/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in biomejs/biome-zed matches codeactionkind."
+   }
+  ]
+ },
+ "g5-biomejs-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=biome-zed&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/biome-zed"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/biome-zed/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/biomejs/biome-zed/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-biomejs-bug-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=biome&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/biome"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/biomejs/biome/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open files",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/biomejs/biome/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in biomejs/biome matches files."
+   }
+  ]
+ },
+ "g5-biomejs-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=biome&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/biome"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/biome/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/biomejs/biome/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-biomejs-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=biome-vscode&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/biome-vscode"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "biomejs/biome-vscode: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=biome-zed&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/biome-zed"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "biomejs/biome-zed: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g5-buzzvil-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=buzzvil-python-styleguide&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/Buzzvil/buzzvil-python-styleguide"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/buzzvil-python-styleguide/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/Buzzvil/buzzvil-python-styleguide/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-buzzvil-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=buzzvil-python-styleguide&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/Buzzvil/buzzvil-python-styleguide"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "Buzzvil/buzzvil-python-styleguide: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=bibirab-campaign-report-260511&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/Buzzvil/bibirab-campaign-report-260511"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "Buzzvil/bibirab-campaign-report-260511: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g5-charmbracelet-bug-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=crush&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/crush"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/charmbracelet/crush/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open failing",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/charmbracelet/crush/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in charmbracelet/crush matches failing."
+   }
+  ]
+ },
+ "g5-charmbracelet-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=crush&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/crush"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/crush/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/charmbracelet/crush/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-charmbracelet-bug-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=bubbletea&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/bubbletea"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/charmbracelet/bubbletea/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open produces",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/charmbracelet/bubbletea/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in charmbracelet/bubbletea matches produces."
+   }
+  ]
+ },
+ "g5-charmbracelet-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=bubbletea&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/bubbletea"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/bubbletea/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/charmbracelet/bubbletea/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-charmbracelet-bug-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=glow&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/glow"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/charmbracelet/glow/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open release",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/charmbracelet/glow/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in charmbracelet/glow matches release."
+   }
+  ]
+ },
+ "g5-charmbracelet-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=glow&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/glow"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/glow/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/charmbracelet/glow/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-charmbracelet-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=crush&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/crush"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "charmbracelet/crush: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=bubbletea&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/bubbletea"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "charmbracelet/bubbletea: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g5-drizzle-team-bug-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=brocli&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle-team/brocli"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/drizzle-team/brocli/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open dynamic",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/drizzle-team/brocli/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in drizzle-team/brocli matches dynamic."
+   }
+  ]
+ },
+ "g5-drizzle-team-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=brocli&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle-team/brocli"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/brocli/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/drizzle-team/brocli/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-drizzle-team-bug-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=drizzle-orm-docs&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle-team/drizzle-orm-docs"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/drizzle-team/drizzle-orm-docs/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open generating",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/drizzle-team/drizzle-orm-docs/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in drizzle-team/drizzle-orm-docs matches generating."
+   }
+  ]
+ },
+ "g5-drizzle-team-bug-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=drizzle-orm&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle-team/drizzle-orm"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/drizzle-team/drizzle-orm/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open compared",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in drizzle-team/drizzle-orm matches compared."
+   }
+  ]
+ },
+ "g5-drizzle-team-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=drizzle-orm&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle-team/drizzle-orm"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/drizzle-orm/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/drizzle-team/drizzle-orm/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-drizzle-team-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=brocli&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle-team/brocli"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "drizzle-team/brocli: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=drizzle-orm-docs&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle-team/drizzle-orm-docs"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "drizzle-team/drizzle-orm-docs: {} open issues, {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g5-encode-bug-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=django-vanilla-views&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/django-vanilla-views"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/encode/django-vanilla-views/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open outdated",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/encode/django-vanilla-views/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in encode/django-vanilla-views matches outdated."
+   }
+  ]
+ },
+ "g5-encode-bug-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=httpcore&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/httpcore"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/encode/httpcore/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open started",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/encode/httpcore/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in encode/httpcore matches started."
+   }
+  ]
+ },
+ "g5-encode-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=httpcore&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/httpcore"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/httpcore/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/encode/httpcore/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-encode-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=rest-framework-tutorial&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/rest-framework-tutorial"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "encode/rest-framework-tutorial: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=django-vanilla-views&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/django-vanilla-views"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "encode/django-vanilla-views: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g5-fastapi-bug-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=typer&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/typer"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/fastapi/typer/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open roadmap",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/fastapi/typer/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in fastapi/typer matches roadmap."
+   }
+  ]
+ },
+ "g5-fastapi-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=typer&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/typer"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/typer/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/fastapi/typer/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-fastapi-bug-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=full-stack-fastapi-template&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/full-stack-fastapi-template"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/fastapi/full-stack-fastapi-template/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open traefik",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/fastapi/full-stack-fastapi-template/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in fastapi/full-stack-fastapi-template matches traefik."
+   }
+  ]
+ },
+ "g5-fastapi-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=full-stack-fastapi-template&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/full-stack-fastapi-template"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/full-stack-fastapi-template/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/fastapi/full-stack-fastapi-template/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-fastapi-bug-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=fastapi&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/fastapi"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/fastapi/fastapi/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open roadmap",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/fastapi/fastapi/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in fastapi/fastapi matches roadmap."
+   }
+  ]
+ },
+ "g5-fastapi-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=fastapi&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/fastapi"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/fastapi/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/fastapi/fastapi/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-fastapi-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=typer&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/typer"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/typer/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/fastapi/typer/releases/tag/\\S+)\\n# ",
+    "template": "fastapi/typer: {} open issues, {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=full-stack-fastapi-template&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/full-stack-fastapi-template"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/full-stack-fastapi-template/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/fastapi/full\\-stack\\-fastapi\\-template/releases/tag/\\S+)\\n# ",
+    "template": "fastapi/full-stack-fastapi-template: {} open issues, {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g5-honojs-bug-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=honox&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/honox"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/honojs/honox/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open simple",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/honojs/honox/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in honojs/honox matches simple."
+   }
+  ]
+ },
+ "g5-honojs-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=honox&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/honox"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/honox/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/honojs/honox/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-honojs-bug-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=hono&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/hono"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/honojs/hono/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open prefix",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/honojs/hono/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in honojs/hono matches prefix."
+   }
+  ]
+ },
+ "g5-honojs-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=hono&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/hono"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/hono/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/honojs/hono/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-honojs-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=honox&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/honox"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "honojs/honox: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=hono&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/hono"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "honojs/hono: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g5-hyperconnect-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=HypeUI&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/hyperconnect/HypeUI"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/HypeUI/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/hyperconnect/HypeUI/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-hyperconnect-bug-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=TC-ResNet&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/hyperconnect/TC-ResNet"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/hyperconnect/TC-ResNet/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open training",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/hyperconnect/TC-ResNet/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in hyperconnect/TC-ResNet matches training."
+   }
+  ]
+ },
+ "g5-hyperconnect-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=HypeUI&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/hyperconnect/HypeUI"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "hyperconnect/HypeUI: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=pseudo-dialog-prompting&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/hyperconnect/pseudo-dialog-prompting"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "hyperconnect/pseudo-dialog-prompting: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g5-jazzband-bug-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=django-tinymce&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/django-tinymce"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/jazzband/django-tinymce/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open possible",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/jazzband/django-tinymce/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in jazzband/django-tinymce matches possible."
+   }
+  ]
+ },
+ "g5-jazzband-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=django-tinymce&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/django-tinymce"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-tinymce/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/jazzband/django-tinymce/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-jazzband-bug-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=django-silk&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/django-silk"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/jazzband/django-silk/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open download",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/jazzband/django-silk/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in jazzband/django-silk matches download."
+   }
+  ]
+ },
+ "g5-jazzband-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=django-silk&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/django-silk"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-silk/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/jazzband/django-silk/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-jazzband-bug-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=tablib&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/tablib"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/jazzband/tablib/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open ignore",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/jazzband/tablib/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in jazzband/tablib matches ignore."
+   }
+  ]
+ },
+ "g5-jazzband-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=tablib&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/tablib"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/tablib/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/jazzband/tablib/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-jazzband-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=django-tinymce&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/django-tinymce"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-tinymce/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/jazzband/django\\-tinymce/releases/tag/\\S+)\\n# ",
+    "template": "jazzband/django-tinymce: {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=django-silk&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/django-silk"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-silk/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/jazzband/django\\-silk/releases/tag/\\S+)\\n# ",
+    "template": "jazzband/django-silk: {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g5-kakao-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=khaiii&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/kakao/khaiii"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/khaiii/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/kakao/khaiii/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-kakao-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=actionbase&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/kakao/actionbase"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/actionbase/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/kakao/actionbase/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-kakao-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=khaiii&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/kakao/khaiii"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/khaiii/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/kakao/khaiii/releases/tag/\\S+)\\n# ",
+    "template": "kakao/khaiii: {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=actionbase&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/kakao/actionbase"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/actionbase/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/kakao/actionbase/releases/tag/\\S+)\\n# ",
+    "template": "kakao/actionbase: {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g5-mui-bug-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=mui-design-kits&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/mui-design-kits"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/mui/mui-design-kits/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open updating",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/mui/mui-design-kits/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in mui/mui-design-kits matches updating."
+   }
+  ]
+ },
+ "g5-mui-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=mui-design-kits&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/mui-design-kits"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/mui-design-kits/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/mui/mui-design-kits/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-mui-bug-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=material-ui&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/material-ui"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/mui/material-ui/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open tests",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/mui/material-ui/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in mui/material-ui matches tests."
+   }
+  ]
+ },
+ "g5-mui-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=material-ui&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/material-ui"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/material-ui/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/mui/material-ui/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-mui-bug-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=base-ui&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/base-ui"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/mui/base-ui/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open press",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/mui/base-ui/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in mui/base-ui matches press."
+   }
+  ]
+ },
+ "g5-mui-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=base-ui&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/base-ui"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/base-ui/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/mui/base-ui/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-mui-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=mui-design-kits&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/mui-design-kits"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "mui/mui-design-kits: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=material-ui&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/material-ui"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "mui/material-ui: {} open issues, {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g5-nuxt-bug-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=nuxt&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/nuxt"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/nuxt/nuxt/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open prerendered",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/nuxt/nuxt/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in nuxt/nuxt matches prerendered."
+   }
+  ]
+ },
+ "g5-nuxt-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=nuxt&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/nuxt"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/nuxt/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/nuxt/nuxt/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-nuxt-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=movies&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/movies"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "nuxt/movies: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=nuxt&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/nuxt"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "nuxt/nuxt: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g5-oven-sh-bug-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=setup-bun&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven-sh/setup-bun"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/oven-sh/setup-bun/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open setup",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/oven-sh/setup-bun/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in oven-sh/setup-bun matches setup."
+   }
+  ]
+ },
+ "g5-oven-sh-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=setup-bun&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven-sh/setup-bun"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/setup-bun/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oven-sh/setup-bun/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-oven-sh-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=bun-releases-for-updater&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven-sh/bun-releases-for-updater"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/bun-releases-for-updater/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oven-sh/bun-releases-for-updater/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-oven-sh-bug-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=awesome-bun&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven-sh/awesome-bun"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/oven-sh/awesome-bun/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open server",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/oven-sh/awesome-bun/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in oven-sh/awesome-bun matches server."
+   }
+  ]
+ },
+ "g5-oven-sh-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=setup-bun&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven-sh/setup-bun"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oven-sh/setup-bun: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=awesome-bun&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven-sh/awesome-bun"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oven-sh/awesome-bun: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g5-oxc-project-bug-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=oxc-zed&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc-project/oxc-zed"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/oxc-project/oxc-zed/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open oxc_language_server",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/oxc-project/oxc-zed/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in oxc-project/oxc-zed matches oxc_language_server."
+   }
+  ]
+ },
+ "g5-oxc-project-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=oxc-zed&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc-project/oxc-zed"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc-zed/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oxc-project/oxc-zed/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-oxc-project-bug-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=oxc&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc-project/oxc"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/oxc-project/oxc/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open unknownextension",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/oxc-project/oxc/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in oxc-project/oxc matches unknownextension."
+   }
+  ]
+ },
+ "g5-oxc-project-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=oxc&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc-project/oxc"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oxc-project/oxc/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-oxc-project-bug-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=tsrs&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc-project/tsrs"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/oxc-project/tsrs/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open every",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/oxc-project/tsrs/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in oxc-project/tsrs matches every."
+   }
+  ]
+ },
+ "g5-oxc-project-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=tsrs&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc-project/tsrs"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/tsrs/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oxc-project/tsrs/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-oxc-project-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=oxc-zed&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc-project/oxc-zed"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc-zed/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oxc\\-project/oxc\\-zed/releases/tag/\\S+)\\n# ",
+    "template": "oxc-project/oxc-zed: {} open issues, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=oxc&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc-project/oxc"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/oxc\\-project/oxc/releases/tag/\\S+)\\n# ",
+    "template": "oxc-project/oxc: {} open issues, latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g5-psf-bug-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=pypistats.org&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/pypistats\\.org"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/psf/pypistats.org/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open counts",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/psf/pypistats.org/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in psf/pypistats.org matches counts."
+   }
+  ]
+ },
+ "g5-psf-bug-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=cachecontrol&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/cachecontrol"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/psf/cachecontrol/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open depend",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/psf/cachecontrol/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in psf/cachecontrol matches depend."
+   }
+  ]
+ },
+ "g5-psf-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=cachecontrol&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/cachecontrol"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/cachecontrol/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/psf/cachecontrol/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-psf-bug-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=requests&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/requests"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/psf/requests/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open license",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/psf/requests/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in psf/requests matches license."
+   }
+  ]
+ },
+ "g5-psf-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=requests&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/requests"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/requests/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/psf/requests/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-psf-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=pypistats.org&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/pypistats\\.org"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "psf/pypistats.org: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=cachecontrol&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/cachecontrol"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "psf/cachecontrol: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g5-pydantic-bug-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=httpx2&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/httpx2"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/pydantic/httpx2/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open sslerror",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/pydantic/httpx2/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in pydantic/httpx2 matches sslerror."
+   }
+  ]
+ },
+ "g5-pydantic-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=httpx2&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/httpx2"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/httpx2/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/pydantic/httpx2/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-pydantic-bug-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=logfire&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/logfire"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/pydantic/logfire/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open conditional",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/pydantic/logfire/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in pydantic/logfire matches conditional."
+   }
+  ]
+ },
+ "g5-pydantic-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=logfire&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/logfire"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/logfire/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/pydantic/logfire/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-pydantic-bug-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=pydantic&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/pydantic"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/pydantic/pydantic/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open description",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/pydantic/pydantic/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in pydantic/pydantic matches description."
+   }
+  ]
+ },
+ "g5-pydantic-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=pydantic&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/pydantic"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/pydantic/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/pydantic/pydantic/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-pydantic-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=httpx2&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/httpx2"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/httpx2/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/pydantic/httpx2/releases/tag/\\S+)\\n# ",
+    "template": "pydantic/httpx2: latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=logfire&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/logfire"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/logfire/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/pydantic/logfire/releases/tag/\\S+)\\n# ",
+    "template": "pydantic/logfire: latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g5-sveltejs-bug-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=svelte-preprocess&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/svelte-preprocess"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/sveltejs/svelte-preprocess/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open sveltekit",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/sveltejs/svelte-preprocess/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in sveltejs/svelte-preprocess matches sveltekit."
+   }
+  ]
+ },
+ "g5-sveltejs-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=svelte-preprocess&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/svelte-preprocess"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/svelte-preprocess/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/sveltejs/svelte-preprocess/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-sveltejs-bug-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=svelte-devtools&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/svelte-devtools"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/sveltejs/svelte-devtools/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open string",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/sveltejs/svelte-devtools/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in sveltejs/svelte-devtools matches string."
+   }
+  ]
+ },
+ "g5-sveltejs-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=svelte-devtools&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/svelte-devtools"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/svelte-devtools/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/sveltejs/svelte-devtools/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-sveltejs-bug-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=devalue&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/devalue"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/sveltejs/devalue/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open symbol",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/sveltejs/devalue/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in sveltejs/devalue matches symbol."
+   }
+  ]
+ },
+ "g5-sveltejs-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=devalue&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/devalue"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/devalue/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/sveltejs/devalue/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-sveltejs-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=svelte-preprocess&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/svelte-preprocess"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "sveltejs/svelte-preprocess: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=svelte-devtools&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/svelte-devtools"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "sveltejs/svelte-devtools: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g5-tldraw-bug-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=signia&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/signia"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/tldraw/signia/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open extensible",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/tldraw/signia/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in tldraw/signia matches extensible."
+   }
+  ]
+ },
+ "g5-tldraw-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=signia&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/signia"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/signia/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/tldraw/signia/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-tldraw-bug-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=tldraw&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/tldraw"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/tldraw/tldraw/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open fails",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/tldraw/tldraw/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in tldraw/tldraw matches fails."
+   }
+  ]
+ },
+ "g5-tldraw-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=tldraw&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/tldraw"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/tldraw/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/tldraw/tldraw/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-tldraw-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=signia&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/signia"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "tldraw/signia: {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=tldraw&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/tldraw"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "tldraw/tldraw: {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g5-toss-bug-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=suspensive&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/suspensive"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/toss/suspensive/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open remove",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/toss/suspensive/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in toss/suspensive matches remove."
+   }
+  ]
+ },
+ "g5-toss-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=suspensive&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/suspensive"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/suspensive/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/toss/suspensive/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-toss-bug-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=es-toolkit&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/es-toolkit"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/toss/es-toolkit/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open mismatches",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/toss/es-toolkit/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in toss/es-toolkit matches mismatches."
+   }
+  ]
+ },
+ "g5-toss-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=es-toolkit&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/es-toolkit"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/es-toolkit/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/toss/es-toolkit/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-toss-bug-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=es-hangul&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/es-hangul"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/toss/es-hangul/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open romanization",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/toss/es-hangul/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in toss/es-hangul matches romanization."
+   }
+  ]
+ },
+ "g5-toss-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=es-hangul&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/es-hangul"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/es-hangul/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/toss/es-hangul/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-toss-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=suspensive&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/suspensive"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "toss/suspensive: {} open issues, {} stars."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=es-toolkit&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/es-toolkit"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Star \\(([0-9][0-9.,]*k?)\\)\"",
+    "template": "toss/es-toolkit: {} open issues, {} stars."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g5-withastro-bug-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=astro&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/astro"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/withastro/astro/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open domain",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/withastro/astro/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in withastro/astro matches domain."
+   }
+  ]
+ },
+ "g5-withastro-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=astro&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/astro"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/astro/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/withastro/astro/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-withastro-bug-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=starlight&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/starlight"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/withastro/starlight/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open declarative",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/withastro/starlight/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in withastro/starlight matches declarative."
+   }
+  ]
+ },
+ "g5-withastro-release-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=starlight&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/starlight"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/starlight/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/withastro/starlight/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-withastro-bug-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=flue&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/flue"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/withastro/flue/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open matches",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/withastro/flue/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in withastro/flue matches matches."
+   }
+  ]
+ },
+ "g5-withastro-release-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=flue&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/flue"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/flue/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/withastro/flue/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-withastro-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=astro&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/astro"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/astro/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/withastro/astro/releases/tag/\\S+)\\n# ",
+    "template": "withastro/astro: {} open issues, {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=starlight&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/starlight"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/starlight/releases/latest"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\".*?\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/withastro/starlight/releases/tag/\\S+)\\n# ",
+    "template": "withastro/starlight: {} open issues, {} open pull requests, latest release {} ({})."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g5-woowabros-bug-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=nestjs-library-config&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/woowabros/nestjs-library-config"
+    }
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/woowabros/nestjs-library-config/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open version",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/woowabros/nestjs-library-config/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in woowabros/nestjs-library-config matches version."
+   }
+  ]
+ },
+ "g5-woowabros-release-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=nestjs-library-config&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/woowabros/nestjs-library-config"
+    }
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/woowabros/nestjs-library-config/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/woowabros/nestjs-library-config/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g5-woowabros-compare-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=nestjs-library-config&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/woowabros/nestjs-library-config"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "woowabros/nestjs-library-config: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=ramo-harness&type=repositories"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/woowabros/ramo-harness"
+    }
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "woowabros/ramo-harness: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
  }
 }

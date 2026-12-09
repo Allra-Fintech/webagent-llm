@@ -1,0 +1,18 @@
+{
+  "instruction": "How do oxc-zed and oxc compare on latest release and open issue count?",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_compare": {
+    "repos": [
+      "oxc-project/oxc-zed",
+      "oxc-project/oxc"
+    ],
+    "facts": [
+      "release",
+      "issues"
+    ]
+  }
+}

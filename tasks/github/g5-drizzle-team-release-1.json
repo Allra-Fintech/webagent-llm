@@ -1,0 +1,11 @@
+{
+  "instruction": "What changed in the latest brocli release?",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_release_notes": {
+    "repo": "drizzle-team/brocli"
+  }
+}

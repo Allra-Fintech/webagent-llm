@@ -1,0 +1,17 @@
+{
+  "instruction": "For httpx2 and logfire, give latest release.",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_compare": {
+    "repos": [
+      "pydantic/httpx2",
+      "pydantic/logfire"
+    ],
+    "facts": [
+      "release"
+    ]
+  }
+}

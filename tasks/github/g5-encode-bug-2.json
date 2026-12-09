@@ -1,0 +1,13 @@
+{
+  "instruction": "Search httpcore's open issues for started and link the first 3.",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_issue_search": {
+    "repo": "encode/httpcore",
+    "query": "started",
+    "max": 3
+  }
+}

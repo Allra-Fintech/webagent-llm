@@ -1,0 +1,13 @@
+{
+  "instruction": "Search honox's open issues for simple and link the first 3.",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_issue_search": {
+    "repo": "honojs/honox",
+    "query": "simple",
+    "max": 3
+  }
+}

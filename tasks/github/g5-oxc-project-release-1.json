@@ -1,0 +1,11 @@
+{
+  "instruction": "What's new in the most recent oxc-zed release?",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_release_notes": {
+    "repo": "oxc-project/oxc-zed"
+  }
+}

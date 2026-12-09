@@ -1,0 +1,17 @@
+{
+  "instruction": "How do signia and tldraw compare on star count?",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_compare": {
+    "repos": [
+      "tldraw/signia",
+      "tldraw/tldraw"
+    ],
+    "facts": [
+      "stars"
+    ]
+  }
+}

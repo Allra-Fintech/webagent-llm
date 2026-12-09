@@ -1,0 +1,11 @@
+{
+  "instruction": "What changed in the latest es-toolkit release?",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_release_notes": {
+    "repo": "toss/es-toolkit"
+  }
+}

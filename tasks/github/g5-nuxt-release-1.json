@@ -1,0 +1,11 @@
+{
+  "instruction": "Summarize the newest nuxt release.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_release_notes": {
+    "repo": "nuxt/nuxt"
+  }
+}

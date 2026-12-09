@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported mismatches problems in es-toolkit? Link up to 3 open issues.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_issue_search": {
+    "repo": "toss/es-toolkit",
+    "query": "mismatches",
+    "max": 3
+  }
+}

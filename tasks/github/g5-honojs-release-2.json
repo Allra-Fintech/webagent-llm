@@ -1,0 +1,11 @@
+{
+  "instruction": "What's new in the most recent hono release?",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_release_notes": {
+    "repo": "honojs/hono"
+  }
+}

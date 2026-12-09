@@ -1,0 +1,11 @@
+{
+  "instruction": "What's new in the most recent starlight release?",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_release_notes": {
+    "repo": "withastro/starlight"
+  }
+}

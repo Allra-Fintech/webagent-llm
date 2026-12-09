@@ -1,0 +1,13 @@
+{
+  "instruction": "Search TC-ResNet's open issues for training and link the first 3.",
+  "start_url": "https://github.com/hyperconnect",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_issue_search": {
+    "repo": "hyperconnect/TC-ResNet",
+    "query": "training",
+    "max": 3
+  }
+}

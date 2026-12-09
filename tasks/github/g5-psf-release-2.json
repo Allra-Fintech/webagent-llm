@@ -1,0 +1,11 @@
+{
+  "instruction": "I'm upgrading requests. What is in its latest release? Link it.",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_release_notes": {
+    "repo": "psf/requests"
+  }
+}

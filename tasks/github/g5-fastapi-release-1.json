@@ -1,0 +1,11 @@
+{
+  "instruction": "What changed in the latest typer release?",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_release_notes": {
+    "repo": "fastapi/typer"
+  }
+}

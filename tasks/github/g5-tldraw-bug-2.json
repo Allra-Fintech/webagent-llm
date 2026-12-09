@@ -1,0 +1,13 @@
+{
+  "instruction": "Is fails a known bug in tldraw? Link the open issues.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_issue_search": {
+    "repo": "tldraw/tldraw",
+    "query": "fails",
+    "max": 3
+  }
+}

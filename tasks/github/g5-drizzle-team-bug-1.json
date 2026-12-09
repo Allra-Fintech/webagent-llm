@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open brocli issue about dynamic? Link it.",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_issue_search": {
+    "repo": "drizzle-team/brocli",
+    "query": "dynamic",
+    "max": 3
+  }
+}

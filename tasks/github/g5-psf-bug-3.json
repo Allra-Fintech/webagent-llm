@@ -1,0 +1,13 @@
+{
+  "instruction": "Search requests's open issues for license and link the first 3.",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_issue_search": {
+    "repo": "psf/requests",
+    "query": "license",
+    "max": 3
+  }
+}

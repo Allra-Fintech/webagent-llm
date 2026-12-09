@@ -1,0 +1,13 @@
+{
+  "instruction": "Is remove a known bug in suspensive? Link the open issues.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_issue_search": {
+    "repo": "toss/suspensive",
+    "query": "remove",
+    "max": 3
+  }
+}

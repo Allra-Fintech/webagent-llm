@@ -1,0 +1,11 @@
+{
+  "instruction": "What's new in the most recent actionbase release?",
+  "start_url": "https://github.com/drizzle-team",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_release_notes": {
+    "repo": "kakao/actionbase"
+  }
+}

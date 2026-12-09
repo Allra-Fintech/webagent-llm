@@ -1,0 +1,13 @@
+{
+  "instruction": "Is press a known bug in base-ui? Link the open issues.",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_issue_search": {
+    "repo": "mui/base-ui",
+    "query": "press",
+    "max": 3
+  }
+}

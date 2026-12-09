@@ -1,0 +1,11 @@
+{
+  "instruction": "I'm upgrading HypeUI. What is in its latest release? Link it.",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_release_notes": {
+    "repo": "hyperconnect/HypeUI"
+  }
+}

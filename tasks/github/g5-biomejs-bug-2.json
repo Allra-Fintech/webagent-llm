@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open biome-zed issue about codeactionkind? Link it.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_issue_search": {
+    "repo": "biomejs/biome-zed",
+    "query": "codeactionkind",
+    "max": 3
+  }
+}

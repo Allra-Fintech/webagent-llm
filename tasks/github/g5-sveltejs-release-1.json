@@ -1,0 +1,11 @@
+{
+  "instruction": "Summarize the newest svelte-preprocess release.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_release_notes": {
+    "repo": "sveltejs/svelte-preprocess"
+  }
+}

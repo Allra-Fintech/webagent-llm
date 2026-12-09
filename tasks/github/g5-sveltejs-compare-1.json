@@ -1,0 +1,18 @@
+{
+  "instruction": "Show open issue count and open pull request count for svelte-preprocess and svelte-devtools side by side.",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_compare": {
+    "repos": [
+      "sveltejs/svelte-preprocess",
+      "sveltejs/svelte-devtools"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

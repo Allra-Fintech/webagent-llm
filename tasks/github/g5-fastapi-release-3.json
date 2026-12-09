@@ -1,0 +1,11 @@
+{
+  "instruction": "Summarize the newest fastapi release.",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_release_notes": {
+    "repo": "fastapi/fastapi"
+  }
+}

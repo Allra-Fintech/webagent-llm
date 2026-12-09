@@ -1,0 +1,13 @@
+{
+  "instruction": "Is roadmap a known bug in typer? Link the open issues.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_issue_search": {
+    "repo": "fastapi/typer",
+    "query": "roadmap",
+    "max": 3
+  }
+}

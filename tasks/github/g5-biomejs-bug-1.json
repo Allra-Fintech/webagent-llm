@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open biome-vscode issue about saved? Link it.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_issue_search": {
+    "repo": "biomejs/biome-vscode",
+    "query": "saved",
+    "max": 3
+  }
+}

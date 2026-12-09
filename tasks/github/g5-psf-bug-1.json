@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported counts problems in pypistats.org? Link up to 3 open issues.",
+  "start_url": "https://github.com/toss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_issue_search": {
+    "repo": "psf/pypistats.org",
+    "query": "counts",
+    "max": 3
+  }
+}

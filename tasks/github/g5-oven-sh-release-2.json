@@ -1,0 +1,11 @@
+{
+  "instruction": "What changed in the latest bun-releases-for-updater release?",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_release_notes": {
+    "repo": "oven-sh/bun-releases-for-updater"
+  }
+}

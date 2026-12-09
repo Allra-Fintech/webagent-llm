@@ -1,0 +1,13 @@
+{
+  "instruction": "Search hono's open issues for prefix and link the first 3.",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_issue_search": {
+    "repo": "honojs/hono",
+    "query": "prefix",
+    "max": 3
+  }
+}

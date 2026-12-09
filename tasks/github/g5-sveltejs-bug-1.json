@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported sveltekit problems in svelte-preprocess? Link up to 3 open issues.",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_issue_search": {
+    "repo": "sveltejs/svelte-preprocess",
+    "query": "sveltekit",
+    "max": 3
+  }
+}

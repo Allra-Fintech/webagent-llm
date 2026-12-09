@@ -1,0 +1,17 @@
+{
+  "instruction": "For HypeUI and pseudo-dialog-prompting, give open pull request count.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_compare": {
+    "repos": [
+      "hyperconnect/HypeUI",
+      "hyperconnect/pseudo-dialog-prompting"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "instruction": "Show open pull request count for buzzvil-python-styleguide and bibirab-campaign-report-260511 side by side.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_compare": {
+    "repos": [
+      "Buzzvil/buzzvil-python-styleguide",
+      "Buzzvil/bibirab-campaign-report-260511"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

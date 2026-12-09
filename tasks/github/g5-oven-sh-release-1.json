@@ -1,0 +1,11 @@
+{
+  "instruction": "What changed in the latest setup-bun release?",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_release_notes": {
+    "repo": "oven-sh/setup-bun"
+  }
+}

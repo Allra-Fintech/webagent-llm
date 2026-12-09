@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported outdated problems in django-vanilla-views? Link up to 3 open issues.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_issue_search": {
+    "repo": "encode/django-vanilla-views",
+    "query": "outdated",
+    "max": 3
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "instruction": "How do astro and starlight compare on latest release, open issue count and open pull request count?",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_compare": {
+    "repos": [
+      "withastro/astro",
+      "withastro/starlight"
+    ],
+    "facts": [
+      "release",
+      "issues",
+      "pulls"
+    ]
+  }
+}

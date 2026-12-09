@@ -1,0 +1,18 @@
+{
+  "instruction": "How do nestjs-library-config and ramo-harness compare on open issue count and open pull request count?",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_compare": {
+    "repos": [
+      "woowabros/nestjs-library-config",
+      "woowabros/ramo-harness"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

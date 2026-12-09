@@ -1,0 +1,18 @@
+{
+  "instruction": "Compare suspensive and es-toolkit: star count and open issue count.",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_compare": {
+    "repos": [
+      "toss/suspensive",
+      "toss/es-toolkit"
+    ],
+    "facts": [
+      "stars",
+      "issues"
+    ]
+  }
+}

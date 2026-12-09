@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open httpx2 issue about sslerror? Link it.",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_issue_search": {
+    "repo": "pydantic/httpx2",
+    "query": "sslerror",
+    "max": 3
+  }
+}
