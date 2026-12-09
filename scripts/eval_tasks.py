@@ -191,8 +191,15 @@ def judge_live(task, episode):
         return status == "complete" and ok, report
     if "expected_merged" in task:
         spec = task["expected_merged"]
-        want = merged_prs(spec["repo"], since_date(spec))
         got = {r["number"] for r in episode["records"]}
+        since = since_date(spec)
+        want = merged_prs(spec["repo"], since)
+        if got != want and "days" in spec:
+            # GitHub's @today lags the UTC date for part of the day (v20 eval at 02:40 UTC on Dec 9 listed
+            # PRs merged on Dec 1 for @today-7d), so the page's window may start a day earlier.
+            earlier = merged_prs(spec["repo"], since - timedelta(days=1))
+            if got == earlier:
+                want = earlier
         states_ok = all(r.get("state") == "merged" for r in episode["records"])
         count_ok = str(len(want)) in re.findall(r"\d+", answer) or (not want and NO.search(answer) is not None)
         ok = status == "complete" and got == want and states_ok and count_ok

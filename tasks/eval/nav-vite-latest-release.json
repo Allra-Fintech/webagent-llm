@@ -6,6 +6,6 @@
     "github.com"
   ],
   "group": "eval",
-  "expected_url": "https://github\\.com/vitejs/vite/releases/(tag/v8\\.4\\.1|latest)/?",
-  "note": "latest = v8.4.1 per the API on 2026-12-07; update when vite releases"
+  "expected_url": "https://github\\.com/vitejs/vite/releases/(tag/v8\\.4\\.2|latest)/?",
+  "note": "latest = v8.4.2 per the API on 2026-12-09; update when vite releases"
 }
