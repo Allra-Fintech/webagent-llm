@@ -12,7 +12,7 @@ from functools import lru_cache
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
-VERSION = 6  # bump whenever rendering changes what the model sees
+VERSION = 7  # bump whenever rendering changes what the model sees
 INTERACTIVE = {"link", "button", "textbox", "searchbox", "combobox", "checkbox", "radio",
                "switch", "tab", "menuitem", "option", "spinbutton", "slider"}
 FILLABLE = {"textbox", "searchbox", "combobox", "spinbutton"}
@@ -133,7 +133,7 @@ def _inner_text(node):
     return " ".join(" ".join(parts).split())[:200]
 
 
-def _lines(node, rules, base_url, out, in_nav=False):
+def _lines(node, rules, base_url, out, in_nav=False, in_item=False):
     label = node["name"] or (node["inline"] or "")
     if node["role"] in rules["drop_role"] or any(re.search(p, label) for p in rules["drop_name"]):
         return
@@ -159,11 +159,15 @@ def _lines(node, rules, base_url, out, in_nav=False):
     in_nav = in_nav or node["role"] == "navigation"  # menus and tabs are not records
     roles = [child["role"] for child in node["children"]]
     item_roles = set() if in_nav else {r for r in ITEM_ROLES if roles.count(r) >= MIN_ITEMS}
+    if in_item and not in_nav and node["role"] == "list" and "listitem" in roles:
+        # Inside an item a short list still holds items: a day with only 2 commits is not 2
+        # lines of its day group (the second commit was folded into "… N more lines").
+        item_roles.add("listitem")
     number = 0
     for child in node["children"]:
         if child["role"] in item_roles:
             inner = []
-            _lines(child, rules, base_url, inner)
+            _lines(child, rules, base_url, inner, in_item=True)
             if any(k == "item" for k, _ in inner) and not any(k == "element" for k, _ in inner):
                 # A bare group of items (commits of one day under a heading): its items are the items.
                 out.extend(inner)
@@ -171,7 +175,7 @@ def _lines(node, rules, base_url, out, in_nav=False):
                 number += 1
                 out.append(("item", (number, inner)))
         else:
-            _lines(child, rules, base_url, out, in_nav)
+            _lines(child, rules, base_url, out, in_nav, in_item)
 
 
 def _merge(entries):

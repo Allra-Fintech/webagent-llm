@@ -1,4 +1,5 @@
 import json
+import re
 import tempfile
 import unittest
 from pathlib import Path
@@ -301,6 +302,14 @@ class OutlineTests(unittest.TestCase):
         lines = render({"url": "https://github.com/o/r/commits", "aria": aria, "blocked": False})["text"].splitlines()
         self.assertIn("Commits on Nov 0", lines[0])
         self.assertEqual(lines[1], '1. [x0e0] link "Fix 0" https://github.com/o/r/commit/0')
+        # A day with fewer than 3 commits still shows each commit as an item (none folded away).
+        two = "".join(f'      - listitem [ref=c{i}]:\n        - link "Fix {i}" [ref=e{i}]:\n'
+                      f'          - /url: /o/r/commit/{i}\n        - text: committed\n        - text: by\n'
+                      f'        - text: someone\n        - text: ago\n' for i in range(2))
+        aria = "- main:\n" + "".join(day.format(d=d) + two.replace("ref=", f"ref=x{d}") for d in range(3))
+        text = render({"url": "https://github.com/o/r/commits", "aria": aria, "blocked": False})["text"]
+        self.assertNotIn("more lines", text)
+        self.assertEqual(len(re.findall(r"^\d+\. \[x\de\d\] link", text, re.M)), 6)
         # Bullets inside a release item stay inside it (folded), not separate items.
         bullets = "".join(f'      - listitem [ref=b{{i}}x{n}]: note {n}\n' for n in range(5))
         release = '  - region "v{i}" [ref=r{i}]:\n    - link "v{i}" [ref=e{i}]:\n      - /url: /o/r/releases/tag/v{i}\n    - list:\n'
