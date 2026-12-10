@@ -1,0 +1,10 @@
+{
+  "instruction": "Open my GitHub profile settings.",
+  "start_url": "https://github.com/pydantic/pydantic-ai/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

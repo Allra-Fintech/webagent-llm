@@ -1,0 +1,10 @@
+{
+  "instruction": "Show my open pull requests.",
+  "start_url": "https://github.com/sveltejs/svelte-preprocess",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

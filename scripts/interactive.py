@@ -20,7 +20,7 @@ from datetime import datetime
 from pathlib import Path
 
 from webagent.agent import run, save_episode
-from webagent.browser import Browser
+from webagent.browser import DEFAULT_SESSION, Browser
 from webagent.outline import render
 from webagent.policy import HTTPPolicy
 from webagent.schemas import schema
@@ -75,11 +75,14 @@ def main():
     parser.add_argument("--domains", nargs="+", default=["github.com"])
     parser.add_argument("--max-steps", type=int, default=30)
     parser.add_argument("--headless", action="store_true")
+    parser.add_argument("--session", default=str(DEFAULT_SESSION),
+                        help="signed-in session file (used when present; the agent's sign-in request saves one here)")
     args = parser.parse_args()
     model = HTTPPolicy(args.endpoint, args.model)
     record_type, step_mode = None, True
     output = Path("runs/interactive")
-    with Browser(args.domains, headed=not args.headless) as browser:
+    session = args.session if Path(args.session).exists() else None
+    with Browser(args.domains, headed=not args.headless, session=session) as browser:
         browser.open(args.start)
         print(__doc__.split("\n\n", 2)[2])
         while True:
@@ -122,11 +125,23 @@ def main():
                 print("\n  stopped")
                 continue
             episode["inference"] = {"endpoint": args.endpoint, "model": args.model}
+            if session:
+                episode["signed_in"] = True
             path = output / f"{datetime.now():%Y%m%d-%H%M%S}.json"
             save_episode(episode, path)
             print(f"\n== {episode['status']}" + (f"  error: {episode['error']}" if episode["error"] else ""))
             if episode.get("answer"):
                 print("   answer:", episode["answer"])
+            if episode["status"] == "blocked" and episode.get("answer") and not args.headless \
+                    and input("   sign in now in the browser window and run it again? [y/N] ").strip().lower() == "y":
+                here = browser.page.url
+                print("   session saved to", browser.login("https://github.com/login", args.session))
+                browser.open(here)
+                episode = run(browser, policy, line, args.domains, args.max_steps, "manual", record_type)
+                episode["signed_in"] = True
+                path = output / f"{datetime.now():%Y%m%d-%H%M%S}.json"
+                save_episode(episode, path)
+                print(f"\n== {episode['status']}" + (f"  answer: {episode['answer']}" if episode.get("answer") else ""))
             for record in episode["records"]:
                 extra = {k: v for k, v in record.items() if k not in ("url", "evidence", "source_url")}
                 print("  ", record["url"], json.dumps(extra, ensure_ascii=False))

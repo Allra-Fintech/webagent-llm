@@ -1,0 +1,11 @@
+{
+  "instruction": "Which issues in python-poetry/poetry are assigned to me?",
+  "start_url": "https://github.com/python-poetry",
+  "domains": [
+    "github.com"
+  ],
+  "group": "python-poetry",
+  "purpose": "signed out: finish blocked and ask the user to sign in (GitHub shows Open (0) for @me filters)",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

@@ -1,0 +1,10 @@
+{
+  "instruction": "Which pull requests in hyperconnect/MMNet are waiting for my review?",
+  "start_url": "https://github.com/hyperconnect/MMNet/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

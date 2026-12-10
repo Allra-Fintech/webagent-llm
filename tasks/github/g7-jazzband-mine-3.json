@@ -1,0 +1,10 @@
+{
+  "instruction": "List the open pull requests I created in jazzband/django-tinymce.",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

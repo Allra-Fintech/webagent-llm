@@ -1,0 +1,10 @@
+{
+  "instruction": "Show my open pull requests.",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

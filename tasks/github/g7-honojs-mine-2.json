@@ -1,0 +1,10 @@
+{
+  "instruction": "Which repositories have I starred?",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

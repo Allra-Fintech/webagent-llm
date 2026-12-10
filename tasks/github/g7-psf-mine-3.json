@@ -1,0 +1,10 @@
+{
+  "instruction": "List the issues assigned to me across GitHub.",
+  "start_url": "https://github.com/psf/pypistats.org",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

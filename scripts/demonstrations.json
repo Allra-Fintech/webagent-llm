@@ -7035,7 +7035,8 @@
     "status": "blocked",
     "evidence": [
      "Sign in to search code"
-    ]
+    ],
+    "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again."
    }
   ]
  },
@@ -7050,7 +7051,8 @@
     "status": "blocked",
     "evidence": [
      "Sign in to search code"
-    ]
+    ],
+    "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again."
    }
   ]
  },
@@ -7065,7 +7067,8 @@
     "status": "blocked",
     "evidence": [
      "Sign in to search code"
-    ]
+    ],
+    "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again."
    }
   ]
  },
@@ -7080,7 +7083,8 @@
     "status": "blocked",
     "evidence": [
      "Sign in to search code"
-    ]
+    ],
+    "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again."
    }
   ]
  },
@@ -7095,7 +7099,8 @@
     "status": "blocked",
     "evidence": [
      "Sign in to search code"
-    ]
+    ],
+    "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again."
    }
   ]
  },
@@ -7110,7 +7115,8 @@
     "status": "blocked",
     "evidence": [
      "Sign in to search code"
-    ]
+    ],
+    "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again."
    }
   ]
  },
@@ -48512,6 +48518,1478 @@
       "README.md"
      ]
     }
+   }
+  ]
+ },
+ "g7-banksalad-mine-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Issues assigned to you are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-banksalad-mine-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your review requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-banksalad-mine-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your review requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-banksalad-mine-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your review requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-banksalad-code-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=repo%3Abanksalad/awesome-banksalad%20config&type=code"
+   },
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "Sign in to search code"
+    ]
+   }
+  ]
+ },
+ "g7-biomejs-mine-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your review requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-biomejs-mine-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your review requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-biomejs-mine-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your mentions are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-biomejs-mine-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your notifications are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-biomejs-code-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=repo%3Abiomejs/setup-biome%20test&type=code"
+   },
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "Sign in to search code"
+    ]
+   }
+  ]
+ },
+ "g7-buzzvil-mine-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your settings are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-buzzvil-mine-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your own pull requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-buzzvil-mine-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Issues assigned to you are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-buzzvil-mine-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your review requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-buzzvil-code-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=repo%3ABuzzvil/bibirab-campaign-report-260511%20version&type=code"
+   },
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "Sign in to search code"
+    ]
+   }
+  ]
+ },
+ "g7-charmbracelet-mine-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your mentions are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-charmbracelet-mine-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your review requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-charmbracelet-mine-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your own pull requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-charmbracelet-mine-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your settings are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-charmbracelet-code-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=repo%3Acharmbracelet/gum%20TODO&type=code"
+   },
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "Sign in to search code"
+    ]
+   }
+  ]
+ },
+ "g7-drizzle-team-mine-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your settings are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-drizzle-team-mine-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Issues assigned to you are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-drizzle-team-mine-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your review requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-drizzle-team-mine-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Issues assigned to you are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-drizzle-team-code-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=repo%3Adrizzle-team/drizzle-orm%20deprecated&type=code"
+   },
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "Sign in to search code"
+    ]
+   }
+  ]
+ },
+ "g7-encode-mine-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your own pull requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-encode-mine-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Issues assigned to you are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-encode-mine-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your starred repositories are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-encode-mine-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your own pull requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-encode-code-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=repo%3Aencode/django-vanilla-views%20TODO&type=code"
+   },
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "Sign in to search code"
+    ]
+   }
+  ]
+ },
+ "g7-fastapi-mine-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your mentions are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-fastapi-mine-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your review requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-fastapi-mine-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your own pull requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-fastapi-mine-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your review requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-fastapi-code-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=repo%3Afastapi/full-stack-fastapi-template%20TODO&type=code"
+   },
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "Sign in to search code"
+    ]
+   }
+  ]
+ },
+ "g7-honojs-mine-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your notifications are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-honojs-mine-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your starred repositories are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-honojs-mine-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your own pull requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-honojs-mine-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your review requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-honojs-code-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=repo%3Ahonojs/middleware%20deprecated&type=code"
+   },
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "Sign in to search code"
+    ]
+   }
+  ]
+ },
+ "g7-hyperconnect-mine-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your review requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-hyperconnect-mine-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your notifications are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-hyperconnect-mine-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Issues assigned to you are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-hyperconnect-mine-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your notifications are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-hyperconnect-code-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=repo%3Ahyperconnect/HypeUI%20TODO&type=code"
+   },
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "Sign in to search code"
+    ]
+   }
+  ]
+ },
+ "g7-jazzband-mine-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your review requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-jazzband-mine-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your mentions are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-jazzband-mine-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your own pull requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-jazzband-mine-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Issues assigned to you are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-jazzband-code-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=repo%3Ajazzband/tablib%20version&type=code"
+   },
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "Sign in to search code"
+    ]
+   }
+  ]
+ },
+ "g7-kakao-mine-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your review requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-kakao-mine-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Issues assigned to you are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-kakao-mine-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your notifications are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-kakao-mine-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your review requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-kakao-code-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=repo%3Akakao/khaiii%20logger&type=code"
+   },
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "Sign in to search code"
+    ]
+   }
+  ]
+ },
+ "g7-mui-mine-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your notifications are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-mui-mine-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your settings are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-mui-mine-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your starred repositories are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-mui-mine-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your mentions are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-mui-code-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=repo%3Amui/material-ui%20version&type=code"
+   },
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "Sign in to search code"
+    ]
+   }
+  ]
+ },
+ "g7-nuxt-mine-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Issues assigned to you are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-nuxt-mine-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your mentions are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-nuxt-mine-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Issues assigned to you are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-nuxt-mine-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your notifications are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-nuxt-code-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=repo%3Anuxt/movies%20version&type=code"
+   },
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "Sign in to search code"
+    ]
+   }
+  ]
+ },
+ "g7-oven-sh-mine-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your starred repositories are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-oven-sh-mine-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Issues assigned to you are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-oven-sh-mine-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your review requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-oven-sh-mine-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your notifications are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-oven-sh-code-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=repo%3Aoven-sh/bun-releases-for-updater%20version&type=code"
+   },
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "Sign in to search code"
+    ]
+   }
+  ]
+ },
+ "g7-oxc-project-mine-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Issues assigned to you are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-oxc-project-mine-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your review requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-oxc-project-mine-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your own pull requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-oxc-project-mine-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your notifications are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-oxc-project-code-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=repo%3Aoxc-project/oxc-zed%20deprecated&type=code"
+   },
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "Sign in to search code"
+    ]
+   }
+  ]
+ },
+ "g7-psf-mine-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your settings are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-psf-mine-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your mentions are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-psf-mine-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Issues assigned to you are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-psf-mine-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Issues assigned to you are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-psf-code-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=repo%3Apsf/cachecontrol%20import&type=code"
+   },
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "Sign in to search code"
+    ]
+   }
+  ]
+ },
+ "g7-pydantic-mine-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your notifications are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-pydantic-mine-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Issues assigned to you are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-pydantic-mine-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your settings are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-pydantic-mine-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your review requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-pydantic-code-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=repo%3Apydantic/pydantic-ai%20config&type=code"
+   },
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "Sign in to search code"
+    ]
+   }
+  ]
+ },
+ "g7-sveltejs-mine-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your settings are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-sveltejs-mine-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your own pull requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-sveltejs-mine-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your starred repositories are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-sveltejs-mine-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your notifications are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-sveltejs-code-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=repo%3Asveltejs/devalue%20logger&type=code"
+   },
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "Sign in to search code"
+    ]
+   }
+  ]
+ },
+ "g7-tldraw-mine-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your notifications are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-tldraw-mine-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your notifications are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-tldraw-mine-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Issues assigned to you are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-tldraw-mine-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your own pull requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-tldraw-code-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=repo%3Atldraw/signia%20logger&type=code"
+   },
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "Sign in to search code"
+    ]
+   }
+  ]
+ },
+ "g7-toss-mine-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your settings are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-toss-mine-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your notifications are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-toss-mine-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Issues assigned to you are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-toss-mine-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your own pull requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-toss-code-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=repo%3Atoss/suspensive%20version&type=code"
+   },
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "Sign in to search code"
+    ]
+   }
+  ]
+ },
+ "g7-trpc-mine-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your settings are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-trpc-mine-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your own pull requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-trpc-mine-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your notifications are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-trpc-mine-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your own pull requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-trpc-code-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=repo%3Atrpc/examples-next-prisma-websockets-starter%20TODO&type=code"
+   },
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "Sign in to search code"
+    ]
+   }
+  ]
+ },
+ "g7-withastro-mine-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your notifications are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-withastro-mine-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your review requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-withastro-mine-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Issues assigned to you are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-withastro-mine-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Issues assigned to you are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-withastro-code-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=repo%3Awithastro/astro%20logger&type=code"
+   },
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "Sign in to search code"
+    ]
+   }
+  ]
+ },
+ "g7-woowabros-mine-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your mentions are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-woowabros-mine-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Issues assigned to you are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-woowabros-mine-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your review requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-woowabros-mine-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Your review requests are only shown to a signed-in user, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "# Not signed in"
+    ]
+   }
+  ]
+ },
+ "g7-woowabros-code-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/search?q=repo%3Awoowabros/ramo-harness%20version&type=code"
+   },
+   {
+    "op": "finish",
+    "status": "blocked",
+    "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again.",
+    "evidence": [
+     "Sign in to search code"
+    ]
    }
   ]
  }

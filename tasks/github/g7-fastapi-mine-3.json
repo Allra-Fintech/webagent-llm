@@ -1,0 +1,10 @@
+{
+  "instruction": "Show my open pull requests.",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

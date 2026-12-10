@@ -1,0 +1,10 @@
+{
+  "instruction": "Show the pull requests in banksalad/styleguide where my review was requested and I haven't reviewed yet.",
+  "start_url": "https://github.com/banksalad/styleguide/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

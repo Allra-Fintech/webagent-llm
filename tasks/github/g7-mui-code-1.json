@@ -1,0 +1,10 @@
+{
+  "instruction": "Find files in mui/material-ui that contain version.",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

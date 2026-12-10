@@ -1,0 +1,10 @@
+{
+  "instruction": "Find files in trpc/examples-next-prisma-websockets-starter that contain TODO.",
+  "start_url": "https://github.com/trpc/examples-next-prisma-websockets-starter",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

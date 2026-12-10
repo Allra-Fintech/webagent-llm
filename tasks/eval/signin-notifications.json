@@ -1,0 +1,11 @@
+{
+  "instruction": "Do I have any unread GitHub notifications?",
+  "start_url": "https://github.com/excalidraw/excalidraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "excalidraw",
+  "purpose": "signed out: finish blocked and ask the user to sign in (GitHub shows Open (0) for @me filters)",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

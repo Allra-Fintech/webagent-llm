@@ -1,0 +1,10 @@
+{
+  "instruction": "Do I have unread notifications?",
+  "start_url": "https://github.com/oven-sh/bun/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

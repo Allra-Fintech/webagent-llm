@@ -1,0 +1,10 @@
+{
+  "instruction": "Open my GitHub notifications.",
+  "start_url": "https://github.com/mui/base-ui/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

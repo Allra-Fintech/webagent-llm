@@ -1,0 +1,10 @@
+{
+  "instruction": "Find files in charmbracelet/gum that contain TODO.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

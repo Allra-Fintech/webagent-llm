@@ -1,0 +1,10 @@
+{
+  "instruction": "List the issues assigned to me across GitHub.",
+  "start_url": "https://github.com/hyperconnect/MarioNETte/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

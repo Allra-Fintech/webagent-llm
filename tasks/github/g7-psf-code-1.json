@@ -1,0 +1,10 @@
+{
+  "instruction": "Find files in psf/cachecontrol that contain import.",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

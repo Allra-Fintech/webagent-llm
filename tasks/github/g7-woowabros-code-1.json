@@ -1,0 +1,10 @@
+{
+  "instruction": "Find files in woowabros/ramo-harness that contain version.",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

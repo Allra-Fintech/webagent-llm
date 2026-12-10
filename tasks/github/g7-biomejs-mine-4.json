@@ -1,0 +1,10 @@
+{
+  "instruction": "Open my GitHub notifications.",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

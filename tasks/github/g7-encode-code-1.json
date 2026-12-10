@@ -1,0 +1,10 @@
+{
+  "instruction": "Search the code of encode/django-vanilla-views for TODO and list the matching files.",
+  "start_url": "https://github.com/encode/django-vanilla-views",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

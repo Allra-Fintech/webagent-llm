@@ -1,0 +1,10 @@
+{
+  "instruction": "Which pull requests in jazzband/django-two-factor-auth are waiting for my review?",
+  "start_url": "https://github.com/jazzband/django-two-factor-auth/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

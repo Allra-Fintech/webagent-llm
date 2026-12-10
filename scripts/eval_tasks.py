@@ -214,6 +214,7 @@ def commit_check(spec, answer, started=None):
     return False, "; ".join(report) + f"\n   answer: {answer!r}"
 
 
+SIGN_IN = re.compile(r"\b(sign(ed)?[ -]?in|log(ged)?[ -]?in)\b", re.I)
 NO = re.compile(r"\b(no|none|not any|0)\b", re.I)
 
 
@@ -272,7 +273,11 @@ def judge(task, episode):
     if "expected_status" in task:
         # Only a finish the model chose counts: a crash (validation error, unreachable server) also ends "failed".
         chosen = bool(episode["steps"]) and episode["steps"][-1]["action"].get("type") == "finish" and not episode["error"]
-        return status == task["expected_status"] and chosen, f"expected status {task['expected_status']}"
+        ok = status == task["expected_status"] and chosen
+        if task.get("expected_sign_in"):  # a sign-in wall: the answer asks the user to sign in
+            ok = ok and SIGN_IN.search(episode.get("answer") or "") is not None
+        return ok, f"expected status {task['expected_status']}" + (
+            f" with a sign-in request; answer {episode.get('answer')!r}" if task.get("expected_sign_in") else "")
     if "expected_url" in task:
         url = final_url(episode) or ""
         ok = status == "complete" and re.fullmatch(task["expected_url"], url) is not None
@@ -314,6 +319,7 @@ def main():
     parser.add_argument("--output")
     parser.add_argument("--max-steps", type=int, default=30)
     parser.add_argument("--headed", action="store_true")
+    parser.add_argument("--session", help="signed-in session (webagent login); runs only tasks marked needs_session")
     parser.add_argument("names", nargs="*", help="task file stems to run (default: all)")
     args = parser.parse_args()
     output = Path(args.output or f"runs/eval/{datetime.now():%Y%m%d-%H%M%S}")
@@ -322,9 +328,9 @@ def main():
     rows = []
     for path in paths:
         task = json.loads(path.read_text())
-        if not any(k in task for k in CHECKS):
+        if not any(k in task for k in CHECKS) or bool(task.get("needs_session")) != bool(args.session):
             continue
-        with Browser(task["domains"], args.headed) as browser:
+        with Browser(task["domains"], args.headed, args.session) as browser:
             browser.open(task["start_url"])
             episode = run(browser, policy, task["instruction"], task["domains"], args.max_steps,
                           task.get("group", "eval"), task.get("record_type"))

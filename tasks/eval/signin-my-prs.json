@@ -1,0 +1,11 @@
+{
+  "instruction": "List my open pull requests in vitejs/vite.",
+  "start_url": "https://github.com/vitejs/vite/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "vitejs",
+  "purpose": "signed out: finish blocked and ask the user to sign in (GitHub shows Open (0) for @me filters)",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

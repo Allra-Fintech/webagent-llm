@@ -1,0 +1,10 @@
+{
+  "instruction": "List the open pull requests I created in charmbracelet/vhs.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

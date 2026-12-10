@@ -1,0 +1,10 @@
+{
+  "instruction": "Where is deprecated used in honojs/middleware's code?",
+  "start_url": "https://github.com/honojs/middleware",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

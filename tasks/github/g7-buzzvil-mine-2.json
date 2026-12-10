@@ -1,0 +1,10 @@
+{
+  "instruction": "Show my open pull requests.",
+  "start_url": "https://github.com/Buzzvil/bibirab-campaign-report-260511/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

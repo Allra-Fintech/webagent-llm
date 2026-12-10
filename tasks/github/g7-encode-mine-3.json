@@ -1,0 +1,10 @@
+{
+  "instruction": "Which repositories have I starred?",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

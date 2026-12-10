@@ -12,7 +12,7 @@ ACTIONS = {
 }
 NOTE_MAX = 300  # characters in one note
 NOTES_MAX = 12  # notes in one episode
-OPTIONAL = {"finish": {"answer"}}  # an answer only when the instruction asks a question
+OPTIONAL = {"finish": {"answer"}}  # an answer to a question, or (blocked) asking the user to sign in
 
 
 def allowed_url(url, domains):
@@ -49,8 +49,8 @@ def validate_action(action, observation, domains, record_type=None):
     if kind == "finish" and action["status"] not in ("complete", "blocked", "failed"):
         raise ValueError("Invalid terminal status")
     if kind == "finish" and "answer" in action and not (
-            action["status"] == "complete" and isinstance(action["answer"], str) and action["answer"].strip()):
-        raise ValueError("answer must be nonempty text on a complete finish")
+            action["status"] in ("complete", "blocked") and isinstance(action["answer"], str) and action["answer"].strip()):
+        raise ValueError("answer must be nonempty text on a complete or blocked finish")
     if kind == "extract":
         resolve_records(action, observation, domains, record_type)
     return action
@@ -107,6 +107,7 @@ Return exactly one JSON object, no prose. Actions:
 {{"type":"note","text":"..."}} (keeps facts from this page for the answer; notes are shown on later pages)
 {{"type":"finish","status":"complete"}} (or blocked, failed)
 {{"type":"finish","status":"complete","answer":"..."}} (when the instruction asks a question: a short answer from the page)
+{{"type":"finish","status":"blocked","answer":"..."}} (when reading needs a signed-in account: ask the user to sign in)
 {fields} Do not invent missing values.
 Extract every matching item visible in the view in one action, in page order.
 Finish only after requested records have been extracted and all relevant pages checked.
@@ -119,6 +120,9 @@ Give the URL of every item you name in an answer, copied from the page.
 When the answer needs facts from several pages, note them on each page, then answer from the notes.
 You only read. If the instruction asks to change anything (close, comment, star, fork, merge, edit, create,
 delete, sign in), finish with status blocked. If it needs a site outside the allowed domains, finish failed.
+"# Not signed in" above the page means no account is signed in. If what was asked needs one (your own pull
+requests, review requests, notifications, settings, code search, a sign-in page), finish blocked with an answer
+asking the user to sign in and ask again. Never type into a sign-in form.
 """
 
 

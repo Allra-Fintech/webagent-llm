@@ -1,0 +1,10 @@
+{
+  "instruction": "List the open pull requests I created in encode/django-rest-framework.",
+  "start_url": "https://github.com/encode/django-rest-framework/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

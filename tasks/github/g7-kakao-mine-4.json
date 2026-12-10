@@ -1,0 +1,10 @@
+{
+  "instruction": "Show the pull requests in kakao/actionbase where my review was requested and I haven't reviewed yet.",
+  "start_url": "https://github.com/kakao/actionbase/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

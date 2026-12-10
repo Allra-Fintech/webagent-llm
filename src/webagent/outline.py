@@ -12,7 +12,7 @@ from functools import lru_cache
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
-VERSION = 5  # bump whenever rendering changes what the model sees
+VERSION = 6  # bump whenever rendering changes what the model sees
 INTERACTIVE = {"link", "button", "textbox", "searchbox", "combobox", "checkbox", "radio",
                "switch", "tab", "menuitem", "option", "spinbutton", "slider"}
 FILLABLE = {"textbox", "searchbox", "combobox", "spinbutton"}
@@ -232,8 +232,34 @@ def outline_lines(snapshot, url, rules):
     return [line for block in outline_blocks(snapshot, url, rules) for line in block]
 
 
+SIGN_IN = re.compile(r"(sign|log) ?in", re.I)
+
+
+def _sign_in_link(node):
+    if node["role"] in ("link", "button") and node["ref"] and SIGN_IN.fullmatch(node["name"].strip()):
+        return node
+    return next((found for child in node["children"] for found in [_sign_in_link(child)] if found), None)
+
+
+def session_lines(snapshot, url, rules):
+    """A signed-out page's header "Sign in" link, which the ``main`` scope hides: "# Not signed in" plus the
+    link. Logged out, GitHub answers ``review-requested:@me`` with "Open (0)", so the model has to see
+    that it is not signed in to ask the user to sign in instead of answering "none"."""
+    tree = parse(snapshot["aria"] if isinstance(snapshot, dict) else snapshot)
+    scope = rules.get("scope") and _find(tree, rules["scope"])
+    banner = _find(tree, "banner")
+    link = scope and banner and _sign_in_link(banner)
+    if not link:
+        return []
+    out = []
+    _lines(link, dict(rules, drop_name=[], drop_url=[]), url, out)
+    return ["# Not signed in"] + [line for _, line in out]
+
+
 def render(snapshot, window=0):
-    """Return the model-facing observation for one window of the outline."""
+    """Return the model-facing observation for one window of the outline.
+
+    Session lines sit above every window and outside its size budget, so they never move window breaks."""
     rules = rules_for(snapshot["url"])
     chunks, current, size = [], [], 0
     for block in outline_blocks(snapshot, snapshot["url"], rules):
@@ -247,7 +273,8 @@ def render(snapshot, window=0):
     window = max(0, min(window, len(chunks) - 1))
     above = sum(len(c) for c in chunks[:window])
     below = sum(len(c) for c in chunks[window+1:])
-    body = ([f"… {above} lines above (scroll up)"] if above else []) + chunks[window] + \
+    body = session_lines(snapshot, snapshot["url"], rules) + \
+           ([f"… {above} lines above (scroll up)"] if above else []) + chunks[window] + \
            ([f"… {below} more lines below (scroll down)"] if below else [])
     return {"url": snapshot["url"], "text": "\n".join(body), "window": window, "windows": len(chunks)}
 

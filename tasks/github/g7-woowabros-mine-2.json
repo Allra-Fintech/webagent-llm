@@ -1,0 +1,10 @@
+{
+  "instruction": "Which issues in woowabros/OrderRelaySampleCode are assigned to me?",
+  "start_url": "https://github.com/woowabros/OrderRelaySampleCode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

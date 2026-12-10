@@ -1,0 +1,10 @@
+{
+  "instruction": "Which issues in withastro/storefront are assigned to me?",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

@@ -1,0 +1,10 @@
+{
+  "instruction": "Did anyone mention me in psf/requests recently?",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

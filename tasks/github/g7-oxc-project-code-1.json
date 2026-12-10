@@ -1,0 +1,10 @@
+{
+  "instruction": "Search the code of oxc-project/oxc-zed for deprecated and list the matching files.",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

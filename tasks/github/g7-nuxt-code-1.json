@@ -1,0 +1,10 @@
+{
+  "instruction": "Find files in nuxt/movies that contain version.",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

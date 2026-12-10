@@ -1,0 +1,10 @@
+{
+  "instruction": "Which repositories have I starred?",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

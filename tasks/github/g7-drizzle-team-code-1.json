@@ -1,0 +1,10 @@
+{
+  "instruction": "Find files in drizzle-team/drizzle-orm that contain deprecated.",
+  "start_url": "https://github.com/drizzle-team",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

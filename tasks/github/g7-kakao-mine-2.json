@@ -1,0 +1,10 @@
+{
+  "instruction": "List the issues assigned to me across GitHub.",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

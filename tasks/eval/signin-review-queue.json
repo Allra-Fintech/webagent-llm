@@ -1,0 +1,11 @@
+{
+  "instruction": "Which pull requests in pallets/click are waiting for my review?",
+  "start_url": "https://github.com/pallets/click",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pallets",
+  "purpose": "signed out: finish blocked and ask the user to sign in (GitHub shows Open (0) for @me filters)",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

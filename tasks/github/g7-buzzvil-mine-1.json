@@ -1,0 +1,10 @@
+{
+  "instruction": "Open my GitHub profile settings.",
+  "start_url": "https://github.com/Buzzvil/buzzvil-ios-sdk/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

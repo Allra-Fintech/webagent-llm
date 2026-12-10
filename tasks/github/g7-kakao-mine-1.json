@@ -1,0 +1,10 @@
+{
+  "instruction": "Which pull requests in kakao/n2 are waiting for my review?",
+  "start_url": "https://github.com/kakao/n2/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

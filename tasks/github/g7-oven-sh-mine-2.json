@@ -1,0 +1,10 @@
+{
+  "instruction": "Which issues in oven-sh/awesome-bun are assigned to me?",
+  "start_url": "https://github.com/oven-sh/awesome-bun/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

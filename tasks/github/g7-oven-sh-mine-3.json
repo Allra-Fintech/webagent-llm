@@ -1,0 +1,10 @@
+{
+  "instruction": "Which pull requests in oven-sh wait for my review?",
+  "start_url": "https://github.com/oven-sh/bun/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

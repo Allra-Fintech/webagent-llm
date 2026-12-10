@@ -1,0 +1,10 @@
+{
+  "instruction": "Show my open pull requests.",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

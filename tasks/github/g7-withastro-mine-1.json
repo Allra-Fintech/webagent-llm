@@ -1,0 +1,10 @@
+{
+  "instruction": "Do I have unread notifications?",
+  "start_url": "https://github.com/withastro/compiler",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

@@ -1,0 +1,10 @@
+{
+  "instruction": "Find files in banksalad/awesome-banksalad that contain config.",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

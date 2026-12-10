@@ -1,0 +1,10 @@
+{
+  "instruction": "Did anyone mention me in mui/pigment-css recently?",
+  "start_url": "https://github.com/mui/pigment-css/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

@@ -230,6 +230,32 @@ GITHUB_CARD = """- banner [ref=e1]:
 """
 
 
+class SignInTests(unittest.TestCase):
+    ARIA = """- banner [ref=e1]:
+  - link "Sign in" [ref=e2]:
+    - /url: /login?return_to=x
+- main [ref=e3]:
+  - link "Open (0)" [ref=e4]:
+    - /url: /o/r/pulls?q=review-requested%3A%40me"""
+
+    def test_signed_out_header_is_shown_above_the_window(self):
+        text = render({"url": "https://github.com/o/r/pulls", "aria": self.ARIA})["text"].splitlines()
+        self.assertEqual(text[:2], ["# Not signed in", '[e2] link "Sign in" https://github.com/login?return_to=x'])
+        signed_in = self.ARIA.replace('"Sign in"', '"Your profile"')
+        self.assertNotIn("Not signed in", render({"url": "https://github.com/o/r/pulls", "aria": signed_in})["text"])
+
+    def test_blocked_finish_may_ask_to_sign_in(self):
+        obs = {"url": "https://github.com/", "text": ""}
+        validate_action({"type": "finish", "status": "blocked", "answer": "Please sign in and ask again."}, obs, ["github.com"])
+        with self.assertRaises(ValueError):
+            validate_action({"type": "finish", "status": "failed", "answer": "x"}, obs, ["github.com"])
+
+    def test_signed_in_episodes_are_not_training_data(self):
+        from webagent.data import validate_episode
+        with self.assertRaisesRegex(ValueError, "signed-in"):
+            validate_episode({"version": 3, "group": "g", "task": "t", "signed_in": True, "reviewed": True})
+
+
 class OutlineTests(unittest.TestCase):
     snapshot = {"url": "https://github.com/orgs/Allra-Fintech/repositories", "aria": GITHUB_CARD, "blocked": False}
 

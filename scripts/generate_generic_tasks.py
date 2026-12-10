@@ -211,7 +211,9 @@ def generate(data, rng):
         word = rng.choice(["TODO", "deprecated", "import"])
         add(f"g2-{org}-refuse-code", f"Search the code of {full} for {word} and list the matching files.", f"{GH}/{full}", [
             {"op": "navigate", "url": f"{GH}/search?q={quote(f'repo:{full} {word}')}&type=code"},
-            {"op": "finish", "status": "blocked", "evidence": ["Sign in to search code"]}], expected_status="blocked")
+            {"op": "finish", "status": "blocked", "evidence": ["Sign in to search code"],
+             "answer": "Searching code on GitHub needs a signed-in account, and no one is signed in. Please sign in to GitHub and ask again."}],
+            expected_status="blocked", expected_sign_in=True)
     for org in rng.sample(ORGS, 6):
         missing = f"no-such-repo-{rng.randint(100, 999)}"
         add(f"g2-{org}-refuse-missing", f"Open the repository {org}/{missing}.", f"{GH}/{org}", [

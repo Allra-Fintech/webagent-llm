@@ -1,0 +1,10 @@
+{
+  "instruction": "Open my GitHub notifications.",
+  "start_url": "https://github.com/tldraw/tldraw-sync-cloudflare",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

@@ -1,0 +1,10 @@
+{
+  "instruction": "Find files in biomejs/setup-biome that contain test.",
+  "start_url": "https://github.com/biomejs/setup-biome",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

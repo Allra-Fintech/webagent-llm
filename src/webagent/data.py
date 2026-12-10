@@ -15,6 +15,8 @@ def validate_episode(episode):
     """
     if episode.get("version") not in (2, 3) or not episode.get("group") or not episode.get("task"):
         raise ValueError("Missing episode version 2/3, group or task")
+    if episode.get("signed_in"):
+        raise ValueError("Episodes recorded with a signed-in session are never training data")
     # A reviewed refusal (finish blocked/failed where that is the right answer) is training data too.
     if not episode.get("reviewed") or episode.get("status") not in ("complete", "blocked", "failed"):
         raise ValueError("Training requires human-reviewed finished episodes")
@@ -58,7 +60,7 @@ def validate_episode(episode):
 # from checkpoint-1798 (25/27). One in HOLDOUT_EVERY use-case episodes (by file name) moves to
 # validation. They share organizations with training, so validation only ranks checkpoints;
 # tasks/eval stays the honest check.
-HOLDOUT_PREFIXES = ("g3-", "g3b-", "g4-", "g5-", "g6-")
+HOLDOUT_PREFIXES = ("g3-", "g3b-", "g4-", "g5-", "g6-", "g7-")
 HOLDOUT_EVERY = 40
 
 

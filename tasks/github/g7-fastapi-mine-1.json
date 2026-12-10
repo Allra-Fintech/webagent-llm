@@ -1,0 +1,10 @@
+{
+  "instruction": "Did anyone mention me in fastapi/asyncer recently?",
+  "start_url": "https://github.com/fastapi/asyncer/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

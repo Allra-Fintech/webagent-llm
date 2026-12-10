@@ -1,0 +1,10 @@
+{
+  "instruction": "Which pull requests in banksalad wait for my review?",
+  "start_url": "https://github.com/banksalad/K-Format/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

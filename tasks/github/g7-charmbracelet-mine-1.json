@@ -1,0 +1,10 @@
+{
+  "instruction": "Did anyone mention me in charmbracelet/crush recently?",
+  "start_url": "https://github.com/charmbracelet/crush/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

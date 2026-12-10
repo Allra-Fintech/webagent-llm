@@ -1,0 +1,10 @@
+{
+  "instruction": "Which issues in nuxt/awesome are assigned to me?",
+  "start_url": "https://github.com/nuxt/awesome/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

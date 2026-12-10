@@ -1,0 +1,10 @@
+{
+  "instruction": "Open my GitHub notifications.",
+  "start_url": "https://github.com/hyperconnect/TC-ResNet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

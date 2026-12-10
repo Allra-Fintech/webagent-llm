@@ -1,0 +1,10 @@
+{
+  "instruction": "Open my GitHub profile settings.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

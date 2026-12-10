@@ -1,0 +1,10 @@
+{
+  "instruction": "Show the pull requests in drizzle-team/drizzle-orm-docs where my review was requested and I haven't reviewed yet.",
+  "start_url": "https://github.com/drizzle-team/drizzle-orm-docs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

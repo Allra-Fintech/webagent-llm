@@ -1,0 +1,10 @@
+{
+  "instruction": "Where is version used in jazzband/tablib's code?",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

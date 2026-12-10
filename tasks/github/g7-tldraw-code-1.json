@@ -1,0 +1,10 @@
+{
+  "instruction": "Where is logger used in tldraw/signia's code?",
+  "start_url": "https://github.com/tldraw/signia",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

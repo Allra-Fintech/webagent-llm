@@ -1,16 +1,29 @@
 """Playwright adapter returning raw ARIA snapshots; IDs are Playwright aria refs."""
+import os
+from pathlib import Path
+
 from .contracts import allowed_url
+
+# Signed-in sessions (cookies) stay on this machine, outside the repository, readable by the user only.
+DEFAULT_SESSION = Path.home() / ".config" / "webagent" / "github-session.json"
 
 
 class Browser:
-    def __init__(self, domains, headed=False):
-        self.domains, self.headed = domains, headed
+    """``session``: a Playwright storage-state file written by ``webagent login``; the agent then reads
+    pages as that user (still read-only: every non-GET request is aborted)."""
+
+    def __init__(self, domains, headed=False, session=None):
+        self.domains, self.headed, self.session = domains, headed, session
+        self.signing_in = False  # only while a person signs in through ``login``
 
     def __enter__(self):
         from playwright.sync_api import sync_playwright
         self.pw = sync_playwright().start()
         self.browser = self.pw.chromium.launch(headless=not self.headed)
-        self.context = self.browser.new_context(service_workers="block")
+        state = str(self.session) if self.session and Path(self.session).exists() else None
+        if self.session and not state:
+            raise ValueError(f"No saved session at {self.session}: run `webagent login` first")
+        self.context = self.browser.new_context(service_workers="block", storage_state=state)
         self.context.route("**/*", self._route)
         self.page = self.context.new_page()
         self.page.on("response", self._response)
@@ -24,6 +37,8 @@ class Browser:
 
     def _route(self, route):
         request = route.request
+        if self.signing_in:  # the person drives the sign-in form (POST, 2FA, passkeys); the model is not running
+            return route.continue_()
         # Read-only: nothing that could change state leaves the browser, whatever the model clicks.
         if request.method not in ("GET", "HEAD", "OPTIONS"):
             self.blocked_writes = getattr(self, "blocked_writes", 0) + 1
@@ -33,6 +48,24 @@ class Browser:
             route.abort()
         else:
             route.continue_()
+
+    def login(self, url, path, done=input):
+        """Let a person sign in (headed browser), then save the session to ``path`` (mode 600)."""
+        if not self.headed:
+            raise ValueError("Signing in needs a visible browser")
+        self.signing_in = True
+        try:
+            self.page.goto(url, wait_until="domcontentloaded")
+            done("Sign in in the browser window, then press Enter here: ")
+        finally:
+            self.signing_in = False
+        path = Path(path)
+        path.parent.mkdir(parents=True, exist_ok=True, mode=0o700)
+        fd = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+        os.close(fd)
+        self.context.storage_state(path=str(path))
+        os.chmod(path, 0o600)
+        return path
 
     def __exit__(self, *exc):
         self.browser.close()
@@ -84,6 +117,8 @@ class Browser:
             self.page.wait_for_load_state("domcontentloaded")
         elif kind == "fill":
             target = self._target(action["target_id"])
+            if target.evaluate("e => (e.type || '').toLowerCase() === 'password'"):
+                raise ValueError("The agent never types into password fields")  # aria-hidden does not hide them
             target.fill(action["text"])
             if action["submit"]:
                 target.press("Enter")

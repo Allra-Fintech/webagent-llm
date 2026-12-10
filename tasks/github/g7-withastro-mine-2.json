@@ -1,0 +1,10 @@
+{
+  "instruction": "Show the pull requests in withastro/starlight where my review was requested and I haven't reviewed yet.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

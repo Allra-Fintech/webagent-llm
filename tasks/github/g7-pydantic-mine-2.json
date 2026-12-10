@@ -1,0 +1,10 @@
+{
+  "instruction": "Which issues in pydantic/monty are assigned to me?",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

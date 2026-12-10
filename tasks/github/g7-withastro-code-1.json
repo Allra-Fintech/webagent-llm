@@ -1,0 +1,10 @@
+{
+  "instruction": "Where is logger used in withastro/astro's code?",
+  "start_url": "https://github.com/withastro/astro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

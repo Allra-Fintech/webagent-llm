@@ -1,0 +1,10 @@
+{
+  "instruction": "Open my GitHub profile settings.",
+  "start_url": "https://github.com/sveltejs/svelte-devtools/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

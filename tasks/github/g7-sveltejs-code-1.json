@@ -1,0 +1,10 @@
+{
+  "instruction": "Where is logger used in sveltejs/devalue's code?",
+  "start_url": "https://github.com/sveltejs/devalue",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

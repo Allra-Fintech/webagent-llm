@@ -1,0 +1,10 @@
+{
+  "instruction": "List the open pull requests I created in trpc/trpc.",
+  "start_url": "https://github.com/trpc/trpc/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

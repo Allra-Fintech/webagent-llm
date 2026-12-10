@@ -1,0 +1,10 @@
+{
+  "instruction": "Show my open pull requests.",
+  "start_url": "https://github.com/toss/technical-writing/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

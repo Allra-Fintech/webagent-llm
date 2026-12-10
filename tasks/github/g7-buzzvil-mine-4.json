@@ -1,0 +1,10 @@
+{
+  "instruction": "Show the pull requests in Buzzvil/Specs where my review was requested and I haven't reviewed yet.",
+  "start_url": "https://github.com/Buzzvil/Specs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

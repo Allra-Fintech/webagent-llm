@@ -1,0 +1,10 @@
+{
+  "instruction": "Open my GitHub notifications.",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

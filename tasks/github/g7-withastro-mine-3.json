@@ -1,0 +1,10 @@
+{
+  "instruction": "List the issues assigned to me across GitHub.",
+  "start_url": "https://github.com/withastro/storefront/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

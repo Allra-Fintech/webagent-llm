@@ -1,0 +1,10 @@
+{
+  "instruction": "Which pull requests in biomejs wait for my review?",
+  "start_url": "https://github.com/biomejs/setup-biome/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

@@ -1,0 +1,10 @@
+{
+  "instruction": "Which issues in psf/requests are assigned to me?",
+  "start_url": "https://github.com/psf/requests",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

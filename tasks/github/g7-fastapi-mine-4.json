@@ -1,0 +1,10 @@
+{
+  "instruction": "Show the pull requests in fastapi/sqlmodel where my review was requested and I haven't reviewed yet.",
+  "start_url": "https://github.com/fastapi/sqlmodel/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

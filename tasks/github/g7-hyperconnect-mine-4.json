@@ -1,0 +1,10 @@
+{
+  "instruction": "Do I have unread notifications?",
+  "start_url": "https://github.com/hyperconnect/LADE/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

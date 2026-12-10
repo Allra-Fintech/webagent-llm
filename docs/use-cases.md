@@ -91,6 +91,30 @@ the file tree (basenames), so the answer never reads diff rows.
 - Demos: `scripts/generate_uc7_tasks.py` (g6-*: two files and one recent commit per repository, six
   repositories per training organization). Eval: `tasks/eval/uc7-*.json` (5 file, 2 SHA).
 
+## Asking the user to sign in
+
+Decided 2026-12-10: when reading needs an account, the agent still refuses (`finish blocked`), but its answer
+asks the user to sign in and ask again. The agent never types into a sign-in form; the person signs in.
+
+- **Seeing the session.** The outline is scoped to `main`, so the header's "Sign in" link was invisible, and
+  signed out GitHub answers `review-requested:@me` with "Open (0)": the agent would have said "nothing waits
+  for your review". `outline.session_lines` (outline VERSION 6) puts `# Not signed in` and that link above every
+  window, outside the window budget (window breaks do not move, so old steps re-render unchanged).
+- **Contract.** `finish` may carry `answer` when `blocked` (before: `complete` only). The system prompt says
+  which requests need an account (own PRs, review requests, notifications, settings, code search, a sign-in page).
+- **Signing in.** `webagent login` opens a visible browser at github.com/login; the person signs in (the
+  read-only network block is lifted only while they do) and the cookies are saved to
+  `~/.config/webagent/github-session.json` (mode 600, outside the repository). `webagent run --session`,
+  `scripts/eval_tasks.py --session` (runs only tasks with `needs_session`) and `scripts/interactive.py` (uses
+  the file when present; after a sign-in request it offers to sign in in its window and rerun) read as that user.
+  Pages are still read-only. The browser refuses to type into any password input (aria-hidden did not hide the
+  login page's password box from the snapshot).
+- **Training stays public.** Episodes run with a session are marked `signed_in` and `data build` refuses them.
+  Demos: `scripts/generate_signin_tasks.py` (g7-*: 92 "my …" requests that finish at once on the
+  `# Not signed in` header, 23 code searches that finish on the "Sign in to search code" wall); the six g2
+  code-search refusals now ask to sign in too. Eval: `tasks/eval/signin-*.json` (4) and `refuse-code-search`,
+  judged by status plus a sign-in request in the answer (`expected_sign_in`).
+
 ## Status
 
 | Version | Date | UC1 | UC3 | UC8 | UC2 | UC4 | Existing 27 | Notes |

@@ -1,0 +1,10 @@
+{
+  "instruction": "Which pull requests in woowabros wait for my review?",
+  "start_url": "https://github.com/woowabros/nestjs-library-config/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

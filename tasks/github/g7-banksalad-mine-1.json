@@ -1,0 +1,10 @@
+{
+  "instruction": "Which issues in banksalad/rrn are assigned to me?",
+  "start_url": "https://github.com/banksalad/rrn/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_status": "blocked",
+  "expected_sign_in": true
+}

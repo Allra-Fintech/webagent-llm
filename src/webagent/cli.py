@@ -18,6 +18,11 @@ def main():
         if name == "run":
             p.add_argument("--endpoint", default="http://localhost:8080/v1/chat/completions")
             p.add_argument("--model", default="local")
+            p.add_argument("--session", nargs="?", const="default",
+                           help="read as the signed-in user saved by `webagent login` (episode is never training data)")
+    p = sub.add_parser("login", help="Sign in by hand in a visible browser and save the session for --session")
+    p.add_argument("--url", default="https://github.com/login")
+    p.add_argument("--session", help="where to save it (default ~/.config/webagent/github-session.json)")
     p = sub.add_parser("data")
     p.add_argument("operation", choices=["validate", "build"])
     p.add_argument("--source", default="data/episodes")
@@ -52,17 +57,28 @@ def main():
             from .browser import Browser
             task = json.loads(Path(args.task).read_text())
             policy = GuidedRecorder() if args.command == "record" else HTTPPolicy(args.endpoint, args.model)
-            with Browser(task["domains"], args.headed) as browser:
+            from .browser import DEFAULT_SESSION
+            session = getattr(args, "session", None)
+            session = DEFAULT_SESSION if session == "default" else session
+            with Browser(task["domains"], args.headed, session) as browser:
                 browser.open(task["start_url"])
                 episode = run(browser, policy, task["instruction"], task["domains"], args.max_steps, task["group"],
                               task.get("record_type"))
             episode["task_file"] = args.task
+            if session:
+                episode["signed_in"] = True  # data build refuses it: signed-in pages never become training data
             if args.command == "run":
                 episode["inference"] = {"endpoint": args.endpoint, "model": args.model}
             save_episode(episode, args.output)
             print(json.dumps({"status": episode["status"], "records": len(episode["records"]), "output": args.output}))
             if episode["status"] != "complete":
                 raise SystemExit(1)
+        elif args.command == "login":
+            from .browser import DEFAULT_SESSION, Browser
+            from urllib.parse import urlsplit
+            with Browser([urlsplit(args.url).hostname], headed=True) as browser:
+                path = browser.login(args.url, args.session or DEFAULT_SESSION)
+            print(f"Session saved to {path} (keep it private; delete it to sign out)")
         elif args.command == "data":
             from .data import build, validate_episode
             from .legacy import upgrade
