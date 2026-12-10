@@ -9,6 +9,11 @@
   "record_type": "release",
   "expected": [
     {
+      "tag": "plugin-legacy@8.2.5",
+      "title": "plugin-legacy@8.2.5",
+      "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.5"
+    },
+    {
       "tag": "v8.4.2",
       "title": "v8.4.2",
       "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2"
@@ -52,11 +57,7 @@
       "tag": "v8.2.6",
       "title": "v8.2.6",
       "url": "https://github.com/vitejs/vite/releases/tag/v8.2.6"
-    },
-    {
-      "tag": "v8.2.5",
-      "title": "v8.2.5",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.2.5"
     }
-  ]
+  ],
+  "note": "first page of releases as of 2026-12-10 (volatile: regenerate when vitejs/vite publishes a release)"
 }
