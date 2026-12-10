@@ -1,0 +1,12 @@
+{
+  "instruction": "I think src/routes/__root.tsx in trpc/examples-tanstack-start-sse-chat just broke. What was the last commit to it?",
+  "start_url": "https://github.com/trpc/examples-tanstack-start-sse-chat",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_commit": {
+    "repo": "trpc/examples-tanstack-start-sse-chat",
+    "path": "src/routes/__root.tsx"
+  }
+}

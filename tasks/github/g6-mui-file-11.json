@@ -1,0 +1,12 @@
+{
+  "instruction": "What was the most recent change to README.md in mui/mui-design-kits?",
+  "start_url": "https://github.com/mui/mui-design-kits/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_commit": {
+    "repo": "mui/mui-design-kits",
+    "path": "README.md"
+  }
+}

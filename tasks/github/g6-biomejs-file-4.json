@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed docs/src/components/patterns/list.tsx in biomejs/gritql? What did it change?",
+  "start_url": "https://github.com/biomejs/gritql/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_commit": {
+    "repo": "biomejs/gritql",
+    "path": "docs/src/components/patterns/list.tsx"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified .github/workflows/test.yml in jazzband/django-silk and summarize it.",
+  "start_url": "https://github.com/jazzband/django-silk",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_commit": {
+    "repo": "jazzband/django-silk",
+    "path": ".github/workflows/test.yml"
+  }
+}

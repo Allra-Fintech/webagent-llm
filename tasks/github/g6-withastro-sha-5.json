@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did withastro/storefront commit bf7c3e5 change? Link the commit.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_commit": {
+    "repo": "withastro/storefront",
+    "sha": "bf7c3e5"
+  }
+}

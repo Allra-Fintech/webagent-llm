@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified frontend/package.json in fastapi/full-stack-fastapi-template and summarize it.",
+  "start_url": "https://github.com/fastapi/full-stack-fastapi-template/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_commit": {
+    "repo": "fastapi/full-stack-fastapi-template",
+    "path": "frontend/package.json"
+  }
+}

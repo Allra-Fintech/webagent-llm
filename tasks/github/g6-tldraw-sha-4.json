@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit 0152e63 of tldraw/tldraw-office?",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_commit": {
+    "repo": "tldraw/tldraw-office",
+    "sha": "0152e63"
+  }
+}

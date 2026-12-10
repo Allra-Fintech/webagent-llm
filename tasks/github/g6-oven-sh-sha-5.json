@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did oven-sh/bun-releases-for-updater commit 8020be1 change? Link the commit.",
+  "start_url": "https://github.com/oven-sh/bun-releases-for-updater",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_commit": {
+    "repo": "oven-sh/bun-releases-for-updater",
+    "sha": "8020be1"
+  }
+}

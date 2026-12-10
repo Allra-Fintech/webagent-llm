@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit 536ba78 of jazzband/django-two-factor-auth?",
+  "start_url": "https://github.com/jazzband/django-two-factor-auth",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_commit": {
+    "repo": "jazzband/django-two-factor-auth",
+    "sha": "536ba78"
+  }
+}

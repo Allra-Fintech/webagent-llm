@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit a9e7823 in pydantic/logfire.",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_commit": {
+    "repo": "pydantic/logfire",
+    "sha": "a9e7823"
+  }
+}

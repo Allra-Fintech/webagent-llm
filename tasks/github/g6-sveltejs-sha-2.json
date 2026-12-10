@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit 9112d2f in sveltejs/kit.",
+  "start_url": "https://github.com/sveltejs/kit",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_commit": {
+    "repo": "sveltejs/kit",
+    "sha": "9112d2f"
+  }
+}

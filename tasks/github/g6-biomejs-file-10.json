@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched package.json in biomejs/setup-biome, and in which commit? Link it.",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_commit": {
+    "repo": "biomejs/setup-biome",
+    "path": "package.json"
+  }
+}

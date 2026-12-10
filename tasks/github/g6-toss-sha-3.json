@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit 25da510 of toss/es-hangul?",
+  "start_url": "https://github.com/toss/es-hangul",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_commit": {
+    "repo": "toss/es-hangul",
+    "sha": "25da510"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed .github/workflows/coverage.yml in charmbracelet/glow? What did it change?",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_commit": {
+    "repo": "charmbracelet/glow",
+    "path": ".github/workflows/coverage.yml"
+  }
+}

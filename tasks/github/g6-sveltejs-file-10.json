@@ -1,0 +1,12 @@
+{
+  "instruction": "I think test/autoProcess/autoProcess.test.ts in sveltejs/svelte-preprocess just broke. What was the last commit to it?",
+  "start_url": "https://github.com/sveltejs/svelte-preprocess/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_commit": {
+    "repo": "sveltejs/svelte-preprocess",
+    "path": "test/autoProcess/autoProcess.test.ts"
+  }
+}

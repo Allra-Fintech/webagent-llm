@@ -1,0 +1,12 @@
+{
+  "instruction": "What was the most recent change to .pre-commit-config.yaml in jazzband/tablib?",
+  "start_url": "https://github.com/jazzband/tablib",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_commit": {
+    "repo": "jazzband/tablib",
+    "path": ".pre-commit-config.yaml"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed README.md in biomejs/setup-biome? What did it change?",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_commit": {
+    "repo": "biomejs/setup-biome",
+    "path": "README.md"
+  }
+}

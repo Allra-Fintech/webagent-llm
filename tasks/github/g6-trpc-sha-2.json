@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit ba1e73d in trpc/examples-next-prisma-starter.",
+  "start_url": "https://github.com/trpc/examples-next-prisma-starter",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_commit": {
+    "repo": "trpc/examples-next-prisma-starter",
+    "sha": "ba1e73d"
+  }
+}

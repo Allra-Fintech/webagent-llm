@@ -1,0 +1,13 @@
+{
+  "instruction": "What changed in commit e84b453 of python-poetry/poetry-core?",
+  "start_url": "https://github.com/python-poetry/poetry-core",
+  "domains": [
+    "github.com"
+  ],
+  "group": "python-poetry",
+  "purpose": "UC7 regression hunt: open the commit; answer with SHA, title, URL, counts and files",
+  "expected_commit": {
+    "repo": "python-poetry/poetry-core",
+    "sha": "e84b453"
+  }
+}

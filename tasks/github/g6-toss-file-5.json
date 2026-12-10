@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified package.json in toss/es-hangul and summarize it.",
+  "start_url": "https://github.com/toss/es-hangul",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_commit": {
+    "repo": "toss/es-hangul",
+    "path": "package.json"
+  }
+}

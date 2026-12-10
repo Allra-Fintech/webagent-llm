@@ -1,0 +1,12 @@
+{
+  "instruction": "I think README.md in hyperconnect/TC-ResNet just broke. What was the last commit to it?",
+  "start_url": "https://github.com/hyperconnect/TC-ResNet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_commit": {
+    "repo": "hyperconnect/TC-ResNet",
+    "path": "README.md"
+  }
+}

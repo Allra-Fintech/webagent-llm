@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched packages/CHANGELOG.md in toss/overlay-kit, and in which commit? Link it.",
+  "start_url": "https://github.com/toss/overlay-kit/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_commit": {
+    "repo": "toss/overlay-kit",
+    "path": "packages/CHANGELOG.md"
+  }
+}

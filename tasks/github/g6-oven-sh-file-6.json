@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified Formula/bun.rb in oven-sh/homebrew-bun and summarize it.",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_commit": {
+    "repo": "oven-sh/homebrew-bun",
+    "path": "Formula/bun.rb"
+  }
+}

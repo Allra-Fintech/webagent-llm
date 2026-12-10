@@ -58,7 +58,7 @@ def validate_episode(episode):
 # from checkpoint-1798 (25/27). One in HOLDOUT_EVERY use-case episodes (by file name) moves to
 # validation. They share organizations with training, so validation only ranks checkpoints;
 # tasks/eval stays the honest check.
-HOLDOUT_PREFIXES = ("g3-", "g3b-", "g4-", "g5-")
+HOLDOUT_PREFIXES = ("g3-", "g3b-", "g4-", "g5-", "g6-")
 HOLDOUT_EVERY = 40
 
 

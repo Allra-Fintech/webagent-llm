@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit b0e21b1 in trpc/trpc.",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_commit": {
+    "repo": "trpc/trpc",
+    "sha": "b0e21b1"
+  }
+}

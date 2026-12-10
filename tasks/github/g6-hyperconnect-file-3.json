@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed readme.md in hyperconnect/MMNet? What did it change?",
+  "start_url": "https://github.com/hyperconnect/MMNet/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_commit": {
+    "repo": "hyperconnect/MMNet",
+    "path": "readme.md"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed package.json in honojs/examples? What did it change?",
+  "start_url": "https://github.com/honojs/examples/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_commit": {
+    "repo": "honojs/examples",
+    "path": "package.json"
+  }
+}

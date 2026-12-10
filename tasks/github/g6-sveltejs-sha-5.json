@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did sveltejs/svelte-preprocess commit 4d18c67 change? Link the commit.",
+  "start_url": "https://github.com/sveltejs/svelte-preprocess",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_commit": {
+    "repo": "sveltejs/svelte-preprocess",
+    "sha": "4d18c67"
+  }
+}

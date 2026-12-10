@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed .github/workflows/waffle-factory.yml in withastro/flue? What did it change?",
+  "start_url": "https://github.com/withastro/flue/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_commit": {
+    "repo": "withastro/flue",
+    "path": ".github/workflows/waffle-factory.yml"
+  }
+}

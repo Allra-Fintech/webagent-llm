@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed src/server/trpc/routers/index.ts in trpc/examples-kitchen-sink? What did it change?",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_commit": {
+    "repo": "trpc/examples-kitchen-sink",
+    "path": "src/server/trpc/routers/index.ts"
+  }
+}

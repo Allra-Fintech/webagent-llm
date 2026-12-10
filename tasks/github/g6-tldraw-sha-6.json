@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did tldraw/tldraw-sync-cloudflare commit 71f3274 change? Link the commit.",
+  "start_url": "https://github.com/tldraw/tldraw-sync-cloudflare",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_commit": {
+    "repo": "tldraw/tldraw-sync-cloudflare",
+    "sha": "71f3274"
+  }
+}

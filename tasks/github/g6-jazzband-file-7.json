@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched .pre-commit-config.yaml in jazzband/django-redis, and in which commit? Link it.",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_commit": {
+    "repo": "jazzband/django-redis",
+    "path": ".pre-commit-config.yaml"
+  }
+}

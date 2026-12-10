@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified docs/index.html in hyperconnect/MarioNETte and summarize it.",
+  "start_url": "https://github.com/hyperconnect/MarioNETte/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_commit": {
+    "repo": "hyperconnect/MarioNETte",
+    "path": "docs/index.html"
+  }
+}

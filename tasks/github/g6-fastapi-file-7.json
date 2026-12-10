@@ -1,0 +1,12 @@
+{
+  "instruction": "What was the most recent change to scripts/prepare_release.py in fastapi/sqlmodel?",
+  "start_url": "https://github.com/fastapi/sqlmodel/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_commit": {
+    "repo": "fastapi/sqlmodel",
+    "path": "scripts/prepare_release.py"
+  }
+}

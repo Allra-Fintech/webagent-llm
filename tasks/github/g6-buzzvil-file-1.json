@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified recovergoroutine/recovergoroutine.go in Buzzvil/recovergoroutine and summarize it.",
+  "start_url": "https://github.com/Buzzvil/recovergoroutine/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_commit": {
+    "repo": "Buzzvil/recovergoroutine",
+    "path": "recovergoroutine/recovergoroutine.go"
+  }
+}

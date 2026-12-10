@@ -1,0 +1,12 @@
+{
+  "instruction": "I think tests/otel_integrations/test_openai_agents.py in pydantic/logfire just broke. What was the last commit to it?",
+  "start_url": "https://github.com/pydantic/logfire",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_commit": {
+    "repo": "pydantic/logfire",
+    "path": "tests/otel_integrations/test_openai_agents.py"
+  }
+}

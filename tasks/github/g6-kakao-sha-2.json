@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit 68a8f1b in kakao/n2.",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_commit": {
+    "repo": "kakao/n2",
+    "sha": "68a8f1b"
+  }
+}

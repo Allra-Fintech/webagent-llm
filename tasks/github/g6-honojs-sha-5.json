@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit 4b885d3 of honojs/node-server?",
+  "start_url": "https://github.com/honojs/node-server",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_commit": {
+    "repo": "honojs/node-server",
+    "sha": "4b885d3"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "What was the most recent change to LICENSE in woowabros/tomcat-jdbc-pool-sql-caller-info-comment?",
+  "start_url": "https://github.com/woowabros/tomcat-jdbc-pool-sql-caller-info-comment",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_commit": {
+    "repo": "woowabros/tomcat-jdbc-pool-sql-caller-info-comment",
+    "path": "LICENSE"
+  }
+}

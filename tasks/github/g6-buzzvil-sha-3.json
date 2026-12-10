@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit 6def9b1 of Buzzvil/buzzvil-python-styleguide?",
+  "start_url": "https://github.com/buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_commit": {
+    "repo": "Buzzvil/buzzvil-python-styleguide",
+    "sha": "6def9b1"
+  }
+}

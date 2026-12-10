@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit 3af2447 of psf/cachecontrol?",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_commit": {
+    "repo": "psf/cachecontrol",
+    "sha": "3af2447"
+  }
+}

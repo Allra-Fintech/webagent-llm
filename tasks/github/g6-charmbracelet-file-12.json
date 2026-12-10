@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed table/testdata/TestContentWrapping_WithMargins/MissingRowContent.golden in charmbracelet/lipgloss? What did it change?",
+  "start_url": "https://github.com/charmbracelet/lipgloss/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_commit": {
+    "repo": "charmbracelet/lipgloss",
+    "path": "table/testdata/TestContentWrapping_WithMargins/MissingRowContent.golden"
+  }
+}

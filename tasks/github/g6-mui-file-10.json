@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched packages/mui-material/src/useAutocomplete/useAutocomplete.js in mui/material-ui-docs, and in which commit? Link it.",
+  "start_url": "https://github.com/mui/material-ui-docs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_commit": {
+    "repo": "mui/material-ui-docs",
+    "path": "packages/mui-material/src/useAutocomplete/useAutocomplete.js"
+  }
+}

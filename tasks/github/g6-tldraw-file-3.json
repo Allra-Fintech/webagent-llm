@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed LICENSE in tldraw/make-real-starter? What did it change?",
+  "start_url": "https://github.com/tldraw/make-real-starter",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_commit": {
+    "repo": "tldraw/make-real-starter",
+    "path": "LICENSE"
+  }
+}

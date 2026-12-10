@@ -1,0 +1,12 @@
+{
+  "instruction": "I think packages/pigment-css-nextjs-plugin/package.json in mui/pigment-css just broke. What was the last commit to it?",
+  "start_url": "https://github.com/mui/pigment-css",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_commit": {
+    "repo": "mui/pigment-css",
+    "path": "packages/pigment-css-nextjs-plugin/package.json"
+  }
+}

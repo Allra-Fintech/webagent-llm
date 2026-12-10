@@ -1,0 +1,12 @@
+{
+  "instruction": "I think src/commands/agent-init/index.test.ts in honojs/cli just broke. What was the last commit to it?",
+  "start_url": "https://github.com/honojs/cli/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_commit": {
+    "repo": "honojs/cli",
+    "path": "src/commands/agent-init/index.test.ts"
+  }
+}

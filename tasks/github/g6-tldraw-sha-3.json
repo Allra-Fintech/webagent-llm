@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit 6c12689 in tldraw/signia.",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_commit": {
+    "repo": "tldraw/signia",
+    "sha": "6c12689"
+  }
+}

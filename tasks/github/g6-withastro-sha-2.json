@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did withastro/starlight commit 4baf28d change? Link the commit.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_commit": {
+    "repo": "withastro/starlight",
+    "sha": "4baf28d"
+  }
+}

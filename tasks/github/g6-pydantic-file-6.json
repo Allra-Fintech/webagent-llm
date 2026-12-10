@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed Makefile in pydantic/monty? What did it change?",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_commit": {
+    "repo": "pydantic/monty",
+    "path": "Makefile"
+  }
+}

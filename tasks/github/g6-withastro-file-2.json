@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified packages/integrations/node/src/serve-static.ts in withastro/astro and summarize it.",
+  "start_url": "https://github.com/withastro/astro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_commit": {
+    "repo": "withastro/astro",
+    "path": "packages/integrations/node/src/serve-static.ts"
+  }
+}

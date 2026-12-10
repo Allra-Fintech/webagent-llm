@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit 65fc78e in kakao/recoteam.",
+  "start_url": "https://github.com/kakao/recoteam",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_commit": {
+    "repo": "kakao/recoteam",
+    "sha": "65fc78e"
+  }
+}

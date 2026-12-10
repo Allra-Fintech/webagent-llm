@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit 858196d of sveltejs/svelte?",
+  "start_url": "https://github.com/sveltejs/svelte",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_commit": {
+    "repo": "sveltejs/svelte",
+    "sha": "858196d"
+  }
+}

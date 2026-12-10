@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit 3bbb551 of psf/black?",
+  "start_url": "https://github.com/psf/black",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_commit": {
+    "repo": "psf/black",
+    "sha": "3bbb551"
+  }
+}

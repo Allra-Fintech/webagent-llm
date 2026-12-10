@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did drizzle-team/brocli commit 14fe2f3 change? Link the commit.",
+  "start_url": "https://github.com/drizzle-team/brocli",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_commit": {
+    "repo": "drizzle-team/brocli",
+    "sha": "14fe2f3"
+  }
+}

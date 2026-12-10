@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched .github/workflows/no-response.yml in mui/mui-design-kits, and in which commit? Link it.",
+  "start_url": "https://github.com/mui/mui-design-kits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_commit": {
+    "repo": "mui/mui-design-kits",
+    "path": ".github/workflows/no-response.yml"
+  }
+}

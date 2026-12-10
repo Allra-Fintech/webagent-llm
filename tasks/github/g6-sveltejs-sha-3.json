@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit 4760e1a in sveltejs/devalue.",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_commit": {
+    "repo": "sveltejs/devalue",
+    "sha": "4760e1a"
+  }
+}

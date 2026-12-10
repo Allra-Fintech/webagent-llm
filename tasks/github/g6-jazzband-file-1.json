@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched silk/migrations/0009_alter_request_prof_file.py in jazzband/django-silk, and in which commit? Link it.",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_commit": {
+    "repo": "jazzband/django-silk",
+    "path": "silk/migrations/0009_alter_request_prof_file.py"
+  }
+}

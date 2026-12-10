@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified kformat/kproperty.py in banksalad/K-Format and summarize it.",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_commit": {
+    "repo": "banksalad/K-Format",
+    "path": "kformat/kproperty.py"
+  }
+}

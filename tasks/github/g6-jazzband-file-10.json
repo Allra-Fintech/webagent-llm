@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed .github/workflows/build.yml in jazzband/django-two-factor-auth? What did it change?",
+  "start_url": "https://github.com/jazzband/django-two-factor-auth/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_commit": {
+    "repo": "jazzband/django-two-factor-auth",
+    "path": ".github/workflows/build.yml"
+  }
+}

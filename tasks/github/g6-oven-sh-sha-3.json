@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit 22457c8 in oven-sh/setup-bun.",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_commit": {
+    "repo": "oven-sh/setup-bun",
+    "sha": "22457c8"
+  }
+}

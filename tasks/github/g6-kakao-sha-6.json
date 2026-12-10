@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit 403fd4a of kakao/actionbase?",
+  "start_url": "https://github.com/kakao/actionbase",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_commit": {
+    "repo": "kakao/actionbase",
+    "sha": "403fd4a"
+  }
+}

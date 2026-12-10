@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified tests/test_coercion.py in fastapi/typer and summarize it.",
+  "start_url": "https://github.com/fastapi/typer/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_commit": {
+    "repo": "fastapi/typer",
+    "path": "tests/test_coercion.py"
+  }
+}

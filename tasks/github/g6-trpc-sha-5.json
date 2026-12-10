@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did trpc/examples-kitchen-sink commit 7bca180 change? Link the commit.",
+  "start_url": "https://github.com/trpc/examples-kitchen-sink",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_commit": {
+    "repo": "trpc/examples-kitchen-sink",
+    "sha": "7bca180"
+  }
+}

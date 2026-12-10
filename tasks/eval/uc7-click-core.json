@@ -1,0 +1,13 @@
+{
+  "instruction": "Which commit last changed src/click/core.py in pallets/click? What did it change?",
+  "start_url": "https://github.com/pallets/click",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pallets",
+  "purpose": "UC7 regression hunt: open the file's history, then its latest commit; answer with SHA, title, URL, counts and files",
+  "expected_commit": {
+    "repo": "pallets/click",
+    "path": "src/click/core.py"
+  }
+}

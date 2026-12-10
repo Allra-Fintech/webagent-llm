@@ -1,0 +1,12 @@
+{
+  "instruction": "I think docs/images/marionette-icon.jpg in hyperconnect/MarioNETte just broke. What was the last commit to it?",
+  "start_url": "https://github.com/hyperconnect",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_commit": {
+    "repo": "hyperconnect/MarioNETte",
+    "path": "docs/images/marionette-icon.jpg"
+  }
+}

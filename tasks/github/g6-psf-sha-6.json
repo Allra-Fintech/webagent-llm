@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did psf/pypistats.org commit 21bedc6 change? Link the commit.",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_commit": {
+    "repo": "psf/pypistats.org",
+    "sha": "21bedc6"
+  }
+}

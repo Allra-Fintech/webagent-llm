@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified benchmarks/compare.py in kakao/n2 and summarize it.",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_commit": {
+    "repo": "kakao/n2",
+    "path": "benchmarks/compare.py"
+  }
+}

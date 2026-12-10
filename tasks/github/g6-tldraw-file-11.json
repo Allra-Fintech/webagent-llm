@@ -1,0 +1,12 @@
+{
+  "instruction": "I think package.json in tldraw/tldraw-sync-cloudflare just broke. What was the last commit to it?",
+  "start_url": "https://github.com/tldraw/tldraw-sync-cloudflare",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_commit": {
+    "repo": "tldraw/tldraw-sync-cloudflare",
+    "path": "package.json"
+  }
+}

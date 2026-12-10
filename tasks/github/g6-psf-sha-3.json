@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit 1786eb6 of psf/requests-html?",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_commit": {
+    "repo": "psf/requests-html",
+    "sha": "1786eb6"
+  }
+}

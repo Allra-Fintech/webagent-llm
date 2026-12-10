@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified playwright.config.ts in nuxt/nuxt and summarize it.",
+  "start_url": "https://github.com/nuxt/nuxt/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_commit": {
+    "repo": "nuxt/nuxt",
+    "path": "playwright.config.ts"
+  }
+}

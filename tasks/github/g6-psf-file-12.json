@@ -1,0 +1,12 @@
+{
+  "instruction": "What was the most recent change to requirements.txt in psf/pypistats.org?",
+  "start_url": "https://github.com/psf/pypistats.org/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_commit": {
+    "repo": "psf/pypistats.org",
+    "path": "requirements.txt"
+  }
+}

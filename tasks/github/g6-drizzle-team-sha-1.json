@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did drizzle-team/drizzle-orm commit 273c780 change? Link the commit.",
+  "start_url": "https://github.com/drizzle-team",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_commit": {
+    "repo": "drizzle-team/drizzle-orm",
+    "sha": "273c780"
+  }
+}

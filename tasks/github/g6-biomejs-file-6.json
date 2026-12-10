@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed .github/workflows/pull_request.yml in biomejs/biome-zed? What did it change?",
+  "start_url": "https://github.com/biomejs/biome-zed",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_commit": {
+    "repo": "biomejs/biome-zed",
+    "path": ".github/workflows/pull_request.yml"
+  }
+}

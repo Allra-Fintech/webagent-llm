@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed package.json in biomejs/biome-vscode? What did it change?",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_commit": {
+    "repo": "biomejs/biome-vscode",
+    "path": "package.json"
+  }
+}

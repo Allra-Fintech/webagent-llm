@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did biomejs/gritql commit 7a002b9 change? Link the commit.",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_commit": {
+    "repo": "biomejs/gritql",
+    "sha": "7a002b9"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "What was the most recent change to src/main/g8/build.sbt in banksalad/scala.g8?",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_commit": {
+    "repo": "banksalad/scala.g8",
+    "path": "src/main/g8/build.sbt"
+  }
+}

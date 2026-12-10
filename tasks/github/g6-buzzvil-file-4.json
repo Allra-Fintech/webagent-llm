@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified buzzvil-sdk-v6-ios/Podfile in Buzzvil/buzz-sdk-samples and summarize it.",
+  "start_url": "https://github.com/Buzzvil/buzz-sdk-samples",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_commit": {
+    "repo": "Buzzvil/buzz-sdk-samples",
+    "path": "buzzvil-sdk-v6-ios/Podfile"
+  }
+}

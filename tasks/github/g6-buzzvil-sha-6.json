@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit ecbb4f1 of Buzzvil/bibirab-campaign-report-260511?",
+  "start_url": "https://github.com/buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_commit": {
+    "repo": "Buzzvil/bibirab-campaign-report-260511",
+    "sha": "ecbb4f1"
+  }
+}

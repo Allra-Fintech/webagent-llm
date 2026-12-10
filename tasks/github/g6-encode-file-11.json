@@ -1,0 +1,12 @@
+{
+  "instruction": "What was the most recent change to docs/css/highlightjs-copy.min.css in encode/mkdocs?",
+  "start_url": "https://github.com/encode/mkdocs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_commit": {
+    "repo": "encode/mkdocs",
+    "path": "docs/css/highlightjs-copy.min.css"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit 8193e99 of encode/mkdocs?",
+  "start_url": "https://github.com/encode/mkdocs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_commit": {
+    "repo": "encode/mkdocs",
+    "sha": "8193e99"
+  }
+}

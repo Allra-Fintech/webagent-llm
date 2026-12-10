@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed docs/src/content/docs/ja/resources/themes.mdx in withastro/starlight? What did it change?",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_commit": {
+    "repo": "withastro/starlight",
+    "path": "docs/src/content/docs/ja/resources/themes.mdx"
+  }
+}

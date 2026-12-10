@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed go.mod in charmbracelet/gum? What did it change?",
+  "start_url": "https://github.com/charmbracelet/gum",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_commit": {
+    "repo": "charmbracelet/gum",
+    "path": "go.mod"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did biomejs/biome-zed commit f82333b change? Link the commit.",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_commit": {
+    "repo": "biomejs/biome-zed",
+    "sha": "f82333b"
+  }
+}

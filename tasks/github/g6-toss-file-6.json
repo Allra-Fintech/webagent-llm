@@ -1,0 +1,12 @@
+{
+  "instruction": "What was the most recent change to .github/workflows/release.yml in toss/es-hangul?",
+  "start_url": "https://github.com/toss/es-hangul/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_commit": {
+    "repo": "toss/es-hangul",
+    "path": ".github/workflows/release.yml"
+  }
+}

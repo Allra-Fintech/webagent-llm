@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified ffmpeg.go in charmbracelet/vhs and summarize it.",
+  "start_url": "https://github.com/charmbracelet/vhs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_commit": {
+    "repo": "charmbracelet/vhs",
+    "path": "ffmpeg.go"
+  }
+}

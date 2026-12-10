@@ -1,0 +1,12 @@
+{
+  "instruction": "I think package.json in honojs/node-server just broke. What was the last commit to it?",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_commit": {
+    "repo": "honojs/node-server",
+    "path": "package.json"
+  }
+}

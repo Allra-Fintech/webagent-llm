@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed tinymce/static/tinymce/langs/hi.js in jazzband/django-tinymce? What did it change?",
+  "start_url": "https://github.com/jazzband/django-tinymce",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_commit": {
+    "repo": "jazzband/django-tinymce",
+    "path": "tinymce/static/tinymce/langs/hi.js"
+  }
+}

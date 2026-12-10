@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified CHANGELOG.md in sveltejs/devalue and summarize it.",
+  "start_url": "https://github.com/sveltejs/devalue/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_commit": {
+    "repo": "sveltejs/devalue",
+    "path": "CHANGELOG.md"
+  }
+}

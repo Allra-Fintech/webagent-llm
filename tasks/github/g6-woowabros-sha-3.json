@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit 5b5cdb0 of woowabros/nestjs-library-config?",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_commit": {
+    "repo": "woowabros/nestjs-library-config",
+    "sha": "5b5cdb0"
+  }
+}

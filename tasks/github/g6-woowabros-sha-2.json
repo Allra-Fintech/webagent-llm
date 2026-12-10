@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did woowabros/nestjs-library-crud commit 8c05595 change? Link the commit.",
+  "start_url": "https://github.com/woowabros/nestjs-library-crud",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_commit": {
+    "repo": "woowabros/nestjs-library-crud",
+    "sha": "8c05595"
+  }
+}

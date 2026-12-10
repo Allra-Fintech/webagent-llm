@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit 186d0d4 of kakao/kanana?",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_commit": {
+    "repo": "kakao/kanana",
+    "sha": "186d0d4"
+  }
+}

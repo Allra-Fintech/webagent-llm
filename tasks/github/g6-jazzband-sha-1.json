@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit c368bb8 of jazzband/django-silk?",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_commit": {
+    "repo": "jazzband/django-silk",
+    "sha": "c368bb8"
+  }
+}

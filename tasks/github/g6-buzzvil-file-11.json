@@ -1,0 +1,12 @@
+{
+  "instruction": "What was the most recent change to .github/workflows/security-check.yml in Buzzvil/bibirab-campaign-report-260511?",
+  "start_url": "https://github.com/Buzzvil/bibirab-campaign-report-260511/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_commit": {
+    "repo": "Buzzvil/bibirab-campaign-report-260511",
+    "path": ".github/workflows/security-check.yml"
+  }
+}

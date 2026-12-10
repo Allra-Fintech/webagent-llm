@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit f2df9c5 of honojs/examples?",
+  "start_url": "https://github.com/honojs/examples",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_commit": {
+    "repo": "honojs/examples",
+    "sha": "f2df9c5"
+  }
+}

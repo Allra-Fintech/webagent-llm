@@ -1,0 +1,12 @@
+{
+  "instruction": "I think .gitignore in banksalad/styleguide just broke. What was the last commit to it?",
+  "start_url": "https://github.com/banksalad/styleguide/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_commit": {
+    "repo": "banksalad/styleguide",
+    "path": ".gitignore"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed internal/agent/hyper/provider.json in charmbracelet/crush? What did it change?",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_commit": {
+    "repo": "charmbracelet/crush",
+    "path": "internal/agent/hyper/provider.json"
+  }
+}

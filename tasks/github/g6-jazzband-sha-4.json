@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit 9b1bb01 of jazzband/django-redis?",
+  "start_url": "https://github.com/jazzband/django-redis",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_commit": {
+    "repo": "jazzband/django-redis",
+    "sha": "9b1bb01"
+  }
+}

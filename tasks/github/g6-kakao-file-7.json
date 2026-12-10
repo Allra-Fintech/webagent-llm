@@ -1,0 +1,12 @@
+{
+  "instruction": "I think README.md in kakao/recoteam just broke. What was the last commit to it?",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_commit": {
+    "repo": "kakao/recoteam",
+    "path": "README.md"
+  }
+}

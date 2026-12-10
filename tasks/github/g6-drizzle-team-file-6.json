@@ -1,0 +1,12 @@
+{
+  "instruction": "I think integration-tests/tests/sqlite/libsql/libsql-wasm-waddler.test.ts in drizzle-team/waddler just broke. What was the last commit to it?",
+  "start_url": "https://github.com/drizzle-team/waddler/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_commit": {
+    "repo": "drizzle-team/waddler",
+    "path": "integration-tests/tests/sqlite/libsql/libsql-wasm-waddler.test.ts"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit 5974b03 in encode/httpcore.",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_commit": {
+    "repo": "encode/httpcore",
+    "sha": "5974b03"
+  }
+}

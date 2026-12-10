@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified cli/README.md in kakao/actionbase and summarize it.",
+  "start_url": "https://github.com/kakao/actionbase/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_commit": {
+    "repo": "kakao/actionbase",
+    "path": "cli/README.md"
+  }
+}

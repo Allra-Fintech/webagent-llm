@@ -1,0 +1,13 @@
+{
+  "instruction": "Find the latest commit that modified packages/excalidraw/package.json in excalidraw/excalidraw and summarize it.",
+  "start_url": "https://github.com/excalidraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "excalidraw",
+  "purpose": "UC7 regression hunt: open the file's history, then its latest commit; answer with SHA, title, URL, counts and files",
+  "expected_commit": {
+    "repo": "excalidraw/excalidraw",
+    "path": "packages/excalidraw/package.json"
+  }
+}

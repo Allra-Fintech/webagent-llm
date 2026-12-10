@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified src/main/g8/default.properties in banksalad/scala.g8 and summarize it.",
+  "start_url": "https://github.com/banksalad/scala.g8/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_commit": {
+    "repo": "banksalad/scala.g8",
+    "path": "src/main/g8/default.properties"
+  }
+}

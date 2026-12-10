@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified package.json in trpc/examples-next-prisma-websockets-starter and summarize it.",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_commit": {
+    "repo": "trpc/examples-next-prisma-websockets-starter",
+    "path": "package.json"
+  }
+}

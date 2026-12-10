@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed docs/errors/errors.md in pydantic/pydantic? What did it change?",
+  "start_url": "https://github.com/pydantic/pydantic/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_commit": {
+    "repo": "pydantic/pydantic",
+    "path": "docs/errors/errors.md"
+  }
+}

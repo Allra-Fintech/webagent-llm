@@ -1,0 +1,12 @@
+{
+  "instruction": "What was the most recent change to README.md in honojs/cli?",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_commit": {
+    "repo": "honojs/cli",
+    "path": "README.md"
+  }
+}

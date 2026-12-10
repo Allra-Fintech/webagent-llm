@@ -1,0 +1,13 @@
+{
+  "instruction": "Which files did remix-run/remix commit 83646bc change? Link the commit.",
+  "start_url": "https://github.com/remix-run",
+  "domains": [
+    "github.com"
+  ],
+  "group": "remix-run",
+  "purpose": "UC7 regression hunt: open the commit; answer with SHA, title, URL, counts and files",
+  "expected_commit": {
+    "repo": "remix-run/remix",
+    "sha": "83646bc"
+  }
+}

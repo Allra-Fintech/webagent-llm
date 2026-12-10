@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed webui/App.tsx in drizzle-team/drizzle-studio-expo? What did it change?",
+  "start_url": "https://github.com/drizzle-team/drizzle-studio-expo/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_commit": {
+    "repo": "drizzle-team/drizzle-studio-expo",
+    "path": "webui/App.tsx"
+  }
+}

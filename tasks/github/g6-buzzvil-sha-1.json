@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit fd6264b of Buzzvil/recovergoroutine?",
+  "start_url": "https://github.com/buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_commit": {
+    "repo": "Buzzvil/recovergoroutine",
+    "sha": "fd6264b"
+  }
+}

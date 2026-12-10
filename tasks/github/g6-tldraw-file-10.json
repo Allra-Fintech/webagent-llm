@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched src/plugin/app/hooks/useDocumentAudit.ts in tldraw/obsidian-plugin, and in which commit? Link it.",
+  "start_url": "https://github.com/tldraw/obsidian-plugin",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_commit": {
+    "repo": "tldraw/obsidian-plugin",
+    "path": "src/plugin/app/hooks/useDocumentAudit.ts"
+  }
+}

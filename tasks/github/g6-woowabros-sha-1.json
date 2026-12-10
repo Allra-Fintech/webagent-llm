@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit a37a3fb of woowabros/critical-script?",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_commit": {
+    "repo": "woowabros/critical-script",
+    "sha": "a37a3fb"
+  }
+}

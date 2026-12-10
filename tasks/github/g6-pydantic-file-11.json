@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed pydantic_settings/sources/providers/secrets.py in pydantic/pydantic-settings? What did it change?",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_commit": {
+    "repo": "pydantic/pydantic-settings",
+    "path": "pydantic_settings/sources/providers/secrets.py"
+  }
+}

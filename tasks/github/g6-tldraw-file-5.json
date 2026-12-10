@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched CHANGELOG.md in tldraw/signia, and in which commit? Link it.",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_commit": {
+    "repo": "tldraw/signia",
+    "path": "CHANGELOG.md"
+  }
+}

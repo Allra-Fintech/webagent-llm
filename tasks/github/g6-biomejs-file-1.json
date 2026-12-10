@@ -1,0 +1,12 @@
+{
+  "instruction": "I think crates/biome_js_parser/src/syntax/typescript/statement.rs in biomejs/biome just broke. What was the last commit to it?",
+  "start_url": "https://github.com/biomejs/biome",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_commit": {
+    "repo": "biomejs/biome",
+    "path": "crates/biome_js_parser/src/syntax/typescript/statement.rs"
+  }
+}

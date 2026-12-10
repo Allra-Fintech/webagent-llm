@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified README.md in tldraw/make-real-starter and summarize it.",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_commit": {
+    "repo": "tldraw/make-real-starter",
+    "path": "README.md"
+  }
+}

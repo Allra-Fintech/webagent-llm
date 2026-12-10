@@ -1,0 +1,12 @@
+{
+  "instruction": "I think src/utils/mount.ts in honojs/hono just broke. What was the last commit to it?",
+  "start_url": "https://github.com/honojs/hono/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_commit": {
+    "repo": "honojs/hono",
+    "path": "src/utils/mount.ts"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "What was the most recent change to pyproject.toml in python-poetry/poetry?",
+  "start_url": "https://github.com/python-poetry/poetry",
+  "domains": [
+    "github.com"
+  ],
+  "group": "python-poetry",
+  "purpose": "UC7 regression hunt: open the file's history, then its latest commit; answer with SHA, title, URL, counts and files",
+  "expected_commit": {
+    "repo": "python-poetry/poetry",
+    "path": "pyproject.toml"
+  }
+}

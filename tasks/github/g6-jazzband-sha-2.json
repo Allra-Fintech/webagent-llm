@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did jazzband/tablib commit 234f434 change? Link the commit.",
+  "start_url": "https://github.com/jazzband/tablib",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_commit": {
+    "repo": "jazzband/tablib",
+    "sha": "234f434"
+  }
+}

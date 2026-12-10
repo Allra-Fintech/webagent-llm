@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified styles/index.css in toss/technical-writing and summarize it.",
+  "start_url": "https://github.com/toss/technical-writing/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_commit": {
+    "repo": "toss/technical-writing",
+    "path": "styles/index.css"
+  }
+}

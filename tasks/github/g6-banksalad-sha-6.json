@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit 7e57589 of banksalad/scala.g8?",
+  "start_url": "https://github.com/banksalad/scala.g8",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_commit": {
+    "repo": "banksalad/scala.g8",
+    "sha": "7e57589"
+  }
+}

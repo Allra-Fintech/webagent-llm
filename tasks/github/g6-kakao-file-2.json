@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched src/main/cpp/khaiii/Trie.hpp in kakao/khaiii, and in which commit? Link it.",
+  "start_url": "https://github.com/kakao/khaiii/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_commit": {
+    "repo": "kakao/khaiii",
+    "path": "src/main/cpp/khaiii/Trie.hpp"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified .github/workflows/ci.yml in woowabros/critical-script and summarize it.",
+  "start_url": "https://github.com/woowabros/critical-script/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_commit": {
+    "repo": "woowabros/critical-script",
+    "path": ".github/workflows/ci.yml"
+  }
+}

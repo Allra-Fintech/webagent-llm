@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified .pre-commit-config.yaml in psf/requests and summarize it.",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_commit": {
+    "repo": "psf/requests",
+    "path": ".pre-commit-config.yaml"
+  }
+}

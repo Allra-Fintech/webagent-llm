@@ -1,0 +1,12 @@
+{
+  "instruction": "What was the most recent change to BuzzvilSDK/6.9.1/BuzzvilSDK.podspec.json in Buzzvil/Specs?",
+  "start_url": "https://github.com/Buzzvil/Specs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_commit": {
+    "repo": "Buzzvil/Specs",
+    "path": "BuzzvilSDK/6.9.1/BuzzvilSDK.podspec.json"
+  }
+}

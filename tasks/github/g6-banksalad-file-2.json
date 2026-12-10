@@ -1,0 +1,12 @@
+{
+  "instruction": "I think README.md in banksalad/AXSnapshot just broke. What was the last commit to it?",
+  "start_url": "https://github.com/banksalad/AXSnapshot",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_commit": {
+    "repo": "banksalad/AXSnapshot",
+    "path": "README.md"
+  }
+}

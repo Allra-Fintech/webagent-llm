@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed image_render.go in charmbracelet/bubbletea? What did it change?",
+  "start_url": "https://github.com/charmbracelet/bubbletea",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_commit": {
+    "repo": "charmbracelet/bubbletea",
+    "path": "image_render.go"
+  }
+}

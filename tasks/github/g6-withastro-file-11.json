@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed .changeset/pre.json in withastro/compiler? What did it change?",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_commit": {
+    "repo": "withastro/compiler",
+    "path": ".changeset/pre.json"
+  }
+}

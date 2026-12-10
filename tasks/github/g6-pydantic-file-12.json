@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched tests/test_source_yaml.py in pydantic/pydantic-settings, and in which commit? Link it.",
+  "start_url": "https://github.com/pydantic/pydantic-settings/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_commit": {
+    "repo": "pydantic/pydantic-settings",
+    "path": "tests/test_source_yaml.py"
+  }
+}

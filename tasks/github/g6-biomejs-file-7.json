@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed pnpm-lock.yaml in biomejs/biome-vscode? What did it change?",
+  "start_url": "https://github.com/biomejs/biome-vscode/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_commit": {
+    "repo": "biomejs/biome-vscode",
+    "path": "pnpm-lock.yaml"
+  }
+}

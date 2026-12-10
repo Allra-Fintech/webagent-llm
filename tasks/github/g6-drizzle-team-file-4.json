@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed src/event-handler.ts in drizzle-team/brocli? What did it change?",
+  "start_url": "https://github.com/drizzle-team/brocli/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_commit": {
+    "repo": "drizzle-team/brocli",
+    "path": "src/event-handler.ts"
+  }
+}

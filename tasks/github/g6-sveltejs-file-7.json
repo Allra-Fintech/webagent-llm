@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified package.json in sveltejs/realworld and summarize it.",
+  "start_url": "https://github.com/sveltejs/realworld",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_commit": {
+    "repo": "sveltejs/realworld",
+    "path": "package.json"
+  }
+}

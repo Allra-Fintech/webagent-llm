@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did trpc/examples-tanstack-start-sse-chat commit 728ad23 change? Link the commit.",
+  "start_url": "https://github.com/trpc/examples-tanstack-start-sse-chat",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_commit": {
+    "repo": "trpc/examples-tanstack-start-sse-chat",
+    "sha": "728ad23"
+  }
+}

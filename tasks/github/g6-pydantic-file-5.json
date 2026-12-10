@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed docs/img/startup-latency.svg in pydantic/monty? What did it change?",
+  "start_url": "https://github.com/pydantic/monty",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_commit": {
+    "repo": "pydantic/monty",
+    "path": "docs/img/startup-latency.svg"
+  }
+}

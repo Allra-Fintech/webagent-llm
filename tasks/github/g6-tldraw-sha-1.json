@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit e23e270 of tldraw/tldraw?",
+  "start_url": "https://github.com/tldraw/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_commit": {
+    "repo": "tldraw/tldraw",
+    "sha": "e23e270"
+  }
+}

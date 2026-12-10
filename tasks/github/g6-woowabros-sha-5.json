@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did woowabros/tomcat-jdbc-pool-sql-caller-info-comment commit b60531a change? Link the commit.",
+  "start_url": "https://github.com/woowabros/tomcat-jdbc-pool-sql-caller-info-comment",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_commit": {
+    "repo": "woowabros/tomcat-jdbc-pool-sql-caller-info-comment",
+    "sha": "b60531a"
+  }
+}

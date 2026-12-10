@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified tests/httpx2/websockets/test_high_level.py in pydantic/httpx2 and summarize it.",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_commit": {
+    "repo": "pydantic/httpx2",
+    "path": "tests/httpx2/websockets/test_high_level.py"
+  }
+}

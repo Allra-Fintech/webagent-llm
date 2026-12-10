@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit 4d92033 of kakao/khaiii?",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_commit": {
+    "repo": "kakao/khaiii",
+    "sha": "4d92033"
+  }
+}

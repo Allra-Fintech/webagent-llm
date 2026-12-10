@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched test/components/Icon.spec.ts in nuxt/ui, and in which commit? Link it.",
+  "start_url": "https://github.com/nuxt/ui/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_commit": {
+    "repo": "nuxt/ui",
+    "path": "test/components/Icon.spec.ts"
+  }
+}

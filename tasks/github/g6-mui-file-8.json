@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified apps/pigment-css-vite-app/package.json in mui/pigment-css and summarize it.",
+  "start_url": "https://github.com/mui/pigment-css",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_commit": {
+    "repo": "mui/pigment-css",
+    "path": "apps/pigment-css-vite-app/package.json"
+  }
+}

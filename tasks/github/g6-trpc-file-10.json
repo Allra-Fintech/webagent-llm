@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched tailwind.config.js in trpc/examples-kitchen-sink, and in which commit? Link it.",
+  "start_url": "https://github.com/trpc/examples-kitchen-sink/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_commit": {
+    "repo": "trpc/examples-kitchen-sink",
+    "path": "tailwind.config.js"
+  }
+}

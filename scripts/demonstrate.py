@@ -161,6 +161,29 @@ def list_items(text, limit, width=160):
     return out
 
 
+COMMIT_HEAD = re.compile(r"(?s)# Commit (?P<sha>[0-9a-f]{7})\n.*?(?:link \"commits by (?P<author>[^\"]+)\".*?)?"
+                         r"(?:authored|committed) · (?P<date>\w{3} \d{1,2}, \d{4})"
+                         r".*?\n(?P<n>[\d,]+) files? changed · .*?Lines changed: (?P<add>\d+) additions? & (?P<del>\d+) deletions?")
+# "+2 · -0" shows only "+2": the counts come from the "Lines changed" text, printed with commas as GitHub does
+
+
+def commit_answer(obs, title, files, shown=5):
+    """UC7 answer from a commit page: 'SHA "title" by AUTHOR, DATE (URL). N files changed, +A -D: f1, f2.'
+    ``files`` are the commit's basenames (the asked file first, which must be a link on the page); the
+    answer names up to ``shown`` of those shown as links and counts the rest."""
+    m = COMMIT_HEAD.search(obs["text"])
+    if not m:
+        raise RuntimeError("commit header not on the page")
+    names = [f for f in files if f'link "{f}" ' in obs["text"]][:shown]
+    if files[0] not in names:
+        raise RuntimeError(f"changed file not on the page: {files[0]}")
+    listed = ", ".join(names) + (f" and {len(files) - len(names)} more" if len(files) > len(names) else "")
+    by = f" by {m['author']}" if m["author"] else ""
+    n = m["n"]
+    return (f'{m["sha"]} "{title}"{by}, {m["date"]} ({obs["url"]}). {n} file{"" if n == "1" else "s"} changed, '
+            f'+{int(m["add"]):,} -{int(m["del"]):,}: {listed}.')
+
+
 def release_body(text, limit=5, width=400):
     """A release page's notes (between the "Commit abc1234" link and the Assets button): its first
     ``limit`` numbered items when the notes are a list, else the notes' text (links by name)."""
@@ -264,7 +287,7 @@ class StepOracle(Oracle):
                 return {"type": "note", "text": self.kept[-1]}
             if op == "finish":
                 if step.get("answer_from") or step.get("links") or "from_records" in step \
-                        or step.get("release_notes") or step.get("from_notes"):
+                        or step.get("release_notes") or step.get("from_notes") or step.get("commit"):
                     groups, fmt = [], {"n": len(self.records)}
                     if step.get("answer_from"):
                         found = re.search(step["answer_from"], self.obs["text"])
@@ -291,6 +314,8 @@ class StepOracle(Oracle):
                         fmt["list"] = "; ".join(listed)
                     if step.get("from_notes"):
                         fmt["notes"] = " ".join(self.kept)
+                    if step.get("commit"):
+                        fmt["commit"] = commit_answer(self.obs, **step["commit"])
                     if empty:  # only when the page says so (a list still loading also has no links)
                         if not re.search(step["none_if"], self.obs["text"]):
                             if more_below:

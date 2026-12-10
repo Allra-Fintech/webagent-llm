@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified pyproject.toml in encode/rest-framework-tutorial and summarize it.",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_commit": {
+    "repo": "encode/rest-framework-tutorial",
+    "path": "pyproject.toml"
+  }
+}

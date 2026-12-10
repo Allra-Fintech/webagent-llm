@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit c3d716a of trpc/examples-next-prisma-websockets-starter?",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_commit": {
+    "repo": "trpc/examples-next-prisma-websockets-starter",
+    "sha": "c3d716a"
+  }
+}

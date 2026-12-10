@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched LICENSE in kakao/kanana, and in which commit? Link it.",
+  "start_url": "https://github.com/kakao/kanana",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_commit": {
+    "repo": "kakao/kanana",
+    "path": "LICENSE"
+  }
+}

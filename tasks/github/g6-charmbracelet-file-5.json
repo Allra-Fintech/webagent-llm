@@ -1,0 +1,12 @@
+{
+  "instruction": "I think .github/workflows/build.yml in charmbracelet/glow just broke. What was the last commit to it?",
+  "start_url": "https://github.com/charmbracelet/glow",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_commit": {
+    "repo": "charmbracelet/glow",
+    "path": ".github/workflows/build.yml"
+  }
+}

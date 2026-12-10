@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did encode/rest-framework-tutorial commit c6763ec change? Link the commit.",
+  "start_url": "https://github.com/encode/rest-framework-tutorial",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_commit": {
+    "repo": "encode/rest-framework-tutorial",
+    "sha": "c6763ec"
+  }
+}

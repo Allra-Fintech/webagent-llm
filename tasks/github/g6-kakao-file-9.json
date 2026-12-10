@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed README.md in kakao/kanana? What did it change?",
+  "start_url": "https://github.com/kakao/kanana/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_commit": {
+    "repo": "kakao/kanana",
+    "path": "README.md"
+  }
+}

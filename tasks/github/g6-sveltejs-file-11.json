@@ -1,0 +1,12 @@
+{
+  "instruction": "I think README.md in sveltejs/svelte-devtools just broke. What was the last commit to it?",
+  "start_url": "https://github.com/sveltejs/svelte-devtools/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_commit": {
+    "repo": "sveltejs/svelte-devtools",
+    "path": "README.md"
+  }
+}

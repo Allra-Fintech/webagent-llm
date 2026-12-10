@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did nuxt/content commit adb21ae change? Link the commit.",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_commit": {
+    "repo": "nuxt/content",
+    "sha": "adb21ae"
+  }
+}

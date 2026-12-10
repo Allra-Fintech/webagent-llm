@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified .changeset/fix-jsx-comment-doctype.md in withastro/compiler and summarize it.",
+  "start_url": "https://github.com/withastro/compiler",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_commit": {
+    "repo": "withastro/compiler",
+    "path": ".changeset/fix-jsx-comment-doctype.md"
+  }
+}

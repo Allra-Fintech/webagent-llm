@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed .travis.yml in encode/django-vanilla-views? What did it change?",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_commit": {
+    "repo": "encode/django-vanilla-views",
+    "path": ".travis.yml"
+  }
+}

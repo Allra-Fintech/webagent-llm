@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit cdef424 in honojs/cli.",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_commit": {
+    "repo": "honojs/cli",
+    "sha": "cdef424"
+  }
+}

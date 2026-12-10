@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified docs/en/docs/release-notes.md in fastapi/fastapi and summarize it.",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_commit": {
+    "repo": "fastapi/fastapi",
+    "path": "docs/en/docs/release-notes.md"
+  }
+}

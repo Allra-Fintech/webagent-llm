@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched package.json in woowabros/nestjs-library-config, and in which commit? Link it.",
+  "start_url": "https://github.com/woowabros/nestjs-library-config",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_commit": {
+    "repo": "woowabros/nestjs-library-config",
+    "path": "package.json"
+  }
+}

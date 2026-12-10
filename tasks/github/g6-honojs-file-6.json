@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed packages/mcp/README.md in honojs/middleware? What did it change?",
+  "start_url": "https://github.com/honojs/middleware/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_commit": {
+    "repo": "honojs/middleware",
+    "path": "packages/mcp/README.md"
+  }
+}

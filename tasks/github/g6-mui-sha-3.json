@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did mui/mui-x commit d300d87 change? Link the commit.",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_commit": {
+    "repo": "mui/mui-x",
+    "sha": "d300d87"
+  }
+}

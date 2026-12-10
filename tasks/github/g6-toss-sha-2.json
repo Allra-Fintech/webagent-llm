@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit f2d71aa in toss/frontend-fundamentals.",
+  "start_url": "https://github.com/toss/frontend-fundamentals",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_commit": {
+    "repo": "toss/frontend-fundamentals",
+    "sha": "f2d71aa"
+  }
+}

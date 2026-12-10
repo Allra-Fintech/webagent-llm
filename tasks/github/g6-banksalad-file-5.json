@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed .github/CODEOWNERS in banksalad/styleguide? What did it change?",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_commit": {
+    "repo": "banksalad/styleguide",
+    "path": ".github/CODEOWNERS"
+  }
+}

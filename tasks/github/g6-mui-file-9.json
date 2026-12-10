@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified packages/mui-material/src/Radio/Radio.js in mui/material-ui-docs and summarize it.",
+  "start_url": "https://github.com/mui/material-ui-docs/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_commit": {
+    "repo": "mui/material-ui-docs",
+    "path": "packages/mui-material/src/Radio/Radio.js"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified packages/react/src/combobox/item-indicator/ComboboxItemIndicatorDataAttributes.ts in mui/base-ui and summarize it.",
+  "start_url": "https://github.com/mui/base-ui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_commit": {
+    "repo": "mui/base-ui",
+    "path": "packages/react/src/combobox/item-indicator/ComboboxItemIndicatorDataAttributes.ts"
+  }
+}

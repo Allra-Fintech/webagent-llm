@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did toss/es-toolkit commit a0f359a change? Link the commit.",
+  "start_url": "https://github.com/toss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_commit": {
+    "repo": "toss/es-toolkit",
+    "sha": "a0f359a"
+  }
+}

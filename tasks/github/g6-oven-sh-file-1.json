@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified src/codegen/builtins/collect-declarations.ts in oven-sh/bun and summarize it.",
+  "start_url": "https://github.com/oven-sh/bun/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_commit": {
+    "repo": "oven-sh/bun",
+    "path": "src/codegen/builtins/collect-declarations.ts"
+  }
+}

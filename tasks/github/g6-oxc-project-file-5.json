@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified e2e/__snapshots__/snapshot.test.ts.snap in oxc-project/tsgolint and summarize it.",
+  "start_url": "https://github.com/oxc-project/tsgolint",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_commit": {
+    "repo": "oxc-project/tsgolint",
+    "path": "e2e/__snapshots__/snapshot.test.ts.snap"
+  }
+}

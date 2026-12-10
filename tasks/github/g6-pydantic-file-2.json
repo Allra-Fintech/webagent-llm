@@ -1,0 +1,12 @@
+{
+  "instruction": "What was the most recent change to uv.lock in pydantic/pydantic?",
+  "start_url": "https://github.com/pydantic/pydantic/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_commit": {
+    "repo": "pydantic/pydantic",
+    "path": "uv.lock"
+  }
+}

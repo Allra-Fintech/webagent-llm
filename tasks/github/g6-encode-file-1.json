@@ -1,0 +1,12 @@
+{
+  "instruction": "I think rest_framework/locale/ru/LC_MESSAGES/django.po in encode/django-rest-framework just broke. What was the last commit to it?",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_commit": {
+    "repo": "encode/django-rest-framework",
+    "path": "rest_framework/locale/ru/LC_MESSAGES/django.po"
+  }
+}

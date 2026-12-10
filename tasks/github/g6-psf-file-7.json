@@ -1,0 +1,12 @@
+{
+  "instruction": "I think .github/workflows/lint.yml in psf/pyperf just broke. What was the last commit to it?",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_commit": {
+    "repo": "psf/pyperf",
+    "path": ".github/workflows/lint.yml"
+  }
+}

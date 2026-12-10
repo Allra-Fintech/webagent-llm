@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed manifest.json in tldraw/obsidian-plugin? What did it change?",
+  "start_url": "https://github.com/tldraw/obsidian-plugin",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_commit": {
+    "repo": "tldraw/obsidian-plugin",
+    "path": "manifest.json"
+  }
+}

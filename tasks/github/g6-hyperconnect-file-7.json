@@ -1,0 +1,12 @@
+{
+  "instruction": "What was the most recent change to README.md in hyperconnect/LADE?",
+  "start_url": "https://github.com/hyperconnect/LADE/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_commit": {
+    "repo": "hyperconnect/LADE",
+    "path": "README.md"
+  }
+}

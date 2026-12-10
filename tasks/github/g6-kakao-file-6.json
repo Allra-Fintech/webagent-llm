@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified .github/workflows/build_and_publush.yaml in kakao/buffalo and summarize it.",
+  "start_url": "https://github.com/kakao/buffalo/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_commit": {
+    "repo": "kakao/buffalo",
+    "path": ".github/workflows/build_and_publush.yaml"
+  }
+}

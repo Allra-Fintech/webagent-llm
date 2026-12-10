@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did banksalad/rrn commit 60b3420 change? Link the commit.",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_commit": {
+    "repo": "banksalad/rrn",
+    "sha": "60b3420"
+  }
+}

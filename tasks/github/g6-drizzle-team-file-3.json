@@ -1,0 +1,12 @@
+{
+  "instruction": "What was the most recent change to .github/workflows/release.yaml in drizzle-team/brocli?",
+  "start_url": "https://github.com/drizzle-team",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_commit": {
+    "repo": "drizzle-team/brocli",
+    "path": ".github/workflows/release.yaml"
+  }
+}

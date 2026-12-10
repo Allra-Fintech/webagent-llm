@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched src/client/profiler.js in sveltejs/svelte-devtools, and in which commit? Link it.",
+  "start_url": "https://github.com/sveltejs/svelte-devtools",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_commit": {
+    "repo": "sveltejs/svelte-devtools",
+    "path": "src/client/profiler.js"
+  }
+}

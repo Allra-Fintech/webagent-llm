@@ -1,0 +1,12 @@
+{
+  "instruction": "I think docs/images/guide/live-view-service-health.png in pydantic/logfire just broke. What was the last commit to it?",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_commit": {
+    "repo": "pydantic/logfire",
+    "path": "docs/images/guide/live-view-service-health.png"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed tests/test_kclass.py in banksalad/K-Format? What did it change?",
+  "start_url": "https://github.com/banksalad/K-Format/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_commit": {
+    "repo": "banksalad/K-Format",
+    "path": "tests/test_kclass.py"
+  }
+}

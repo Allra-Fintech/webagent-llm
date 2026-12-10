@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did mui/material-ui commit 7ee1d7b change? Link the commit.",
+  "start_url": "https://github.com/mui/material-ui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_commit": {
+    "repo": "mui/material-ui",
+    "sha": "7ee1d7b"
+  }
+}

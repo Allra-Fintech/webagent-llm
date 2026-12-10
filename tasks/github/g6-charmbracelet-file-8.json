@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched go.sum in charmbracelet/gum, and in which commit? Link it.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_commit": {
+    "repo": "charmbracelet/gum",
+    "path": "go.sum"
+  }
+}

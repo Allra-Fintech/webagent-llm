@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched packages/editor/src/lib/editor/Editor.ts in tldraw/tldraw, and in which commit? Link it.",
+  "start_url": "https://github.com/tldraw/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_commit": {
+    "repo": "tldraw/tldraw",
+    "path": "packages/editor/src/lib/editor/Editor.ts"
+  }
+}

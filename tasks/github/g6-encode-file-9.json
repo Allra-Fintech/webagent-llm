@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched requirements.txt in encode/httpcore, and in which commit? Link it.",
+  "start_url": "https://github.com/encode/httpcore/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_commit": {
+    "repo": "encode/httpcore",
+    "path": "requirements.txt"
+  }
+}

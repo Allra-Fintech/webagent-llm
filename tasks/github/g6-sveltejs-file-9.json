@@ -1,0 +1,12 @@
+{
+  "instruction": "What was the most recent change to src/autoProcess.ts in sveltejs/svelte-preprocess?",
+  "start_url": "https://github.com/sveltejs/svelte-preprocess",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_commit": {
+    "repo": "sveltejs/svelte-preprocess",
+    "path": "src/autoProcess.ts"
+  }
+}

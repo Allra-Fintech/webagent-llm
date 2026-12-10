@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified pnpm-lock.yaml in oxc-project/eslint-plugin-oxlint and summarize it.",
+  "start_url": "https://github.com/oxc-project/eslint-plugin-oxlint",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_commit": {
+    "repo": "oxc-project/eslint-plugin-oxlint",
+    "path": "pnpm-lock.yaml"
+  }
+}

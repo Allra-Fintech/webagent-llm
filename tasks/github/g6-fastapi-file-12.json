@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed release-notes.md in fastapi/fastapi-cli? What did it change?",
+  "start_url": "https://github.com/fastapi/fastapi-cli/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_commit": {
+    "repo": "fastapi/fastapi-cli",
+    "path": "release-notes.md"
+  }
+}

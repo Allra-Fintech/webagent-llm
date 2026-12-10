@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did mui/base-ui commit 2aa2e58 change? Link the commit.",
+  "start_url": "https://github.com/mui/base-ui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_commit": {
+    "repo": "mui/base-ui",
+    "sha": "2aa2e58"
+  }
+}

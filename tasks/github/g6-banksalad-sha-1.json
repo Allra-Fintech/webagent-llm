@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did banksalad/awesome-banksalad commit f201b46 change? Link the commit.",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_commit": {
+    "repo": "banksalad/awesome-banksalad",
+    "sha": "f201b46"
+  }
+}

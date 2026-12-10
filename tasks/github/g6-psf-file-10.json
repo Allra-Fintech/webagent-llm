@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed pyproject.toml in psf/cachecontrol? What did it change?",
+  "start_url": "https://github.com/psf/cachecontrol",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_commit": {
+    "repo": "psf/cachecontrol",
+    "path": "pyproject.toml"
+  }
+}

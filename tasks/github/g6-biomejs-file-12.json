@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched .grit/patterns/js/prefer_early_return.md in biomejs/gritql-stdlib, and in which commit? Link it.",
+  "start_url": "https://github.com/biomejs/gritql-stdlib/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_commit": {
+    "repo": "biomejs/gritql-stdlib",
+    "path": ".grit/patterns/js/prefer_early_return.md"
+  }
+}

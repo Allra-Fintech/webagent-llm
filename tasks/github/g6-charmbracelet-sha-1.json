@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit 9a00a6a of charmbracelet/bubbletea?",
+  "start_url": "https://github.com/charmbracelet/bubbletea",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_commit": {
+    "repo": "charmbracelet/bubbletea",
+    "sha": "9a00a6a"
+  }
+}

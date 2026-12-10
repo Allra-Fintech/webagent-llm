@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed supabase in drizzle-team/fastabase? What did it change?",
+  "start_url": "https://github.com/drizzle-team/fastabase/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_commit": {
+    "repo": "drizzle-team/fastabase",
+    "path": "supabase"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit cf0b1a6 of pydantic/pydantic?",
+  "start_url": "https://github.com/pydantic/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_commit": {
+    "repo": "pydantic/pydantic",
+    "sha": "cf0b1a6"
+  }
+}

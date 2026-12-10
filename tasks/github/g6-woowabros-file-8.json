@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified Bin/BMOrderRelayx64.dll in woowabros/OrderRelaySampleCode and summarize it.",
+  "start_url": "https://github.com/woowabros/OrderRelaySampleCode/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_commit": {
+    "repo": "woowabros/OrderRelaySampleCode",
+    "path": "Bin/BMOrderRelayx64.dll"
+  }
+}

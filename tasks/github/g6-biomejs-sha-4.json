@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit f82c161 in biomejs/biome-vscode.",
+  "start_url": "https://github.com/biomejs/biome-vscode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_commit": {
+    "repo": "biomejs/biome-vscode",
+    "sha": "f82c161"
+  }
+}

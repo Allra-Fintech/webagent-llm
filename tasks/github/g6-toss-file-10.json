@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched packages/react/README.md in toss/suspensive, and in which commit? Link it.",
+  "start_url": "https://github.com/toss/suspensive",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_commit": {
+    "repo": "toss/suspensive",
+    "path": "packages/react/README.md"
+  }
+}

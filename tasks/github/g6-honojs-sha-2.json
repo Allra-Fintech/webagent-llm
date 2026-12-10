@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit 42d26a6 in honojs/honox.",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_commit": {
+    "repo": "honojs/honox",
+    "sha": "42d26a6"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit 0689a75 in hyperconnect/TC-ResNet.",
+  "start_url": "https://github.com/hyperconnect/TC-ResNet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_commit": {
+    "repo": "hyperconnect/TC-ResNet",
+    "sha": "0689a75"
+  }
+}

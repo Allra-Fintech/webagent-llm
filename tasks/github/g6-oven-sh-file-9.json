@@ -1,0 +1,12 @@
+{
+  "instruction": "I think .github/workflows/build.yml in oven-sh/bun-dependencies just broke. What was the last commit to it?",
+  "start_url": "https://github.com/oven-sh/bun-dependencies",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_commit": {
+    "repo": "oven-sh/bun-dependencies",
+    "path": ".github/workflows/build.yml"
+  }
+}

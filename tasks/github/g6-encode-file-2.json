@@ -1,0 +1,12 @@
+{
+  "instruction": "I think docs/tutorial/quickstart.md in encode/django-rest-framework just broke. What was the last commit to it?",
+  "start_url": "https://github.com/encode/django-rest-framework",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_commit": {
+    "repo": "encode/django-rest-framework",
+    "path": "docs/tutorial/quickstart.md"
+  }
+}

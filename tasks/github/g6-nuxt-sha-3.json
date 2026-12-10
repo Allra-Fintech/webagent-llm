@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit 95b9ff1 in nuxt/awesome.",
+  "start_url": "https://github.com/nuxt/awesome",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_commit": {
+    "repo": "nuxt/awesome",
+    "sha": "95b9ff1"
+  }
+}

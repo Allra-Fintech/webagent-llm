@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched src/tablib/core.py in jazzband/tablib, and in which commit? Link it.",
+  "start_url": "https://github.com/jazzband/tablib/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_commit": {
+    "repo": "jazzband/tablib",
+    "path": "src/tablib/core.py"
+  }
+}

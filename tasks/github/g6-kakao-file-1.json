@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified .github/doc/khaiii_for_space_error.pptx in kakao/khaiii and summarize it.",
+  "start_url": "https://github.com/kakao/khaiii/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_commit": {
+    "repo": "kakao/khaiii",
+    "path": ".github/doc/khaiii_for_space_error.pptx"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "What was the most recent change to package.json in trpc/examples-next-prisma-starter?",
+  "start_url": "https://github.com/trpc/examples-next-prisma-starter",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_commit": {
+    "repo": "trpc/examples-next-prisma-starter",
+    "path": "package.json"
+  }
+}

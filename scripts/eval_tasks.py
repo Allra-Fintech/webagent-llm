@@ -166,6 +166,54 @@ def compare_check(spec, answer):
     return ok, "; ".join(report) + f"\n   answer: {answer!r}"
 
 
+def commit_check(spec, answer, started=None):
+    """UC7: the answer names the commit (``sha``, or the latest one touching ``path``: GitHub's file history and
+    the API's ``commits?path=`` both skip merges) by short SHA and URL, its first-line title (60 % of its words),
+    its file count and +/- line counts as the page shows them, and only files of that commit (basenames, at
+    least min(N, 3)). A commit to the file that landed after the run started (``started``, aware datetime) lets the
+    one before it count as latest."""
+    repo = spec["repo"]
+    if "sha" in spec:
+        candidates = [spec["sha"]]
+    else:
+        history = gh_api(f"repos/{repo}/commits?path={quote(spec['path'])}&per_page=2")
+        candidates = [history[0]["sha"]]
+        landed = datetime.fromisoformat(history[0]["commit"]["committer"]["date"].replace("Z", "+00:00"))
+        if started and len(history) > 1 and landed > started:
+            candidates.append(history[1]["sha"])
+    report = []
+    for sha in candidates:
+        try:
+            c = gh_api(f"repos/{repo}/commits/{sha}", tries=2)
+        except RuntimeError as exc:  # a SHA the repository no longer has (force-pushed away)
+            report.append(str(exc)[:120])
+            continue
+        full, short = c["sha"], c["sha"][:7]
+        if short not in answer:
+            report.append(f"{short} not named")
+            continue
+        url_ok = re.search(rf"github\.com/{re.escape(repo)}/commit/{short}[0-9a-f]*", answer, re.I) is not None
+        title = words(c["commit"]["message"].split("\n")[0])
+        said = set(words(answer))
+        title_ok = sum(w in said for w in title) >= 0.6 * len(title)
+        files = c.get("files") or []
+        n, add, dele = len(files), c["stats"]["additions"], c["stats"]["deletions"]
+        counts_ok = (re.search(rf"(?<![\d,]){n:,} files? changed", answer) is not None
+                     and re.search(rf"\+{add:,}(?![\d,])", answer) is not None
+                     and re.search(rf"[-−]{dele:,}(?![\d,])", answer) is not None)
+        names = {f["filename"].rsplit("/", 1)[-1] for f in files} | {f["filename"] for f in files}
+        listed = answer.rsplit(":", 1)[-1].strip().rstrip(".")  # "f1, f2 and K more" after the last colon
+        named = [f.strip().strip("`") for f in re.split(r",| and ", listed)
+                 if f.strip() and not re.fullmatch(r"\d+ more( files?)?", f.strip())]
+        wrong = sorted({f for f in named if f not in names})
+        enough = len([f for f in named if f in names]) >= min(n, 3)
+        ok = url_ok and title_ok and counts_ok and not wrong and enough
+        return ok, (f"commit {short}: url {url_ok}, title {title_ok}, counts {counts_ok} ({n} files +{add:,} -{dele:,}), "
+                    f"files named {len(named) - len(wrong)}" + (f" not in commit {wrong}" if wrong else "")
+                    + f"\n   answer: {answer!r}")
+    return False, "; ".join(report) + f"\n   answer: {answer!r}"
+
+
 NO = re.compile(r"\b(no|none|not any|0)\b", re.I)
 
 
@@ -188,6 +236,11 @@ def judge_live(task, episode):
         return status == "complete" and ok, report
     if "expected_compare" in task:
         ok, report = compare_check(task["expected_compare"], answer)
+        return status == "complete" and ok, report
+    if "expected_commit" in task:
+        started = (datetime.fromisoformat(episode["created_at"]) - timedelta(seconds=episode.get("elapsed_seconds", 0))
+                   if episode.get("created_at") else None)
+        ok, report = commit_check(task["expected_commit"], answer, started)
         return status == "complete" and ok, report
     if "expected_merged" in task:
         spec = task["expected_merged"]
@@ -250,7 +303,7 @@ def judge(task, episode):
 
 
 CHECKS = ("expected", "expected_url", "expected_answer", "expected_status", "expected_issue_search", "expected_merged",
-          "expected_release_notes", "expected_compare")
+          "expected_release_notes", "expected_compare", "expected_commit")
 
 
 def main():

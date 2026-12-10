@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified requirements/py36-common.txt in hyperconnect/MMNet and summarize it.",
+  "start_url": "https://github.com/hyperconnect/MMNet/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_commit": {
+    "repo": "hyperconnect/MMNet",
+    "path": "requirements/py36-common.txt"
+  }
+}

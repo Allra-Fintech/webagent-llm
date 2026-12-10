@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit 52777e5 in Buzzvil/Specs.",
+  "start_url": "https://github.com/Buzzvil/Specs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_commit": {
+    "repo": "Buzzvil/Specs",
+    "sha": "52777e5"
+  }
+}

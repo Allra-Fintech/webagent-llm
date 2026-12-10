@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit 1aaba25 of encode/django-vanilla-views?",
+  "start_url": "https://github.com/encode/django-vanilla-views",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_commit": {
+    "repo": "encode/django-vanilla-views",
+    "sha": "1aaba25"
+  }
+}

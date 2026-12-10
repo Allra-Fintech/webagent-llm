@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit 0007f60 in fastapi/full-stack-fastapi-template.",
+  "start_url": "https://github.com/fastapi/full-stack-fastapi-template",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_commit": {
+    "repo": "fastapi/full-stack-fastapi-template",
+    "sha": "0007f60"
+  }
+}

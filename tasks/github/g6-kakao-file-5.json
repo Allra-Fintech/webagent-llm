@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed setup.cfg in kakao/buffalo? What did it change?",
+  "start_url": "https://github.com/kakao/buffalo",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_commit": {
+    "repo": "kakao/buffalo",
+    "path": "setup.cfg"
+  }
+}

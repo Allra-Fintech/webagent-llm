@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did oven-sh/homebrew-bun commit 959e7d6 change? Link the commit.",
+  "start_url": "https://github.com/oven-sh/homebrew-bun",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_commit": {
+    "repo": "oven-sh/homebrew-bun",
+    "sha": "959e7d6"
+  }
+}

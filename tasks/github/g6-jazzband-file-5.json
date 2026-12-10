@@ -1,0 +1,12 @@
+{
+  "instruction": "What was the most recent change to rest_framework_simplejwt/locale/el/LC_MESSAGES/django.po in jazzband/djangorestframework-simplejwt?",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_commit": {
+    "repo": "jazzband/djangorestframework-simplejwt",
+    "path": "rest_framework_simplejwt/locale/el/LC_MESSAGES/django.po"
+  }
+}

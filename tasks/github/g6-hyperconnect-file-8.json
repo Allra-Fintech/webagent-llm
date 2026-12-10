@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed LICENSE in hyperconnect/LADE? What did it change?",
+  "start_url": "https://github.com/hyperconnect/LADE",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_commit": {
+    "repo": "hyperconnect/LADE",
+    "path": "LICENSE"
+  }
+}

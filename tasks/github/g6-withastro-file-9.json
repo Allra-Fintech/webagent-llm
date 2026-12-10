@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed public/robots.txt in withastro/storefront? What did it change?",
+  "start_url": "https://github.com/withastro/storefront",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_commit": {
+    "repo": "withastro/storefront",
+    "path": "public/robots.txt"
+  }
+}

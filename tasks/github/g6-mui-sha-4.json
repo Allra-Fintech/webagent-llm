@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did mui/pigment-css commit 14c57dc change? Link the commit.",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_commit": {
+    "repo": "mui/pigment-css",
+    "sha": "14c57dc"
+  }
+}

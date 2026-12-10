@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit 9d9e0b3 in fastapi/typer.",
+  "start_url": "https://github.com/fastapi/typer",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_commit": {
+    "repo": "fastapi/typer",
+    "sha": "9d9e0b3"
+  }
+}

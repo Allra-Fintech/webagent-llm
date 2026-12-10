@@ -1,0 +1,12 @@
+{
+  "instruction": "I think README.md in oven-sh/homebrew-bun just broke. What was the last commit to it?",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_commit": {
+    "repo": "oven-sh/homebrew-bun",
+    "path": "README.md"
+  }
+}

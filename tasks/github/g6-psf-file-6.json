@@ -1,0 +1,12 @@
+{
+  "instruction": "I think Pipfile.lock in psf/requests-html just broke. What was the last commit to it?",
+  "start_url": "https://github.com/psf/requests-html/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_commit": {
+    "repo": "psf/requests-html",
+    "path": "Pipfile.lock"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed buzzvil-sdk-v6-android/app/build.gradle.kts in Buzzvil/buzz-sdk-samples? What did it change?",
+  "start_url": "https://github.com/buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_commit": {
+    "repo": "Buzzvil/buzz-sdk-samples",
+    "path": "buzzvil-sdk-v6-android/app/build.gradle.kts"
+  }
+}

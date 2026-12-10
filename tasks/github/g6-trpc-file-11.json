@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched package.json in trpc/examples-tanstack-start-sse-chat, and in which commit? Link it.",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_commit": {
+    "repo": "trpc/examples-tanstack-start-sse-chat",
+    "path": "package.json"
+  }
+}

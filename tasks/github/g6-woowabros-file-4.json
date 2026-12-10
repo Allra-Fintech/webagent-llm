@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed .github/workflows/ci.yml in woowabros/nestjs-library-crud? What did it change?",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_commit": {
+    "repo": "woowabros/nestjs-library-crud",
+    "path": ".github/workflows/ci.yml"
+  }
+}

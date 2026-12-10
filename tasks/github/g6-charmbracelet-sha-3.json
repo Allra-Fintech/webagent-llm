@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit 8b0600f of charmbracelet/glow?",
+  "start_url": "https://github.com/charmbracelet/glow",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_commit": {
+    "repo": "charmbracelet/glow",
+    "sha": "8b0600f"
+  }
+}

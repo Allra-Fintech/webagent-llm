@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit db1989d in biomejs/setup-biome.",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_commit": {
+    "repo": "biomejs/setup-biome",
+    "sha": "db1989d"
+  }
+}

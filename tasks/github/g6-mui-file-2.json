@@ -1,0 +1,12 @@
+{
+  "instruction": "What was the most recent change to packages-internal/core-docs/vitest.config.mts in mui/material-ui?",
+  "start_url": "https://github.com/mui/material-ui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_commit": {
+    "repo": "mui/material-ui",
+    "path": "packages-internal/core-docs/vitest.config.mts"
+  }
+}

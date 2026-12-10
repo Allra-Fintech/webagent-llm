@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did charmbracelet/gum commit 4f90464 change? Link the commit.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_commit": {
+    "repo": "charmbracelet/gum",
+    "sha": "4f90464"
+  }
+}

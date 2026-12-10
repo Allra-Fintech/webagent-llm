@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit 2cf0830 of oven-sh/bun-dependencies?",
+  "start_url": "https://github.com/oven-sh/bun-dependencies",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_commit": {
+    "repo": "oven-sh/bun-dependencies",
+    "sha": "2cf0830"
+  }
+}

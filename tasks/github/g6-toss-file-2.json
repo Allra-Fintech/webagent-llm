@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched src/compat/function/partialRight.spec.ts in toss/es-toolkit, and in which commit? Link it.",
+  "start_url": "https://github.com/toss/es-toolkit/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_commit": {
+    "repo": "toss/es-toolkit",
+    "path": "src/compat/function/partialRight.spec.ts"
+  }
+}

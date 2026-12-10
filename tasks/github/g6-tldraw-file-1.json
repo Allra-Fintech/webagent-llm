@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified packages/tldraw/src/lib/ui/hooks/useKeyboardShortcuts.ts in tldraw/tldraw and summarize it.",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_commit": {
+    "repo": "tldraw/tldraw",
+    "path": "packages/tldraw/src/lib/ui/hooks/useKeyboardShortcuts.ts"
+  }
+}

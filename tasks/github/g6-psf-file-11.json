@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched requirements-dev.txt in psf/pypistats.org, and in which commit? Link it.",
+  "start_url": "https://github.com/psf/pypistats.org",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_commit": {
+    "repo": "psf/pypistats.org",
+    "path": "requirements-dev.txt"
+  }
+}

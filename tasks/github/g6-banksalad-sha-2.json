@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit 23b668e of banksalad/AXSnapshot?",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_commit": {
+    "repo": "banksalad/AXSnapshot",
+    "sha": "23b668e"
+  }
+}

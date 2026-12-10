@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did tldraw/make-real-starter commit d327dd1 change? Link the commit.",
+  "start_url": "https://github.com/tldraw/make-real-starter",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_commit": {
+    "repo": "tldraw/make-real-starter",
+    "sha": "d327dd1"
+  }
+}

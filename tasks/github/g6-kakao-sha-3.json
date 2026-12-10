@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did kakao/buffalo commit 1094f63 change? Link the commit.",
+  "start_url": "https://github.com/kakao/buffalo",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_commit": {
+    "repo": "kakao/buffalo",
+    "sha": "1094f63"
+  }
+}

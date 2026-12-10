@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit c8dd59d in honojs/middleware.",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_commit": {
+    "repo": "honojs/middleware",
+    "sha": "c8dd59d"
+  }
+}

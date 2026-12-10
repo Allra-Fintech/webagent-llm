@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did drizzle-team/drizzle-studio-expo commit 45055f4 change? Link the commit.",
+  "start_url": "https://github.com/drizzle-team",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_commit": {
+    "repo": "drizzle-team/drizzle-studio-expo",
+    "sha": "45055f4"
+  }
+}

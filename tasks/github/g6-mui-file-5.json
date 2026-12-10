@@ -1,0 +1,12 @@
+{
+  "instruction": "What was the most recent change to packages/x-charts/src/hooks/useChartGradientId.tsx in mui/mui-x?",
+  "start_url": "https://github.com/mui/mui-x",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_commit": {
+    "repo": "mui/mui-x",
+    "path": "packages/x-charts/src/hooks/useChartGradientId.tsx"
+  }
+}

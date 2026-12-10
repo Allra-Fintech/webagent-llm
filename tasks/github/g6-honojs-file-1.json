@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified package.json in honojs/hono and summarize it.",
+  "start_url": "https://github.com/honojs/hono/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_commit": {
+    "repo": "honojs/hono",
+    "path": "package.json"
+  }
+}

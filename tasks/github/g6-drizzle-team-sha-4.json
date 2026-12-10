@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit 5b71f3f of drizzle-team/drizzle-orm-docs?",
+  "start_url": "https://github.com/drizzle-team",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_commit": {
+    "repo": "drizzle-team/drizzle-orm-docs",
+    "sha": "5b71f3f"
+  }
+}

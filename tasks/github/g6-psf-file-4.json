@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched src/blib2to3/pgen2/tokenize.py in psf/black, and in which commit? Link it.",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_commit": {
+    "repo": "psf/black",
+    "path": "src/blib2to3/pgen2/tokenize.py"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "What was the most recent change to uv.lock in encode/mkdocs?",
+  "start_url": "https://github.com/encode/mkdocs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_commit": {
+    "repo": "encode/mkdocs",
+    "path": "uv.lock"
+  }
+}

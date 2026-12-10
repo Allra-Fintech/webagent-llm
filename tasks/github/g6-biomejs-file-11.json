@@ -1,0 +1,12 @@
+{
+  "instruction": "I think .grit/patterns/java/java.grit in biomejs/gritql-stdlib just broke. What was the last commit to it?",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_commit": {
+    "repo": "biomejs/gritql-stdlib",
+    "path": ".grit/patterns/java/java.grit"
+  }
+}

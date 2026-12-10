@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched .github/workflows/close-issue.yml in biomejs/biome-zed, and in which commit? Link it.",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_commit": {
+    "repo": "biomejs/biome-zed",
+    "path": ".github/workflows/close-issue.yml"
+  }
+}

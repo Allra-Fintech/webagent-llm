@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed packages/devtools/test/module-entry.test.ts in nuxt/devtools? What did it change?",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_commit": {
+    "repo": "nuxt/devtools",
+    "path": "packages/devtools/test/module-entry.test.ts"
+  }
+}

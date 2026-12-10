@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit 42d432f in biomejs/gritql-stdlib.",
+  "start_url": "https://github.com/biomejs/gritql-stdlib",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_commit": {
+    "repo": "biomejs/gritql-stdlib",
+    "sha": "42d432f"
+  }
+}

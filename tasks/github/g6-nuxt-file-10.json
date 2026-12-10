@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed app/pages/search.vue in nuxt/movies? What did it change?",
+  "start_url": "https://github.com/nuxt/movies",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_commit": {
+    "repo": "nuxt/movies",
+    "path": "app/pages/search.vue"
+  }
+}

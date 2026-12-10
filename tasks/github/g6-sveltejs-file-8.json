@@ -1,0 +1,12 @@
+{
+  "instruction": "I think pnpm-lock.yaml in sveltejs/realworld just broke. What was the last commit to it?",
+  "start_url": "https://github.com/sveltejs/realworld",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_commit": {
+    "repo": "sveltejs/realworld",
+    "path": "pnpm-lock.yaml"
+  }
+}

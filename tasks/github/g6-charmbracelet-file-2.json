@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched image_test.go in charmbracelet/bubbletea, and in which commit? Link it.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_commit": {
+    "repo": "charmbracelet/bubbletea",
+    "path": "image_test.go"
+  }
+}

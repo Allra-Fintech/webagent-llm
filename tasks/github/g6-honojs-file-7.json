@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified deno/jsx.tsx in honojs/examples and summarize it.",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_commit": {
+    "repo": "honojs/examples",
+    "path": "deno/jsx.tsx"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit 01d77c1 in oxc-project/oxc-resolver.",
+  "start_url": "https://github.com/oxc-project/oxc-resolver",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_commit": {
+    "repo": "oxc-project/oxc-resolver",
+    "sha": "01d77c1"
+  }
+}

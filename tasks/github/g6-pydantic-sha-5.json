@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit a16df64 of pydantic/httpx2?",
+  "start_url": "https://github.com/pydantic/httpx2",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_commit": {
+    "repo": "pydantic/httpx2",
+    "sha": "a16df64"
+  }
+}

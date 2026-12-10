@@ -1,0 +1,12 @@
+{
+  "instruction": "What was the most recent change to docs/website/src/components/Waterfall/Waterfall.tsx in woowabros/critical-script?",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_commit": {
+    "repo": "woowabros/critical-script",
+    "path": "docs/website/src/components/Waterfall/Waterfall.tsx"
+  }
+}

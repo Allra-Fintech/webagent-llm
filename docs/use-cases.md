@@ -73,6 +73,24 @@ regress (v17: 25/27).
 - Demos: `scripts/generate_phase2_tasks.py` (g4-*: 190 UC2, 155 UC4 over the six most-starred repositories
   of each training organization), 343 verified.
 
+## How UC7 is taught (phase 3, public pages)
+
+UC7 needs no session, so it comes before UC5/UC6. "Needs smaller diff pages" turned out not to block it:
+the commit page's first window already shows the SHA, author, date, title, `N files changed · +A · -D` and
+the file tree (basenames), so the answer never reads diff rows.
+
+- **File** ("Which commit last changed PATH in OWNER/REPO?"): navigate to `OWNER/REPO/commits/HEAD/PATH`
+  (the file's history, newest first, on the default branch without knowing its name), click the first
+  commit, finish with `SHA7 "title" by AUTHOR, DATE (URL). N files changed, +A -D: f1, f2 and K more.`
+  (the asked file first, at most five names). The system prompt names the history URL.
+- **SHA** ("What changed in commit SHA7 of OWNER/REPO?"): navigate to `OWNER/REPO/commit/SHA7`, same answer.
+  The page links itself nowhere, so the current page's URL now counts as seen for answer links.
+- Judge (`commit_check`): short SHA and commit URL, 60 % of the title's words, the file count and +/- counts
+  as GitHub prints them, only files of that commit and at least min(N, 3) of them. For a file, the latest
+  commit is the API's `commits?path=` head (both skip merges); one landing during the run lets the previous count.
+- Demos: `scripts/generate_uc7_tasks.py` (g6-*: two files and one recent commit per repository, six
+  repositories per training organization). Eval: `tasks/eval/uc7-*.json` (5 file, 2 SHA).
+
 ## Status
 
 | Version | Date | UC1 | UC3 | UC8 | UC2 | UC4 | Existing 27 | Notes |

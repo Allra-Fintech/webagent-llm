@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified tests/test_internet.py in psf/requests-html and summarize it.",
+  "start_url": "https://github.com/psf/requests-html/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_commit": {
+    "repo": "psf/requests-html",
+    "path": "tests/test_internet.py"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit 918fb23 in Buzzvil/buzzvil-ios-sdk.",
+  "start_url": "https://github.com/Buzzvil/buzzvil-ios-sdk",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_commit": {
+    "repo": "Buzzvil/buzzvil-ios-sdk",
+    "sha": "918fb23"
+  }
+}

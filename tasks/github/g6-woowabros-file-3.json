@@ -1,0 +1,12 @@
+{
+  "instruction": "I think package.json in woowabros/nestjs-library-crud just broke. What was the last commit to it?",
+  "start_url": "https://github.com/woowabros/nestjs-library-crud/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_commit": {
+    "repo": "woowabros/nestjs-library-crud",
+    "path": "package.json"
+  }
+}

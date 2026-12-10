@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified asyncer/_main.py in fastapi/asyncer and summarize it.",
+  "start_url": "https://github.com/fastapi/asyncer",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_commit": {
+    "repo": "fastapi/asyncer",
+    "path": "asyncer/_main.py"
+  }
+}

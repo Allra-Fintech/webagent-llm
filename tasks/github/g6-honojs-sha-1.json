@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did honojs/hono commit 717dc17 change? Link the commit.",
+  "start_url": "https://github.com/honojs/hono",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_commit": {
+    "repo": "honojs/hono",
+    "sha": "717dc17"
+  }
+}

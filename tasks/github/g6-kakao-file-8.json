@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched presentations/ai_frontier2021/AIFrontier2021_Recommender_system_in_real_world_nick.pdf in kakao/recoteam, and in which commit? Link it.",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_commit": {
+    "repo": "kakao/recoteam",
+    "path": "presentations/ai_frontier2021/AIFrontier2021_Recommender_system_in_real_world_nick.pdf"
+  }
+}

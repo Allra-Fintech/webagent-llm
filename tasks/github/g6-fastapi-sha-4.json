@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit 3d1cc3e of fastapi/sqlmodel?",
+  "start_url": "https://github.com/fastapi/sqlmodel",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_commit": {
+    "repo": "fastapi/sqlmodel",
+    "sha": "3d1cc3e"
+  }
+}

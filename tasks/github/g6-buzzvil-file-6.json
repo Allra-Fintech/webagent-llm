@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed pyproject.toml in Buzzvil/buzzvil-python-styleguide? What did it change?",
+  "start_url": "https://github.com/Buzzvil/buzzvil-python-styleguide/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_commit": {
+    "repo": "Buzzvil/buzzvil-python-styleguide",
+    "path": "pyproject.toml"
+  }
+}

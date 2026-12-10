@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit 32b634b of pydantic/monty?",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_commit": {
+    "repo": "pydantic/monty",
+    "sha": "32b634b"
+  }
+}

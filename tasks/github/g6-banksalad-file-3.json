@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed LICENSE in banksalad/AXSnapshot? What did it change?",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_commit": {
+    "repo": "banksalad/AXSnapshot",
+    "path": "LICENSE"
+  }
+}

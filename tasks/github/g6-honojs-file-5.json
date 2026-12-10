@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified packages/arktype-validator/src/index.test.ts in honojs/middleware and summarize it.",
+  "start_url": "https://github.com/honojs/middleware",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_commit": {
+    "repo": "honojs/middleware",
+    "path": "packages/arktype-validator/src/index.test.ts"
+  }
+}

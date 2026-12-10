@@ -1,0 +1,12 @@
+{
+  "instruction": "I think VisualBasic/BaminOrderRelation/BaminOrderRelation.vbproj in woowabros/OrderRelaySampleCode just broke. What was the last commit to it?",
+  "start_url": "https://github.com/woowabros/OrderRelaySampleCode/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_commit": {
+    "repo": "woowabros/OrderRelaySampleCode",
+    "path": "VisualBasic/BaminOrderRelation/BaminOrderRelation.vbproj"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "I think src/content/docs/guides/count-rows.mdx in drizzle-team/drizzle-orm-docs just broke. What was the last commit to it?",
+  "start_url": "https://github.com/drizzle-team/drizzle-orm-docs/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_commit": {
+    "repo": "drizzle-team/drizzle-orm-docs",
+    "path": "src/content/docs/guides/count-rows.mdx"
+  }
+}

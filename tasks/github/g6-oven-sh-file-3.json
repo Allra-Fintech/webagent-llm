@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched README.md in oven-sh/awesome-bun, and in which commit? Link it.",
+  "start_url": "https://github.com/oven-sh/awesome-bun",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_commit": {
+    "repo": "oven-sh/awesome-bun",
+    "path": "README.md"
+  }
+}

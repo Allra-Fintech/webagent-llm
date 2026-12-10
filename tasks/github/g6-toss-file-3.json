@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched fundamentals/a11y/public/audios/a11y-audio.mp3 in toss/frontend-fundamentals, and in which commit? Link it.",
+  "start_url": "https://github.com/toss/frontend-fundamentals/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_commit": {
+    "repo": "toss/frontend-fundamentals",
+    "path": "fundamentals/a11y/public/audios/a11y-audio.mp3"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did charmbracelet/vhs commit 7c04fdb change? Link the commit.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_commit": {
+    "repo": "charmbracelet/vhs",
+    "sha": "7c04fdb"
+  }
+}

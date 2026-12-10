@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched tests/client/test_queryparams.py in encode/httpx, and in which commit? Link it.",
+  "start_url": "https://github.com/encode/httpx/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_commit": {
+    "repo": "encode/httpx",
+    "path": "tests/client/test_queryparams.py"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed fundamentals/code-quality/.vitepress/en.mts in toss/frontend-fundamentals? What did it change?",
+  "start_url": "https://github.com/toss/frontend-fundamentals",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_commit": {
+    "repo": "toss/frontend-fundamentals",
+    "path": "fundamentals/code-quality/.vitepress/en.mts"
+  }
+}

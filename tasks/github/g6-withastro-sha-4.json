@@ -1,0 +1,12 @@
+{
+  "instruction": "What changed in commit fba7dcf of withastro/docs?",
+  "start_url": "https://github.com/withastro/docs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_commit": {
+    "repo": "withastro/docs",
+    "sha": "fba7dcf"
+  }
+}

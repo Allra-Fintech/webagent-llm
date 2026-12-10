@@ -1,0 +1,12 @@
+{
+  "instruction": "I think .changeset/adapter-node-sized-read.md in sveltejs/kit just broke. What was the last commit to it?",
+  "start_url": "https://github.com/sveltejs/kit/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_commit": {
+    "repo": "sveltejs/kit",
+    "path": ".changeset/adapter-node-sized-read.md"
+  }
+}

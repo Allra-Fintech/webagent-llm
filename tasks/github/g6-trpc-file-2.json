@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched packages/tests/server/regression/corsVaryHeader.test.ts in trpc/trpc, and in which commit? Link it.",
+  "start_url": "https://github.com/trpc/trpc/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_commit": {
+    "repo": "trpc/trpc",
+    "path": "packages/tests/server/regression/corsVaryHeader.test.ts"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did sveltejs/svelte-devtools commit 4041a4b change? Link the commit.",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_commit": {
+    "repo": "sveltejs/svelte-devtools",
+    "sha": "4041a4b"
+  }
+}

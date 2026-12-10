@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did banksalad/K-Format commit 7a4f4d8 change? Link the commit.",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_commit": {
+    "repo": "banksalad/K-Format",
+    "sha": "7a4f4d8"
+  }
+}

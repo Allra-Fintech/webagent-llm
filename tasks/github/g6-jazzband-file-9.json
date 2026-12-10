@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed .pre-commit-config.yaml in jazzband/django-two-factor-auth? What did it change?",
+  "start_url": "https://github.com/jazzband/django-two-factor-auth",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_commit": {
+    "repo": "jazzband/django-two-factor-auth",
+    "path": ".pre-commit-config.yaml"
+  }
+}

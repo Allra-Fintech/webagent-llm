@@ -1,0 +1,12 @@
+{
+  "instruction": "What was the most recent change to public/logos/instapods.svg in withastro/docs?",
+  "start_url": "https://github.com/withastro/docs/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_commit": {
+    "repo": "withastro/docs",
+    "path": "public/logos/instapods.svg"
+  }
+}

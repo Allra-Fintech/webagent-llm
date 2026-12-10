@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did charmbracelet/crush commit 5303294 change? Link the commit.",
+  "start_url": "https://github.com/charmbracelet/crush",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_commit": {
+    "repo": "charmbracelet/crush",
+    "sha": "5303294"
+  }
+}

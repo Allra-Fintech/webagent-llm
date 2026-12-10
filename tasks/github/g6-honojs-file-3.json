@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched src/client/client.ts in honojs/honox, and in which commit? Link it.",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_commit": {
+    "repo": "honojs/honox",
+    "path": "src/client/client.ts"
+  }
+}

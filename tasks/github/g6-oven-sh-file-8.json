@@ -1,0 +1,12 @@
+{
+  "instruction": "What was the most recent change to bumper in oven-sh/bun-releases-for-updater?",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_commit": {
+    "repo": "oven-sh/bun-releases-for-updater",
+    "path": "bumper"
+  }
+}

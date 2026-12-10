@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did hyperconnect/MarioNETte commit 2fa9e25 change? Link the commit.",
+  "start_url": "https://github.com/hyperconnect",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_commit": {
+    "repo": "hyperconnect/MarioNETte",
+    "sha": "2fa9e25"
+  }
+}

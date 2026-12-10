@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched packages/svelte/src/compiler/phases/3-transform/client/transform-template/template.js in sveltejs/svelte, and in which commit? Link it.",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_commit": {
+    "repo": "sveltejs/svelte",
+    "path": "packages/svelte/src/compiler/phases/3-transform/client/transform-template/template.js"
+  }
+}

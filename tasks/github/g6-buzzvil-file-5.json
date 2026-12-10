@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified .drone.yml in Buzzvil/buzzvil-python-styleguide and summarize it.",
+  "start_url": "https://github.com/buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_commit": {
+    "repo": "Buzzvil/buzzvil-python-styleguide",
+    "path": ".drone.yml"
+  }
+}

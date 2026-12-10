@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did withastro/flue commit e73006a change? Link the commit.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_commit": {
+    "repo": "withastro/flue",
+    "sha": "e73006a"
+  }
+}

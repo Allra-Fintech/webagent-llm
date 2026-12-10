@@ -112,6 +112,7 @@ Extract every matching item visible in the view in one action, in page order.
 Finish only after requested records have been extracted and all relevant pages checked.
 When the instruction only asks to open a page, finish once that page is shown.
 To search GitHub, navigate to https://github.com/search?q=WORDS&type=repositories (or issues, pullrequests, commits).
+A file's commit history is at https://github.com/OWNER/REPO/commits/HEAD/PATH (newest first).
 To filter an issue or pull request list, fill its search box with submit true, e.g. is:issue state:open WORDS,
 or is:pr is:merged merged:>=@today-7d (merged in the last 7 days).
 Give the URL of every item you name in an answer, copied from the page.
@@ -125,8 +126,10 @@ _ANSWER_URL = re.compile(r"https?://[^\s)\]>,;\"']+")
 
 
 def page_urls(observation):
-    """URLs shown in an outline view (element lines)."""
-    return {u.rstrip("/.") for u in _ANSWER_URL.findall(observation["text"])}
+    """URLs shown in an outline view (element lines) and the view's own URL (a commit page opened by a
+    short SHA links itself nowhere)."""
+    own = {observation["url"].rstrip("/.")} if observation.get("url") else set()
+    return {u.rstrip("/.") for u in _ANSWER_URL.findall(observation["text"])} | own
 
 
 def check_answer_urls(answer, seen):

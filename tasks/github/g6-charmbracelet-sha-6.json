@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit 5696b28 in charmbracelet/lipgloss.",
+  "start_url": "https://github.com/charmbracelet/lipgloss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_commit": {
+    "repo": "charmbracelet/lipgloss",
+    "sha": "5696b28"
+  }
+}

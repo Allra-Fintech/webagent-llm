@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit c56296e in sveltejs/realworld.",
+  "start_url": "https://github.com/sveltejs/realworld",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_commit": {
+    "repo": "sveltejs/realworld",
+    "sha": "c56296e"
+  }
+}

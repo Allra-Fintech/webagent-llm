@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit dac3fc8 in mui/mui-design-kits.",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_commit": {
+    "repo": "mui/mui-design-kits",
+    "sha": "dac3fc8"
+  }
+}

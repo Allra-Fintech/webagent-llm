@@ -1,0 +1,13 @@
+{
+  "instruction": "I think packages/vite/src/node/config.ts in vitejs/vite just broke. What was the last commit to it?",
+  "start_url": "https://github.com/vitejs/vite/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "vitejs",
+  "purpose": "UC7 regression hunt: open the file's history, then its latest commit; answer with SHA, title, URL, counts and files",
+  "expected_commit": {
+    "repo": "vitejs/vite",
+    "path": "packages/vite/src/node/config.ts"
+  }
+}

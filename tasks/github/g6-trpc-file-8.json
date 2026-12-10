@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched src/trpc/rq-client.tsx in trpc/examples-next-app-dir, and in which commit? Link it.",
+  "start_url": "https://github.com/trpc/examples-next-app-dir",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_commit": {
+    "repo": "trpc/examples-next-app-dir",
+    "path": "src/trpc/rq-client.tsx"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "What was the most recent change to server/src/test/kotlin/com/kakao/actionbase/server/api/graph/v3/datastore/hbase/DatastoreTableReferencesE2ETest.kt in kakao/actionbase?",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_commit": {
+    "repo": "kakao/actionbase",
+    "path": "server/src/test/kotlin/com/kakao/actionbase/server/api/graph/v3/datastore/hbase/DatastoreTableReferencesE2ETest.kt"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did withastro/astro commit 196ee6a change? Link the commit.",
+  "start_url": "https://github.com/withastro/astro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_commit": {
+    "repo": "withastro/astro",
+    "sha": "196ee6a"
+  }
+}

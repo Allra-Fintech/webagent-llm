@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed src/renderer/src/pages/editor.tsx in tldraw/tldraw-office? What did it change?",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_commit": {
+    "repo": "tldraw/tldraw-office",
+    "path": "src/renderer/src/pages/editor.tsx"
+  }
+}

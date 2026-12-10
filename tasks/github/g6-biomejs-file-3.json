@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified .github/workflows/pr-lint.yaml in biomejs/gritql and summarize it.",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_commit": {
+    "repo": "biomejs/gritql",
+    "path": ".github/workflows/pr-lint.yaml"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched packages/next/package.json in trpc/trpc, and in which commit? Link it.",
+  "start_url": "https://github.com/trpc/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_commit": {
+    "repo": "trpc/trpc",
+    "path": "packages/next/package.json"
+  }
+}

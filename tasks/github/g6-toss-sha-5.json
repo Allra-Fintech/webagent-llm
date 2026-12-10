@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit b7b1de8 in toss/suspensive.",
+  "start_url": "https://github.com/toss/suspensive",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_commit": {
+    "repo": "toss/suspensive",
+    "sha": "b7b1de8"
+  }
+}

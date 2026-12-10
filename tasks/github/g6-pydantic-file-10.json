@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched src/httpcore2/CHANGELOG.md in pydantic/httpx2, and in which commit? Link it.",
+  "start_url": "https://github.com/pydantic/httpx2/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_commit": {
+    "repo": "pydantic/httpx2",
+    "path": "src/httpcore2/CHANGELOG.md"
+  }
+}

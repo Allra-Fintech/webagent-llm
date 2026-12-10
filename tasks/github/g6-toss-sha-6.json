@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit c80364a in toss/overlay-kit.",
+  "start_url": "https://github.com/toss/overlay-kit",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_commit": {
+    "repo": "toss/overlay-kit",
+    "sha": "c80364a"
+  }
+}

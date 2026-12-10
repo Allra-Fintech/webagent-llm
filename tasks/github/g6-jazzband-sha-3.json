@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit 7923a62 in jazzband/djangorestframework-simplejwt.",
+  "start_url": "https://github.com/jazzband/djangorestframework-simplejwt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_commit": {
+    "repo": "jazzband/djangorestframework-simplejwt",
+    "sha": "7923a62"
+  }
+}

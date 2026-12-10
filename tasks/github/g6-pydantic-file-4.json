@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed tests/test_capability_compaction.py in pydantic/pydantic-ai? What did it change?",
+  "start_url": "https://github.com/pydantic/pydantic-ai",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_commit": {
+    "repo": "pydantic/pydantic-ai",
+    "path": "tests/test_capability_compaction.py"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed packages/signia/CHANGELOG.md in tldraw/signia? What did it change?",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_commit": {
+    "repo": "tldraw/signia",
+    "path": "packages/signia/CHANGELOG.md"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit fd75aa1 in Buzzvil/buzz-sdk-samples.",
+  "start_url": "https://github.com/Buzzvil/buzz-sdk-samples",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_commit": {
+    "repo": "Buzzvil/buzz-sdk-samples",
+    "sha": "fd75aa1"
+  }
+}

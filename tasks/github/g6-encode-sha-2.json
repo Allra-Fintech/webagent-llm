@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did encode/httpx commit b55d463 change? Link the commit.",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_commit": {
+    "repo": "encode/httpx",
+    "sha": "b55d463"
+  }
+}

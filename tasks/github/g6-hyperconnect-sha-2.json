@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did hyperconnect/MMNet commit aa423b5 change? Link the commit.",
+  "start_url": "https://github.com/hyperconnect/MMNet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_commit": {
+    "repo": "hyperconnect/MMNet",
+    "sha": "aa423b5"
+  }
+}

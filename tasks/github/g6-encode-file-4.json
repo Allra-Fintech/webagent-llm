@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified pyproject.toml in encode/httpx and summarize it.",
+  "start_url": "https://github.com/encode/httpx",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_commit": {
+    "repo": "encode/httpx",
+    "path": "pyproject.toml"
+  }
+}

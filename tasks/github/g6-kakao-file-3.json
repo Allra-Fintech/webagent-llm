@@ -1,0 +1,12 @@
+{
+  "instruction": "What was the most recent change to docs/imgs/build_time/build_time_threads.png in kakao/n2?",
+  "start_url": "https://github.com/kakao/n2/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_commit": {
+    "repo": "kakao/n2",
+    "path": "docs/imgs/build_time/build_time_threads.png"
+  }
+}

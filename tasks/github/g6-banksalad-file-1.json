@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed README.md in banksalad/awesome-banksalad? What did it change?",
+  "start_url": "https://github.com/banksalad/awesome-banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_commit": {
+    "repo": "banksalad/awesome-banksalad",
+    "path": "README.md"
+  }
+}

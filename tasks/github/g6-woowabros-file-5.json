@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed yarn.lock in woowabros/nestjs-library-config? What did it change?",
+  "start_url": "https://github.com/woowabros/nestjs-library-config",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_commit": {
+    "repo": "woowabros/nestjs-library-config",
+    "path": "yarn.lock"
+  }
+}

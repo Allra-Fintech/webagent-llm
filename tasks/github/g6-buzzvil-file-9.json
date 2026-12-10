@@ -1,0 +1,12 @@
+{
+  "instruction": "I think Package.swift in Buzzvil/buzzvil-ios-sdk just broke. What was the last commit to it?",
+  "start_url": "https://github.com/Buzzvil/buzzvil-ios-sdk/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_commit": {
+    "repo": "Buzzvil/buzzvil-ios-sdk",
+    "path": "Package.swift"
+  }
+}

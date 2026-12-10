@@ -1,0 +1,12 @@
+{
+  "instruction": "What was the most recent change to .github/workflows/main.yml in encode/django-vanilla-views?",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_commit": {
+    "repo": "encode/django-vanilla-views",
+    "path": ".github/workflows/main.yml"
+  }
+}

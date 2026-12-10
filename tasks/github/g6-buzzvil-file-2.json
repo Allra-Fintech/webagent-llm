@@ -1,0 +1,12 @@
+{
+  "instruction": "I think go.mod in Buzzvil/recovergoroutine just broke. What was the last commit to it?",
+  "start_url": "https://github.com/Buzzvil/recovergoroutine/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_commit": {
+    "repo": "Buzzvil/recovergoroutine",
+    "path": "go.mod"
+  }
+}

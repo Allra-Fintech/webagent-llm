@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched src/content/docs/es/recipes/dynamically-importing-images.mdx in withastro/docs, and in which commit? Link it.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_commit": {
+    "repo": "withastro/docs",
+    "path": "src/content/docs/es/recipes/dynamically-importing-images.mdx"
+  }
+}

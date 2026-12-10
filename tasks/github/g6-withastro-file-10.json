@@ -1,0 +1,12 @@
+{
+  "instruction": "I think src/layouts/PrimaryLayout.astro in withastro/storefront just broke. What was the last commit to it?",
+  "start_url": "https://github.com/withastro/storefront/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_commit": {
+    "repo": "withastro/storefront",
+    "path": "src/layouts/PrimaryLayout.astro"
+  }
+}

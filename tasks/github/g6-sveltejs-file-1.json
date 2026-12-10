@@ -1,0 +1,12 @@
+{
+  "instruction": "I think packages/svelte/tests/migrate/samples/svelte-component-quoted-this/input.svelte in sveltejs/svelte just broke. What was the last commit to it?",
+  "start_url": "https://github.com/sveltejs/svelte",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_commit": {
+    "repo": "sveltejs/svelte",
+    "path": "packages/svelte/tests/migrate/samples/svelte-component-quoted-this/input.svelte"
+  }
+}

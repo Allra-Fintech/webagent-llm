@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched Tests/HypeUITests/SpacerTests.swift in hyperconnect/HypeUI, and in which commit? Link it.",
+  "start_url": "https://github.com/hyperconnect/HypeUI",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_commit": {
+    "repo": "hyperconnect/HypeUI",
+    "path": "Tests/HypeUITests/SpacerTests.swift"
+  }
+}

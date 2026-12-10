@@ -1,0 +1,12 @@
+{
+  "instruction": "I think src/pydantic_ai_harness/pydantic_ai_harness/__init__.py in pydantic/pydantic-ai just broke. What was the last commit to it?",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_commit": {
+    "repo": "pydantic/pydantic-ai",
+    "path": "src/pydantic_ai_harness/pydantic_ai_harness/__init__.py"
+  }
+}

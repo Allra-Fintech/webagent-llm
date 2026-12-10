@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified scripts/l10n.ts in mui/mui-x and summarize it.",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_commit": {
+    "repo": "mui/mui-x",
+    "path": "scripts/l10n.ts"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did jazzband/django-tinymce commit e70b787 change? Link the commit.",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_commit": {
+    "repo": "jazzband/django-tinymce",
+    "sha": "e70b787"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified docs/release-notes.md in fastapi/sqlmodel and summarize it.",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_commit": {
+    "repo": "fastapi/sqlmodel",
+    "path": "docs/release-notes.md"
+  }
+}

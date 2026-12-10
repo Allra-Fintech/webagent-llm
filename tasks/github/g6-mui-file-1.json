@@ -1,0 +1,12 @@
+{
+  "instruction": "Find the latest commit that modified scripts/buildLlmsDocs/index.ts in mui/material-ui and summarize it.",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_commit": {
+    "repo": "mui/material-ui",
+    "path": "scripts/buildLlmsDocs/index.ts"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files did withastro/compiler commit 77cbc61 change? Link the commit.",
+  "start_url": "https://github.com/withastro/compiler",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_commit": {
+    "repo": "withastro/compiler",
+    "sha": "77cbc61"
+  }
+}

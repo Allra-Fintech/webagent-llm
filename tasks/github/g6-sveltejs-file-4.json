@@ -1,0 +1,12 @@
+{
+  "instruction": "What was the most recent change to packages/adapter-netlify/test/apps/split/build.test.js in sveltejs/kit?",
+  "start_url": "https://github.com/sveltejs/kit",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_commit": {
+    "repo": "sveltejs/kit",
+    "path": "packages/adapter-netlify/test/apps/split/build.test.js"
+  }
+}

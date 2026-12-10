@@ -1,0 +1,12 @@
+{
+  "instruction": "Who last touched README.md in banksalad/rrn, and in which commit? Link it.",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_commit": {
+    "repo": "banksalad/rrn",
+    "path": "README.md"
+  }
+}

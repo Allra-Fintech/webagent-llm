@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize commit 19461da in hyperconnect/LADE.",
+  "start_url": "https://github.com/hyperconnect/LADE",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_commit": {
+    "repo": "hyperconnect/LADE",
+    "sha": "19461da"
+  }
+}

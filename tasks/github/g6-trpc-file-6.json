@@ -1,0 +1,12 @@
+{
+  "instruction": "Which commit last changed src/utils/trpc.ts in trpc/examples-next-prisma-websockets-starter? What did it change?",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_commit": {
+    "repo": "trpc/examples-next-prisma-websockets-starter",
+    "path": "src/utils/trpc.ts"
+  }
+}
