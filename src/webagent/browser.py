@@ -14,7 +14,6 @@ class Browser:
 
     def __init__(self, domains, headed=False, session=None):
         self.domains, self.headed, self.session = domains, headed, session
-        self.signing_in = False  # only while a person signs in through ``login``
 
     def __enter__(self):
         from playwright.sync_api import sync_playwright
@@ -37,8 +36,6 @@ class Browser:
 
     def _route(self, route):
         request = route.request
-        if self.signing_in:  # the person drives the sign-in form (POST, 2FA, passkeys); the model is not running
-            return route.continue_()
         # Read-only: nothing that could change state leaves the browser, whatever the model clicks.
         if request.method not in ("GET", "HEAD", "OPTIONS"):
             self.blocked_writes = getattr(self, "blocked_writes", 0) + 1
@@ -53,12 +50,15 @@ class Browser:
         """Let a person sign in (headed browser), then save the session to ``path`` (mode 600)."""
         if not self.headed:
             raise ValueError("Signing in needs a visible browser")
-        self.signing_in = True
+        # The person drives the sign-in form (POST, 2FA, passkeys, SSO elsewhere); the model is not
+        # running. The route comes off entirely: sync Playwright only runs route handlers while Python
+        # is inside a Playwright call, so with it on, every request hung while ``done`` waited for Enter.
+        self.context.unroute("**/*", self._route)
         try:
             self.page.goto(url, wait_until="domcontentloaded")
             done("Sign in in the browser window, then press Enter here: ")
         finally:
-            self.signing_in = False
+            self.context.route("**/*", self._route)
         path = Path(path)
         path.parent.mkdir(parents=True, exist_ok=True, mode=0o700)
         fd = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
