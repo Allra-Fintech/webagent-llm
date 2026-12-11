@@ -1,0 +1,16 @@
+{
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "data_dir": "data/processed-v24-cont",
+  "output_dir": "artifacts/github-lora-cont",
+  "seed": 42,
+  "max_length": 8192,
+  "rank": 16,
+  "epochs": 1,
+  "gradient_accumulation": 8,
+  "learning_rate": 0.0001,
+  "loss": "decision",
+  "decision_weight": 1.0,
+  "eval_steps": 60,
+  "init_adapter": "artifacts/github-lora-v23"
+}

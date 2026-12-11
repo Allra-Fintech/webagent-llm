@@ -32,6 +32,8 @@ webagent data validate --source data/episodes
 webagent data build --source data/episodes --output data/processed
 webagent train --config configs/train.json            # 또는 scripts/train_gpu.sh (pip freeze·machine.json 기록 후 학습)
 scripts/train_and_select.sh v9                        # GPU 머신: 학습 → webagent select로 체크포인트 선택 → 그것만 GGUF로
+python scripts/make_continue_data.py --old data/processed-v23 --new data/processed-v24 --output data/processed-v24-cont   # 이어 학습: 추가된 행 + 기존 행 10배 재사용
+scripts/train_and_select.sh v24 configs/train-continue.json   # init_adapter(이전 버전 어댑터)에서 1 epoch, lr 1e-4 — 처음부터 12.5h 대신 ~2h. 기존 평가가 떨어지면 처음부터 다시
 # 새 버전 전체 절차(생성→녹화→검증→build→동기화→학습→0.0.0.0로 서빙→평가)는 GPU_TRAINING.md "Train a new version end to end"
 webagent select artifacts/github-lora/checkpoint-*    # teacher forcing으로 validation 다음 액션 정확도(체크포인트 2개 ~35초)
 scripts/export_gguf.sh artifacts/github-lora artifacts/gguf/github-agent-q8_0.gguf   # 병합(CPU) → GGUF Q8_0 (PYTHON·LLAMA_CPP 환경변수)

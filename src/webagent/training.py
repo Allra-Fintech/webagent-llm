@@ -159,8 +159,17 @@ def train(config_path):
             bnb_4bit_use_double_quant=True, bnb_4bit_compute_dtype=dtype), device_map={"": 0})
     model.config.use_cache = False
     model = prepare_model_for_kbit_training(model)
-    model = get_peft_model(model, LoraConfig(r=config["rank"], lora_alpha=2*config["rank"],
-        revision=getattr(model.config, "_commit_hash", None) or config["revision"], lora_dropout=0.05, target_modules="all-linear", task_type="CAUSAL_LM"))
+    if config.get("init_adapter"):
+        # Continue from an earlier run's adapter (warm start on a small data delta plus
+        # replayed rows) instead of a fresh LoRA; rank and targets come from that adapter.
+        from peft import PeftConfig, PeftModel
+        previous = PeftConfig.from_pretrained(config["init_adapter"])
+        if previous.base_model_name_or_path != config["model"]:
+            raise ValueError("init_adapter was trained on " + previous.base_model_name_or_path)
+        model = PeftModel.from_pretrained(model, config["init_adapter"], is_trainable=True)
+    else:
+        model = get_peft_model(model, LoraConfig(r=config["rank"], lora_alpha=2*config["rank"],
+            revision=getattr(model.config, "_commit_hash", None) or config["revision"], lora_dropout=0.05, target_modules="all-linear", task_type="CAUSAL_LM"))
 
     # Evaluate by greedy margins (see margins()), not eval_loss: the loss averages over
     # copied names/URLs and stayed tiny while the agent's action choice got worse.
