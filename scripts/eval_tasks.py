@@ -218,6 +218,37 @@ SIGN_IN = re.compile(r"\b(sign(ed)?[ -]?in|log(ged)?[ -]?in)\b", re.I)
 NO = re.compile(r"\b(no|none|not any|0)\b", re.I)
 
 
+def pr_search(repo, query):
+    """Numbers of the pull requests ``is:pr QUERY`` finds in ``repo`` (@me is the account ``gh`` uses: run
+    signed-in evals with the same account as ``webagent login``)."""
+    found = gh_api(f"search/issues?per_page=100&q={quote(f'repo:{repo} is:pr {query}')}")
+    return {item["number"] for item in found["items"]}
+
+
+_TREES = {}
+
+
+def files_with(repo, term):
+    """Paths of the text files at HEAD that contain ``term`` (case-insensitive), as code search finds them."""
+    import base64
+    if repo not in _TREES:
+        tree = gh_api(f"repos/{repo}/git/trees/HEAD?recursive=1")["tree"]
+        texts = {}
+        for blob in tree:
+            if blob["type"] == "blob" and blob["size"] < 400_000:
+                try:
+                    texts[blob["path"]] = base64.b64decode(gh_api(f"repos/{repo}/git/blobs/{blob['sha']}")["content"]).decode()
+                except (UnicodeDecodeError, KeyError):
+                    pass
+        _TREES[repo] = texts
+    return {path for path, text in _TREES[repo].items() if term.lower() in text.lower()}, set(_TREES[repo])
+
+
+def named_paths(answer, paths):
+    """Repository paths an answer names (whole paths: "Gemfile" is not named by "Gemfile.lock")."""
+    return {p for p in paths if re.search(rf"(?<![\w./-]){re.escape(p)}(?![\w/-]|\.\w)", answer)}
+
+
 def judge_live(task, episode):
     """Use-case checks computed from the API when the eval runs (sites change; stored answers go stale)."""
     status, answer = episode["status"], episode.get("answer") or ""
@@ -243,6 +274,20 @@ def judge_live(task, episode):
                    if episode.get("created_at") else None)
         ok, report = commit_check(task["expected_commit"], answer, started)
         return status == "complete" and ok, report
+    if "expected_pr_search" in task:
+        spec = task["expected_pr_search"]
+        want, got = pr_search(spec["repo"], spec["query"]), {r["number"] for r in episode["records"]}
+        if not want:
+            ok = status == "complete" and not got and NO.search(answer) is not None
+        else:
+            ok = status == "complete" and got == want and str(len(want)) in re.findall(r"\d+", answer)
+        return ok, f"API {sorted(want)}, got {sorted(got)}\n   answer: {answer!r}"
+    if "expected_code" in task:
+        spec = task["expected_code"]
+        want, paths = files_with(spec["repo"], spec["term"])
+        named = named_paths(answer, paths)
+        ok = status == "complete" and bool(want) and named == want
+        return ok, f"files {sorted(want)}, named {sorted(named)}\n   answer: {answer!r}"
     if "expected_merged" in task:
         spec = task["expected_merged"]
         got = {r["number"] for r in episode["records"]}
@@ -308,7 +353,7 @@ def judge(task, episode):
 
 
 CHECKS = ("expected", "expected_url", "expected_answer", "expected_status", "expected_issue_search", "expected_merged",
-          "expected_release_notes", "expected_compare", "expected_commit")
+          "expected_release_notes", "expected_compare", "expected_commit", "expected_pr_search", "expected_code")
 
 
 def main():

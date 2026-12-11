@@ -29,6 +29,9 @@ Each step is resolved against the current outline, scrolling down until its targ
      "from_records": true ({n}: records collected), "answer_template", and "none_if" (regex the page
      must show) + "none_answer" for an empty result, "release_notes": n ({list}: a release page's first
      n note items, "; "-joined, or its notes text) and "from_notes": true ({notes}: the notes kept so far, " "-joined)
+     and "files": true with answer_from r"# (\\d+) files?" (a code search: {files}: "path (URL)" of every
+     matching file, which must all be on this view; {s}/{s1}: plural endings for the count)
+  A task with "needs_session" records signed in (webagent login), only on webagent.data.SIGNED_IN_REPOS.
   {"op": "note", "answer_from": regex, "template": s}  note = template.format(regex groups; a missing one is 0)
 
     python scripts/demonstrate.py [--tasks DIR] [--plans FILE] [--out DIR] TASK_NAME ...
@@ -42,7 +45,8 @@ import sys
 from pathlib import Path
 
 from webagent.agent import run, save_episode
-from webagent.browser import Browser
+from webagent.browser import DEFAULT_SESSION, Browser
+from webagent.data import signed_in_trainable
 from webagent.outline import elements
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -287,7 +291,7 @@ class StepOracle(Oracle):
                 return {"type": "note", "text": self.kept[-1]}
             if op == "finish":
                 if step.get("answer_from") or step.get("links") or "from_records" in step \
-                        or step.get("release_notes") or step.get("from_notes") or step.get("commit"):
+                        or step.get("release_notes") or step.get("from_notes") or step.get("commit") or step.get("files"):
                     groups, fmt = [], {"n": len(self.records)}
                     if step.get("answer_from"):
                         found = re.search(step["answer_from"], self.obs["text"])
@@ -316,6 +320,16 @@ class StepOracle(Oracle):
                         fmt["notes"] = " ".join(self.kept)
                     if step.get("commit"):
                         fmt["commit"] = commit_answer(self.obs, **step["commit"])
+                    if step.get("files"):  # code search: every matching file, linked to its first match
+                        found = {}
+                        for ref, item, url, *_ in self._links():
+                            m = re.fullmatch(r"https://github\.com/[^/]+/[^/]+/blob/[0-9a-f]{40}/([^?#]+)(?:\?plain=1)?#L\d+", url or "")
+                            if m and m.group(1) == item["name"] and item["name"] not in found:
+                                found[item["name"]] = url
+                        if len(found) != int(groups[0]):
+                            raise RuntimeError(f"{len(found)} file links on this view, the page counts {groups[0]}")
+                        fmt["files"] = ", ".join(f"{path} ({url})" for path, url in found.items())
+                        fmt["s"], fmt["s1"] = ("", "s") if groups[0] == "1" else ("s", "")
                     if empty:  # only when the page says so (a list still loading also has no links)
                         if not re.search(step["none_if"], self.obs["text"]):
                             if more_below:
@@ -373,9 +387,16 @@ def oracle(spec):
 def record(name, plans, tasks="tasks/github", out="data/episodes"):
     task = json.loads((ROOT / tasks / f"{name}.json").read_text())
     policy = oracle(plans[name])
-    with Browser(task["domains"]) as browser:
+    session = None
+    if task.get("needs_session"):  # signed in: only on a repository the user chose for training (webagent.data)
+        if not signed_in_trainable(task["start_url"]):
+            raise ValueError(f"signed-in demo outside SIGNED_IN_REPOS: {task['start_url']}")
+        session = DEFAULT_SESSION
+    with Browser(task["domains"], session=session) as browser:
         browser.open(task["start_url"])
         episode = run(browser, policy, task["instruction"], task["domains"], 40, task["group"], task.get("record_type"))
+    if session:
+        episode["signed_in"] = True
     episode["task_file"] = f"{tasks}/{name}.json"
     episode["recorder"] = "scripted demonstrator (scripts/demonstrate.py); needs review"
     save_episode(episode, ROOT / out / f"{name}-001.json")

@@ -38,7 +38,7 @@ scripts/export_gguf.sh artifacts/github-lora artifacts/gguf/github-agent-q8_0.gg
 llama-server -m artifacts/gguf/github-agent-q8_0.gguf --jinja -c 16384 -ngl 99 --parallel 1 --host 127.0.0.1 --port 8090   # 기본 서빙
 webagent serve --adapter artifacts/github-lora --quantize   # 대안: 내장 Transformers 서버, localhost:8080, 직렬 처리
 webagent run --task tasks/github/allra.json --output runs/x/episode.json --max-steps 30 --endpoint http://localhost:8090/v1/chat/completions
-webagent login                                        # 사람이 보이는 브라우저에서 직접 로그인 → ~/.config/webagent/github-session.json (run/eval --session, interactive가 사용. 로그인 episode는 학습 금지)
+webagent login                                        # 사람이 보이는 브라우저에서 직접 로그인 → ~/.config/webagent/github-session.json (run/eval --session, interactive가 사용. 로그인 episode는 `data.SIGNED_IN_REPOS` 저장소 안의 페이지로만 된 것만 학습 — 사용자의 private 저장소, 그 밖은 거부)
 webagent evaluate --dataset data/processed/test.jsonl
 webagent evaluate --episode runs/x/episode.json --expected <expected 배열이 있는 task JSON>
 ```

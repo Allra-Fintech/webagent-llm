@@ -2,9 +2,30 @@
 import hashlib
 import json
 from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
 from .contracts import allowed_url, check_answer_urls, check_note, messages, page_urls, require_progress, resolve_records, validate_action
 from .legacy import upgrade
 from .outline import render, rules_hash
+
+
+# Signed-in pages are training data only on repositories the user chose for it (their own private
+# repository, 2026-12-11): every page of such an episode must be that repository or a code search
+# scoped to it. Signed in anywhere else (the dashboard, other repositories, work organizations) the
+# episode is refused, as all signed-in episodes were before.
+SIGNED_IN_REPOS = ("nerdyfactory/nerdyfactory.site",)
+
+
+def signed_in_trainable(url):
+    parts = urlsplit(url)
+    if parts.scheme != "https" or parts.hostname != "github.com":
+        return False
+    path = parts.path.rstrip("/")
+    if path == "/search":
+        query = parse_qs(parts.query).get("q", [""])[0].split()
+        repos = [w[5:] for w in query if w.startswith("repo:")]
+        return bool(repos) and all(r in SIGNED_IN_REPOS for r in repos) and not any(
+            w.startswith(("org:", "user:", "owner:")) for w in query)
+    return any(path == f"/{r}" or path.startswith(f"/{r}/") for r in SIGNED_IN_REPOS)
 
 
 def validate_episode(episode):
@@ -15,8 +36,9 @@ def validate_episode(episode):
     """
     if episode.get("version") not in (2, 3) or not episode.get("group") or not episode.get("task"):
         raise ValueError("Missing episode version 2/3, group or task")
-    if episode.get("signed_in"):
-        raise ValueError("Episodes recorded with a signed-in session are never training data")
+    steps = episode.get("steps") or []
+    if episode.get("signed_in") and not (steps and all(signed_in_trainable(s["snapshot"]["url"]) for s in steps)):
+        raise ValueError("Episodes recorded with a signed-in session are training data only inside SIGNED_IN_REPOS")
     # A reviewed refusal (finish blocked/failed where that is the right answer) is training data too.
     if not episode.get("reviewed") or episode.get("status") not in ("complete", "blocked", "failed"):
         raise ValueError("Training requires human-reviewed finished episodes")
@@ -60,7 +82,7 @@ def validate_episode(episode):
 # from checkpoint-1798 (25/27). One in HOLDOUT_EVERY use-case episodes (by file name) moves to
 # validation. They share organizations with training, so validation only ranks checkpoints;
 # tasks/eval stays the honest check.
-HOLDOUT_PREFIXES = ("g3-", "g3b-", "g4-", "g5-", "g6-", "g7-")
+HOLDOUT_PREFIXES = ("g3-", "g3b-", "g4-", "g5-", "g6-", "g7-", "g8-")
 HOLDOUT_EVERY = 40
 
 

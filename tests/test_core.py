@@ -255,6 +255,22 @@ class SignInTests(unittest.TestCase):
         from webagent.data import validate_episode
         with self.assertRaisesRegex(ValueError, "signed-in"):
             validate_episode({"version": 3, "group": "g", "task": "t", "signed_in": True, "reviewed": True})
+        step = lambda url: {"snapshot": {"url": url}}
+        with self.assertRaisesRegex(ValueError, "signed-in"):  # one page outside the chosen repository is enough
+            validate_episode({"version": 3, "group": "g", "task": "t", "signed_in": True, "reviewed": True,
+                              "steps": [step("https://github.com/nerdyfactory/nerdyfactory.site"), step("https://github.com/")]})
+
+    def test_signed_in_trainable_pages(self):
+        from webagent.data import signed_in_trainable as ok
+        repo = "https://github.com/nerdyfactory/nerdyfactory.site"
+        self.assertTrue(ok(repo) and ok(repo + "/pulls?q=is%3Apr+reviewed-by%3A%40me") and ok(repo + "/blob/master/x.js"))
+        self.assertTrue(ok("https://github.com/search?q=repo%3Anerdyfactory%2Fnerdyfactory.site+navbar&type=code"))
+        for url in ("https://github.com/", "https://github.com/pulls/review-requested", "https://github.com/nerdyfactory",
+                    "https://github.com/nerdyfactory/nerdyfactory.site-other", "https://github.com/Allra-Fintech/x",
+                    "https://github.com/search?q=navbar&type=code",
+                    "https://github.com/search?q=repo%3Anerdyfactory%2Fnerdyfactory.site+org%3AAllra-Fintech&type=code",
+                    "https://github.com/search?q=repo%3AAllra-Fintech%2Fx&type=code"):
+            self.assertFalse(ok(url), url)
 
 
 class OutlineTests(unittest.TestCase):

@@ -12,3 +12,7 @@ runs/
 .DS_Store
 data/rejected/
 data/processed-*/
+
+# Signed-in tasks on the private repository (scripts/generate_session_tasks.py): search terms are its content
+tasks/github/g8-*.json
+tasks/eval/uc6-*.json

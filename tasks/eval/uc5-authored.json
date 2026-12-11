@@ -1,0 +1,15 @@
+{
+  "purpose": "UC5 my pull requests, signed in: pull requests you opened",
+  "instruction": "Which pull requests in nerdyfactory/nerdyfactory.site are mine?",
+  "start_url": "https://github.com/nerdyfactory/nerdyfactory.site",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "record_type": "pull_request",
+  "needs_session": true,
+  "expected_pr_search": {
+    "repo": "nerdyfactory/nerdyfactory.site",
+    "query": "author:@me"
+  }
+}

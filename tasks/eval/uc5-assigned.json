@@ -1,0 +1,15 @@
+{
+  "purpose": "UC5 my pull requests, signed in: open pull requests assigned to you",
+  "instruction": "Are there open PRs assigned to me in nerdyfactory/nerdyfactory.site?",
+  "start_url": "https://github.com/nerdyfactory/nerdyfactory.site",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "record_type": "pull_request",
+  "needs_session": true,
+  "expected_pr_search": {
+    "repo": "nerdyfactory/nerdyfactory.site",
+    "query": "is:open assignee:@me"
+  }
+}

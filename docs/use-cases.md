@@ -115,6 +115,28 @@ asks the user to sign in and ask again. The agent never types into a sign-in for
   code-search refusals now ask to sign in too. Eval: `tasks/eval/signin-*.json` (4) and `refuse-code-search`,
   judged by status plus a sign-in request in the answer (`expected_sign_in`).
 
+## How UC5/UC6 are taught (phase 3, signed in)
+
+The user chose their own private repository, `nerdyfactory/nerdyfactory.site`, for signed-in training data
+(2026-12-11). `webagent.data.SIGNED_IN_REPOS` lists it: a signed-in episode is training data only if every
+page is inside that repository or a code search scoped to it (`repo:` and no `org:`/`user:`); any other
+signed-in episode is refused as before. `scripts/generate_session_tasks.py` (g8-*, group `nerdyfactory`,
+which lands in train without moving any other group's split):
+
+- UC5, 24 demos: the repository's pull request search with an `@me` qualifier (review requests, reviewed by,
+  authored, involves, assigned, my open) → extract → finish with the count and links, or "No … : the
+  search finds none" on "No pull requests matched your search".
+- UC6, 70 terms (camelCase/kebab/snake identifiers in 1–3 files): code search scoped to the repository →
+  finish naming every matching file with a link to its first match. 89 of 94 demos verified; dropped: 2
+  whose results ran past one view, 3 where code search skips minified vendor files the judge greps.
+- Eval: `tasks/eval/uc5-*` (6, other phrasings) and `uc6-*` (6 other terms, each checked answerable),
+  judged live with `gh` (`expected_pr_search`, `expected_code`). Run with `--session`.
+- The terms are the repository's content, so `tasks/github/g8-*`, `tasks/eval/uc6-*` and the plans
+  (`data/raw/gen8-plans.json`) stay out of git; the generator rebuilds them from `data/raw/gen8-site.json`.
+- v22 baseline: UC5 0/6 (signed in, it still answered "no one is signed in": the g7 demos only ever showed
+  "my …" requests with the signed-out header), UC6 0/6. Risk to watch in v23: with one repository the
+  model may key on the repository name instead of the header.
+
 ## Status
 
 | Version | Date | UC1 | UC3 | UC8 | UC2 | UC4 | Existing 27 | Notes |

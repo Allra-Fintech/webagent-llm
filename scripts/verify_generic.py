@@ -55,7 +55,7 @@ def main():
     parser.add_argument("--mark", action="store_true")
     parser.add_argument("names", nargs="*")
     args = parser.parse_args()
-    names = args.names or sorted(p.stem for g in ("g2-*.json", "g3-*.json", "g3b-*.json", "g4-*.json", "g5-*.json", "g6-*.json", "g7-*.json") for p in (ROOT / "tasks/github").glob(g))
+    names = args.names or sorted(p.stem for g in ("g2-*.json", "g3-*.json", "g3b-*.json", "g4-*.json", "g5-*.json", "g6-*.json", "g7-*.json", "g8-*.json") for p in (ROOT / "tasks/github").glob(g))
     passed = failed = missing = 0
     for name in names:
         path = ROOT / "data/episodes" / f"{name}-001.json"
