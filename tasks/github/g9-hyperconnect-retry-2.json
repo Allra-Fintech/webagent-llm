@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about released windows in hyperconnect/MarioNETte? Link it.",
+  "start_url": "https://github.com/hyperconnect/MarioNETte/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_issue_search": {
+    "repo": "hyperconnect/MarioNETte",
+    "query": "released",
+    "max": 3
+  }
+}

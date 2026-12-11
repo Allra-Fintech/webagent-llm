@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues in encode/httpx about consume parsing and link them.",
+  "start_url": "https://github.com/encode/httpx/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_issue_search": {
+    "repo": "encode/httpx",
+    "query": "consume",
+    "max": 3
+  }
+}

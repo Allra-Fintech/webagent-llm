@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues in banksalad/awesome-banksalad about scale regression and link them.",
+  "start_url": "https://github.com/banksalad/awesome-banksalad/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_issue_search": {
+    "repo": "banksalad/awesome-banksalad",
+    "query": "scale",
+    "max": 3
+  }
+}

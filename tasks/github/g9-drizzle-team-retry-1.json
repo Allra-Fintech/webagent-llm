@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported empty memory problems in drizzle-team/drizzle-studio-expo? Link up to 3 open issues.",
+  "start_url": "https://github.com/drizzle-team/drizzle-studio-expo/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_issue_search": {
+    "repo": "drizzle-team/drizzle-studio-expo",
+    "query": "empty",
+    "max": 3
+  }
+}

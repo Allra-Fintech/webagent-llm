@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues in hyperconnect/MMNet about script migration and link them.",
+  "start_url": "https://github.com/hyperconnect/MMNet/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_issue_search": {
+    "repo": "hyperconnect/MMNet",
+    "query": "script",
+    "max": 3
+  }
+}

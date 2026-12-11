@@ -32,6 +32,7 @@ Each step is resolved against the current outline, scrolling down until its targ
      and "files": true with answer_from r"# (\\d+) files?" (a code search: {files}: "path (URL)" of every
      matching file, which must all be on this view; {s}/{s1}: plural endings for the count)
   A task with "needs_session" records signed in (webagent login), only on webagent.data.SIGNED_IN_REPOS.
+  {"op": "expect", "pattern": regex}                 no action; the current view must match (else the demo fails)
   {"op": "note", "answer_from": regex, "template": s}  note = template.format(regex groups; a missing one is 0)
 
     python scripts/demonstrate.py [--tasks DIR] [--plans FILE] [--out DIR] TASK_NAME ...
@@ -280,6 +281,11 @@ class StepOracle(Oracle):
                 if more_below:
                     return {"type": "scroll", "direction": "down"}
                 raise RuntimeError(f"no folder link toward {target}")
+            if op == "expect":  # no action: the page must show this now (the empty first search of a retry)
+                if not re.search(step["pattern"], self.obs["text"]):
+                    raise RuntimeError(f"expected on the page: {step['pattern']}")
+                self.steps.pop(0)
+                continue
             if op == "note":
                 found = re.search(step["answer_from"], self.obs["text"])
                 if not found:

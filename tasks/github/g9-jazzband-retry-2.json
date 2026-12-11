@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about yappi rendering in jazzband/django-silk? Link it.",
+  "start_url": "https://github.com/jazzband/django-silk/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_issue_search": {
+    "repo": "jazzband/django-silk",
+    "query": "yappi",
+    "max": 3
+  }
+}

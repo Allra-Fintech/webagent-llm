@@ -1,0 +1,13 @@
+{
+  "instruction": "List every pull request merged in trpc/trpc in the last 14 days.",
+  "start_url": "https://github.com/trpc/trpc/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "trpc/trpc",
+    "days": 14
+  }
+}

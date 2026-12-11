@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues in jazzband/django-two-factor-auth about react handling and link them.",
+  "start_url": "https://github.com/jazzband/django-two-factor-auth/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_issue_search": {
+    "repo": "jazzband/django-two-factor-auth",
+    "query": "react",
+    "max": 3
+  }
+}

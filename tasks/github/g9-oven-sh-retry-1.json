@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about argon2 crash in oven-sh/bun? Link it.",
+  "start_url": "https://github.com/oven-sh/bun/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_issue_search": {
+    "repo": "oven-sh/bun",
+    "query": "argon2",
+    "max": 3
+  }
+}

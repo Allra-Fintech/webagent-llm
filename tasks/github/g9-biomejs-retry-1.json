@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about dashboard caching in biomejs/setup-biome? Link it.",
+  "start_url": "https://github.com/biomejs/setup-biome/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_issue_search": {
+    "repo": "biomejs/setup-biome",
+    "query": "dashboard",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about roadmap encoding in fastapi/asyncer? Link it.",
+  "start_url": "https://github.com/fastapi/asyncer/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_issue_search": {
+    "repo": "fastapi/asyncer",
+    "query": "roadmap",
+    "max": 3
+  }
+}

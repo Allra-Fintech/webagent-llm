@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported wrapper windows problems in oxc-project/eslint-plugin-oxlint? Link up to 3 open issues.",
+  "start_url": "https://github.com/oxc-project/eslint-plugin-oxlint/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_issue_search": {
+    "repo": "oxc-project/eslint-plugin-oxlint",
+    "query": "wrapper",
+    "max": 3
+  }
+}

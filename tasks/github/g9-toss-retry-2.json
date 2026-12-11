@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about confusion unicode in toss/overlay-kit? Link it.",
+  "start_url": "https://github.com/toss/overlay-kit/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_issue_search": {
+    "repo": "toss/overlay-kit",
+    "query": "confusion",
+    "max": 3
+  }
+}

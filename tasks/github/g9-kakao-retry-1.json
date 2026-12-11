@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues in kakao/actionbase about services validation and link them.",
+  "start_url": "https://github.com/kakao/actionbase/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_issue_search": {
+    "repo": "kakao/actionbase",
+    "query": "services",
+    "max": 3
+  }
+}

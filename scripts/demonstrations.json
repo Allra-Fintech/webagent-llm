@@ -49992,5 +49992,2126 @@
     ]
    }
   ]
+ },
+ "g9-banksalad-retry-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open scale regression",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open scale",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/banksalad/awesome-banksalad/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"scale regression\"; searching \"scale\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-banksalad-retry-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open initiated encoding",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open initiated",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/banksalad/K-Format/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"initiated encoding\"; searching \"initiated\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-biomejs-retry-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open dashboard caching",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open dashboard",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/biomejs/setup-biome/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"dashboard caching\"; searching \"dashboard\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-biomejs-retry-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open deeply memory",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open deeply",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/biomejs/biome/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"deeply memory\"; searching \"deeply\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-biomejs-merged-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=2026-10-27",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/biomejs/biome-vscode/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into biomejs/biome-vscode since 2026-10-27.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into biomejs/biome-vscode since 2026-10-27."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g9-charmbracelet-retry-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open indexes migration",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open indexes",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/charmbracelet/gum/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"indexes migration\"; searching \"indexes\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-charmbracelet-retry-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open layers caching",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open layers",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/charmbracelet/lipgloss/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"layers caching\"; searching \"layers\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-charmbracelet-merged-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=2026-12-04",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/charmbracelet/crush/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into charmbracelet/crush since 2026-12-04.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into charmbracelet/crush since 2026-12-04."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g9-charmbracelet-merged-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-30d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/charmbracelet/bubbletea/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into charmbracelet/bubbletea in the last 30 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into charmbracelet/bubbletea in the last 30 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g9-drizzle-team-retry-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open empty memory",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open empty",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/drizzle-team/drizzle-studio-expo/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"empty memory\"; searching \"empty\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-drizzle-team-retry-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open definerelationspart concurrency",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open definerelationspart",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/drizzle-team/drizzle-orm-docs/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"definerelationspart concurrency\"; searching \"definerelationspart\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-encode-retry-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open consume parsing",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open consume",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/encode/httpx/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"consume parsing\"; searching \"consume\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-encode-retry-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open assigned encoding",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open assigned",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/encode/httpcore/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"assigned encoding\"; searching \"assigned\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-encode-merged-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=2026-10-27",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/encode/django-rest-framework/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into encode/django-rest-framework since 2026-10-27.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into encode/django-rest-framework since 2026-10-27."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g9-fastapi-retry-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open roadmap encoding",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open roadmap",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/fastapi/asyncer/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"roadmap encoding\"; searching \"roadmap\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-fastapi-retry-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open roadmap validation",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open roadmap",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/fastapi/fastapi/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"roadmap validation\"; searching \"roadmap\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-fastapi-merged-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=2026-10-27",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/fastapi/typer/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into fastapi/typer since 2026-10-27.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into fastapi/typer since 2026-10-27."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g9-fastapi-merged-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-10d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/fastapi/fastapi/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into fastapi/fastapi in the last 10 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into fastapi/fastapi in the last 10 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g9-honojs-retry-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open clerk regression",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open clerk",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/honojs/middleware/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"clerk regression\"; searching \"clerk\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-honojs-retry-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open commonjs timeout",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open commonjs",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/honojs/cli/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"commonjs timeout\"; searching \"commonjs\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-honojs-merged-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-21d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/honojs/hono/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into honojs/hono in the last 21 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into honojs/hono in the last 21 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g9-honojs-merged-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=2026-11-20",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/honojs/middleware/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into honojs/middleware since 2026-11-20.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into honojs/middleware since 2026-11-20."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g9-hyperconnect-retry-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open script migration",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open script",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/hyperconnect/MMNet/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"script migration\"; searching \"script\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-hyperconnect-retry-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open released windows",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open released",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/hyperconnect/MarioNETte/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"released windows\"; searching \"released\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-jazzband-retry-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open react handling",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open react",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/jazzband/django-two-factor-auth/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"react handling\"; searching \"react\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-jazzband-retry-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open yappi rendering",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open yappi",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/jazzband/django-silk/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"yappi rendering\"; searching \"yappi\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-kakao-retry-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open services validation",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open services",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/kakao/actionbase/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"services validation\"; searching \"services\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-kakao-retry-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open local windows",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open local",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/kakao/n2/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"local windows\"; searching \"local\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-mui-retry-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open switch memory",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open switch",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/mui/base-ui/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"switch memory\"; searching \"switch\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-mui-retry-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open items concurrency",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open items",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/mui/mui-design-kits/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"items concurrency\"; searching \"items\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-mui-merged-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-7d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/mui/base-ui/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into mui/base-ui in the last 7 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into mui/base-ui in the last 7 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g9-mui-merged-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=2026-12-06",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/mui/material-ui/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into mui/material-ui since 2026-12-06.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into mui/material-ui since 2026-12-06."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g9-nuxt-retry-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open production parsing",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open production",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/nuxt/content/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"production parsing\"; searching \"production\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-nuxt-retry-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open visible caching",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open visible",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/nuxt/ui/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"visible caching\"; searching \"visible\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-nuxt-merged-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=2026-11-11",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/nuxt/content/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into nuxt/content since 2026-11-11.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into nuxt/content since 2026-11-11."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g9-nuxt-merged-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-45d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/nuxt/devtools/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into nuxt/devtools in the last 45 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into nuxt/devtools in the last 45 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g9-oven-sh-retry-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open argon2 crash",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open argon2",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/oven-sh/bun/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"argon2 crash\"; searching \"argon2\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-oven-sh-retry-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open workspace parsing",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open workspace",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/oven-sh/setup-bun/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"workspace parsing\"; searching \"workspace\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-oxc-project-retry-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open release regression",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open release",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/oxc-project/oxc-zed/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"release regression\"; searching \"release\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-oxc-project-retry-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open wrapper windows",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open wrapper",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/oxc-project/eslint-plugin-oxlint/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"wrapper windows\"; searching \"wrapper\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-oxc-project-merged-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=2026-11-27",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/oxc-project/oxc-resolver/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into oxc-project/oxc-resolver since 2026-11-27.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into oxc-project/oxc-resolver since 2026-11-27."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g9-psf-retry-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open invalidate concurrency",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open invalidate",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/psf/cachecontrol/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"invalidate concurrency\"; searching \"invalidate\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-psf-retry-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open cumulative timeout",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open cumulative",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/psf/pypistats.org/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"cumulative timeout\"; searching \"cumulative\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-psf-merged-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=2026-12-01",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/psf/black/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into psf/black since 2026-12-01.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into psf/black since 2026-12-01."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g9-pydantic-retry-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open bound windows",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open bound",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/pydantic/httpx2/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"bound windows\"; searching \"bound\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-pydantic-retry-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open contains timeout",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open contains",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/pydantic/pydantic-settings/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"contains timeout\"; searching \"contains\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-pydantic-merged-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-14d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/pydantic/httpx2/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into pydantic/httpx2 in the last 14 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into pydantic/httpx2 in the last 14 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g9-pydantic-merged-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-10d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/pydantic/pydantic/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into pydantic/pydantic in the last 10 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into pydantic/pydantic in the last 10 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g9-sveltejs-retry-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open derived_inert timeout",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open derived_inert",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/sveltejs/svelte/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"derived_inert timeout\"; searching \"derived_inert\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-sveltejs-retry-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open opens rendering",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open opens",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/sveltejs/svelte-devtools/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"opens rendering\"; searching \"opens\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-sveltejs-merged-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-10d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/sveltejs/kit/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into sveltejs/kit in the last 10 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into sveltejs/kit in the last 10 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g9-sveltejs-merged-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=2026-12-04",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/sveltejs/svelte/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into sveltejs/svelte since 2026-12-04.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into sveltejs/svelte since 2026-12-04."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g9-tldraw-retry-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open helpers regression",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open helpers",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/tldraw/tldraw-office/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"helpers regression\"; searching \"helpers\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-tldraw-retry-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open display regression",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open display",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/tldraw/obsidian-plugin/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"display regression\"; searching \"display\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-toss-retry-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open positives migration",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open positives",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/toss/suspensive/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"positives migration\"; searching \"positives\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-toss-retry-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open confusion unicode",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open confusion",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/toss/overlay-kit/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"confusion unicode\"; searching \"confusion\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-toss-merged-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-45d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/toss/es-toolkit/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into toss/es-toolkit in the last 45 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into toss/es-toolkit in the last 45 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g9-trpc-retry-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open controlling encoding",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open controlling",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/trpc/trpc/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"controlling encoding\"; searching \"controlling\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-trpc-merged-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-14d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/trpc/trpc/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into trpc/trpc in the last 14 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into trpc/trpc in the last 14 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g9-withastro-retry-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open snippet crash",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open snippet",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/withastro/docs/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"snippet crash\"; searching \"snippet\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-withastro-retry-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open cursor parsing",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open cursor",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/withastro/storefront/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"cursor parsing\"; searching \"cursor\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-withastro-merged-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-5d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/withastro/astro/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into withastro/astro in the last 5 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into withastro/astro in the last 5 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g9-withastro-merged-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search pull requests$"
+    },
+    "text": "is:pr is:merged merged:>=@today-21d",
+    "submit": true
+   },
+   {
+    "op": "extract",
+    "target": {
+     "url": "https://github.com/withastro/starlight/pull/\\d+"
+    },
+    "state": "merged",
+    "pages": 3
+   },
+   {
+    "op": "finish",
+    "from_records": true,
+    "answer_template": "{n} pull requests were merged into withastro/starlight in the last 21 days.",
+    "none_if": "# 0 results",
+    "none_answer": "None: no pull request was merged into withastro/starlight in the last 21 days."
+   }
+  ],
+  "record_type": "pull_request"
+ },
+ "g9-woowabros-retry-1": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open reference performance",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open reference",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/woowabros/nestjs-library-crud/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"reference performance\"; searching \"reference\" alone, {0} open issues match. {items}"
+   }
+  ]
+ },
+ "g9-woowabros-retry-2": {
+  "steps": [
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open nestjs handling",
+    "submit": true
+   },
+   {
+    "op": "expect",
+    "pattern": "link \"Open \\(0\\)\""
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open nestjs",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/woowabros/nestjs-library-config/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "No open issue matches \"nestjs handling\"; searching \"nestjs\" alone, {0} open issues match. {items}"
+   }
+  ]
  }
 }

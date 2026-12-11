@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues in nuxt/content about production parsing and link them.",
+  "start_url": "https://github.com/nuxt/content/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_issue_search": {
+    "repo": "nuxt/content",
+    "query": "production",
+    "max": 3
+  }
+}

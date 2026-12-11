@@ -1,0 +1,13 @@
+{
+  "instruction": "Which pull requests were merged into nuxt/devtools in the last 45 days?",
+  "start_url": "https://github.com/nuxt/devtools/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "nuxt/devtools",
+    "days": 45
+  }
+}

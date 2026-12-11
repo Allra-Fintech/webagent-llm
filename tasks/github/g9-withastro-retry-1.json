@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about snippet crash in withastro/docs? Link it.",
+  "start_url": "https://github.com/withastro/docs/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_issue_search": {
+    "repo": "withastro/docs",
+    "query": "snippet",
+    "max": 3
+  }
+}

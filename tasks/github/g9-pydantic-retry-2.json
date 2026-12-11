@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported contains timeout problems in pydantic/pydantic-settings? Link up to 3 open issues.",
+  "start_url": "https://github.com/pydantic/pydantic-settings/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_issue_search": {
+    "repo": "pydantic/pydantic-settings",
+    "query": "contains",
+    "max": 3
+  }
+}

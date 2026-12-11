@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about derived_inert timeout in sveltejs/svelte? Link it.",
+  "start_url": "https://github.com/sveltejs/svelte/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_issue_search": {
+    "repo": "sveltejs/svelte",
+    "query": "derived_inert",
+    "max": 3
+  }
+}

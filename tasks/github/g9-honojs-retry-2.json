@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported commonjs timeout problems in honojs/cli? Link up to 3 open issues.",
+  "start_url": "https://github.com/honojs/cli/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_issue_search": {
+    "repo": "honojs/cli",
+    "query": "commonjs",
+    "max": 3
+  }
+}

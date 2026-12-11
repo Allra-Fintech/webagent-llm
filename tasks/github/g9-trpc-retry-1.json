@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues in trpc/trpc about controlling encoding and link them.",
+  "start_url": "https://github.com/trpc/trpc/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_issue_search": {
+    "repo": "trpc/trpc",
+    "query": "controlling",
+    "max": 3
+  }
+}

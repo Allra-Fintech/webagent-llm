@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported helpers regression problems in tldraw/tldraw-office? Link up to 3 open issues.",
+  "start_url": "https://github.com/tldraw/tldraw-office/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_issue_search": {
+    "repo": "tldraw/tldraw-office",
+    "query": "helpers",
+    "max": 3
+  }
+}

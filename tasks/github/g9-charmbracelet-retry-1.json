@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about indexes migration in charmbracelet/gum? Link it.",
+  "start_url": "https://github.com/charmbracelet/gum/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_issue_search": {
+    "repo": "charmbracelet/gum",
+    "query": "indexes",
+    "max": 3
+  }
+}

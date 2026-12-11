@@ -1,0 +1,13 @@
+{
+  "instruction": "How many pull requests were merged into mui/base-ui in the last 7 days? List them.",
+  "start_url": "https://github.com/mui/base-ui/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "mui/base-ui",
+    "days": 7
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about invalidate concurrency in psf/cachecontrol? Link it.",
+  "start_url": "https://github.com/psf/cachecontrol/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_issue_search": {
+    "repo": "psf/cachecontrol",
+    "query": "invalidate",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about layers caching in charmbracelet/lipgloss? Link it.",
+  "start_url": "https://github.com/charmbracelet/lipgloss/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_issue_search": {
+    "repo": "charmbracelet/lipgloss",
+    "query": "layers",
+    "max": 3
+  }
+}

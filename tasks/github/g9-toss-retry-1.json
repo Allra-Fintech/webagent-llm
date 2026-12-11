@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about positives migration in toss/suspensive? Link it.",
+  "start_url": "https://github.com/toss/suspensive/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_issue_search": {
+    "repo": "toss/suspensive",
+    "query": "positives",
+    "max": 3
+  }
+}

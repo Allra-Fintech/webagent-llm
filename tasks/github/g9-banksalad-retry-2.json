@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues in banksalad/K-Format about initiated encoding and link them.",
+  "start_url": "https://github.com/banksalad/K-Format/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_issue_search": {
+    "repo": "banksalad/K-Format",
+    "query": "initiated",
+    "max": 3
+  }
+}

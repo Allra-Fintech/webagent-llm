@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues in biomejs/biome about deeply memory and link them.",
+  "start_url": "https://github.com/biomejs/biome/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_issue_search": {
+    "repo": "biomejs/biome",
+    "query": "deeply",
+    "max": 3
+  }
+}

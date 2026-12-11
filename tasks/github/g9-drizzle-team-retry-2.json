@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about definerelationspart concurrency in drizzle-team/drizzle-orm-docs? Link it.",
+  "start_url": "https://github.com/drizzle-team/drizzle-orm-docs/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_issue_search": {
+    "repo": "drizzle-team/drizzle-orm-docs",
+    "query": "definerelationspart",
+    "max": 3
+  }
+}

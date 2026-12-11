@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported assigned encoding problems in encode/httpcore? Link up to 3 open issues.",
+  "start_url": "https://github.com/encode/httpcore/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_issue_search": {
+    "repo": "encode/httpcore",
+    "query": "assigned",
+    "max": 3
+  }
+}

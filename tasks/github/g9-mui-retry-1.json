@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about switch memory in mui/base-ui? Link it.",
+  "start_url": "https://github.com/mui/base-ui/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_issue_search": {
+    "repo": "mui/base-ui",
+    "query": "switch",
+    "max": 3
+  }
+}

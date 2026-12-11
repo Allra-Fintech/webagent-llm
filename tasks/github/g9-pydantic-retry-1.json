@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues in pydantic/httpx2 about bound windows and link them.",
+  "start_url": "https://github.com/pydantic/httpx2/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_issue_search": {
+    "repo": "pydantic/httpx2",
+    "query": "bound",
+    "max": 3
+  }
+}

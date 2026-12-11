@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about items concurrency in mui/mui-design-kits? Link it.",
+  "start_url": "https://github.com/mui/mui-design-kits/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_issue_search": {
+    "repo": "mui/mui-design-kits",
+    "query": "items",
+    "max": 3
+  }
+}

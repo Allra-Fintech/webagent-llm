@@ -1,0 +1,13 @@
+{
+  "instruction": "List every pull request merged in charmbracelet/crush since 2026-12-04.",
+  "start_url": "https://github.com/charmbracelet/crush/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "charmbracelet/crush",
+    "since": "2026-12-04"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about cumulative timeout in psf/pypistats.org? Link it.",
+  "start_url": "https://github.com/psf/pypistats.org/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_issue_search": {
+    "repo": "psf/pypistats.org",
+    "query": "cumulative",
+    "max": 3
+  }
+}
