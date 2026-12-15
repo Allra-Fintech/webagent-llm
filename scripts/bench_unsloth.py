@@ -71,8 +71,18 @@ def run(args):
     train_set, val_set = Dataset.from_list(encode(train_rows)), Dataset.from_list(encode(val_rows))
 
     model, hf_checkpointing = load(backend, config)
-    loss_func = functools.partial(decision_loss, accumulation=config["gradient_accumulation"],
-                                  weight=config.get("decision_weight", 1.0))
+    accumulation = config["gradient_accumulation"]
+    base_loss = functools.partial(decision_loss, accumulation=accumulation, weight=config.get("decision_weight", 1.0))
+
+    def loss_func(outputs, labels, num_items_in_batch=None):
+        # Unsloth's trainer does not count num_items_in_batch for these gathered labels and passes
+        # None, so decision_loss returns a per-micro-batch mean that nobody divides by the
+        # accumulation (smoke run: logged loss ~8x the HF one). Divide here while training.
+        loss = base_loss(outputs, labels, num_items_in_batch=num_items_in_batch)
+        if num_items_in_batch is None and model.training:
+            loss = loss / accumulation
+        return loss
+
     pad = tokenizer.pad_token_id
 
     # loss of fixed examples before any update (eval mode, no grad, no accumulation scaling)
