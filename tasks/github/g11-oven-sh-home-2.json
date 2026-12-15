@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about rendering in oven-sh/awesome-bun? Link it.",
+  "start_url": "https://github.com/oven-sh/awesome-bun",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_issue_search": {
+    "repo": "oven-sh/awesome-bun",
+    "query": "rendering",
+    "max": 3
+  }
+}

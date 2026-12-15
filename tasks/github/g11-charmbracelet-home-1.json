@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about doesn in charmbracelet/lipgloss? Link it.",
+  "start_url": "https://github.com/charmbracelet/lipgloss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_issue_search": {
+    "repo": "charmbracelet/lipgloss",
+    "query": "doesn",
+    "max": 3
+  }
+}

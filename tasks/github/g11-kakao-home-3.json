@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about xmmintrin in kakao/n2? Link it.",
+  "start_url": "https://github.com/kakao/n2",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_issue_search": {
+    "repo": "kakao/n2",
+    "query": "xmmintrin",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about fortran in woowabros/nestjs-library-crud? Link it.",
+  "start_url": "https://github.com/woowabros/nestjs-library-crud",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_issue_search": {
+    "repo": "woowabros/nestjs-library-crud",
+    "query": "fortran",
+    "max": 3
+  }
+}

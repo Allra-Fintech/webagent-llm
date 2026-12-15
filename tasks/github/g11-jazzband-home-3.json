@@ -1,0 +1,13 @@
+{
+  "instruction": "Is ot_tool_dev a known issue in django-silk? Link the open issues (jazzband/django-silk).",
+  "start_url": "https://github.com/jazzband/django-silk",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_issue_search": {
+    "repo": "jazzband/django-silk",
+    "query": "ot_tool_dev",
+    "max": 3
+  }
+}

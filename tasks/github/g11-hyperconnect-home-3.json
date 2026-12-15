@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about haskell in hyperconnect/MarioNETte? Link it.",
+  "start_url": "https://github.com/hyperconnect/MarioNETte",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_issue_search": {
+    "repo": "hyperconnect/MarioNETte",
+    "query": "haskell",
+    "max": 3
+  }
+}

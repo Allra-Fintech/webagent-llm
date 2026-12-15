@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with colorscheme in tldraw/tldraw? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/tldraw/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_issue_search": {
+    "repo": "tldraw/tldraw",
+    "query": "colorscheme",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about rework in pydantic/pydantic? Link it.",
+  "start_url": "https://github.com/pydantic/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_issue_search": {
+    "repo": "pydantic/pydantic",
+    "query": "rework",
+    "max": 3
+  }
+}

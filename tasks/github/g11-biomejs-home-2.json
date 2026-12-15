@@ -1,0 +1,13 @@
+{
+  "instruction": "Is working a known issue in gritql? Link the open issues (biomejs/gritql).",
+  "start_url": "https://github.com/biomejs/gritql",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_issue_search": {
+    "repo": "biomejs/gritql",
+    "query": "working",
+    "max": 3
+  }
+}

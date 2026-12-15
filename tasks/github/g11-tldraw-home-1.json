@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning conventions in tldraw/tldraw and link up to 3 of them.",
+  "start_url": "https://github.com/tldraw/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_issue_search": {
+    "repo": "tldraw/tldraw",
+    "query": "conventions",
+    "max": 3
+  }
+}

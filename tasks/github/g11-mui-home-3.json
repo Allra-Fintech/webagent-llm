@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning ability in mui/pigment-css and link up to 3 of them.",
+  "start_url": "https://github.com/mui/pigment-css",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_issue_search": {
+    "repo": "mui/pigment-css",
+    "query": "ability",
+    "max": 3
+  }
+}

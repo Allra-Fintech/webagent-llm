@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about playstation in encode/httpcore? Link it.",
+  "start_url": "https://github.com/encode/httpcore",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_issue_search": {
+    "repo": "encode/httpcore",
+    "query": "playstation",
+    "max": 3
+  }
+}

@@ -80,7 +80,8 @@ def pulls_url(query):
 
 
 def code_url(term):
-    return f"{GH}/search?q={quote(f'repo:{REPO} {term}')}&type=code"
+    # The term goes first: with repo: first, v24 began "q=repo" for the term repoToken and dropped the qualifier
+    return f"{GH}/search?q={quote(f'{term} repo:{REPO}')}&type=code"
 
 
 def terms(files, rng):

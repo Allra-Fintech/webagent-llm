@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported a problem with nobody in withastro/flue? Give up to 3 open issues with links.",
+  "start_url": "https://github.com/withastro/flue",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_issue_search": {
+    "repo": "withastro/flue",
+    "query": "nobody",
+    "max": 3
+  }
+}

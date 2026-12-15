@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning dylib in kakao/n2 and link up to 3 of them.",
+  "start_url": "https://github.com/kakao/n2",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_issue_search": {
+    "repo": "kakao/n2",
+    "query": "dylib",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Is parse_dict_header a known issue in requests? Link the open issues (psf/requests).",
+  "start_url": "https://github.com/psf/requests",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_issue_search": {
+    "repo": "psf/requests",
+    "query": "parse_dict_header",
+    "max": 3
+  }
+}

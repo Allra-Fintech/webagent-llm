@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about condition in oven-sh/bun? Link it.",
+  "start_url": "https://github.com/oven-sh/bun",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_issue_search": {
+    "repo": "oven-sh/bun",
+    "query": "condition",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning behavior in toss/overlay-kit and link up to 3 of them.",
+  "start_url": "https://github.com/toss/overlay-kit",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_issue_search": {
+    "repo": "toss/overlay-kit",
+    "query": "behavior",
+    "max": 3
+  }
+}

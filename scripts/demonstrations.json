@@ -52113,5 +52113,1896 @@
     "answer_template": "No open issue matches \"nestjs handling\"; searching \"nestjs\" alone, {0} open issues match. {items}"
    }
   ]
+ },
+ "g11-banksalad-home-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/banksalad/K-Format/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open bytes",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/banksalad/K-Format/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in banksalad/K-Format matches bytes."
+   }
+  ]
+ },
+ "g11-biomejs-home-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/biomejs/biome-zed/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open biome",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/biomejs/biome-zed/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in biomejs/biome-zed matches biome."
+   }
+  ]
+ },
+ "g11-biomejs-home-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/biomejs/gritql/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open working",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/biomejs/gritql/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in biomejs/gritql matches working."
+   }
+  ]
+ },
+ "g11-biomejs-home-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/biomejs/biome-vscode/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open kubernetes",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/biomejs/biome-vscode/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in biomejs/biome-vscode matches kubernetes."
+   }
+  ]
+ },
+ "g11-charmbracelet-home-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/charmbracelet/lipgloss/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open doesn",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/charmbracelet/lipgloss/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in charmbracelet/lipgloss matches doesn."
+   }
+  ]
+ },
+ "g11-charmbracelet-home-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/charmbracelet/gum/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open import",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/charmbracelet/gum/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in charmbracelet/gum matches import."
+   }
+  ]
+ },
+ "g11-charmbracelet-home-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/charmbracelet/lipgloss/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open whole",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/charmbracelet/lipgloss/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in charmbracelet/lipgloss matches whole."
+   }
+  ]
+ },
+ "g11-drizzle-team-home-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/drizzle-team/drizzle-orm/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open drizzlepostgresclientconfig",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in drizzle-team/drizzle-orm matches drizzlepostgresclientconfig."
+   }
+  ]
+ },
+ "g11-drizzle-team-home-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/drizzle-team/drizzle-orm/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open regression",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in drizzle-team/drizzle-orm matches regression."
+   }
+  ]
+ },
+ "g11-drizzle-team-home-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/drizzle-team/drizzle-orm/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open string",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/drizzle-team/drizzle-orm/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in drizzle-team/drizzle-orm matches string."
+   }
+  ]
+ },
+ "g11-encode-home-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/encode/httpcore/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open large",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/encode/httpcore/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in encode/httpcore matches large."
+   }
+  ]
+ },
+ "g11-encode-home-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/encode/django-rest-framework/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open validation",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/encode/django-rest-framework/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in encode/django-rest-framework matches validation."
+   }
+  ]
+ },
+ "g11-encode-home-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/encode/httpcore/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open playstation",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/encode/httpcore/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in encode/httpcore matches playstation."
+   }
+  ]
+ },
+ "g11-honojs-home-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/honojs/middleware/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open content",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/honojs/middleware/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in honojs/middleware matches content."
+   }
+  ]
+ },
+ "g11-honojs-home-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/honojs/node-server/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open class",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/honojs/node-server/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in honojs/node-server matches class."
+   }
+  ]
+ },
+ "g11-honojs-home-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/honojs/node-server/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open affected",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/honojs/node-server/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in honojs/node-server matches affected."
+   }
+  ]
+ },
+ "g11-hyperconnect-home-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/hyperconnect/TC-ResNet/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open speech",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/hyperconnect/TC-ResNet/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in hyperconnect/TC-ResNet matches speech."
+   }
+  ]
+ },
+ "g11-hyperconnect-home-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/hyperconnect/TC-ResNet/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open tensorflow",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/hyperconnect/TC-ResNet/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in hyperconnect/TC-ResNet matches tensorflow."
+   }
+  ]
+ },
+ "g11-hyperconnect-home-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/hyperconnect/MarioNETte/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open haskell",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/hyperconnect/MarioNETte/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in hyperconnect/MarioNETte matches haskell."
+   }
+  ]
+ },
+ "g11-jazzband-home-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/jazzband/django-silk/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open column",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/jazzband/django-silk/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in jazzband/django-silk matches column."
+   }
+  ]
+ },
+ "g11-jazzband-home-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/jazzband/django-silk/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open recursionerror",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/jazzband/django-silk/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in jazzband/django-silk matches recursionerror."
+   }
+  ]
+ },
+ "g11-jazzband-home-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/jazzband/django-silk/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open ot_tool_dev",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/jazzband/django-silk/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in jazzband/django-silk matches ot_tool_dev."
+   }
+  ]
+ },
+ "g11-kakao-home-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/kakao/n2/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open candidates",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/kakao/n2/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in kakao/n2 matches candidates."
+   }
+  ]
+ },
+ "g11-kakao-home-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/kakao/n2/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open dylib",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/kakao/n2/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in kakao/n2 matches dylib."
+   }
+  ]
+ },
+ "g11-kakao-home-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/kakao/n2/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open xmmintrin",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/kakao/n2/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in kakao/n2 matches xmmintrin."
+   }
+  ]
+ },
+ "g11-mui-home-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/mui/mui-x/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open invalid",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/mui/mui-x/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in mui/mui-x matches invalid."
+   }
+  ]
+ },
+ "g11-mui-home-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/mui/material-ui/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open different",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/mui/material-ui/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in mui/material-ui matches different."
+   }
+  ]
+ },
+ "g11-mui-home-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/mui/pigment-css/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open ability",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/mui/pigment-css/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in mui/pigment-css matches ability."
+   }
+  ]
+ },
+ "g11-nuxt-home-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/nuxt/nuxt/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open keepalive",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/nuxt/nuxt/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in nuxt/nuxt matches keepalive."
+   }
+  ]
+ },
+ "g11-nuxt-home-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/nuxt/ui/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open editable",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/nuxt/ui/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in nuxt/ui matches editable."
+   }
+  ]
+ },
+ "g11-nuxt-home-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/nuxt/nuxt/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open modules",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/nuxt/nuxt/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in nuxt/nuxt matches modules."
+   }
+  ]
+ },
+ "g11-oven-sh-home-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/oven-sh/bun/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open condition",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/oven-sh/bun/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in oven-sh/bun matches condition."
+   }
+  ]
+ },
+ "g11-oven-sh-home-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/oven-sh/awesome-bun/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open rendering",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/oven-sh/awesome-bun/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in oven-sh/awesome-bun matches rendering."
+   }
+  ]
+ },
+ "g11-oven-sh-home-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/oven-sh/bun/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open closesync",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/oven-sh/bun/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in oven-sh/bun matches closesync."
+   }
+  ]
+ },
+ "g11-oxc-project-home-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/oxc-project/oxc-zed/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open extensions",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/oxc-project/oxc-zed/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in oxc-project/oxc-zed matches extensions."
+   }
+  ]
+ },
+ "g11-oxc-project-home-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/oxc-project/oxc/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open react",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/oxc-project/oxc/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in oxc-project/oxc matches react."
+   }
+  ]
+ },
+ "g11-oxc-project-home-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/oxc-project/oxc-zed/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open carburetor",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/oxc-project/oxc-zed/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in oxc-project/oxc-zed matches carburetor."
+   }
+  ]
+ },
+ "g11-psf-home-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/psf/pyperf/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open histogram",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/psf/pyperf/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in psf/pyperf matches histogram."
+   }
+  ]
+ },
+ "g11-psf-home-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/psf/requests/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open parse_dict_header",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/psf/requests/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in psf/requests matches parse_dict_header."
+   }
+  ]
+ },
+ "g11-psf-home-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/psf/pyperf/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open kubernetes",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/psf/pyperf/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in psf/pyperf matches kubernetes."
+   }
+  ]
+ },
+ "g11-pydantic-home-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/pydantic/pydantic/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open negative",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/pydantic/pydantic/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in pydantic/pydantic matches negative."
+   }
+  ]
+ },
+ "g11-pydantic-home-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/pydantic/pydantic-ai/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open database",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/pydantic/pydantic-ai/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in pydantic/pydantic-ai matches database."
+   }
+  ]
+ },
+ "g11-pydantic-home-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/pydantic/pydantic/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open rework",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/pydantic/pydantic/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in pydantic/pydantic matches rework."
+   }
+  ]
+ },
+ "g11-sveltejs-home-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/sveltejs/svelte-preprocess/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open token",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/sveltejs/svelte-preprocess/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in sveltejs/svelte-preprocess matches token."
+   }
+  ]
+ },
+ "g11-sveltejs-home-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/sveltejs/svelte/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open trees",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/sveltejs/svelte/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in sveltejs/svelte matches trees."
+   }
+  ]
+ },
+ "g11-sveltejs-home-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/sveltejs/devalue/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open value",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/sveltejs/devalue/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in sveltejs/devalue matches value."
+   }
+  ]
+ },
+ "g11-tldraw-home-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/tldraw/tldraw/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open conventions",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/tldraw/tldraw/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in tldraw/tldraw matches conventions."
+   }
+  ]
+ },
+ "g11-tldraw-home-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/tldraw/tldraw/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open stylus",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/tldraw/tldraw/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in tldraw/tldraw matches stylus."
+   }
+  ]
+ },
+ "g11-tldraw-home-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/tldraw/tldraw/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open colorscheme",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/tldraw/tldraw/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in tldraw/tldraw matches colorscheme."
+   }
+  ]
+ },
+ "g11-toss-home-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/toss/overlay-kit/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open behavior",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/toss/overlay-kit/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in toss/overlay-kit matches behavior."
+   }
+  ]
+ },
+ "g11-toss-home-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/toss/suspensive/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open assert",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/toss/suspensive/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in toss/suspensive matches assert."
+   }
+  ]
+ },
+ "g11-toss-home-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/toss/suspensive/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open unexpected",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/toss/suspensive/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in toss/suspensive matches unexpected."
+   }
+  ]
+ },
+ "g11-trpc-home-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/trpc/trpc/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open alternative",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/trpc/trpc/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in trpc/trpc matches alternative."
+   }
+  ]
+ },
+ "g11-trpc-home-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/trpc/trpc/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open procedures",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/trpc/trpc/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in trpc/trpc matches procedures."
+   }
+  ]
+ },
+ "g11-trpc-home-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/trpc/examples-next-prisma-starter/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open haskell",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/trpc/examples-next-prisma-starter/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in trpc/examples-next-prisma-starter matches haskell."
+   }
+  ]
+ },
+ "g11-withastro-home-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/withastro/flue/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open nobody",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/withastro/flue/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in withastro/flue matches nobody."
+   }
+  ]
+ },
+ "g11-withastro-home-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/withastro/flue/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open sends",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/withastro/flue/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in withastro/flue matches sends."
+   }
+  ]
+ },
+ "g11-withastro-home-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/withastro/flue/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open workflow",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/withastro/flue/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in withastro/flue matches workflow."
+   }
+  ]
+ },
+ "g11-woowabros-home-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/woowabros/nestjs-library-crud/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open foreign",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/woowabros/nestjs-library-crud/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in woowabros/nestjs-library-crud matches foreign."
+   }
+  ]
+ },
+ "g11-woowabros-home-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/woowabros/nestjs-library-crud/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open patch",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/woowabros/nestjs-library-crud/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in woowabros/nestjs-library-crud matches patch."
+   }
+  ]
+ },
+ "g11-woowabros-home-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/woowabros/nestjs-library-crud/issues"
+    }
+   },
+   {
+    "op": "fill",
+    "target": {
+     "name": "^Search issues$"
+    },
+    "text": "is:issue state:open fortran",
+    "submit": true
+   },
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.]+k?)\\)\"",
+    "links": {
+     "target": {
+      "url": "https://github.com/woowabros/nestjs-library-crud/issues/\\d+"
+     },
+     "max": 3
+    },
+    "answer_template": "Yes, {0} open issues match. {items}",
+    "none_if": "link \"Open \\(0\\)\"",
+    "none_answer": "No, no open issue in woowabros/nestjs-library-crud matches fortran."
+   }
+  ]
  }
 }

@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning token in sveltejs/svelte-preprocess and link up to 3 of them.",
+  "start_url": "https://github.com/sveltejs/svelte-preprocess",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_issue_search": {
+    "repo": "sveltejs/svelte-preprocess",
+    "query": "token",
+    "max": 3
+  }
+}

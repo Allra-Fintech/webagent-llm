@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about recursionerror in jazzband/django-silk? Link it.",
+  "start_url": "https://github.com/jazzband/django-silk",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_issue_search": {
+    "repo": "jazzband/django-silk",
+    "query": "recursionerror",
+    "max": 3
+  }
+}

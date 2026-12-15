@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning content in honojs/middleware and link up to 3 of them.",
+  "start_url": "https://github.com/honojs/middleware",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_issue_search": {
+    "repo": "honojs/middleware",
+    "query": "content",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues mentioning histogram in psf/pyperf and link up to 3 of them.",
+  "start_url": "https://github.com/psf/pyperf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_issue_search": {
+    "repo": "psf/pyperf",
+    "query": "histogram",
+    "max": 3
+  }
+}

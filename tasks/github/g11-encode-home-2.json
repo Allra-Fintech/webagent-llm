@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about validation in encode/django-rest-framework? Link it.",
+  "start_url": "https://github.com/encode/django-rest-framework",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_issue_search": {
+    "repo": "encode/django-rest-framework",
+    "query": "validation",
+    "max": 3
+  }
+}

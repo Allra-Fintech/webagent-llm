@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about assert in toss/suspensive? Link it.",
+  "start_url": "https://github.com/toss/suspensive",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_issue_search": {
+    "repo": "toss/suspensive",
+    "query": "assert",
+    "max": 3
+  }
+}
