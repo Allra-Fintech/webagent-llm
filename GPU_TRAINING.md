@@ -198,3 +198,16 @@ rsync -av USER@GPU_HOST:~/webagent-llm/artifacts/github-lora/ artifacts/github-l
 ```
 
 A LoRA adapter alone is not a standalone model. It needs the matching base weights. For inference directly on Apple Silicon, copy the GGUF file instead (`artifacts/gguf/*.gguf`) and serve it with a Metal build of `llama-server`, or continue using the SSH tunnel.
+
+## Unsloth comparison (2026-12-15, not adopted)
+
+`scripts/bench_unsloth.py` trains the same 40 steps (data/processed-v23, configs/train.json, our `decision_loss` and `collate`) with Transformers+PEFT (`--backend hf`, project `.venv`) and with Unsloth (`--backend unsloth`, a separate venv: `PYTHONPATH=src UNSLOTH_RETURN_LOGITS=1 ~/unsloth-bench/.venv/bin/python …`), then `--compare a.json b.json`. On the RTX 4070 Ti:
+
+| | HF | Unsloth |
+|---|---|---|
+| seconds/step | 18.7 | 8.5 (2.2×) |
+| peak CUDA GiB | 7.2 | 8.8 |
+| probe loss before training (8 rows) | 4.144 | 4.177, per row up to 0.41 apart |
+| after 40 steps: validation exact / action accuracy (40 rows) | 0.325 / 0.70 | 0.25 / 0.50 |
+
+Faster, but not the same model: with identical weights the untrained losses differ by up to 10 % per row (Unsloth runs PyTorch attention; xformers does not load with torch 2.11), and the 40-step result is lower. Kept Transformers as the training backend; adopting Unsloth would need that gap explained first.
