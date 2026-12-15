@@ -146,11 +146,78 @@ def generate(files, rng):
     return tasks, plans, evals
 
 
+# g10 (after v23: 'involve me' searched author:@me; code terms that read like repository
+# names, e.g. a camelCase word starting with "repo", went to type=repositories and looped).
+# New phrasings, and the 95 terms g8 left unused; the eval phrasings and terms stay held out.
+PR_MORE = {
+    "queue": ["What's waiting for my review in {repo}?", "Any pull requests in {repo} that need my review?",
+              "List the open PRs in {repo} where my review is requested.", "Which open PRs in {repo} requested me as a reviewer?",
+              "Check {repo} for pull requests awaiting my review.", "Are there PRs in {repo} I still need to review?",
+              "Show pull requests in {repo} that requested my review.", "How many PRs in {repo} are waiting for my review?"],
+    "reviewed": ["Which PRs in {repo} did I review?", "Find the pull requests I've reviewed in {repo}.",
+                 "Show pull requests in {repo} reviewed by me.", "Count the PRs in {repo} I reviewed.",
+                 "List PRs in {repo} with a review from me.", "What pull requests have I reviewed in {repo}?",
+                 "Have I reviewed any pull requests in {repo}?", "Give me the pull requests in {repo} that I reviewed."],
+    "authored": ["What pull requests did I open in {repo}?", "Find the PRs I authored in {repo}.",
+                 "List all PRs in {repo} written by me.", "Count the pull requests I created in {repo}.",
+                 "Show every pull request in {repo} that I opened.", "Which pull requests in {repo} did I author?",
+                 "Have I opened any pull requests in {repo}?", "Give me my authored PRs in {repo}."],
+    "involves": ["Find every pull request in {repo} I'm involved in.", "Which PRs in {repo} am I involved with?",
+                 "List the pull requests in {repo} that involve me in any way.", "Count the PRs in {repo} involving me.",
+                 "Show all pull requests in {repo} that mention, are assigned to, are reviewed by or are authored by me.",
+                 "What pull requests in {repo} am I part of?", "Give me all PRs in {repo} I'm involved in, not just mine.",
+                 "Which pull requests in {repo} have anything to do with me?"],
+    "assigned": ["What open PRs in {repo} are assigned to me?", "List open pull requests in {repo} where I'm the assignee.",
+                 "Find open PRs in {repo} assigned to me.", "Count the open pull requests in {repo} assigned to me.",
+                 "Am I assigned to any open pull request in {repo}?", "Show open PRs in {repo} that have me as assignee.",
+                 "Which open PRs in {repo} were assigned to me?", "Give me the open pull requests assigned to me in {repo}."],
+    "myopen": ["Which of my PRs in {repo} are open?", "Find my open pull requests in {repo}.",
+               "Count my open PRs in {repo}.", "What pull requests of mine in {repo} haven't been closed yet?",
+               "List the open pull requests I authored in {repo}.", "Have I got any open PRs in {repo}?",
+               "Show the PRs I opened in {repo} that are still open.", "Give me my open pull requests in {repo}."],
+}
+CODE_MORE = ["Which files in our {repo} code mention {term}?", "Find {term} in our {repo} code.",
+             "Look up {term} in the {repo} code: which files?", "Where does {term} appear in {repo}?",
+             "Search our code in {repo} for {term}.", "Which of our files in {repo} use {term}?",
+             "Where's {term} in {repo}? Name the files.", "Tell me the files in {repo} that contain {term}."]
+
+
+def generate_more(files, rng):
+    tasks, plans = {}, {}
+    words = terms(files, rng)  # same order as generate(): the first call on Random(seed)
+    queries = {kind: (query, what) for kind, query, _, _, what in PR_KINDS}
+    for kind, phrasings in PR_MORE.items():
+        query, what = queries[kind]
+        for i, phrasing in enumerate(phrasings, 1):
+            name = f"g10-{GROUP}-{kind}-{i}"
+            tasks[name] = {"instruction": phrasing.format(repo=REPO), "start_url": rng.choice(STARTS),
+                           "domains": ["github.com"], "group": GROUP, "record_type": "pull_request",
+                           "needs_session": True, "expected_pr_search": {"repo": REPO, "query": query}}
+            plans[name] = {"steps": pr_steps(query, what), "record_type": "pull_request"}
+    for i, term in enumerate(words[76:], 1):
+        name = f"g10-{GROUP}-code-{i}"
+        tasks[name] = {"instruction": rng.choice(CODE + CODE_MORE).format(repo=REPO, term=term),
+                       "start_url": rng.choice(STARTS), "domains": ["github.com"], "group": GROUP,
+                       "needs_session": True, "expected_code": {"repo": REPO, "term": term}}
+        plans[name] = {"steps": code_steps(term)}
+    return tasks, plans
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--seed", type=int, default=24)
+    parser.add_argument("--more", action="store_true", help="write the g10 batch (tasks + data/raw/gen10-plans.json) only")
     args = parser.parse_args()
     files = json.loads((ROOT / "data/raw/gen8-site.json").read_text())["files"]
+    if args.more:
+        tasks, plans = generate_more(files, random.Random(args.seed))
+        for old in (ROOT / "tasks/github").glob("g10-*.json"):
+            old.unlink()
+        for name, task in tasks.items():
+            (ROOT / "tasks/github" / f"{name}.json").write_text(json.dumps(task, indent=2, ensure_ascii=False) + "\n")
+        (ROOT / "data/raw/gen10-plans.json").write_text(json.dumps(plans, indent=1, ensure_ascii=False) + "\n")
+        print(len(tasks), "tasks", Counter(n.rsplit("-", 2)[-2] for n in tasks))
+        return
     tasks, plans, evals = generate(files, random.Random(args.seed))
     for folder, prefixes, items in ((ROOT / "tasks/github", ("g8-",), tasks), (ROOT / "tasks/eval", ("uc5-", "uc6-"), evals)):
         for prefix in prefixes:
