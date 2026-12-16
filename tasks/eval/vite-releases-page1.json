@@ -9,6 +9,11 @@
   "record_type": "release",
   "expected": [
     {
+      "tag": "v8.4.4",
+      "title": "v8.4.4",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.4"
+    },
+    {
       "tag": "v8.4.3",
       "title": "v8.4.3",
       "url": "https://github.com/vitejs/vite/releases/tag/v8.4.3"
@@ -52,11 +57,6 @@
       "tag": "v8.4.0-beta.1",
       "title": "v8.4.0-beta.1",
       "url": "https://github.com/vitejs/vite/releases/tag/v8.4.0-beta.1"
-    },
-    {
-      "tag": "v8.3.8",
-      "title": "v8.3.8",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.3.8"
     }
   ],
   "note": "first page of releases as of 2026-12-15 (volatile: regenerate when vitejs/vite publishes a release)"
