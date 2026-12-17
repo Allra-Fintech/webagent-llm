@@ -1,0 +1,13 @@
+{
+  "instruction": "I want to see the newest commits in benchmark-files.",
+  "start_url": "https://github.com/orgs/oxc-project/repositories?page=3",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "oxc-project/benchmark-files",
+    "kind": "commit"
+  }
+}

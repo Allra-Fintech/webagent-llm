@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to scala.g8's commits in this org.",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_url": "https://github.com/banksalad/scala\\.g8/commits/master/?(\\?.*)?"
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "most recent commits in nuxt/movies",
+  "start_url": "https://github.com/nuxt/movies",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "verify_latest_commits": {
+    "repo": "nuxt/movies",
+    "count": 3
+  }
+}

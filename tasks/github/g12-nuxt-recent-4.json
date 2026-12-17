@@ -1,0 +1,12 @@
+{
+  "instruction": "Current commits in nuxt/awesome",
+  "start_url": "https://github.com/orgs/nuxt/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "verify_latest_commits": {
+    "repo": "nuxt/awesome",
+    "count": 3
+  }
+}

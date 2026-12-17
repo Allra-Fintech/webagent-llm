@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to bun-releases-for-updater's releases.",
+  "start_url": "https://github.com/orgs/oven-sh/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_url": "https://github.com/oven\\-sh/bun\\-releases\\-for\\-updater/releases(\\?.*)?"
+}

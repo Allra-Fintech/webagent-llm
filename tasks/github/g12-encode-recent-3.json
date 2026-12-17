@@ -1,0 +1,12 @@
+{
+  "instruction": "Show the newest commits of encode/django-vanilla-views",
+  "start_url": "https://github.com/encode/django-vanilla-views",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "verify_latest_commits": {
+    "repo": "encode/django-vanilla-views",
+    "count": 3
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Tell me what strict-no-cover is for in this organization.",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_answer": [
+    "Error on unnecessary `pragma: no cover` comments.",
+    "https://github.com/pydantic/strict-no-cover"
+  ]
+}

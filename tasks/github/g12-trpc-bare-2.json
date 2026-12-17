@@ -1,0 +1,12 @@
+{
+  "instruction": "give me current commits in examples-next-big-router",
+  "start_url": "https://github.com/orgs/trpc/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "verify_latest_commits": {
+    "repo": "trpc/examples-next-big-router",
+    "count": 3
+  }
+}

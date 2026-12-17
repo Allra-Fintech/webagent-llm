@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the current open issues in honojs/honox?",
+  "start_url": "https://github.com/honojs/honox",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "record_type": "issue",
+  "verify_first_page": {
+    "repo": "honojs/honox",
+    "kind": "issue"
+  }
+}

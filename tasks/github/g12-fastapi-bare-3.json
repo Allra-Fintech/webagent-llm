@@ -1,0 +1,13 @@
+{
+  "instruction": "I want to see the current open pull requests in sqlmodel.",
+  "start_url": "https://github.com/orgs/fastapi/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "fastapi/sqlmodel",
+    "kind": "pull_request"
+  }
+}

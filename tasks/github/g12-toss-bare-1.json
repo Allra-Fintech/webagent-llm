@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the most recent commits of yarn-plugin-catalogs.",
+  "start_url": "https://github.com/orgs/toss/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "toss/yarn-plugin-catalogs",
+    "kind": "commit"
+  }
+}

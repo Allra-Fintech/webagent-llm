@@ -75,6 +75,7 @@ def main():
     parser.add_argument("--domains", nargs="+", default=["github.com"])
     parser.add_argument("--max-steps", type=int, default=30)
     parser.add_argument("--headless", action="store_true")
+    parser.add_argument("--history", action="store_true", help="show the model its previous actions (models trained from v27 on)")
     parser.add_argument("--session", default=str(DEFAULT_SESSION),
                         help="signed-in session file (used when present; the agent's sign-in request saves one here)")
     args = parser.parse_args()
@@ -120,7 +121,7 @@ def main():
                 continue
             policy = StepPolicy(model, step_mode)
             try:
-                episode = run(browser, policy, line, args.domains, args.max_steps, "manual", record_type)
+                episode = run(browser, policy, line, args.domains, args.max_steps, "manual", record_type, history=args.history)
             except KeyboardInterrupt:
                 print("\n  stopped")
                 continue
@@ -137,7 +138,7 @@ def main():
                 here = browser.page.url
                 print("   session saved to", browser.login("https://github.com/login", args.session))
                 browser.open(here)
-                episode = run(browser, policy, line, args.domains, args.max_steps, "manual", record_type)
+                episode = run(browser, policy, line, args.domains, args.max_steps, "manual", record_type, history=args.history)
                 episode["signed_in"] = True
                 path = output / f"{datetime.now():%Y%m%d-%H%M%S}.json"
                 save_episode(episode, path)

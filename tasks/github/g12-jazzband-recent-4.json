@@ -1,0 +1,12 @@
+{
+  "instruction": "What are the current commits in jazzband/tablib?",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "verify_latest_commits": {
+    "repo": "jazzband/tablib",
+    "count": 3
+  }
+}

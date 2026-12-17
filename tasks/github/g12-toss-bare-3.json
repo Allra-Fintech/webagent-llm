@@ -1,0 +1,13 @@
+{
+  "instruction": "I want to see the latest open issues in granite.",
+  "start_url": "https://github.com/toss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "record_type": "issue",
+  "verify_first_page": {
+    "repo": "toss/granite",
+    "kind": "issue"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Check logfire-mcp and tell me what it is about.",
+  "start_url": "https://github.com/orgs/pydantic/repositories?page=3",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_answer": [
+    "The Logfire MCP Server is here! :tada:",
+    "https://github.com/pydantic/logfire-mcp"
+  ]
+}

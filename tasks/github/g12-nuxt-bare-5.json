@@ -1,0 +1,12 @@
+{
+  "instruction": "Tell me what nuxt.new is for in this organization.",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_answer": [
+    "Create a new Nuxt project from your address bar.",
+    "https://github.com/nuxt/nuxt.new"
+  ]
+}

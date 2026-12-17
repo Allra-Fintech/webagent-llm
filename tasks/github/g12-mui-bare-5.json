@@ -1,0 +1,12 @@
+{
+  "instruction": "What does mui-public do?",
+  "start_url": "https://github.com/orgs/mui/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_answer": [
+    "The public mono-repository of MUI (as an organization), see mui/mui-private for the opposite.",
+    "https://github.com/mui/mui-public"
+  ]
+}

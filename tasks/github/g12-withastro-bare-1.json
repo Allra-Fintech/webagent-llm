@@ -1,0 +1,13 @@
+{
+  "instruction": "Show me current commits in astro-issues.",
+  "start_url": "https://github.com/orgs/withastro/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "withastro/astro-issues",
+    "kind": "commit"
+  }
+}

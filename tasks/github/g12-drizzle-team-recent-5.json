@@ -1,0 +1,13 @@
+{
+  "instruction": "Get recent open pull requests from drizzle-team/waddler.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "drizzle-team/waddler",
+    "kind": "pull_request"
+  }
+}

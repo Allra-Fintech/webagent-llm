@@ -1,0 +1,13 @@
+{
+  "instruction": "List the recent commits of eslint-plugin-svelte3 in this organization.",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "sveltejs/eslint-plugin-svelte3",
+    "kind": "commit"
+  }
+}

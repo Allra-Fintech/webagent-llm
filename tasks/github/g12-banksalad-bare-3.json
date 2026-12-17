@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the latest releases of docker-sbt.",
+  "start_url": "https://github.com/orgs/banksalad/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "record_type": "release",
+  "verify_first_page": {
+    "repo": "banksalad/docker-sbt",
+    "kind": "release"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "show the newest commits of banksalad/scala.g8",
+  "start_url": "https://github.com/orgs/banksalad/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "banksalad/scala.g8",
+    "kind": "commit"
+  }
+}

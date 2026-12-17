@@ -364,6 +364,7 @@ def main():
     parser.add_argument("--output")
     parser.add_argument("--max-steps", type=int, default=30)
     parser.add_argument("--headed", action="store_true")
+    parser.add_argument("--history", action="store_true", help="show the model its previous actions (models trained from v27 on)")
     parser.add_argument("--session", help="signed-in session (webagent login); runs only tasks marked needs_session")
     parser.add_argument("names", nargs="*", help="task file stems to run (default: all)")
     args = parser.parse_args()
@@ -378,7 +379,7 @@ def main():
         with Browser(task["domains"], args.headed, args.session) as browser:
             browser.open(task["start_url"])
             episode = run(browser, policy, task["instruction"], task["domains"], args.max_steps,
-                          task.get("group", "eval"), task.get("record_type"))
+                          task.get("group", "eval"), task.get("record_type"), history=args.history)
         episode["task_file"] = str(path)
         episode["inference"] = {"endpoint": args.endpoint, "model": args.model}
         save_episode(episode, output / f"{path.stem}.json")

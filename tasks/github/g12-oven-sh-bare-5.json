@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain what the zig-npm repository does (it is in this organization).",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_answer": [
+    "Publish zig to npm",
+    "https://github.com/oven-sh/zig-npm"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "instruction": "Go to the commits page of vue-template.",
+  "start_url": "https://github.com/orgs/tldraw/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "record_type": "commit",
+  "expected_url": "https://github.com/tldraw/vue\\-template/commits/main/?(\\?.*)?"
+}

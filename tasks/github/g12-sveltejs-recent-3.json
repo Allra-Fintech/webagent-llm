@@ -1,0 +1,12 @@
+{
+  "instruction": "What are the most recent commits in sveltejs/realworld?",
+  "start_url": "https://github.com/sveltejs/realworld",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "verify_latest_commits": {
+    "repo": "sveltejs/realworld",
+    "count": 3
+  }
+}

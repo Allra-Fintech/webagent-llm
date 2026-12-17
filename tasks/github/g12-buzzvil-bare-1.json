@@ -1,0 +1,13 @@
+{
+  "instruction": "List the current commits of recovergoroutine.",
+  "start_url": "https://github.com/orgs/buzzvil/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "Buzzvil/recovergoroutine",
+    "kind": "commit"
+  }
+}

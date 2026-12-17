@@ -1,0 +1,13 @@
+{
+  "instruction": "I want to see the most recent commits in honojs/vite-plugins.",
+  "start_url": "https://github.com/honojs/vite-plugins",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "honojs/vite-plugins",
+    "kind": "commit"
+  }
+}

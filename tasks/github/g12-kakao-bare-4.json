@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commits of kakao-recoteam-recsys-2022-challenge.",
+  "start_url": "https://github.com/orgs/kakao/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github.com/kakao/kakao\\-recoteam\\-recsys\\-2022\\-challenge/commits/main/?(\\?.*)?"
+}

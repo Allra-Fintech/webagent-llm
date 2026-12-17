@@ -1,0 +1,13 @@
+{
+  "instruction": "Show me current open issues in hyperconnect/MMNet.",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "record_type": "issue",
+  "verify_first_page": {
+    "repo": "hyperconnect/MMNet",
+    "kind": "issue"
+  }
+}

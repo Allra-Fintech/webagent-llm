@@ -1,0 +1,10 @@
+{
+  "instruction": "Go to the pull requests page of genai-prices.",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "record_type": "pull_request",
+  "expected_url": "https://github.com/pydantic/genai\\-prices/pulls(\\?.*)?"
+}

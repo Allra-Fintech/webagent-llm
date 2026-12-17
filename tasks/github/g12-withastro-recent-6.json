@@ -1,0 +1,13 @@
+{
+  "instruction": "List the current open pull requests of withastro/docs.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "withastro/docs",
+    "kind": "pull_request"
+  }
+}

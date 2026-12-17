@@ -1,0 +1,12 @@
+{
+  "instruction": "What are the recent commits in pre-commit?",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "verify_latest_commits": {
+    "repo": "biomejs/pre-commit",
+    "count": 3
+  }
+}

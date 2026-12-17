@@ -31,6 +31,10 @@ Each step is resolved against the current outline, scrolling down until its targ
      n note items, "; "-joined, or its notes text) and "from_notes": true ({notes}: the notes kept so far, " "-joined)
      and "files": true with answer_from r"# (\\d+) files?" (a code search: {files}: "path (URL)" of every
      matching file, which must all be on this view; {s}/{s1}: plural endings for the count)
+     and "commits": {"target": T, "max": n} ({commits}: 'SHA7 "title" (URL)' of the first n commits listed)
+  {"op": "open_repo", "repo": "OWNER/NAME", "missing": M}   click the repository's link on the current page (a
+                                                    repository list is scrolled for it). Not there: M "org" searches the
+                                                    owner's repositories, "github" all of GitHub, none fails the demo
   A task with "needs_session" records signed in (webagent login), only on webagent.data.SIGNED_IN_REPOS.
   {"op": "expect", "pattern": regex}                 no action; the current view must match (else the demo fails)
   {"op": "note", "answer_from": regex, "template": s}  note = template.format(regex groups; a missing one is 0)
@@ -189,6 +193,21 @@ def commit_answer(obs, title, files, shown=5):
             f'+{int(m["add"]):,} -{int(m["del"]):,}: {listed}.')
 
 
+def latest_commits(links, target, limit):
+    """'SHA7 "title" (URL); …' of the first ``limit`` commits on a commit list. GitHub splits a title into
+    several links to the commit around "(#123)"; the title is their text up to the first other link."""
+    titles, last = {}, None
+    for ref, item, url, *_ in links:
+        if matches(target, item, url) and (url not in titles or last == url):
+            titles.setdefault(url, []).append(item["name"])
+        last = url or last
+    out = []
+    for url, names in list(titles.items())[:limit]:
+        title = re.sub(r"\s+", " ", " ".join(names)).strip().removesuffix("(").strip()
+        out.append(f'{url.rsplit("/", 1)[1][:7]} "{title}" ({url})')
+    return "; ".join(out)
+
+
 def release_body(text, limit=5, width=400):
     """A release page's notes (between the "Commit abc1234" link and the Assets button): its first
     ``limit`` numbered items when the notes are a list, else the notes' text (links by name)."""
@@ -281,6 +300,20 @@ class StepOracle(Oracle):
                 if more_below:
                     return {"type": "scroll", "direction": "down"}
                 raise RuntimeError(f"no folder link toward {target}")
+            if op == "open_repo":
+                owner, name = step["repo"].split("/")
+                click = {"op": "click", "target": {"url": re.escape(f"https://github.com/{step['repo']}"), "role": "link"}}
+                if self._find(click["target"]) is not None:
+                    self.steps[:1] = [click]
+                    continue
+                if more_below and re.search(r"/orgs/[^/]+/repositories", self.obs["url"]):
+                    return {"type": "scroll", "direction": "down"}
+                search = {"org": f"https://github.com/orgs/{owner}/repositories?q={name}",
+                          "github": f"https://github.com/search?q={name}&type=repositories"}.get(step.get("missing"))
+                if search is None:
+                    raise RuntimeError(f"no link to {step['repo']} on the start page")
+                self.steps[:1] = [{"op": "navigate", "url": search}, click]
+                continue
             if op == "expect":  # no action: the page must show this now (the empty first search of a retry)
                 if not re.search(step["pattern"], self.obs["text"]):
                     raise RuntimeError(f"expected on the page: {step['pattern']}")
@@ -297,7 +330,8 @@ class StepOracle(Oracle):
                 return {"type": "note", "text": self.kept[-1]}
             if op == "finish":
                 if step.get("answer_from") or step.get("links") or "from_records" in step \
-                        or step.get("release_notes") or step.get("from_notes") or step.get("commit") or step.get("files"):
+                        or step.get("release_notes") or step.get("from_notes") or step.get("commit") or step.get("files") \
+                        or step.get("commits"):
                     groups, fmt = [], {"n": len(self.records)}
                     if step.get("answer_from"):
                         found = re.search(step["answer_from"], self.obs["text"])
@@ -326,6 +360,10 @@ class StepOracle(Oracle):
                         fmt["notes"] = " ".join(self.kept)
                     if step.get("commit"):
                         fmt["commit"] = commit_answer(self.obs, **step["commit"])
+                    if step.get("commits"):
+                        fmt["commits"] = latest_commits(self._links(), step["commits"]["target"], step["commits"]["max"])
+                        if fmt["commits"].count("/commit/") != step["commits"]["max"]:
+                            raise RuntimeError("too few commits on the page")
                     if step.get("files"):  # code search: every matching file, linked to its first match
                         found = {}
                         for ref, item, url, *_ in self._links():

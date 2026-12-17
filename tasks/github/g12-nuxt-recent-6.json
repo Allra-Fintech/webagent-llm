@@ -1,0 +1,13 @@
+{
+  "instruction": "Get recent open pull requests from nuxt/icon.",
+  "start_url": "https://github.com/nuxt/icon",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "nuxt/icon",
+    "kind": "pull_request"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me latest commits in charmbracelet/glow",
+  "start_url": "https://github.com/charmbracelet/glow",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "charmbracelet/glow",
+    "kind": "commit"
+  }
+}

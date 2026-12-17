@@ -1,0 +1,12 @@
+{
+  "instruction": "What are the newest commits in prevue?",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "verify_latest_commits": {
+    "repo": "kakao/prevue",
+    "count": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the most recent commits of pyperf.",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "psf/pyperf",
+    "kind": "commit"
+  }
+}

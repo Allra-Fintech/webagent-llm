@@ -11,6 +11,9 @@ model never learned to find the owner. Here the first steps are GitHub's reposit
   UC2 : search → repository → releases/latest → answer "TAG (URL). Changes: …"
   UC4 : for each repository: search → repository (→ releases/latest) → note; answer from the notes
 
+A task that starts on the owner's own page clicks the repository's link there when the page shows it
+(2026-12-17: v26 searched all of GitHub for a name that was on the page, and opened someone else's repository).
+
 Only repositories whose name GitHub's search ranks first are used (else the bare name is ambiguous);
 the check is cached in data/raw/gen5-names.json. Repository facts come from the g3b/g4 caches.
 Writes tasks/github/g5-*.json and replaces the g5-* plans in scripts/demonstrations.json.
@@ -69,6 +72,9 @@ def generate(first, rng):
 
     def add(kind, org, instruction, start, steps, **check):
         used[(org, kind)] += 1
+        if start == f"{GH}/{org}":  # look at the owner's page before searching
+            full = next(r["full"] for r in base[org] if steps[:2] == find(r["full"]))
+            steps = [{"op": "open_repo", "repo": full, "missing": "github"}] + steps[2:]
         name = f"g5-{org}-{kind}-{used[(org, kind)]}"
         tasks[name] = {"instruction": instruction, "start_url": start, "domains": ["github.com"], "group": org, **check}
         plans[name] = {"steps": steps}

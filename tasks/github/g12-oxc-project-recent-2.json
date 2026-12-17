@@ -1,0 +1,13 @@
+{
+  "instruction": "show the most recent commits of oxc-project/tsrs",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "oxc-project/tsrs",
+    "kind": "commit"
+  }
+}

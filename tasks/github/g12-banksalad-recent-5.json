@@ -1,0 +1,13 @@
+{
+  "instruction": "List the recent releases of banksalad/docker-nginx.",
+  "start_url": "https://github.com/banksalad/docker-nginx",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "record_type": "release",
+  "verify_first_page": {
+    "repo": "banksalad/docker-nginx",
+    "kind": "release"
+  }
+}

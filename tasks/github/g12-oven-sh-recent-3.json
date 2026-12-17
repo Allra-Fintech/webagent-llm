@@ -1,0 +1,12 @@
+{
+  "instruction": "show the most recent commits of oven-sh/bun-dependencies",
+  "start_url": "https://github.com/oven-sh/bun-dependencies",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "verify_latest_commits": {
+    "repo": "oven-sh/bun-dependencies",
+    "count": 3
+  }
+}

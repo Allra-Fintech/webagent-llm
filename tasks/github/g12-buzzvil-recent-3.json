@@ -1,0 +1,12 @@
+{
+  "instruction": "Show me recent commits in Buzzvil/buzz-max-d-ios-sdk.",
+  "start_url": "https://github.com/Buzzvil/buzz-max-d-ios-sdk",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "verify_latest_commits": {
+    "repo": "Buzzvil/buzz-max-d-ios-sdk",
+    "count": 3
+  }
+}

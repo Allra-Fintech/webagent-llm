@@ -1,0 +1,12 @@
+{
+  "instruction": "What does tldraw-react-conference do?",
+  "start_url": "https://github.com/orgs/tldraw/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_answer": [
+    "A take-home for tldraw.",
+    "https://github.com/tldraw/tldraw-react-conference"
+  ]
+}

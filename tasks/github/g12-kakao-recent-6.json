@@ -1,0 +1,13 @@
+{
+  "instruction": "Show me newest releases in kakao/n2.",
+  "start_url": "https://github.com/orgs/kakao/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "record_type": "release",
+  "verify_first_page": {
+    "repo": "kakao/n2",
+    "kind": "release"
+  }
+}

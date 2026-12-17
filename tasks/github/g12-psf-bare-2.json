@@ -1,0 +1,12 @@
+{
+  "instruction": "show the most recent commits of wiki",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "verify_latest_commits": {
+    "repo": "psf/wiki",
+    "count": 3
+  }
+}

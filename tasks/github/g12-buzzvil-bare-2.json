@@ -1,0 +1,12 @@
+{
+  "instruction": "Show me latest commits in recovergoroutine.",
+  "start_url": "https://github.com/orgs/buzzvil/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "verify_latest_commits": {
+    "repo": "Buzzvil/recovergoroutine",
+    "count": 3
+  }
+}

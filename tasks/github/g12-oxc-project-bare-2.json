@@ -1,0 +1,12 @@
+{
+  "instruction": "Show me recent commits in security-action.",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "verify_latest_commits": {
+    "repo": "oxc-project/security-action",
+    "count": 3
+  }
+}

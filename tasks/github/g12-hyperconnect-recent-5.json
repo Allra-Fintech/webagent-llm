@@ -1,0 +1,13 @@
+{
+  "instruction": "List the recent releases of hyperconnect/HypeUI.",
+  "start_url": "https://github.com/hyperconnect/HypeUI",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "record_type": "release",
+  "verify_first_page": {
+    "repo": "hyperconnect/HypeUI",
+    "kind": "release"
+  }
+}

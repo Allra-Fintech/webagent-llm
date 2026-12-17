@@ -1,0 +1,12 @@
+{
+  "instruction": "give me current commits in trpc/examples-next-prisma-starter",
+  "start_url": "https://github.com/orgs/trpc/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "verify_latest_commits": {
+    "repo": "trpc/examples-next-prisma-starter",
+    "count": 3
+  }
+}

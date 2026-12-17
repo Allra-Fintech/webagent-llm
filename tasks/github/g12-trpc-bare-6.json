@@ -1,0 +1,12 @@
+{
+  "instruction": "Take a look at assets and summarize what it does.",
+  "start_url": "https://github.com/orgs/trpc/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_answer": [
+    "assets for trpc.io that are too large to be part of main repo",
+    "https://github.com/trpc/assets"
+  ]
+}

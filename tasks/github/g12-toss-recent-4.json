@@ -1,0 +1,12 @@
+{
+  "instruction": "Give me the recent commits of toss/technical-writing.",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "verify_latest_commits": {
+    "repo": "toss/technical-writing",
+    "count": 3
+  }
+}

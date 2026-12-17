@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me newest commits in charmbracelet/gum",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "charmbracelet/gum",
+    "kind": "commit"
+  }
+}

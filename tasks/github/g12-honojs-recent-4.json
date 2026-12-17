@@ -1,0 +1,12 @@
+{
+  "instruction": "show the current commits of honojs/vite-plugins",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "verify_latest_commits": {
+    "repo": "honojs/vite-plugins",
+    "count": 3
+  }
+}

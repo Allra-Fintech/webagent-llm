@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the latest open issues of httpcore.",
+  "start_url": "https://github.com/orgs/encode/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "record_type": "issue",
+  "verify_first_page": {
+    "repo": "encode/httpcore",
+    "kind": "issue"
+  }
+}

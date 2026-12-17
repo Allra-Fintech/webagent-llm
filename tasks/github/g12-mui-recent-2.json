@@ -1,0 +1,13 @@
+{
+  "instruction": "Newest commits in mui/material-ui",
+  "start_url": "https://github.com/buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "mui/material-ui",
+    "kind": "commit"
+  }
+}

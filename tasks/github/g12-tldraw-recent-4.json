@@ -1,0 +1,12 @@
+{
+  "instruction": "List the current commits of tldraw/tldraw-office.",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "verify_latest_commits": {
+    "repo": "tldraw/tldraw-office",
+    "count": 3
+  }
+}

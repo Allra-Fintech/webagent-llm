@@ -1,0 +1,13 @@
+{
+  "instruction": "Get latest open pull requests from material-ui.",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "mui/material-ui",
+    "kind": "pull_request"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Give me recent commits in svelte-devtools",
+  "start_url": "https://github.com/orgs/sveltejs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "verify_latest_commits": {
+    "repo": "sveltejs/svelte-devtools",
+    "count": 3
+  }
+}

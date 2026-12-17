@@ -1,0 +1,12 @@
+{
+  "instruction": "What are the recent commits in pydantic/httpx2?",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "verify_latest_commits": {
+    "repo": "pydantic/httpx2",
+    "count": 3
+  }
+}

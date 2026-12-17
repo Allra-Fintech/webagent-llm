@@ -1,0 +1,12 @@
+{
+  "instruction": "What are the latest commits in oxc-project/oxlint-migrate?",
+  "start_url": "https://github.com/oxc-project/oxlint-migrate",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "verify_latest_commits": {
+    "repo": "oxc-project/oxlint-migrate",
+    "count": 3
+  }
+}

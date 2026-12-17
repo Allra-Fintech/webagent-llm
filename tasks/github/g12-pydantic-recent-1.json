@@ -1,0 +1,13 @@
+{
+  "instruction": "Show me latest commits in pydantic/httpx2.",
+  "start_url": "https://github.com/pydantic/httpx2",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "pydantic/httpx2",
+    "kind": "commit"
+  }
+}

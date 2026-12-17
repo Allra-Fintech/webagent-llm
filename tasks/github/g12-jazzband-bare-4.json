@@ -1,0 +1,9 @@
+{
+  "instruction": "Go to the releases page of django-redis.",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github.com/jazzband/django\\-redis/releases(\\?.*)?"
+}

@@ -1,0 +1,10 @@
+{
+  "instruction": "Go to the issues page of drizzle-kysely (it is in this organization).",
+  "start_url": "https://github.com/drizzle-team",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "record_type": "issue",
+  "expected_url": "https://github.com/drizzle\\-team/drizzle\\-kysely/issues(\\?.*)?"
+}

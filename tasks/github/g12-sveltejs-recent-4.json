@@ -1,0 +1,12 @@
+{
+  "instruction": "Give me current commits in sveltejs/realworld",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "verify_latest_commits": {
+    "repo": "sveltejs/realworld",
+    "count": 3
+  }
+}

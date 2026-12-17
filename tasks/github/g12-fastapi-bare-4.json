@@ -1,0 +1,10 @@
+{
+  "instruction": "Go to the pull requests page of sqlmodel.",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "record_type": "pull_request",
+  "expected_url": "https://github.com/fastapi/sqlmodel/pulls(\\?.*)?"
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "What does prevue do?",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "Your agent finally sees the Compose UI it builds. Jetpack Compose and Compose Multiplatform Previews in your browser, redrawn a second after every save — no Android Studio, no build.",
+    "https://github.com/kakao/prevue"
+  ]
+}

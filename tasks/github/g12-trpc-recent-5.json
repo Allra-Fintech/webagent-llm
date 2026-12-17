@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the latest open pull requests in trpc/examples-next-prisma-starter?",
+  "start_url": "https://github.com/trpc/examples-next-prisma-starter",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "trpc/examples-next-prisma-starter",
+    "kind": "pull_request"
+  }
+}

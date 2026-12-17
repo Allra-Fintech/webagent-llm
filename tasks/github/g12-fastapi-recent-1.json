@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the most recent commits in fastapi/fastapi-cli?",
+  "start_url": "https://github.com/fastapi/fastapi-cli",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "fastapi/fastapi-cli",
+    "kind": "commit"
+  }
+}

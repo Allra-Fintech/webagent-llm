@@ -1,0 +1,12 @@
+{
+  "instruction": "Give me the recent commits of psf/pyperf.",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "verify_latest_commits": {
+    "repo": "psf/pyperf",
+    "count": 3
+  }
+}

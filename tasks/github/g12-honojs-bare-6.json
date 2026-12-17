@@ -1,0 +1,12 @@
+{
+  "instruction": "check the node-server and let me know what it does",
+  "start_url": "https://github.com/orgs/honojs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_answer": [
+    "Node.js Server for Hono",
+    "https://github.com/honojs/node-server"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the newest commits in django-user-sessions?",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "jazzband/django-user-sessions",
+    "kind": "commit"
+  }
+}

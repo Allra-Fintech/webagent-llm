@@ -1,0 +1,13 @@
+{
+  "instruction": "I want to see the recent commits in tldraw/vite-template.",
+  "start_url": "https://github.com/tldraw/vite-template",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "tldraw/vite-template",
+    "kind": "commit"
+  }
+}

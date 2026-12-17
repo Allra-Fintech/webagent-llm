@@ -1,0 +1,12 @@
+{
+  "instruction": "what is starlight-gh-pages-test?",
+  "start_url": "https://github.com/orgs/withastro/repositories?page=2",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_answer": [
+    "[TEST] — testing deploying Starlight to GitHub pages",
+    "https://github.com/withastro/starlight-gh-pages-test"
+  ]
+}

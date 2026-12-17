@@ -1,0 +1,12 @@
+{
+  "instruction": "check the awesome-tech-newletters and let me know what it does",
+  "start_url": "https://github.com/orgs/kakao/repositories?page=3",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "기술 뉴스레터 모음",
+    "https://github.com/kakao/awesome-tech-newletters"
+  ]
+}

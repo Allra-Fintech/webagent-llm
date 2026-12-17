@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me latest open pull requests in encode/django-rest-framework",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "encode/django-rest-framework",
+    "kind": "pull_request"
+  }
+}

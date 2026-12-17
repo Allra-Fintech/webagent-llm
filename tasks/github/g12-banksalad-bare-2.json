@@ -1,0 +1,12 @@
+{
+  "instruction": "Show me newest commits in rrn in this org.",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "verify_latest_commits": {
+    "repo": "banksalad/rrn",
+    "count": 3
+  }
+}

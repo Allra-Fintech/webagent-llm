@@ -1,0 +1,13 @@
+{
+  "instruction": "List the recent open pull requests of fastapi/sqlmodel.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "fastapi/sqlmodel",
+    "kind": "pull_request"
+  }
+}

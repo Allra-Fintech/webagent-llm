@@ -1,0 +1,13 @@
+{
+  "instruction": "List the current open pull requests of security-action.",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "oxc-project/security-action",
+    "kind": "pull_request"
+  }
+}

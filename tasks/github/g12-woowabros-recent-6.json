@@ -1,0 +1,13 @@
+{
+  "instruction": "latest releases in woowabros/nestjs-library-config",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "record_type": "release",
+  "verify_first_page": {
+    "repo": "woowabros/nestjs-library-config",
+    "kind": "release"
+  }
+}

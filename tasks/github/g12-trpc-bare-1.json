@@ -1,0 +1,13 @@
+{
+  "instruction": "Get latest commits from examples-next-prisma-starter.",
+  "start_url": "https://github.com/orgs/trpc/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "trpc/examples-next-prisma-starter",
+    "kind": "commit"
+  }
+}

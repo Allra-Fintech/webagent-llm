@@ -1,0 +1,12 @@
+{
+  "instruction": "Tell me what message-box is for.",
+  "start_url": "https://github.com/orgs/sveltejs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "Utilities for creating error/warning message functions",
+    "https://github.com/sveltejs/message-box"
+  ]
+}

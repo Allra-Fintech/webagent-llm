@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me newest commits in vhs",
+  "start_url": "https://github.com/orgs/charmbracelet/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "charmbracelet/vhs",
+    "kind": "commit"
+  }
+}

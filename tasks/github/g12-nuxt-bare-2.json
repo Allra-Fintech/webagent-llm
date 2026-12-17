@@ -1,0 +1,12 @@
+{
+  "instruction": "Get latest commits from governance.",
+  "start_url": "https://github.com/orgs/nuxt/repositories?page=2",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "verify_latest_commits": {
+    "repo": "nuxt/governance",
+    "count": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "List the newest releases of sveltejs/svelte-devtools.",
+  "start_url": "https://github.com/sveltejs/svelte-devtools",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "record_type": "release",
+  "verify_first_page": {
+    "repo": "sveltejs/svelte-devtools",
+    "kind": "release"
+  }
+}

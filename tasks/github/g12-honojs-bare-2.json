@@ -1,0 +1,12 @@
+{
+  "instruction": "Get newest commits from middleware.",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "verify_latest_commits": {
+    "repo": "honojs/middleware",
+    "count": 3
+  }
+}

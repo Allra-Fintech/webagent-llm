@@ -1,0 +1,13 @@
+{
+  "instruction": "Get recent releases from prevue.",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "record_type": "release",
+  "verify_first_page": {
+    "repo": "kakao/prevue",
+    "kind": "release"
+  }
+}

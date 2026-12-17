@@ -1,0 +1,13 @@
+{
+  "instruction": "show the latest commits of jazzband/tablib",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "jazzband/tablib",
+    "kind": "commit"
+  }
+}

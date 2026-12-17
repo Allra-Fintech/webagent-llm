@@ -1,0 +1,13 @@
+{
+  "instruction": "Show me latest open pull requests in drizzle-prisma-generator.",
+  "start_url": "https://github.com/orgs/drizzle-team/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "drizzle-team/drizzle-prisma-generator",
+    "kind": "pull_request"
+  }
+}

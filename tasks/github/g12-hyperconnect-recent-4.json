@@ -1,0 +1,12 @@
+{
+  "instruction": "I want to see the recent commits in hyperconnect/LADE.",
+  "start_url": "https://github.com/hyperconnect",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "verify_latest_commits": {
+    "repo": "hyperconnect/LADE",
+    "count": 3
+  }
+}

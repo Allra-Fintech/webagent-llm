@@ -1,0 +1,13 @@
+{
+  "instruction": "give me newest commits in nuxt/icon",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "nuxt/icon",
+    "kind": "commit"
+  }
+}

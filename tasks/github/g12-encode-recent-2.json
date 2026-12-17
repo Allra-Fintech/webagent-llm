@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the most recent commits in encode/rest-framework-tutorial?",
+  "start_url": "https://github.com/orgs/encode/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "encode/rest-framework-tutorial",
+    "kind": "commit"
+  }
+}

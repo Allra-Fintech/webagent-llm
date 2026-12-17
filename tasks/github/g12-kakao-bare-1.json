@@ -1,0 +1,13 @@
+{
+  "instruction": "Get latest commits from kakao-partner-ios-sdk.",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "kakao/kakao-partner-ios-sdk",
+    "kind": "commit"
+  }
+}

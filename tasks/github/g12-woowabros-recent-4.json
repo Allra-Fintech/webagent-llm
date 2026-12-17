@@ -1,0 +1,12 @@
+{
+  "instruction": "Get most recent commits from woowabros/nestjs-library-config.",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "verify_latest_commits": {
+    "repo": "woowabros/nestjs-library-config",
+    "count": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the recent commits in toss/technical-writing?",
+  "start_url": "https://github.com/toss/technical-writing",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "toss/technical-writing",
+    "kind": "commit"
+  }
+}

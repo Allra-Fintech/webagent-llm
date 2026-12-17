@@ -1,0 +1,12 @@
+{
+  "instruction": "newest commits in pydantic-docs",
+  "start_url": "https://github.com/orgs/pydantic/repositories?page=2",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "verify_latest_commits": {
+    "repo": "pydantic/pydantic-docs",
+    "count": 3
+  }
+}

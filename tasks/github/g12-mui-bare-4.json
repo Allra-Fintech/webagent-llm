@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the issues of pigment-css.",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_url": "https://github.com/mui/pigment\\-css/issues(\\?.*)?"
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the current open issues of starlight.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "record_type": "issue",
+  "verify_first_page": {
+    "repo": "withastro/starlight",
+    "kind": "issue"
+  }
+}

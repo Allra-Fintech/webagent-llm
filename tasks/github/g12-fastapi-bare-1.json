@@ -1,0 +1,13 @@
+{
+  "instruction": "Show me newest commits in typer.",
+  "start_url": "https://github.com/orgs/fastapi/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "fastapi/typer",
+    "kind": "commit"
+  }
+}

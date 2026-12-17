@@ -1,0 +1,13 @@
+{
+  "instruction": "Show me latest releases in encode/django-rest-framework.",
+  "start_url": "https://github.com/encode/django-rest-framework",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "record_type": "release",
+  "verify_first_page": {
+    "repo": "encode/django-rest-framework",
+    "kind": "release"
+  }
+}

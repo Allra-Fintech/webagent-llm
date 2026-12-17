@@ -1,0 +1,13 @@
+{
+  "instruction": "give me latest commits in ocif",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "tldraw/ocif",
+    "kind": "commit"
+  }
+}

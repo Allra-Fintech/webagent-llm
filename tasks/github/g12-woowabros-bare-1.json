@@ -1,0 +1,13 @@
+{
+  "instruction": "Show me recent commits in Euljiro10YearsLater.",
+  "start_url": "https://github.com/orgs/woowabros/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "woowabros/Euljiro10YearsLater",
+    "kind": "commit"
+  }
+}

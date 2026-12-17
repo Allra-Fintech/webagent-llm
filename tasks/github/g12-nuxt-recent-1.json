@@ -1,0 +1,13 @@
+{
+  "instruction": "Show the recent commits of nuxt/awesome",
+  "start_url": "https://github.com/nuxt/awesome",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "nuxt/awesome",
+    "kind": "commit"
+  }
+}

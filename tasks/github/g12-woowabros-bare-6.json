@@ -1,0 +1,12 @@
+{
+  "instruction": "check the nestjs-library-crud and let me know what it does",
+  "start_url": "https://github.com/orgs/woowabros/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_answer": [
+    "Automatically generate CRUD Rest API based on NestJS and TypeOrm",
+    "https://github.com/woowabros/nestjs-library-crud"
+  ]
+}

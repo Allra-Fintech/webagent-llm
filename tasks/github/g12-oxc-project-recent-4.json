@@ -1,0 +1,12 @@
+{
+  "instruction": "Current commits in oxc-project/eslint-plugin-oxlint",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "verify_latest_commits": {
+    "repo": "oxc-project/eslint-plugin-oxlint",
+    "count": 3
+  }
+}

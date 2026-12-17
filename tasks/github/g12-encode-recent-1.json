@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the latest commits in encode/django-rest-framework?",
+  "start_url": "https://github.com/encode/django-rest-framework",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "encode/django-rest-framework",
+    "kind": "commit"
+  }
+}

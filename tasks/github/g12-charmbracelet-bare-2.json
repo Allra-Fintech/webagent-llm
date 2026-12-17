@@ -1,0 +1,12 @@
+{
+  "instruction": "Get newest commits from gum in this org.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "verify_latest_commits": {
+    "repo": "charmbracelet/gum",
+    "count": 3
+  }
+}

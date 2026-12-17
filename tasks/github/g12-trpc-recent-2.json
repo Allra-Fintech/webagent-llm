@@ -1,0 +1,13 @@
+{
+  "instruction": "give me current commits in trpc/examples-tanstack-start-sse-chat",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "trpc/examples-tanstack-start-sse-chat",
+    "kind": "commit"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the newest releases of honojs/honox.",
+  "start_url": "https://github.com/honojs/honox",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "record_type": "release",
+  "verify_first_page": {
+    "repo": "honojs/honox",
+    "kind": "release"
+  }
+}

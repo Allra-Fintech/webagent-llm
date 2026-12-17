@@ -1,0 +1,13 @@
+{
+  "instruction": "give me current open pull requests in wiki",
+  "start_url": "https://github.com/orgs/psf/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "psf/wiki",
+    "kind": "pull_request"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Get latest commits from kakao/khaiii.",
+  "start_url": "https://github.com/kakao/khaiii",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "verify_latest_commits": {
+    "repo": "kakao/khaiii",
+    "count": 3
+  }
+}

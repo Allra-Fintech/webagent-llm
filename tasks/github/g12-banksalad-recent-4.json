@@ -1,0 +1,12 @@
+{
+  "instruction": "Get current commits from banksalad/scala.g8.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "verify_latest_commits": {
+    "repo": "banksalad/scala.g8",
+    "count": 3
+  }
+}

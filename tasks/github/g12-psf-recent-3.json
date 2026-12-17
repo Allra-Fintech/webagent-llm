@@ -1,0 +1,12 @@
+{
+  "instruction": "I want to see the latest commits in psf/black.",
+  "start_url": "https://github.com/psf/black",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "verify_latest_commits": {
+    "repo": "psf/black",
+    "count": 3
+  }
+}

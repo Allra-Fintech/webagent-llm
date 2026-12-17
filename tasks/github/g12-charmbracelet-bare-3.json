@@ -1,0 +1,13 @@
+{
+  "instruction": "I want to see the latest open pull requests in turtle.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "charmbracelet/turtle",
+    "kind": "pull_request"
+  }
+}

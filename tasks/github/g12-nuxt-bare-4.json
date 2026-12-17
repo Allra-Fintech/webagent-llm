@@ -1,0 +1,10 @@
+{
+  "instruction": "Take me to examples's issues.",
+  "start_url": "https://github.com/orgs/nuxt/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "record_type": "issue",
+  "expected_url": "https://github.com/nuxt/examples/issues(\\?.*)?"
+}

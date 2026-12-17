@@ -1,0 +1,12 @@
+{
+  "instruction": "Give me the most recent commits of banksalad/styleguide.",
+  "start_url": "https://github.com/banksalad/styleguide",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "verify_latest_commits": {
+    "repo": "banksalad/styleguide",
+    "count": 3
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Take a look at eslint-plugin-svelte3 and summarize what it does (it is in this organization).",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "An ESLint plugin for Svelte v3 components.",
+    "https://github.com/sveltejs/eslint-plugin-svelte3"
+  ]
+}

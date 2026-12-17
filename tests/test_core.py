@@ -84,6 +84,29 @@ class CoreTests(unittest.TestCase):
                      "task", ["github.com"])
         self.assertIn("not seen on any page", unseen["error"])
 
+    def test_previous_actions_are_shown_when_asked(self):
+        class Seen(ScriptPolicy):
+            def predict(self, messages):
+                self.prompts.append(messages[-1]["content"])
+                return super().predict(messages)
+        script = [{"type": "click", "target_id": "e3"}, EXTRACT, {"type": "finish", "status": "complete"}]
+        for history in (False, True):
+            policy = Seen(list(script))
+            policy.prompts = []
+            run(FixtureBrowser(), policy, "task", ["github.com"], history=history)
+            self.assertNotIn("Previous actions", policy.prompts[0])
+            self.assertEqual('Previous actions:\n- click link "Repositories" https://github.com/demo?tab=repositories\n'
+                             '- extract 1 records\nURL: ' in policy.prompts[2], history)
+
+    def test_same_action_on_the_same_page_stops(self):
+        class Loop(FixtureBrowser):
+            def execute(self, action):
+                self.page = 1 - self.page
+        first, back = {"type": "click", "target_id": "e3"}, {"type": "click", "target_id": "e5"}
+        episode = run(Loop(), ScriptPolicy([first, back] * 10), "task", ["github.com"], max_steps=20)
+        self.assertEqual((episode["status"], len(episode["steps"])), ("failed", 5))
+        self.assertIn("stuck", episode["error"])
+
     def test_repeated_extract_fails_fast(self):
         episode = run(FixtureBrowser(), ScriptPolicy([{"type": "click", "target_id": "e3"}, EXTRACT, EXTRACT]),
                       "task", ["github.com"], max_steps=10)

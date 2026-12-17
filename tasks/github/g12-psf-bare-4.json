@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the issues of project-funding-wg in this organization.",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_url": "https://github.com/psf/project\\-funding\\-wg/issues(\\?.*)?"
+}

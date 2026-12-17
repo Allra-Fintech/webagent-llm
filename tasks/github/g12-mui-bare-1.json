@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the current commits of mui-public.",
+  "start_url": "https://github.com/orgs/mui/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "mui/mui-public",
+    "kind": "commit"
+  }
+}

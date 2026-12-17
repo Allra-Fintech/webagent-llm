@@ -1,0 +1,12 @@
+{
+  "instruction": "I want to see the recent commits in vue-template.",
+  "start_url": "https://github.com/orgs/tldraw/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "verify_latest_commits": {
+    "repo": "tldraw/vue-template",
+    "count": 3
+  }
+}

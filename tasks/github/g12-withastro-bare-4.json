@@ -1,0 +1,9 @@
+{
+  "instruction": "Go to the commits page of astro-issues.",
+  "start_url": "https://github.com/orgs/withastro/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github.com/withastro/astro\\-issues/commits/main/?(\\?.*)?"
+}

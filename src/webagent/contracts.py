@@ -178,12 +178,37 @@ def collected_summary(records):
     return f"Collected records: {len(records)}"
 
 
-def messages(task, observation, records, domains, record_type=None, today=None, notes=()):
+HISTORY_SHOWN = 5
+
+
+def describe_action(action, observation):
+    """One line for "Previous actions": what was acted on by name and URL, since element IDs change between pages."""
+    kind = action["type"]
+    item = elements(observation).get(action.get("target_id")) or {}
+    name = re.sub(r"\s+", " ", item.get("name") or "")[:80]
+    if kind == "navigate":
+        return f"navigate {action['url']}"
+    if kind == "click":
+        return f'click {item.get("role")} "{name}"' + (f" {item['url']}" if item.get("url") else "")
+    if kind == "fill":
+        return f'fill "{name}" with "{action["text"]}"'
+    if kind == "scroll":
+        return f"scroll {action['direction']}"
+    if kind == "extract":
+        return f"extract {len(action['records'])} records"
+    return kind
+
+
+def messages(task, observation, records, domains, record_type=None, today=None, notes=(), history=()):
     """``today`` (YYYY-MM-DD) lets the model resolve "last 7 days"; episodes store the date they ran on.
-    ``notes``: texts of the episode's earlier note actions, in order."""
+    ``notes``: texts of the episode's earlier note actions, in order. ``history``: describe_action lines of the
+    earlier actions (the last HISTORY_SHOWN are shown), for models trained with them (v27 on): without them a
+    model that comes back to a page cannot know it was there and chooses the same thing again."""
+    history = list(history)[-HISTORY_SHOWN:]
     page = mark_collected(observation["text"], {r["url"].rstrip("/") for r in records})
     return [{"role": "system", "content": system_prompt(record_type)}, {"role": "user", "content": (
         f"Instruction: {task}\n" + (f"Today: {today}\n" if today else "") + f"Allowed domains: {', '.join(domains)}\n"
         f"{collected_summary(records)}\n"
-        + "".join(f"Note: {n}\n" for n in notes) +
+        + "".join(f"Note: {n}\n" for n in notes)
+        + ("Previous actions:\n" + "".join(f"- {h}\n" for h in history) if history else "") +
         f"URL: {observation['url']}\nPage:\n{page}")}]

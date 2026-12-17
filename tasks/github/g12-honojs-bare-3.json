@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me current open issues in node-server",
+  "start_url": "https://github.com/orgs/honojs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "record_type": "issue",
+  "verify_first_page": {
+    "repo": "honojs/node-server",
+    "kind": "issue"
+  }
+}

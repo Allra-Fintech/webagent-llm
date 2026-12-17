@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the latest commits of pydantic-ai.",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "pydantic/pydantic-ai",
+    "kind": "commit"
+  }
+}

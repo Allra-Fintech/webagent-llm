@@ -1,0 +1,12 @@
+{
+  "instruction": "Tell me what drizzle-orm is for.",
+  "start_url": "https://github.com/drizzle-team",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_answer": [
+    "ORM",
+    "https://github.com/drizzle-team/drizzle-orm"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "What are the newest commits in withastro/storefront?",
+  "start_url": "https://github.com/orgs/withastro/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "verify_latest_commits": {
+    "repo": "withastro/storefront",
+    "count": 3
+  }
+}

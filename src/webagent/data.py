@@ -3,7 +3,7 @@ import hashlib
 import json
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
-from .contracts import allowed_url, check_answer_urls, check_note, messages, page_urls, require_progress, resolve_records, validate_action
+from .contracts import allowed_url, check_answer_urls, check_note, describe_action, messages, page_urls, require_progress, resolve_records, validate_action
 from .legacy import upgrade
 from .outline import render, rules_hash
 
@@ -32,7 +32,7 @@ def validate_episode(episode):
     """Re-render every step with the current outline rules and replay validation.
 
     A rule that hides a recorded click target or extraction evidence fails here.
-    Returns the rendered observation and the notes shown at each step.
+    Returns the rendered observation, the notes and the previous actions shown at each step.
     """
     if episode.get("version") not in (2, 3) or not episode.get("group") or not episode.get("task"):
         raise ValueError("Missing episode version 2/3, group or task")
@@ -45,7 +45,7 @@ def validate_episode(episode):
     if not episode.get("steps") or {k: v for k, v in episode["steps"][-1]["action"].items() if k != "answer"} \
             != {"type": "finish", "status": episode["status"]}:
         raise ValueError("Episode must end with a finish action of its status")
-    accumulated, observations, seen, notes = {}, [], set(), []
+    accumulated, observations, seen, notes, done = {}, [], set(), [], []
     for number, step in enumerate(episode["steps"]):
         if not allowed_url(step["snapshot"]["url"], episode["domains"]):
             raise ValueError("Observation outside allowed domains")
@@ -67,7 +67,8 @@ def validate_episode(episode):
                 require_progress(extracted, step["records_before"])
         except ValueError as exc:
             raise ValueError(f"Step {number}: {exc} (under current outline rules)") from exc
-        observations.append((observation, list(notes)))
+        observations.append((observation, list(notes), list(done)))
+        done.append(describe_action(step["action"], observation))
         if step["action"]["type"] == "note":
             notes.append(step["action"]["text"])
         for record in extracted:
@@ -82,7 +83,7 @@ def validate_episode(episode):
 # from checkpoint-1798 (25/27). One in HOLDOUT_EVERY use-case episodes (by file name) moves to
 # validation. They share organizations with training, so validation only ranks checkpoints;
 # tasks/eval stays the honest check.
-HOLDOUT_PREFIXES = ("g3-", "g3b-", "g4-", "g5-", "g6-", "g7-", "g8-", "g9-", "g10-", "g11-")
+HOLDOUT_PREFIXES = ("g3-", "g3b-", "g4-", "g5-", "g6-", "g7-", "g8-", "g9-", "g10-", "g11-", "g12-")
 HOLDOUT_EVERY = 40
 
 
@@ -113,9 +114,9 @@ def build(source, output, seed="42"):
             split = "validation"
         manifest.append({"file": str(path), "sha256": hashlib.sha256(path.read_bytes()).hexdigest(), "group": episode["group"],
                          "split": split, **({"holdout": True} if held else {})})
-        for step, (observation, notes) in zip(episode["steps"], observations[str(path)]):
+        for step, (observation, notes, done) in zip(episode["steps"], observations[str(path)]):
             prompt = messages(episode["task"], observation, step["records_before"], episode["domains"],
-                              episode.get("record_type"), episode.get("today"), notes)
+                              episode.get("record_type"), episode.get("today"), notes, done)
             action = step["action"]
             prompt.append({"role": "assistant", "content": json.dumps(action, ensure_ascii=False)})
             # observation/domains let offline evaluation validate predictions; training reads only messages.

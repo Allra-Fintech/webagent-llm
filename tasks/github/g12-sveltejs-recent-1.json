@@ -1,0 +1,13 @@
+{
+  "instruction": "Show me current commits in sveltejs/realworld.",
+  "start_url": "https://github.com/sveltejs/realworld",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "sveltejs/realworld",
+    "kind": "commit"
+  }
+}

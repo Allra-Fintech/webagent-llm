@@ -1,0 +1,12 @@
+{
+  "instruction": "Tell me what server-islands is for (it is in this organization).",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_answer": [
+    "Server islands demo",
+    "https://github.com/withastro/server-islands"
+  ]
+}

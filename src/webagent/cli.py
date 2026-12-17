@@ -18,6 +18,7 @@ def main():
         if name == "run":
             p.add_argument("--endpoint", default="http://localhost:8080/v1/chat/completions")
             p.add_argument("--model", default="local")
+            p.add_argument("--history", action="store_true", help="show the model its previous actions (models trained from v27 on)")
             p.add_argument("--session", nargs="?", const="default",
                            help="read as the signed-in user saved by `webagent login` (episode is never training data)")
     p = sub.add_parser("login", help="Sign in by hand in a visible browser and save the session for --session")
@@ -63,7 +64,7 @@ def main():
             with Browser(task["domains"], args.headed, session) as browser:
                 browser.open(task["start_url"])
                 episode = run(browser, policy, task["instruction"], task["domains"], args.max_steps, task["group"],
-                              task.get("record_type"))
+                              task.get("record_type"), history=getattr(args, "history", False))
             episode["task_file"] = args.task
             if session:
                 episode["signed_in"] = True  # data build refuses it: signed-in pages never become training data

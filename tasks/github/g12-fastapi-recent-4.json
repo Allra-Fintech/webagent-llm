@@ -1,0 +1,12 @@
+{
+  "instruction": "What are the most recent commits in fastapi/annotated-doc?",
+  "start_url": "https://github.com/orgs/fastapi/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "verify_latest_commits": {
+    "repo": "fastapi/annotated-doc",
+    "count": 3
+  }
+}

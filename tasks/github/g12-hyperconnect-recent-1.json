@@ -1,0 +1,13 @@
+{
+  "instruction": "Show me newest commits in hyperconnect/MMNet.",
+  "start_url": "https://github.com/hyperconnect/MMNet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "hyperconnect/MMNet",
+    "kind": "commit"
+  }
+}

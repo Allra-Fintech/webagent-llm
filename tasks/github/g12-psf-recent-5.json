@@ -1,0 +1,13 @@
+{
+  "instruction": "Get newest releases from psf/black.",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "record_type": "release",
+  "verify_first_page": {
+    "repo": "psf/black",
+    "kind": "release"
+  }
+}

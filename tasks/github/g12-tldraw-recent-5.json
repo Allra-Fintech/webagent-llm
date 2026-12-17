@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the latest open pull requests in tldraw/make-real-starter?",
+  "start_url": "https://github.com/tldraw/make-real-starter",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "tldraw/make-real-starter",
+    "kind": "pull_request"
+  }
+}

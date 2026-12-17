@@ -1,0 +1,13 @@
+{
+  "instruction": "List the current open pull requests of sveltejs/vite-plugin-svelte.",
+  "start_url": "https://github.com/sveltejs/vite-plugin-svelte",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "sveltejs/vite-plugin-svelte",
+    "kind": "pull_request"
+  }
+}

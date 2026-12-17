@@ -1,0 +1,13 @@
+{
+  "instruction": "current open pull requests in toss/es-toolkit",
+  "start_url": "https://github.com/orgs/toss/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "toss/es-toolkit",
+    "kind": "pull_request"
+  }
+}

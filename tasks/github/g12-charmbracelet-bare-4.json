@@ -1,0 +1,10 @@
+{
+  "instruction": "Go to the releases page of freeze.",
+  "start_url": "https://github.com/orgs/charmbracelet/repositories?page=2",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "record_type": "release",
+  "expected_url": "https://github.com/charmbracelet/freeze/releases(\\?.*)?"
+}

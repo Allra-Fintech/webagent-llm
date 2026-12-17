@@ -1,0 +1,9 @@
+{
+  "instruction": "Go to the releases page of svelte-devtools.",
+  "start_url": "https://github.com/orgs/sveltejs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github.com/sveltejs/svelte\\-devtools/releases(\\?.*)?"
+}

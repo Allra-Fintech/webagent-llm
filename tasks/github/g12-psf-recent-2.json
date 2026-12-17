@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the latest commits of psf/cachecontrol.",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "psf/cachecontrol",
+    "kind": "commit"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Show me latest commits in biomejs/gritql.",
+  "start_url": "https://github.com/biomejs/gritql",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "verify_latest_commits": {
+    "repo": "biomejs/gritql",
+    "count": 3
+  }
+}

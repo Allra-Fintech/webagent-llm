@@ -1,0 +1,12 @@
+{
+  "instruction": "What are the current commits in charmbracelet/gum?",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "verify_latest_commits": {
+    "repo": "charmbracelet/gum",
+    "count": 3
+  }
+}

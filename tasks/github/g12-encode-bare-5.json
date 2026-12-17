@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain what the rest-framework-tutorial repository does.",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_answer": [
+    "The Django REST framework tutorial. 🎓",
+    "https://github.com/encode/rest-framework-tutorial"
+  ]
+}

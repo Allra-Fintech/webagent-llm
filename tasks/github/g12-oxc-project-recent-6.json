@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the newest releases in oxc-project/tsrs?",
+  "start_url": "https://github.com/oxc-project/tsrs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "record_type": "release",
+  "verify_first_page": {
+    "repo": "oxc-project/tsrs",
+    "kind": "release"
+  }
+}

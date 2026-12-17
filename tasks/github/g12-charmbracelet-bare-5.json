@@ -1,0 +1,12 @@
+{
+  "instruction": "What does catwalk do?",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_answer": [
+    "🐈 A collection of LLM inference providers and models",
+    "https://github.com/charmbracelet/catwalk"
+  ]
+}

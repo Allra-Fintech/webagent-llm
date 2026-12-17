@@ -1,0 +1,13 @@
+{
+  "instruction": "recent open issues in psf/cachecontrol",
+  "start_url": "https://github.com/psf/cachecontrol",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "record_type": "issue",
+  "verify_first_page": {
+    "repo": "psf/cachecontrol",
+    "kind": "issue"
+  }
+}

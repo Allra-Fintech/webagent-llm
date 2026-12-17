@@ -1,0 +1,13 @@
+{
+  "instruction": "Show the recent commits of fastapi/annotated-doc",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "fastapi/annotated-doc",
+    "kind": "commit"
+  }
+}

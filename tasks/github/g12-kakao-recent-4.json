@@ -1,0 +1,12 @@
+{
+  "instruction": "What are the newest commits in kakao/n2?",
+  "start_url": "https://github.com/orgs/kakao/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "verify_latest_commits": {
+    "repo": "kakao/n2",
+    "count": 3
+  }
+}

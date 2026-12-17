@@ -1,0 +1,12 @@
+{
+  "instruction": "Get latest commits from Euljiro10YearsLater.",
+  "start_url": "https://github.com/orgs/woowabros/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "verify_latest_commits": {
+    "repo": "woowabros/Euljiro10YearsLater",
+    "count": 3
+  }
+}

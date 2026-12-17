@@ -1,0 +1,12 @@
+{
+  "instruction": "check the website and let me know what it does",
+  "start_url": "https://github.com/orgs/honojs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_answer": [
+    "Repository for hono.dev",
+    "https://github.com/honojs/website"
+  ]
+}

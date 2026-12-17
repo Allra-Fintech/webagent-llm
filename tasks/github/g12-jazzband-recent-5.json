@@ -1,0 +1,13 @@
+{
+  "instruction": "List the latest open issues of jazzband/django-two-factor-auth.",
+  "start_url": "https://github.com/jazzband/django-two-factor-auth",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "record_type": "issue",
+  "verify_first_page": {
+    "repo": "jazzband/django-two-factor-auth",
+    "kind": "issue"
+  }
+}

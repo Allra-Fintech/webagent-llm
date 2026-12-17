@@ -1,0 +1,10 @@
+{
+  "instruction": "Take me to Specs's commits.",
+  "start_url": "https://github.com/buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "record_type": "commit",
+  "expected_url": "https://github.com/Buzzvil/Specs/commits/master/?(\\?.*)?"
+}

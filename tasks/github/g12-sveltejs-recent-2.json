@@ -1,0 +1,13 @@
+{
+  "instruction": "I want to see the recent commits in sveltejs/svelte-devtools.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "sveltejs/svelte-devtools",
+    "kind": "commit"
+  }
+}

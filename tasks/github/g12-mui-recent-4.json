@@ -1,0 +1,12 @@
+{
+  "instruction": "Get most recent commits from mui/base-ui.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "verify_latest_commits": {
+    "repo": "mui/base-ui",
+    "count": 3
+  }
+}

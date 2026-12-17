@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the latest open pull requests of eslint-plugin-svelte3 (it is in this organization).",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "sveltejs/eslint-plugin-svelte3",
+    "kind": "pull_request"
+  }
+}

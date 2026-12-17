@@ -1,0 +1,12 @@
+{
+  "instruction": "Check full-stack-fastapi-template and tell me what it is about.",
+  "start_url": "https://github.com/orgs/fastapi/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_answer": [
+    "Full-stack web application template with FastAPI, React, SQLModel, PostgreSQL, Vite, Tailwind CSS, shadcn/ui, FastAPI Cloud, and Docker Compose.",
+    "https://github.com/fastapi/full-stack-fastapi-template"
+  ]
+}

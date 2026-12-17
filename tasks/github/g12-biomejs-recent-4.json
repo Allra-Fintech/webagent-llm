@@ -1,0 +1,12 @@
+{
+  "instruction": "show the most recent commits of biomejs/website",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "verify_latest_commits": {
+    "repo": "biomejs/website",
+    "count": 3
+  }
+}

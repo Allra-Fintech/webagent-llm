@@ -1,0 +1,13 @@
+{
+  "instruction": "I want to see the recent commits in kakao/buffalo.",
+  "start_url": "https://github.com/kakao/buffalo",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "kakao/buffalo",
+    "kind": "commit"
+  }
+}

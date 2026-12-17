@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the recent open pull requests of examples-kitchen-sink.",
+  "start_url": "https://github.com/orgs/trpc/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "trpc/examples-kitchen-sink",
+    "kind": "pull_request"
+  }
+}

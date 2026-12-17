@@ -1,0 +1,12 @@
+{
+  "instruction": "what is docker-sbt?",
+  "start_url": "https://github.com/orgs/banksalad/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_answer": [
+    "Minimal SBT Docker image (built on Alpine)",
+    "https://github.com/banksalad/docker-sbt"
+  ]
+}

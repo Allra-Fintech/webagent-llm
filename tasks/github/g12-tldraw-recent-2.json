@@ -1,0 +1,13 @@
+{
+  "instruction": "Get latest commits from tldraw/make-real-starter.",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "tldraw/make-real-starter",
+    "kind": "commit"
+  }
+}

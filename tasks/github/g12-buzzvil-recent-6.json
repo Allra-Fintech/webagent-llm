@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the current open pull requests of Buzzvil/buzzvil-python-styleguide.",
+  "start_url": "https://github.com/Buzzvil/buzzvil-python-styleguide",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "Buzzvil/buzzvil-python-styleguide",
+    "kind": "pull_request"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Check Specs and tell me what it is about.",
+  "start_url": "https://github.com/orgs/buzzvil/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_answer": [
+    "Buzzvil CocoaPods specs repository",
+    "https://github.com/Buzzvil/Specs"
+  ]
+}

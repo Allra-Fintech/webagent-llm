@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain what the benchmark-fixtures repository does.",
+  "start_url": "https://github.com/orgs/biomejs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_answer": [
+    "Deterministic generated fixtures for Biome performance benchmarks",
+    "https://github.com/biomejs/benchmark-fixtures"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the newest releases in pydantic/logfire?",
+  "start_url": "https://github.com/pydantic/logfire",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "record_type": "release",
+  "verify_first_page": {
+    "repo": "pydantic/logfire",
+    "kind": "release"
+  }
+}

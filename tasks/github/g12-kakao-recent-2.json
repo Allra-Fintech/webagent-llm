@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the current commits of kakao/n2.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "kakao/n2",
+    "kind": "commit"
+  }
+}

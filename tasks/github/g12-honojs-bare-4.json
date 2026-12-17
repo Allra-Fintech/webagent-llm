@@ -1,0 +1,9 @@
+{
+  "instruction": "Open honox's releases.",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github.com/honojs/honox/releases(\\?.*)?"
+}

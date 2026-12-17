@@ -1,0 +1,12 @@
+{
+  "instruction": "What are the recent commits in oven-sh/bun-releases-for-updater?",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "verify_latest_commits": {
+    "repo": "oven-sh/bun-releases-for-updater",
+    "count": 3
+  }
+}

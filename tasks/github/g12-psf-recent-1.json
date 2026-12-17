@@ -1,0 +1,13 @@
+{
+  "instruction": "show the most recent commits of psf/cachecontrol",
+  "start_url": "https://github.com/psf/cachecontrol",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "psf/cachecontrol",
+    "kind": "commit"
+  }
+}

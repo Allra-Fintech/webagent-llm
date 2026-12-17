@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me recent open issues in content",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "record_type": "issue",
+  "verify_first_page": {
+    "repo": "nuxt/content",
+    "kind": "issue"
+  }
+}

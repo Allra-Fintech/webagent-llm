@@ -1,0 +1,12 @@
+{
+  "instruction": "Take a look at vue-template and summarize what it does.",
+  "start_url": "https://github.com/orgs/tldraw/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_answer": [
+    "A template for a Vue app using tldraw",
+    "https://github.com/tldraw/vue-template"
+  ]
+}

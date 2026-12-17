@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the recent commits in withastro/storefront?",
+  "start_url": "https://github.com/withastro/storefront",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "withastro/storefront",
+    "kind": "commit"
+  }
+}

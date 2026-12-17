@@ -1,0 +1,13 @@
+{
+  "instruction": "I want to see the recent commits in scala.g8 in this org.",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "banksalad/scala.g8",
+    "kind": "commit"
+  }
+}

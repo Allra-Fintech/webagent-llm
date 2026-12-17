@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the recent open pull requests of strict-no-cover in this organization.",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "pydantic/strict-no-cover",
+    "kind": "pull_request"
+  }
+}

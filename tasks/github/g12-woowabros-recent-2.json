@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the newest commits of woowabros/multi-key-spring-cache-example.",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "woowabros/multi-key-spring-cache-example",
+    "kind": "commit"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Show me newest commits in jazzband/tablib.",
+  "start_url": "https://github.com/jazzband/tablib",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "jazzband/tablib",
+    "kind": "commit"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Latest releases in mui/base-ui",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "record_type": "release",
+  "verify_first_page": {
+    "repo": "mui/base-ui",
+    "kind": "release"
+  }
+}

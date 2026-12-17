@@ -1,0 +1,12 @@
+{
+  "instruction": "Show me current commits in junit (it is in this organization).",
+  "start_url": "https://github.com/hyperconnect",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "verify_latest_commits": {
+    "repo": "hyperconnect/junit",
+    "count": 3
+  }
+}

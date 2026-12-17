@@ -1,0 +1,13 @@
+{
+  "instruction": "give me latest releases in Buzzvil/buzzvil-python-styleguide",
+  "start_url": "https://github.com/Buzzvil/buzzvil-python-styleguide",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "record_type": "release",
+  "verify_first_page": {
+    "repo": "Buzzvil/buzzvil-python-styleguide",
+    "kind": "release"
+  }
+}

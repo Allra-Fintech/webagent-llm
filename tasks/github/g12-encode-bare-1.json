@@ -1,0 +1,13 @@
+{
+  "instruction": "Show me newest commits in rest-framework-tutorial.",
+  "start_url": "https://github.com/orgs/encode/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "encode/rest-framework-tutorial",
+    "kind": "commit"
+  }
+}

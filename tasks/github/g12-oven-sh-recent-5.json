@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the latest open pull requests in oven-sh/awesome-bun?",
+  "start_url": "https://github.com",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "oven-sh/awesome-bun",
+    "kind": "pull_request"
+  }
+}

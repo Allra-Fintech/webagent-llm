@@ -1,0 +1,12 @@
+{
+  "instruction": "Check django-payments and tell me what it is about.",
+  "start_url": "https://github.com/orgs/jazzband/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer": [
+    "Universal payment handling for Django.",
+    "https://github.com/jazzband/django-payments"
+  ]
+}

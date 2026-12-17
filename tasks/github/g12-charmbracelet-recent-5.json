@@ -1,0 +1,13 @@
+{
+  "instruction": "show the latest open pull requests of charmbracelet/bubbletea",
+  "start_url": "https://github.com/charmbracelet/bubbletea",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "charmbracelet/bubbletea",
+    "kind": "pull_request"
+  }
+}

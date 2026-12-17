@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me newest releases in withastro/compiler",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "record_type": "release",
+  "verify_first_page": {
+    "repo": "withastro/compiler",
+    "kind": "release"
+  }
+}

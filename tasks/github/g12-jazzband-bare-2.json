@@ -1,0 +1,12 @@
+{
+  "instruction": "Recent commits in django-user-sessions",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "verify_latest_commits": {
+    "repo": "jazzband/django-user-sessions",
+    "count": 3
+  }
+}

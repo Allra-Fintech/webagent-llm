@@ -1,0 +1,13 @@
+{
+  "instruction": "Show me newest releases in charmbracelet/glow.",
+  "start_url": "https://github.com/charmbracelet/glow",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "record_type": "release",
+  "verify_first_page": {
+    "repo": "charmbracelet/glow",
+    "kind": "release"
+  }
+}

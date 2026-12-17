@@ -1,0 +1,13 @@
+{
+  "instruction": "Get latest open issues from biomejs/website.",
+  "start_url": "https://github.com/biomejs/website",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "record_type": "issue",
+  "verify_first_page": {
+    "repo": "biomejs/website",
+    "kind": "issue"
+  }
+}

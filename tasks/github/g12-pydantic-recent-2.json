@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the most recent commits in pydantic/pydantic-settings?",
+  "start_url": "https://github.com/orgs/pydantic/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "pydantic/pydantic-settings",
+    "kind": "commit"
+  }
+}

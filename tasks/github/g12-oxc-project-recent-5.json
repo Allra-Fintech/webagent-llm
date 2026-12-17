@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the current open issues of oxc-project/tsrs.",
+  "start_url": "https://github.com/oxc-project/tsrs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "record_type": "issue",
+  "verify_first_page": {
+    "repo": "oxc-project/tsrs",
+    "kind": "issue"
+  }
+}

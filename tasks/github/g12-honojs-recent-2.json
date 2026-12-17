@@ -1,0 +1,13 @@
+{
+  "instruction": "Get latest commits from honojs/honox.",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "honojs/honox",
+    "kind": "commit"
+  }
+}
