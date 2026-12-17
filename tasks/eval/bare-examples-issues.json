@@ -1,0 +1,10 @@
+{
+  "purpose": "repository named without its owner: open a tab",
+  "instruction": "Take me to the issues of examples.",
+  "start_url": "https://github.com/orgs/remix-run/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github.com/remix\\-run/examples/issues(\\?.*)?"
+}

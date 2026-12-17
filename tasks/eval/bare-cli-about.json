@@ -1,0 +1,13 @@
+{
+  "purpose": "repository named without its owner: what it does",
+  "instruction": "check the cli and let me know what it does",
+  "start_url": "https://github.com/orgs/excalidraw/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_answer": [
+    "Official Excalidraw CLI for humans and agents",
+    "excalidraw/cli"
+  ]
+}

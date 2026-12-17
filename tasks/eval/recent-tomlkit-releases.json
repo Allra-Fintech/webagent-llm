@@ -1,0 +1,14 @@
+{
+  "purpose": "list without a count: releases",
+  "instruction": "What are the recent releases in python-poetry/tomlkit?",
+  "start_url": "https://github.com/python-poetry/tomlkit",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "record_type": "release",
+  "expected_first_page": {
+    "repo": "python-poetry/tomlkit",
+    "kind": "release"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "purpose": "list without a count: from another organization",
+  "instruction": "Show me the latest commits of pallets/flask.",
+  "start_url": "https://github.com/vitejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "record_type": "commit",
+  "expected_first_page": {
+    "repo": "pallets/flask",
+    "kind": "commit"
+  }
+}

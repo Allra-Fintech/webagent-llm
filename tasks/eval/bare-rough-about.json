@@ -1,0 +1,13 @@
+{
+  "purpose": "repository named without its owner: 17th in the list, still in the first outline window",
+  "instruction": "Tell me what rough does.",
+  "start_url": "https://github.com/orgs/excalidraw/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_answer": [
+    "Create graphics with a hand-drawn, sketchy, appearance",
+    "excalidraw/rough"
+  ]
+}

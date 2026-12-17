@@ -1,0 +1,14 @@
+{
+  "purpose": "repository named without its owner: commits, from the repository list",
+  "instruction": "Get the latest commits from cli.",
+  "start_url": "https://github.com/orgs/excalidraw/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "record_type": "commit",
+  "expected_first_page": {
+    "repo": "excalidraw/cli",
+    "kind": "commit"
+  }
+}

@@ -13,7 +13,7 @@ import subprocess
 import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, unquote
 
 from webagent.agent import run, save_episode
 from webagent.browser import Browser
@@ -288,6 +288,23 @@ def judge_live(task, episode):
         named = named_paths(answer, paths)
         ok = status == "complete" and bool(want) and named == want
         return ok, f"files {sorted(want)}, named {sorted(named)}\n   answer: {answer!r}"
+    if "expected_first_page" in task:  # a list asked for without a count: every item on the first page, any order
+        from verify_generic import on_github, page_items  # it imports judge from here
+        spec = task["expected_first_page"]
+        page = set(page_items(episode["steps"][-1]["snapshot"], **spec)) if episode["steps"] else set()
+        got = {r["url"].rstrip("/") for r in episode["records"]}
+        unknown = {unquote(u.rsplit("/", 1)[1]) for u in got} - on_github(**spec)
+        ok = status == "complete" and bool(page) and got == page and not unknown
+        return ok, (f"{len(got)} records, {len(page)} on the final page  missing {len(page - got)}  extra {len(got - page)}"
+                    f"  not in the API {sorted(unknown)[:3]}")
+    if "expected_latest_commits" in task:  # the record type cannot hold commits: the answer links the latest ones
+        from verify_generic import on_github, page_items
+        spec = task["expected_latest_commits"]
+        page = page_items(episode["steps"][-1]["snapshot"], spec["repo"], "commit")[:spec["count"]] if episode["steps"] else []
+        linked = re.findall(r"https://github\.com/[^/\s]+/[^/\s]+/commit/[0-9a-f]{40}", answer)
+        ok = (status == "complete" and len(page) == spec["count"] and linked == page
+              and {u[-40:] for u in linked} <= on_github(spec["repo"], "commit"))
+        return ok, f"{len(linked)} commits linked, want the page's first {spec['count']}\n   answer: {answer!r}"
     if "expected_merged" in task:
         spec = task["expected_merged"]
         got = {r["number"] for r in episode["records"]}
@@ -353,7 +370,8 @@ def judge(task, episode):
 
 
 CHECKS = ("expected", "expected_url", "expected_answer", "expected_status", "expected_issue_search", "expected_merged",
-          "expected_release_notes", "expected_compare", "expected_commit", "expected_pr_search", "expected_code")
+          "expected_release_notes", "expected_compare", "expected_commit", "expected_pr_search", "expected_code",
+          "expected_first_page", "expected_latest_commits")
 
 
 def main():

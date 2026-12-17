@@ -1,0 +1,14 @@
+{
+  "purpose": "repository named without its owner: commits",
+  "instruction": "give me current commits in website",
+  "start_url": "https://github.com/pallets",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "record_type": "commit",
+  "expected_first_page": {
+    "repo": "pallets/website",
+    "kind": "commit"
+  }
+}

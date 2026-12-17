@@ -1,0 +1,13 @@
+{
+  "purpose": "repository named without its owner: default record type, so the answer names the latest 3",
+  "instruction": "recent commits in ui",
+  "start_url": "https://github.com/orgs/remix-run/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_latest_commits": {
+    "repo": "remix-run/ui",
+    "count": 3
+  }
+}

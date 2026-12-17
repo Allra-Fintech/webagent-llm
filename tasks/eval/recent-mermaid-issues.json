@@ -1,0 +1,14 @@
+{
+  "purpose": "list without a count: open issues",
+  "instruction": "list the current open issues of excalidraw/mermaid-to-excalidraw",
+  "start_url": "https://github.com/excalidraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "record_type": "issue",
+  "expected_first_page": {
+    "repo": "excalidraw/mermaid-to-excalidraw",
+    "kind": "issue"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "purpose": "list without a count: default record type, so the answer names the latest 3",
+  "instruction": "show the newest commits of vitejs/vite",
+  "start_url": "https://github.com/vitejs/vite",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_latest_commits": {
+    "repo": "vitejs/vite",
+    "count": 3
+  }
+}

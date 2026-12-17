@@ -1,0 +1,13 @@
+{
+  "purpose": "repository named without its owner: what it does",
+  "instruction": "What is devtools for?",
+  "start_url": "https://github.com/orgs/vitejs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_answer": [
+    "DevTools Framework for the Vite Ecosystem.",
+    "vitejs/devtools"
+  ]
+}

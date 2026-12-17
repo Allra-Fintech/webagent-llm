@@ -1,0 +1,14 @@
+{
+  "purpose": "list without a count: every commit on the first page",
+  "instruction": "give me current commits in pallets/click",
+  "start_url": "https://github.com/pallets/click",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "record_type": "commit",
+  "expected_first_page": {
+    "repo": "pallets/click",
+    "kind": "commit"
+  }
+}
