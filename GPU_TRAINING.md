@@ -76,7 +76,7 @@ nohup setsid /opt/llama-server/bin/llama-server -m artifacts/gguf/github-agent-N
   -ngl 99 --parallel 1 --load-mode none --host 0.0.0.0 --port 8080 > serve_NAME.log 2>&1 < /dev/null &
 ```
 
-`--load-mode none` avoids the mmap read of a just-written GGUF that once hung the kernel (soft lockup, reboot needed). Or keep `127.0.0.1` and use an SSH tunnel (see below).
+`--load-mode none` avoids the mmap read of a just-written GGUF that once hung the kernel (soft lockup, reboot needed).
 
 **8. Check it from the Mac** before a long eval:
 
@@ -177,18 +177,16 @@ webagent evaluate --dataset data/processed/test.jsonl \
 
 The built-in Transformers server is still available (`webagent serve --adapter artifacts/github-lora --quantize`, port 8080; omit `--adapter` for the baseline).
 
-For browser task evaluation, keep the browser on the Mac and reach the model through an SSH tunnel:
+For browser task evaluation, keep the browser on the Mac and connect directly to the GPU host's exposed port 8080 (no SSH tunnel). The server must be started with `--host 0.0.0.0 --port 8080`:
 
 ```bash
 # Run on the Mac while the model server is running on the GPU host:
-ssh -N -L 8090:127.0.0.1:8090 USER@GPU_HOST
-# In another Mac terminal:
 webagent run --task tasks/github/42dot.json --output runs/42dot/episode.json \
-  --endpoint http://localhost:8090/v1/chat/completions
+  --endpoint http://GPU_HOST_IP:8080/v1/chat/completions
 webagent evaluate --episode runs/42dot/episode.json --expected <task JSON with an expected array>
 ```
 
-This preserves localhost binding on the inference server. The Mac sends page observations through the tunnel; the GPU machine returns actions.
+The Mac sends page observations to the GPU machine, which returns actions. `Connection refused` from the Mac usually means the server was started on `127.0.0.1`; restart it with `--host 0.0.0.0`.
 
 ## Bring the trained model back
 
@@ -197,7 +195,7 @@ This preserves localhost binding on the inference server. The Mac sends page obs
 rsync -av USER@GPU_HOST:~/webagent-llm/artifacts/github-lora/ artifacts/github-lora/
 ```
 
-A LoRA adapter alone is not a standalone model. It needs the matching base weights. For inference directly on Apple Silicon, copy the GGUF file instead (`artifacts/gguf/*.gguf`) and serve it with a Metal build of `llama-server`, or continue using the SSH tunnel.
+A LoRA adapter alone is not a standalone model. It needs the matching base weights. For inference directly on Apple Silicon, copy the GGUF file instead (`artifacts/gguf/*.gguf`) and serve it with a Metal build of `llama-server`, or keep using the server on the GPU host.
 
 ## Unsloth comparison (2026-12-15, not adopted)
 

@@ -85,7 +85,7 @@ At least three independent organization groups are required. Group assignments a
 
 ## 2. Train on an NVIDIA GPU
 
-For training on a different machine, follow [GPU_TRAINING.md](GPU_TRAINING.md). It covers source/data transfer, CUDA setup, adapter retrieval, and inference through an SSH tunnel.
+For training on a different machine, follow [GPU_TRAINING.md](GPU_TRAINING.md). It covers source/data transfer, CUDA setup, adapter retrieval, and inference from the Mac over the GPU host's exposed port.
 
 Install a CUDA-compatible PyTorch build for your driver first, then:
 
