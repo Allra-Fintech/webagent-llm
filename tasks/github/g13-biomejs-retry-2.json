@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported rules memory problems in biomejs/gritql? Link up to 3 open issues.",
+  "start_url": "https://github.com/biomejs/gritql/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_issue_search": {
+    "repo": "biomejs/gritql",
+    "query": "rules",
+    "max": 3
+  }
+}

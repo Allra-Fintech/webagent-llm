@@ -1,0 +1,13 @@
+{
+  "instruction": "List the newest commits of docs.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "withastro/docs",
+    "kind": "commit"
+  }
+}

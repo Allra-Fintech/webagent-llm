@@ -1,0 +1,12 @@
+{
+  "instruction": "What are the latest commits in eslint-plugin-svelte3 in this org?",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "verify_latest_commits": {
+    "repo": "sveltejs/eslint-plugin-svelte3",
+    "count": 3
+  }
+}

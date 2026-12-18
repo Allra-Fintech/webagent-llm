@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the latest open pull requests in sqlmodel?",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "fastapi/sqlmodel",
+    "kind": "pull_request"
+  }
+}

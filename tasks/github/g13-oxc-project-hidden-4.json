@@ -1,0 +1,12 @@
+{
+  "instruction": "Take a look at cargo-release-oxc and summarize what it does (it is in this organization).",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_answer": [
+    "Release management for the oxc project",
+    "https://github.com/oxc-project/cargo-release-oxc"
+  ]
+}

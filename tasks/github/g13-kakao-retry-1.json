@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported benchmarks crash problems in kakao/n2? Link up to 3 open issues.",
+  "start_url": "https://github.com/kakao/n2",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_issue_search": {
+    "repo": "kakao/n2",
+    "query": "benchmarks",
+    "max": 3
+  }
+}

@@ -65,6 +65,7 @@ def api_descriptions(org):
 
 
 class Oracle:
+    page_ids = True  # reads elements() of the observation: aria refs
     def __init__(self, record_type, nav, is_item, max_pages=None, descriptions=None, limit=None, goto=None):
         self.record_type, self.nav, self.is_item = record_type, list(nav), is_item
         self.max_pages, self.descriptions = max_pages, descriptions or {}

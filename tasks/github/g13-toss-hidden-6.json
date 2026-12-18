@@ -1,0 +1,12 @@
+{
+  "instruction": "Tell me what es-toolkit-codemod is for in this organization.",
+  "start_url": "https://github.com/toss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_answer": [
+    "A codemod to transform lodash imports to es-toolkit/compat imports",
+    "https://github.com/toss/es-toolkit-codemod"
+  ]
+}

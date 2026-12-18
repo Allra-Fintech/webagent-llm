@@ -1,0 +1,13 @@
+{
+  "instruction": "Get current open pull requests from pydantic-ai.",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "pydantic/pydantic-ai",
+    "kind": "pull_request"
+  }
+}

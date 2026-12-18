@@ -1,0 +1,10 @@
+{
+  "instruction": "Open the issues of harmonica in this org.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "record_type": "issue",
+  "expected_url": "https://github.com/charmbracelet/harmonica/issues(\\?.*)?"
+}

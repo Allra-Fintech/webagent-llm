@@ -1,0 +1,13 @@
+{
+  "instruction": "I want to see the recent open pull requests in awesome in this org.",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "nuxt/awesome",
+    "kind": "pull_request"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about supported migration in encode/django-vanilla-views? Link it.",
+  "start_url": "https://github.com/encode/django-vanilla-views/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_issue_search": {
+    "repo": "encode/django-vanilla-views",
+    "query": "supported",
+    "max": 3
+  }
+}

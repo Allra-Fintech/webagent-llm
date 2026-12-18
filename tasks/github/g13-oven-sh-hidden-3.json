@@ -1,0 +1,13 @@
+{
+  "instruction": "Show me most recent commits in zig-npm (it is in this organization).",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "oven-sh/zig-npm",
+    "kind": "commit"
+  }
+}

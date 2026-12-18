@@ -1,0 +1,12 @@
+{
+  "instruction": "Tell me what django-queued-storage is for in this org.",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer": [
+    "Provides a proxy for Django storage backends that allows you to upload files locally and eventually serve them remotely",
+    "https://github.com/jazzband/django-queued-storage"
+  ]
+}

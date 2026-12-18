@@ -1,0 +1,12 @@
+{
+  "instruction": "I want to see the latest commits in user-success-wg in this org.",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "verify_latest_commits": {
+    "repo": "psf/user-success-wg",
+    "count": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me most recent commits in middleware",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "honojs/middleware",
+    "kind": "commit"
+  }
+}

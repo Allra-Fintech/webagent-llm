@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open material-ui issue about shadow crash? Link it.",
+  "start_url": "https://github.com/mui/material-ui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_issue_search": {
+    "repo": "mui/material-ui",
+    "query": "shadow",
+    "max": 3
+  }
+}

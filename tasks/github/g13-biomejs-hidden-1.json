@@ -1,0 +1,13 @@
+{
+  "instruction": "I want to see the latest commits in version-utils in this organization.",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "biomejs/version-utils",
+    "kind": "commit"
+  }
+}

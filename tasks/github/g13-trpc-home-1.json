@@ -1,0 +1,13 @@
+{
+  "instruction": "Get most recent commits from examples-next-prisma-todomvc.",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "trpc/examples-next-prisma-todomvc",
+    "kind": "commit"
+  }
+}

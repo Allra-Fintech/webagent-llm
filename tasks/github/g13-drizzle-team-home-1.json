@@ -1,0 +1,12 @@
+{
+  "instruction": "What does drizzle-orm-docs do?",
+  "start_url": "https://github.com/drizzle-team",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_answer": [
+    "Drizzle ORM documentation website",
+    "https://github.com/drizzle-team/drizzle-orm-docs"
+  ]
+}

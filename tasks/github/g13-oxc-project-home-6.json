@@ -1,0 +1,12 @@
+{
+  "instruction": "Take a look at oxc and summarize what it does.",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_answer": [
+    "⚓ A collection of high-performance JavaScript tools.",
+    "https://github.com/oxc-project/oxc"
+  ]
+}

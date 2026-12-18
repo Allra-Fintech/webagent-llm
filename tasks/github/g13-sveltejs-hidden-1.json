@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the recent open issues in branding in this org?",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "record_type": "issue",
+  "verify_first_page": {
+    "repo": "sveltejs/branding",
+    "kind": "issue"
+  }
+}

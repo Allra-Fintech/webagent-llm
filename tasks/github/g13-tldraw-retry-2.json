@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about create concurrency in tldraw/tldraw-office? Link it.",
+  "start_url": "https://github.com/tldraw/tldraw-office",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_issue_search": {
+    "repo": "tldraw/tldraw-office",
+    "query": "create",
+    "max": 3
+  }
+}

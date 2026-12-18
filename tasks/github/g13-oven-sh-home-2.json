@@ -1,0 +1,10 @@
+{
+  "instruction": "Go to the commits page of homebrew-bun.",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "record_type": "commit",
+  "expected_url": "https://github.com/oven\\-sh/homebrew\\-bun/commits/main/?(\\?.*)?"
+}

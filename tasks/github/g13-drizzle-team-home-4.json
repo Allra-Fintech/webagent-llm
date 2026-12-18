@@ -1,0 +1,13 @@
+{
+  "instruction": "List the latest commits of gateway-website.",
+  "start_url": "https://github.com/drizzle-team",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "drizzle-team/gateway-website",
+    "kind": "commit"
+  }
+}

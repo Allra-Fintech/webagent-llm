@@ -1,0 +1,9 @@
+{
+  "instruction": "Open agent-template's pull requests in this org.",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github.com/tldraw/agent\\-template/pulls(\\?.*)?"
+}

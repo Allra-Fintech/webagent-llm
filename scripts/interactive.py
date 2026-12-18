@@ -22,6 +22,7 @@ from pathlib import Path
 from webagent.agent import run, save_episode
 from webagent.browser import DEFAULT_SESSION, Browser
 from webagent.outline import render
+from webagent.contracts import short_ids
 from webagent.policy import HTTPPolicy
 from webagent.schemas import schema
 
@@ -53,7 +54,7 @@ class StepPolicy:
             if choice == "":
                 break
             if choice == "o":
-                print(obs["text"])
+                print(short_ids(obs)[0])  # the IDs the model and an edited action use
             elif choice == "a":
                 self.step_mode = False
             elif choice == "s":
@@ -112,7 +113,7 @@ def main():
                     step_mode = not step_mode
                     continue
                 if line == ":outline":
-                    print(render(browser.observe(), 0)["text"])
+                    print(short_ids(render(browser.observe(), 0))[0])
                     continue
                 if line.startswith(":"):
                     print("  unknown command")

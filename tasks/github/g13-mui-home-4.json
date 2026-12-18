@@ -1,0 +1,10 @@
+{
+  "instruction": "Open the issues of base-ui.",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "record_type": "issue",
+  "expected_url": "https://github.com/mui/base\\-ui/issues(\\?.*)?"
+}

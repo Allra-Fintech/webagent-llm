@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about nanoseconds encoding in oxc-project/tsrs? Link it.",
+  "start_url": "https://github.com/oxc-project/tsrs/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_issue_search": {
+    "repo": "oxc-project/tsrs",
+    "query": "nanoseconds",
+    "max": 3
+  }
+}

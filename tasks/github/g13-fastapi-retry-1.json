@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported roadmap memory problems in fastapi/sqlmodel? Link up to 3 open issues.",
+  "start_url": "https://github.com/fastapi/sqlmodel/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_issue_search": {
+    "repo": "fastapi/sqlmodel",
+    "query": "roadmap",
+    "max": 3
+  }
+}

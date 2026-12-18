@@ -1,0 +1,13 @@
+{
+  "instruction": "List the current open issues of braindump (it is in this organization).",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "record_type": "issue",
+  "verify_first_page": {
+    "repo": "pydantic/braindump",
+    "kind": "issue"
+  }
+}

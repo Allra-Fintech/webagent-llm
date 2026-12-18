@@ -1,0 +1,9 @@
+{
+  "instruction": "Open advisory-database's commits.",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_url": "https://github.com/psf/advisory\\-database/commits/main/?(\\?.*)?"
+}

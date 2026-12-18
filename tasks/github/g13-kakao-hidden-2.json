@@ -1,0 +1,12 @@
+{
+  "instruction": "Take a look at python-ssdb and summarize what it does in this organization.",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "SSDB Python Client",
+    "https://github.com/kakao/python-ssdb"
+  ]
+}

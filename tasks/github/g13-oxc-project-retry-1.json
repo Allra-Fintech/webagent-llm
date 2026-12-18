@@ -1,0 +1,13 @@
+{
+  "instruction": "Look for an open issue on example caching in oxc-project/oxc-zed and link it.",
+  "start_url": "https://github.com/oxc-project/oxc-zed",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_issue_search": {
+    "repo": "oxc-project/oxc-zed",
+    "query": "example",
+    "max": 3
+  }
+}

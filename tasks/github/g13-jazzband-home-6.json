@@ -1,0 +1,13 @@
+{
+  "instruction": "I want to see the latest releases in website.",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "record_type": "release",
+  "verify_first_page": {
+    "repo": "jazzband/website",
+    "kind": "release"
+  }
+}

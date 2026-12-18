@@ -1,0 +1,10 @@
+{
+  "instruction": "Go to the issues page of hyperconnect.github.io.",
+  "start_url": "https://github.com/hyperconnect",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "record_type": "issue",
+  "expected_url": "https://github.com/hyperconnect/hyperconnect\\.github\\.io/issues(\\?.*)?"
+}

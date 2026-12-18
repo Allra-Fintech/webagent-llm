@@ -19,14 +19,15 @@ def score_records(actual, expected, record_type=None):
 
 def offline(dataset, policy):
     total, exact, invalid = 0, 0, 0
-    from .contracts import validate_action
+    from .contracts import to_model, to_page, validate_action
     for line in Path(dataset).read_text().splitlines():
         row = json.loads(line)
         prompt, expected = row["messages"][:-1], json.loads(row["messages"][-1]["content"])
         total += 1
         try:
-            actual = validate_action(policy.predict(prompt), row["observation"], row["domains"], row.get("record_type"))
-            exact += actual == expected
+            actual = validate_action(to_page(policy.predict(prompt), row["observation"]), row["observation"],
+                                     row["domains"], row.get("record_type"))
+            exact += to_model(actual, row["observation"]) == expected
         except Exception:
             invalid += 1
     if not total:

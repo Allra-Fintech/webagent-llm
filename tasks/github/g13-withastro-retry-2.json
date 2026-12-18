@@ -1,0 +1,13 @@
+{
+  "instruction": "Look for an open issue on splash concurrency in withastro/starlight and link it.",
+  "start_url": "https://github.com/withastro/starlight",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_issue_search": {
+    "repo": "withastro/starlight",
+    "query": "splash",
+    "max": 3
+  }
+}

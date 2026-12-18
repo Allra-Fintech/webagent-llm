@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open mkdocs issue about inputs memory? Link it.",
+  "start_url": "https://github.com/encode/mkdocs/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_issue_search": {
+    "repo": "encode/mkdocs",
+    "query": "inputs",
+    "max": 3
+  }
+}

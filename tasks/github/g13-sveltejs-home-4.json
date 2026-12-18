@@ -1,0 +1,12 @@
+{
+  "instruction": "I want to see the newest commits in cli.",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "verify_latest_commits": {
+    "repo": "sveltejs/cli",
+    "count": 3
+  }
+}

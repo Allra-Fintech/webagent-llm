@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to kakao-partner-ios-sdk's issues.",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github.com/kakao/kakao\\-partner\\-ios\\-sdk/issues(\\?.*)?"
+}

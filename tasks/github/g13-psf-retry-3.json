@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported doesitcache memory problems in psf/cachecontrol? Link up to 3 open issues.",
+  "start_url": "https://github.com/psf/cachecontrol",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_issue_search": {
+    "repo": "psf/cachecontrol",
+    "query": "doesitcache",
+    "max": 3
+  }
+}

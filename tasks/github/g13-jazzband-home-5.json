@@ -1,0 +1,10 @@
+{
+  "instruction": "Go to the issues page of website.",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "record_type": "issue",
+  "expected_url": "https://github.com/jazzband/website/issues(\\?.*)?"
+}

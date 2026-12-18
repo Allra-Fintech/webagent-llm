@@ -1,0 +1,13 @@
+{
+  "instruction": "Look for an open issue on internal parsing in honojs/honox and link it.",
+  "start_url": "https://github.com/honojs/honox",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_issue_search": {
+    "repo": "honojs/honox",
+    "query": "internal",
+    "max": 3
+  }
+}

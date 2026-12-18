@@ -1,0 +1,13 @@
+{
+  "instruction": "I want to see the current open pull requests in eslint.",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "nuxt/eslint",
+    "kind": "pull_request"
+  }
+}

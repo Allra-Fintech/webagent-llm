@@ -1,0 +1,12 @@
+{
+  "instruction": "check the sqlmodel and let me know what it does",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_answer": [
+    "SQL databases in Python, designed for simplicity, compatibility, and robustness.",
+    "https://github.com/fastapi/sqlmodel"
+  ]
+}

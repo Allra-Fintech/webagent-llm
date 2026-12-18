@@ -1,0 +1,12 @@
+{
+  "instruction": "latest commits in oxc-htmlish-parser in this org",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "verify_latest_commits": {
+    "repo": "oxc-project/oxc-htmlish-parser",
+    "count": 3
+  }
+}

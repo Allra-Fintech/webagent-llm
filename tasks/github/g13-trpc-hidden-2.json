@@ -1,0 +1,13 @@
+{
+  "instruction": "Show the current commits of github-webhook-filter-bot in this organization",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "trpc/github-webhook-filter-bot",
+    "kind": "commit"
+  }
+}

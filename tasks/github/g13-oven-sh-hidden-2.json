@@ -1,0 +1,10 @@
+{
+  "instruction": "Go to the issues page of zig-npm in this org.",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "record_type": "issue",
+  "expected_url": "https://github.com/oven\\-sh/zig\\-npm/issues(\\?.*)?"
+}

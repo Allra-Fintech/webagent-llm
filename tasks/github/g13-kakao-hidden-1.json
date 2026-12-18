@@ -1,0 +1,12 @@
+{
+  "instruction": "Get current commits from python-ssdb in this organization.",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "verify_latest_commits": {
+    "repo": "kakao/python-ssdb",
+    "count": 3
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to honox's issues.",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github.com/honojs/honox/issues(\\?.*)?"
+}

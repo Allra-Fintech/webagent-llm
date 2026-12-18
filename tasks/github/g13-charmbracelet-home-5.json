@@ -1,0 +1,12 @@
+{
+  "instruction": "Give me most recent commits in catwalk",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "verify_latest_commits": {
+    "repo": "charmbracelet/catwalk",
+    "count": 3
+  }
+}

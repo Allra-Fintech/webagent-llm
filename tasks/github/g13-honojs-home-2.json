@@ -1,0 +1,12 @@
+{
+  "instruction": "what is honox?",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_answer": [
+    "HonoX - Hono based meta framework",
+    "https://github.com/honojs/honox"
+  ]
+}

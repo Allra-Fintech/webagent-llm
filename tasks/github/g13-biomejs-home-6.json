@@ -1,0 +1,12 @@
+{
+  "instruction": "Take a look at biome and summarize what it does.",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_answer": [
+    "A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.",
+    "https://github.com/biomejs/biome"
+  ]
+}

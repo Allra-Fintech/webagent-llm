@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open typer issue about roadmap parsing? Link it.",
+  "start_url": "https://github.com/fastapi/typer/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_issue_search": {
+    "repo": "fastapi/typer",
+    "query": "roadmap",
+    "max": 3
+  }
+}

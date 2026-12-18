@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues in fastapi/fastapi about roadmap encoding and link them.",
+  "start_url": "https://github.com/fastapi/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_issue_search": {
+    "repo": "fastapi/fastapi",
+    "query": "roadmap",
+    "max": 3
+  }
+}

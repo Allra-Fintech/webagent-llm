@@ -1,0 +1,12 @@
+{
+  "instruction": "What are the newest commits in examples-tanstack-start-sse-chat?",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "verify_latest_commits": {
+    "repo": "trpc/examples-tanstack-start-sse-chat",
+    "count": 3
+  }
+}

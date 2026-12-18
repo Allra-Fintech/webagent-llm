@@ -1,0 +1,12 @@
+{
+  "instruction": "List the newest commits of make-real-starter (it is in this organization).",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "verify_latest_commits": {
+    "repo": "tldraw/make-real-starter",
+    "count": 3
+  }
+}

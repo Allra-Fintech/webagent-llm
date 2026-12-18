@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues in hyperconnect/LADE about multi memory and link them.",
+  "start_url": "https://github.com/hyperconnect/LADE",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_issue_search": {
+    "repo": "hyperconnect/LADE",
+    "query": "multi",
+    "max": 3
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain what the tossface repository does in this organization.",
+  "start_url": "https://github.com/toss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_answer": [
+    "토스의 이모지 폰트, 토스페이스",
+    "https://github.com/toss/tossface"
+  ]
+}

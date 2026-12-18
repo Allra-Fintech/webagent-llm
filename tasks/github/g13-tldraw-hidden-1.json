@@ -1,0 +1,12 @@
+{
+  "instruction": "Tell me what agent-template is for (it is in this organization).",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_answer": [
+    "Enable AI agents to interpret and interact with canvas drawings and elements.",
+    "https://github.com/tldraw/agent-template"
+  ]
+}

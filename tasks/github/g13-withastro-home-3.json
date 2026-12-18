@@ -1,0 +1,12 @@
+{
+  "instruction": "Take a look at docs and summarize what it does.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_answer": [
+    "Astro documentation",
+    "https://github.com/withastro/docs"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Show me recent commits in awesome-banksalad.",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "banksalad/awesome-banksalad",
+    "kind": "commit"
+  }
+}

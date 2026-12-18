@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the current commits in strict-no-cover in this organization?",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "pydantic/strict-no-cover",
+    "kind": "commit"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Get latest commits from nestjs-library-config.",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "woowabros/nestjs-library-config",
+    "kind": "commit"
+  }
+}

@@ -21,6 +21,26 @@ class CoreTests(unittest.TestCase):
         self.assertEqual(episode["records"][0]["source_url"], "https://github.com/demo")
         self.assertEqual(episode["steps"][2]["records_before"], episode["records"])
 
+    def test_model_sees_short_ids(self):
+        """The model reads and writes per-view IDs e1, e2, …; episodes keep the aria refs (e3, e5)."""
+        class Model(ScriptPolicy):
+            page_ids = False
+        script = [{"type": "click", "target_id": "e1"},
+                  {"type": "extract", "records": [{"ref": "e1", "description": "example public repository"}]},
+                  {"type": "finish", "status": "complete"}]
+        seen = []
+        model = Model(script)
+        predict = model.predict
+        model.predict = lambda messages: seen.append(messages[-1]["content"]) or predict(messages)
+        episode = run(FixtureBrowser(), model, "List all public repositories for demo", ["github.com"], group="demo")
+        self.assertEqual(episode["status"], "complete")
+        self.assertIn('[e1] link "Repositories"', seen[0])
+        self.assertEqual([s["action"].get("target_id") for s in episode["steps"]][:1], ["e3"])
+        self.assertEqual(episode["steps"][1]["action"]["records"][0]["ref"], "e5")
+        bad = run(FixtureBrowser(), Model([{"type": "click", "target_id": "e3"}]), "x", ["github.com"], group="demo")
+        self.assertEqual(bad["status"], "failed")  # e3 is an aria ref, not an ID of this view
+        self.assertIn("stale", bad["error"])
+
     def test_domain_boundary(self):
         for url in ("https://github.com.evil.test", "javascript:alert(1)", "https://github.com@evil.test", "https://github.com:9999/x"):
             self.assertFalse(allowed_url(url, ["github.com"]))
@@ -363,7 +383,7 @@ class OutlineTests(unittest.TestCase):
         page = messages("t", observation, [dict(RECORD, url="https://github.com/Allra-Fintech/webagent-llm/")],
                         ["github.com"])[1]["content"]
         self.assertIn("Collected records: 1\n", page)
-        self.assertIn('[e7] link "webagent-llm" https://github.com/Allra-Fintech/webagent-llm (collected)', page)
+        self.assertIn('[e2] link "webagent-llm" https://github.com/Allra-Fintech/webagent-llm (collected)', page)
         self.assertNotIn("page=2 (collected)", page)
 
     def test_disabled_control_is_marked_and_rejected(self):

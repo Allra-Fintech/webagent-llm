@@ -1,0 +1,13 @@
+{
+  "instruction": "Show the recent open pull requests of nestjs-library-config",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "woowabros/nestjs-library-config",
+    "kind": "pull_request"
+  }
+}

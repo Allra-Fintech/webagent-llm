@@ -1,0 +1,12 @@
+{
+  "instruction": "Latest commits in harmonica in this organization",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "verify_latest_commits": {
+    "repo": "charmbracelet/harmonica",
+    "count": 3
+  }
+}

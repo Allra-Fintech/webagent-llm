@@ -1,0 +1,12 @@
+{
+  "instruction": "Check user-success-wg and tell me what it is about in this org.",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_answer": [
+    "Repository for the User Success working group at the Python Software Foundation",
+    "https://github.com/psf/user-success-wg"
+  ]
+}

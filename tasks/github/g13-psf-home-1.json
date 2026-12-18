@@ -1,0 +1,12 @@
+{
+  "instruction": "Tell me what pyperf is for.",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_answer": [
+    "Toolkit to run Python benchmarks",
+    "https://github.com/psf/pyperf"
+  ]
+}

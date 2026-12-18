@@ -1,0 +1,12 @@
+{
+  "instruction": "Give me the most recent commits of strict-no-cover in this org.",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "verify_latest_commits": {
+    "repo": "pydantic/strict-no-cover",
+    "count": 3
+  }
+}

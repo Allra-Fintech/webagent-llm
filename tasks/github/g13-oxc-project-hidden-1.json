@@ -1,0 +1,13 @@
+{
+  "instruction": "List the latest releases of oxc-htmlish-parser (it is in this organization).",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "record_type": "release",
+  "verify_first_page": {
+    "repo": "oxc-project/oxc-htmlish-parser",
+    "kind": "release"
+  }
+}

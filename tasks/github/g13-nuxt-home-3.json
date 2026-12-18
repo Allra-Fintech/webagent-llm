@@ -1,0 +1,12 @@
+{
+  "instruction": "Show me latest commits in eslint.",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "verify_latest_commits": {
+    "repo": "nuxt/eslint",
+    "count": 3
+  }
+}

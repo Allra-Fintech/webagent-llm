@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported useinfinitequery handling problems in trpc/trpc? Link up to 3 open issues.",
+  "start_url": "https://github.com/trpc/trpc/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_issue_search": {
+    "repo": "trpc/trpc",
+    "query": "useinfinitequery",
+    "max": 3
+  }
+}

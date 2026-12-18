@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported unmounted migration problems in honojs/hono? Link up to 3 open issues.",
+  "start_url": "https://github.com/honojs/hono/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_issue_search": {
+    "repo": "honojs/hono",
+    "query": "unmounted",
+    "max": 3
+  }
+}

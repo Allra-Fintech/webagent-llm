@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain what the scala.g8 repository does in this org.",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_answer": [
+    ":zap: Giter8 template for Scala project based on Banksalad Scala practices",
+    "https://github.com/banksalad/scala.g8"
+  ]
+}

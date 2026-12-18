@@ -1,0 +1,13 @@
+{
+  "instruction": "I want to see the current open pull requests in django-user-sessions.",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "jazzband/django-user-sessions",
+    "kind": "pull_request"
+  }
+}

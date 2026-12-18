@@ -19,6 +19,7 @@ class Retry(Exception):
 
 
 class GuidedRecorder:
+    page_ids = True  # a person picks elements from the outline, which shows aria refs
     def __init__(self, ask=input, say=print):
         self.ask, self.say = ask, say
         self.observation, self.domains, self.records, self.step = None, [], [], 0

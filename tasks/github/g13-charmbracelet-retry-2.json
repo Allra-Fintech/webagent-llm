@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported stdin regression problems in charmbracelet/lipgloss? Link up to 3 open issues.",
+  "start_url": "https://github.com/charmbracelet/lipgloss/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_issue_search": {
+    "repo": "charmbracelet/lipgloss",
+    "query": "stdin",
+    "max": 3
+  }
+}

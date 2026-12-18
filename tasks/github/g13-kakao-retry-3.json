@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about agent timeout in kakao/actionbase? Link it.",
+  "start_url": "https://github.com/kakao/actionbase/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_issue_search": {
+    "repo": "kakao/actionbase",
+    "query": "agent",
+    "max": 3
+  }
+}

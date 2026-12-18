@@ -1,0 +1,12 @@
+{
+  "instruction": "what is eslint-plugin-svelte3 in this org?",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "An ESLint plugin for Svelte v3 components.",
+    "https://github.com/sveltejs/eslint-plugin-svelte3"
+  ]
+}

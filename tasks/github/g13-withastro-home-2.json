@@ -1,0 +1,13 @@
+{
+  "instruction": "Show me most recent commits in factory.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "withastro/factory",
+    "kind": "commit"
+  }
+}

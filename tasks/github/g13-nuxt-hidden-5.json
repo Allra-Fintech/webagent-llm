@@ -1,0 +1,12 @@
+{
+  "instruction": "Tell me what awesome is for in this organization.",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_answer": [
+    "A curated list of awesome things related to Nuxt.js",
+    "https://github.com/nuxt/awesome"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "show the most recent commits of TC-ResNet",
+  "start_url": "https://github.com/hyperconnect",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "verify_latest_commits": {
+    "repo": "hyperconnect/TC-ResNet",
+    "count": 3
+  }
+}

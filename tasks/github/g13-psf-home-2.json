@@ -1,0 +1,13 @@
+{
+  "instruction": "I want to see the latest open pull requests in pyperf.",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "psf/pyperf",
+    "kind": "pull_request"
+  }
+}

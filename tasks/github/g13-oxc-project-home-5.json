@@ -1,0 +1,12 @@
+{
+  "instruction": "Give me the latest commits of oxc.",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "verify_latest_commits": {
+    "repo": "oxc-project/oxc",
+    "count": 3
+  }
+}

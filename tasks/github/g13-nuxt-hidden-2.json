@@ -1,0 +1,12 @@
+{
+  "instruction": "Show me newest commits in nuxt.new in this org.",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "verify_latest_commits": {
+    "repo": "nuxt/nuxt.new",
+    "count": 3
+  }
+}

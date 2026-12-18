@@ -1,0 +1,13 @@
+{
+  "instruction": "Get current commits from user-success-wg in this org.",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "psf/user-success-wg",
+    "kind": "commit"
+  }
+}

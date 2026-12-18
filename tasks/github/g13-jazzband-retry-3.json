@@ -1,0 +1,13 @@
+{
+  "instruction": "Find open issues in jazzband/tablib about dynamic migration and link them.",
+  "start_url": "https://github.com/jazzband/tablib",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_issue_search": {
+    "repo": "jazzband/tablib",
+    "query": "dynamic",
+    "max": 3
+  }
+}

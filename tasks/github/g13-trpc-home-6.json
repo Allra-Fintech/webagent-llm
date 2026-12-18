@@ -1,0 +1,13 @@
+{
+  "instruction": "show the recent commits of examples-next-formdata",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "trpc/examples-next-formdata",
+    "kind": "commit"
+  }
+}

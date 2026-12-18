@@ -1,0 +1,12 @@
+{
+  "instruction": "Show me latest commits in tldraw-office-nightly.",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "verify_latest_commits": {
+    "repo": "tldraw/tldraw-office-nightly",
+    "count": 3
+  }
+}

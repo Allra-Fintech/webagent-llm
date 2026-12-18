@@ -1,0 +1,13 @@
+{
+  "instruction": "Show me latest open pull requests in pigment-css.",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "mui/pigment-css",
+    "kind": "pull_request"
+  }
+}

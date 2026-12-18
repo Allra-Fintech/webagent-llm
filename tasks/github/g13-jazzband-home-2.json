@@ -1,0 +1,10 @@
+{
+  "instruction": "Go to the commits page of django-user-sessions.",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "record_type": "commit",
+  "expected_url": "https://github.com/jazzband/django\\-user\\-sessions/commits/master/?(\\?.*)?"
+}

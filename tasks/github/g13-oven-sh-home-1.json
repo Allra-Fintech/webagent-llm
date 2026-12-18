@@ -1,0 +1,10 @@
+{
+  "instruction": "Open the issues of homebrew-bun.",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "record_type": "issue",
+  "expected_url": "https://github.com/oven\\-sh/homebrew\\-bun/issues(\\?.*)?"
+}

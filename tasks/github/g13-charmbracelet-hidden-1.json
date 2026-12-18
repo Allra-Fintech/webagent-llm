@@ -1,0 +1,12 @@
+{
+  "instruction": "What does gum do (it is in this organization)?",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_answer": [
+    "A tool for glamorous shell scripts 🎀",
+    "https://github.com/charmbracelet/gum"
+  ]
+}

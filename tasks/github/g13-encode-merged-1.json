@@ -1,0 +1,13 @@
+{
+  "instruction": "List the pull requests merged into encode/django-rest-framework since 2026-09-19.",
+  "start_url": "https://github.com/encode/django-rest-framework/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "encode/django-rest-framework",
+    "since": "2026-09-19"
+  }
+}

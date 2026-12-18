@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about openai unicode in tldraw/make-real-starter? Link it.",
+  "start_url": "https://github.com/tldraw/make-real-starter/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_issue_search": {
+    "repo": "tldraw/make-real-starter",
+    "query": "openai",
+    "max": 3
+  }
+}

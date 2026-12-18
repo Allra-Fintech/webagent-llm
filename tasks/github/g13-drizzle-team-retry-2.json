@@ -1,0 +1,13 @@
+{
+  "instruction": "Look for an open issue on parameters caching in drizzle-team/brocli and link it.",
+  "start_url": "https://github.com/drizzle-team/brocli",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_issue_search": {
+    "repo": "drizzle-team/brocli",
+    "query": "parameters",
+    "max": 3
+  }
+}

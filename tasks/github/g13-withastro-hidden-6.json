@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the latest commits of blog-tutorial-demo in this organization.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "withastro/blog-tutorial-demo",
+    "kind": "commit"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "instruction": "Go to the pull requests page of scala.g8 in this org.",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "record_type": "pull_request",
+  "expected_url": "https://github.com/banksalad/scala\\.g8/pulls(\\?.*)?"
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open flue issue about model parsing? Link it.",
+  "start_url": "https://github.com/withastro/flue",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_issue_search": {
+    "repo": "withastro/flue",
+    "query": "model",
+    "max": 3
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "List the most recent commits of starlight.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "verify_latest_commits": {
+    "repo": "withastro/starlight",
+    "count": 3
+  }
+}

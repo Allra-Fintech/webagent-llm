@@ -1,0 +1,12 @@
+{
+  "instruction": "What does bubbletea do?",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_answer": [
+    "A powerful little TUI framework 🏗",
+    "https://github.com/charmbracelet/bubbletea"
+  ]
+}

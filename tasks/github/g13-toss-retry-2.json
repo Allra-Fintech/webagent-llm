@@ -1,0 +1,13 @@
+{
+  "instruction": "Look for an open issue on thowing handling in toss/es-toolkit and link it.",
+  "start_url": "https://github.com/toss/es-toolkit",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_issue_search": {
+    "repo": "toss/es-toolkit",
+    "query": "thowing",
+    "max": 3
+  }
+}

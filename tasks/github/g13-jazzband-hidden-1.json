@@ -1,0 +1,13 @@
+{
+  "instruction": "Get latest open pull requests from geojson in this org.",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "jazzband/geojson",
+    "kind": "pull_request"
+  }
+}

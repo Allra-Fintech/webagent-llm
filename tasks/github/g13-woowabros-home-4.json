@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the recent open issues in nestjs-library-crud?",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "record_type": "issue",
+  "verify_first_page": {
+    "repo": "woowabros/nestjs-library-crud",
+    "kind": "issue"
+  }
+}

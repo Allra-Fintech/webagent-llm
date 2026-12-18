@@ -1,0 +1,9 @@
+{
+  "instruction": "Open middleware's pull requests.",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github.com/honojs/middleware/pulls(\\?.*)?"
+}

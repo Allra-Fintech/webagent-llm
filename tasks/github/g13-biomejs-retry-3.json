@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported doesn migration problems in biomejs/gritql-stdlib? Link up to 3 open issues.",
+  "start_url": "https://github.com/biomejs/gritql-stdlib/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_issue_search": {
+    "repo": "biomejs/gritql-stdlib",
+    "query": "doesn",
+    "max": 3
+  }
+}

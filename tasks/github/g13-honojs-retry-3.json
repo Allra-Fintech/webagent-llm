@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about props performance in honojs/middleware? Link it.",
+  "start_url": "https://github.com/honojs/middleware/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_issue_search": {
+    "repo": "honojs/middleware",
+    "query": "props",
+    "max": 3
+  }
+}

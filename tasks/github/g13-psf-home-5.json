@@ -1,0 +1,12 @@
+{
+  "instruction": "Tell me what wiki is for.",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_answer": [
+    "The Python Wiki",
+    "https://github.com/psf/wiki"
+  ]
+}

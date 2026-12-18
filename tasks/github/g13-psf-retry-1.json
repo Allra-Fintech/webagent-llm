@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported err_cert_symantec_legacy handling problems in psf/requests-html? Link up to 3 open issues.",
+  "start_url": "https://github.com/psf/requests-html",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_issue_search": {
+    "repo": "psf/requests-html",
+    "query": "err_cert_symantec_legacy",
+    "max": 3
+  }
+}

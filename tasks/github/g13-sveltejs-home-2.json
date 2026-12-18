@@ -1,0 +1,13 @@
+{
+  "instruction": "Get newest commits from svelte.",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "sveltejs/svelte",
+    "kind": "commit"
+  }
+}

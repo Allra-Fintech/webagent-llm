@@ -1,0 +1,10 @@
+{
+  "instruction": "Open django-redis's issues.",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "record_type": "issue",
+  "expected_url": "https://github.com/jazzband/django\\-redis/issues(\\?.*)?"
+}

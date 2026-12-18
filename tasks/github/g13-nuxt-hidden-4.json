@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to awesome's releases (it is in this organization).",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github.com/nuxt/awesome/releases(\\?.*)?"
+}

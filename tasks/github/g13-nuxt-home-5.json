@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me most recent commits in translations",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "nuxt/translations",
+    "kind": "commit"
+  }
+}

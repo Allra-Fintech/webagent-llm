@@ -1,0 +1,13 @@
+{
+  "instruction": "I want to see the newest commits in styleguide.",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "banksalad/styleguide",
+    "kind": "commit"
+  }
+}

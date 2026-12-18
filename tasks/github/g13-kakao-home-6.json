@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commits of olive-action.",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github.com/kakao/olive\\-action/commits/main/?(\\?.*)?"
+}

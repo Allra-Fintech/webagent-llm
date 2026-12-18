@@ -1,0 +1,12 @@
+{
+  "instruction": "Check examples-next-prisma-todomvc and tell me what it is about.",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_answer": [
+    "mirror of https://github.com/trpc/trpc/tree/main/examples/next-prisma-todomvc",
+    "https://github.com/trpc/examples-next-prisma-todomvc"
+  ]
+}

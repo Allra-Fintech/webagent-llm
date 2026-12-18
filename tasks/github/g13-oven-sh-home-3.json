@@ -1,0 +1,12 @@
+{
+  "instruction": "give me newest commits in bun",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "verify_latest_commits": {
+    "repo": "oven-sh/bun",
+    "count": 3
+  }
+}

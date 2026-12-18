@@ -1,0 +1,9 @@
+{
+  "instruction": "Open server-islands's pull requests in this organization.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github.com/withastro/server\\-islands/pulls(\\?.*)?"
+}

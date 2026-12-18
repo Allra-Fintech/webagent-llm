@@ -1,0 +1,9 @@
+{
+  "instruction": "Go to the releases page of oxc-htmlish-parser (it is in this organization).",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github.com/oxc\\-project/oxc\\-htmlish\\-parser/releases(\\?.*)?"
+}

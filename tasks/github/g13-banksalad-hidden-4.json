@@ -1,0 +1,12 @@
+{
+  "instruction": "List the current commits of rrn (it is in this organization).",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "verify_latest_commits": {
+    "repo": "banksalad/rrn",
+    "count": 3
+  }
+}

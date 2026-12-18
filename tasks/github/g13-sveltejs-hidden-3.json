@@ -1,0 +1,10 @@
+{
+  "instruction": "Open the pull requests of branding in this organization.",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "record_type": "pull_request",
+  "expected_url": "https://github.com/sveltejs/branding/pulls(\\?.*)?"
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Give me the most recent commits of django-queued-storage (it is in this organization).",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "verify_latest_commits": {
+    "repo": "jazzband/django-queued-storage",
+    "count": 3
+  }
+}

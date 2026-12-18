@@ -1,0 +1,12 @@
+{
+  "instruction": "what is geojson in this organization?",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer": [
+    "Python bindings and utilities for GeoJSON",
+    "https://github.com/jazzband/geojson"
+  ]
+}

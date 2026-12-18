@@ -1,0 +1,13 @@
+{
+  "instruction": "recent releases in fastapi-vscode",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "record_type": "release",
+  "verify_first_page": {
+    "repo": "fastapi/fastapi-vscode",
+    "kind": "release"
+  }
+}

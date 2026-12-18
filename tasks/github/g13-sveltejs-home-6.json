@@ -1,0 +1,12 @@
+{
+  "instruction": "What does eslint-plugin-svelte do?",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "ESLint plugin for Svelte using AST",
+    "https://github.com/sveltejs/eslint-plugin-svelte"
+  ]
+}

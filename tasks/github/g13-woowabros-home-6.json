@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to critical-script's issues.",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_url": "https://github.com/woowabros/critical\\-script/issues(\\?.*)?"
+}

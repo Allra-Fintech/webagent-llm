@@ -1,0 +1,12 @@
+{
+  "instruction": "Get most recent commits from content.",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "verify_latest_commits": {
+    "repo": "nuxt/content",
+    "count": 3
+  }
+}

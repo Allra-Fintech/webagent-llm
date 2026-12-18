@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about versions windows in psf/pypistats.org? Link it.",
+  "start_url": "https://github.com/psf/pypistats.org",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_issue_search": {
+    "repo": "psf/pypistats.org",
+    "query": "versions",
+    "max": 3
+  }
+}

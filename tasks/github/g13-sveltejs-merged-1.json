@@ -1,0 +1,13 @@
+{
+  "instruction": "List the pull requests merged into sveltejs/svelte since 2026-12-11.",
+  "start_url": "https://github.com/sveltejs/svelte/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "sveltejs/svelte",
+    "since": "2026-12-11"
+  }
+}

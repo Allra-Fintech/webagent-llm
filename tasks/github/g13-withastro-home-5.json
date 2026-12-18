@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me current open pull requests in starlight",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "withastro/starlight",
+    "kind": "pull_request"
+  }
+}

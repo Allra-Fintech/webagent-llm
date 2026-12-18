@@ -1,0 +1,12 @@
+{
+  "instruction": "Get most recent commits from MMNet in this org.",
+  "start_url": "https://github.com/hyperconnect",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "verify_latest_commits": {
+    "repo": "hyperconnect/MMNet",
+    "count": 3
+  }
+}

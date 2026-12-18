@@ -1,0 +1,13 @@
+{
+  "instruction": "Get latest commits from TiDAL.",
+  "start_url": "https://github.com/hyperconnect",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "hyperconnect/TiDAL",
+    "kind": "commit"
+  }
+}

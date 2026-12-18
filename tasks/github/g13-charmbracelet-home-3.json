@@ -1,0 +1,12 @@
+{
+  "instruction": "Get latest commits from turtle.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "verify_latest_commits": {
+    "repo": "charmbracelet/turtle",
+    "count": 3
+  }
+}

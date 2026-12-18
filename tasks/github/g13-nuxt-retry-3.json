@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open content issue about amplify handling? Link it.",
+  "start_url": "https://github.com/nuxt/content/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_issue_search": {
+    "repo": "nuxt/content",
+    "query": "amplify",
+    "max": 3
+  }
+}

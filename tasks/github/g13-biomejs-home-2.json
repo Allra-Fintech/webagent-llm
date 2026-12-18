@@ -1,0 +1,13 @@
+{
+  "instruction": "show the newest commits of website",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "biomejs/website",
+    "kind": "commit"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported relation performance problems in woowabros/nestjs-library-crud? Link up to 3 open issues.",
+  "start_url": "https://github.com/woowabros/nestjs-library-crud",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_issue_search": {
+    "repo": "woowabros/nestjs-library-crud",
+    "query": "relation",
+    "max": 3
+  }
+}

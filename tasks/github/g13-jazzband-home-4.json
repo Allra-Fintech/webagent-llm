@@ -1,0 +1,10 @@
+{
+  "instruction": "Open django-redis's commits.",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "record_type": "commit",
+  "expected_url": "https://github.com/jazzband/django\\-redis/commits/master/?(\\?.*)?"
+}

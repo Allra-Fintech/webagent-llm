@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open nestjs-library-config issue about major handling? Link it.",
+  "start_url": "https://github.com/woowabros/nestjs-library-config/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_issue_search": {
+    "repo": "woowabros/nestjs-library-config",
+    "query": "major",
+    "max": 3
+  }
+}

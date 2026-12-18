@@ -1,0 +1,13 @@
+{
+  "instruction": "I want to see the newest commits in agent-template in this org.",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "tldraw/agent-template",
+    "kind": "commit"
+  }
+}

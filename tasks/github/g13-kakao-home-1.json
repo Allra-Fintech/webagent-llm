@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me recent commits in prevue",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "kakao/prevue",
+    "kind": "commit"
+  }
+}

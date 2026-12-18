@@ -1,0 +1,12 @@
+{
+  "instruction": "Latest commits in drizzle-kysely in this organization",
+  "start_url": "https://github.com/drizzle-team",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "verify_latest_commits": {
+    "repo": "drizzle-team/drizzle-kysely",
+    "count": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the recent releases of genai-prices.",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "record_type": "release",
+  "verify_first_page": {
+    "repo": "pydantic/genai-prices",
+    "kind": "release"
+  }
+}

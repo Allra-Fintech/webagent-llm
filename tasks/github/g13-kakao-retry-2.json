@@ -1,0 +1,13 @@
+{
+  "instruction": "Look for an open issue on parameter timeout in kakao/buffalo and link it.",
+  "start_url": "https://github.com/kakao/buffalo/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_issue_search": {
+    "repo": "kakao/buffalo",
+    "query": "parameter",
+    "max": 3
+  }
+}

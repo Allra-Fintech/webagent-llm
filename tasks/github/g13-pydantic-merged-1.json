@@ -1,0 +1,13 @@
+{
+  "instruction": "How many pull requests were merged into pydantic/monty since 2026-12-08? List them.",
+  "start_url": "https://github.com/pydantic/monty/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "pydantic/monty",
+    "since": "2026-12-08"
+  }
+}

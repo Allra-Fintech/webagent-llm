@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the recent releases of bun.",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "record_type": "release",
+  "verify_first_page": {
+    "repo": "oven-sh/bun",
+    "kind": "release"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Get most recent commits from branding (it is in this organization).",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "verify_latest_commits": {
+    "repo": "sveltejs/branding",
+    "count": 3
+  }
+}

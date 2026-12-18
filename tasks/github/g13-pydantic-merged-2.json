@@ -1,0 +1,13 @@
+{
+  "instruction": "List the pull requests merged into pydantic/pydantic-settings since 2026-10-19.",
+  "start_url": "https://github.com/pydantic/pydantic-settings",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "pydantic/pydantic-settings",
+    "since": "2026-10-19"
+  }
+}

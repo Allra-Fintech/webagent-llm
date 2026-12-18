@@ -1,0 +1,13 @@
+{
+  "instruction": "give me recent commits in docflow",
+  "start_url": "https://github.com/toss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "toss/docflow",
+    "kind": "commit"
+  }
+}

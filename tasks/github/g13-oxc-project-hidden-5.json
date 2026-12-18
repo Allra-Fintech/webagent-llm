@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the latest commits in cargo-release-oxc (it is in this organization)?",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "oxc-project/cargo-release-oxc",
+    "kind": "commit"
+  }
+}

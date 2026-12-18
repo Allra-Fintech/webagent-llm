@@ -18,7 +18,9 @@ class HTTPPolicy:
 
 
 class ScriptPolicy:
-    """Deterministic replay policy for fixtures and demonstrations."""
+    """Deterministic replay policy for fixtures and demonstrations (actions with aria refs)."""
+    page_ids = True
+
     def __init__(self, actions):
         self.actions = iter(actions)
 

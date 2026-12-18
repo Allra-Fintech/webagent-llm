@@ -1,0 +1,12 @@
+{
+  "instruction": "Show the current commits of rest-framework-tutorial",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "verify_latest_commits": {
+    "repo": "encode/rest-framework-tutorial",
+    "count": 3
+  }
+}

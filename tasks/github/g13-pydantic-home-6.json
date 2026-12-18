@@ -1,0 +1,13 @@
+{
+  "instruction": "give me latest open pull requests in terraform-provider-logfire",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "pydantic/terraform-provider-logfire",
+    "kind": "pull_request"
+  }
+}

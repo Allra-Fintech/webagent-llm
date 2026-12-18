@@ -1,0 +1,10 @@
+{
+  "instruction": "Go to the pull requests page of project-funding-wg in this org.",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "record_type": "pull_request",
+  "expected_url": "https://github.com/psf/project\\-funding\\-wg/pulls(\\?.*)?"
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Show the newest commits of scala.g8 in this organization",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "verify_latest_commits": {
+    "repo": "banksalad/scala.g8",
+    "count": 3
+  }
+}

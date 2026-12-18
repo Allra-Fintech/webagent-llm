@@ -1,0 +1,13 @@
+{
+  "instruction": "Show me most recent commits in server-islands in this org.",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "withastro/server-islands",
+    "kind": "commit"
+  }
+}

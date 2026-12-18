@@ -1,0 +1,12 @@
+{
+  "instruction": "What are the most recent commits in material-ui?",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "verify_latest_commits": {
+    "repo": "mui/material-ui",
+    "count": 3
+  }
+}

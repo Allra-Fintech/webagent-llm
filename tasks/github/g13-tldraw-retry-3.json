@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open signia issue about multiple rendering? Link it.",
+  "start_url": "https://github.com/tldraw/signia",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_issue_search": {
+    "repo": "tldraw/signia",
+    "query": "multiple",
+    "max": 3
+  }
+}

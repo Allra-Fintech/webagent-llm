@@ -1,0 +1,13 @@
+{
+  "instruction": "Which pull requests were merged into nuxt/content since 2026-11-03?",
+  "start_url": "https://github.com/nuxt/content/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "record_type": "pull_request",
+  "expected_merged": {
+    "repo": "nuxt/content",
+    "since": "2026-11-03"
+  }
+}

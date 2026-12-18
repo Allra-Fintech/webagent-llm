@@ -3,7 +3,7 @@ import json
 import time
 from datetime import datetime, timezone
 from pathlib import Path
-from .contracts import check_answer_urls, check_note, describe_action, messages, page_urls, require_progress, resolve_records, validate_action
+from .contracts import check_answer_urls, check_note, describe_action, messages, page_urls, require_progress, resolve_records, to_page, validate_action
 from .outline import render, rules_hash
 from .schemas import DEFAULT, schema
 
@@ -14,6 +14,8 @@ REPEATS = 3
 def run(browser, policy, task, domains, max_steps=30, group="unknown", record_type=None, today=None, history=False):
     """Each step stores the raw snapshot plus the outline window it was shown.
 
+    Episodes store actions with aria refs: a policy with ``page_ids`` (scripted, recorders) gives them,
+    a model's short IDs are mapped back (``contracts.to_page``).
     ``scroll`` moves the outline window (and wheels the page for lazy content);
     any other page-changing action resets it to the top. ``history`` shows the model its previous actions;
     turn it on only for a model trained with them (v27 on). The same action in the same state (page, window,
@@ -45,6 +47,8 @@ def run(browser, policy, task, domains, max_steps=30, group="unknown", record_ty
             action = policy.predict(prompt)
             steps.append({"snapshot": snapshot, "window": window, "action": action,
                           "records_before": list(records.values())})
+            if not getattr(policy, "page_ids", False):  # a model answers with the prompt's short IDs
+                action = steps[-1]["action"] = to_page(action, observation)
             validate_action(action, observation, domains, record_type)
             if action["type"] == "finish":
                 check_answer_urls(action.get("answer"), seen)

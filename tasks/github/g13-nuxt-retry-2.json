@@ -1,0 +1,13 @@
+{
+  "instruction": "Look for an open issue on composable caching in nuxt/ui and link it.",
+  "start_url": "https://github.com/nuxt/ui/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_issue_search": {
+    "repo": "nuxt/ui",
+    "query": "composable",
+    "max": 3
+  }
+}

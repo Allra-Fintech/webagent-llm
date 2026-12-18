@@ -1,0 +1,9 @@
+{
+  "instruction": "Go to the issues page of junit in this org.",
+  "start_url": "https://github.com/hyperconnect",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_url": "https://github.com/hyperconnect/junit/issues(\\?.*)?"
+}

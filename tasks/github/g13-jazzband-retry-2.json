@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported caused rendering problems in jazzband/django-redis? Link up to 3 open issues.",
+  "start_url": "https://github.com/jazzband/django-redis/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_issue_search": {
+    "repo": "jazzband/django-redis",
+    "query": "caused",
+    "max": 3
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "What are the current commits in hip?",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "verify_latest_commits": {
+    "repo": "encode/hip",
+    "count": 3
+  }
+}

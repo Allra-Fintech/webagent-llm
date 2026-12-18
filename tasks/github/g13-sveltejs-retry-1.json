@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about additional encoding in sveltejs/svelte-devtools? Link it.",
+  "start_url": "https://github.com/sveltejs/svelte-devtools/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_issue_search": {
+    "repo": "sveltejs/svelte-devtools",
+    "query": "additional",
+    "max": 3
+  }
+}

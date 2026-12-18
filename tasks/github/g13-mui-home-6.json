@@ -1,0 +1,12 @@
+{
+  "instruction": "Show the current commits of pigment-css",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "verify_latest_commits": {
+    "repo": "mui/pigment-css",
+    "count": 3
+  }
+}

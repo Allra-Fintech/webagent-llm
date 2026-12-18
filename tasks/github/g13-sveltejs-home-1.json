@@ -1,0 +1,13 @@
+{
+  "instruction": "I want to see the recent releases in svelte.",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "record_type": "release",
+  "verify_first_page": {
+    "repo": "sveltejs/svelte",
+    "kind": "release"
+  }
+}

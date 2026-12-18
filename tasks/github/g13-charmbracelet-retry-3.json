@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported dotted rendering problems in charmbracelet/crush? Link up to 3 open issues.",
+  "start_url": "https://github.com/charmbracelet/crush/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_issue_search": {
+    "repo": "charmbracelet/crush",
+    "query": "dotted",
+    "max": 3
+  }
+}

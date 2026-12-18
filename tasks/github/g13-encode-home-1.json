@@ -1,0 +1,13 @@
+{
+  "instruction": "Most recent commits in httpx",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "encode/httpx",
+    "kind": "commit"
+  }
+}

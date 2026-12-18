@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported evaluator crash problems in hyperconnect/MMNet? Link up to 3 open issues.",
+  "start_url": "https://github.com/hyperconnect/MMNet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_issue_search": {
+    "repo": "hyperconnect/MMNet",
+    "query": "evaluator",
+    "max": 3
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "what is website?",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_answer": [
+    "Biome's website",
+    "https://github.com/biomejs/website"
+  ]
+}

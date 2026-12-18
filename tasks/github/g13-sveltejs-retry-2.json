@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open devalue issue about stringify handling? Link it.",
+  "start_url": "https://github.com/sveltejs/devalue",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_issue_search": {
+    "repo": "sveltejs/devalue",
+    "query": "stringify",
+    "max": 3
+  }
+}

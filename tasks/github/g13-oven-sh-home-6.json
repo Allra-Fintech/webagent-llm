@@ -1,0 +1,13 @@
+{
+  "instruction": "I want to see the recent commits in bun-development-docker-image.",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "oven-sh/bun-development-docker-image",
+    "kind": "commit"
+  }
+}

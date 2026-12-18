@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the current commits of buzz-max-n-adapter-ios-sdk.",
+  "start_url": "https://github.com/buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "record_type": "commit",
+  "verify_first_page": {
+    "repo": "Buzzvil/buzz-max-n-adapter-ios-sdk",
+    "kind": "commit"
+  }
+}

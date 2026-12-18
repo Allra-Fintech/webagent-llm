@@ -1,0 +1,12 @@
+{
+  "instruction": "What are the current commits in tossface in this org?",
+  "start_url": "https://github.com/toss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "verify_latest_commits": {
+    "repo": "toss/tossface",
+    "count": 3
+  }
+}

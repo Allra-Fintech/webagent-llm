@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the latest releases of annotated-doc.",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "record_type": "release",
+  "verify_first_page": {
+    "repo": "fastapi/annotated-doc",
+    "kind": "release"
+  }
+}

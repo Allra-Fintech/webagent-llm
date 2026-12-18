@@ -1,0 +1,13 @@
+{
+  "instruction": "I want to see the latest open pull requests in eslint-plugin-svelte.",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "record_type": "pull_request",
+  "verify_first_page": {
+    "repo": "sveltejs/eslint-plugin-svelte",
+    "kind": "pull_request"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "check the make-real-starter and let me know what it does in this org",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_answer": [
+    "Make it real",
+    "https://github.com/tldraw/make-real-starter"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported improve parsing problems in banksalad/K-Format? Link up to 3 open issues.",
+  "start_url": "https://github.com/banksalad/K-Format/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_issue_search": {
+    "repo": "banksalad/K-Format",
+    "query": "improve",
+    "max": 3
+  }
+}

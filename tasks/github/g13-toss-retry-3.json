@@ -1,0 +1,13 @@
+{
+  "instruction": "Has anyone reported positives parsing problems in toss/suspensive? Link up to 3 open issues.",
+  "start_url": "https://github.com/toss/suspensive/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_issue_search": {
+    "repo": "toss/suspensive",
+    "query": "positives",
+    "max": 3
+  }
+}

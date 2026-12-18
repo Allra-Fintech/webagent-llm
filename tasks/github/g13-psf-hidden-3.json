@@ -1,0 +1,12 @@
+{
+  "instruction": "Get current commits from project-funding-wg in this org.",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "verify_latest_commits": {
+    "repo": "psf/project-funding-wg",
+    "count": 3
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to ocif's releases.",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github.com/tldraw/ocif/releases(\\?.*)?"
+}

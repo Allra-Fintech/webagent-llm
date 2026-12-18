@@ -1,0 +1,10 @@
+{
+  "instruction": "Take me to django-queued-storage's releases in this org.",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "record_type": "release",
+  "expected_url": "https://github.com/jazzband/django\\-queued\\-storage/releases(\\?.*)?"
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open awesome-banksalad issue about things performance? Link it.",
+  "start_url": "https://github.com/banksalad/awesome-banksalad/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_issue_search": {
+    "repo": "banksalad/awesome-banksalad",
+    "query": "things",
+    "max": 3
+  }
+}

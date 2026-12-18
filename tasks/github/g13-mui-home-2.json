@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the releases of material-ui.",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_url": "https://github.com/mui/material\\-ui/releases(\\?.*)?"
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Show the recent releases of recovergoroutine",
+  "start_url": "https://github.com/buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "record_type": "release",
+  "verify_first_page": {
+    "repo": "Buzzvil/recovergoroutine",
+    "kind": "release"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain what the olive-action repository does.",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "OLIVE CLI Github Action + CLI build Environment Dockefile",
+    "https://github.com/kakao/olive-action"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Is there an open issue about valid parsing in sveltejs/svelte-preprocess? Link it.",
+  "start_url": "https://github.com/sveltejs/svelte-preprocess",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_issue_search": {
+    "repo": "sveltejs/svelte-preprocess",
+    "query": "valid",
+    "max": 3
+  }
+}
