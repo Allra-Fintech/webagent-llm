@@ -75,7 +75,8 @@ def main():
     parser.add_argument("--domains", nargs="+", default=["github.com"])
     parser.add_argument("--max-steps", type=int, default=30)
     parser.add_argument("--headless", action="store_true")
-    parser.add_argument("--history", action="store_true", help="show the model its previous actions (models trained from v27 on)")
+    parser.add_argument("--history", action=argparse.BooleanOptionalAction, default=True,
+                        help="show the model its previous actions (v27 on); --no-history for v26 and earlier")
     parser.add_argument("--session", default=str(DEFAULT_SESSION),
                         help="signed-in session file (used when present; the agent's sign-in request saves one here)")
     args = parser.parse_args()

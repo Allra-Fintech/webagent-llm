@@ -18,7 +18,8 @@ def main():
         if name == "run":
             p.add_argument("--endpoint", default="http://localhost:8080/v1/chat/completions")
             p.add_argument("--model", default="local")
-            p.add_argument("--history", action="store_true", help="show the model its previous actions (models trained from v27 on)")
+            p.add_argument("--history", action=argparse.BooleanOptionalAction, default=True,
+                        help="show the model its previous actions (v27 on); --no-history for v26 and earlier")
             p.add_argument("--session", nargs="?", const="default",
                            help="read as the signed-in user saved by `webagent login` (episode is never training data)")
     p = sub.add_parser("login", help="Sign in by hand in a visible browser and save the session for --session")
