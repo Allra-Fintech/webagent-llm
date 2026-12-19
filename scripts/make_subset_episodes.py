@@ -9,6 +9,9 @@ stay the same rows. The output is a directory of symlinks for `webagent data bui
 
     python scripts/make_subset_episodes.py --manifest data/processed-v28/manifest.json \
         --output data/episodes-v29 --keep 0.35 syn gen g3b g4 g6
+
+v29 (35 %) lost excalidraw-prefix, list-vitejs-projects and uc2-react-router, so v30 cuts less and
+keeps list extraction whole: --keep 0.6 g3b g4 g6 --full g4:release
 """
 import argparse
 import hashlib
@@ -45,6 +48,7 @@ def main():
     parser.add_argument("--output", required=True)
     parser.add_argument("--keep", type=float, default=0.35)
     parser.add_argument("--seed", default="42")
+    parser.add_argument("--full", nargs="*", default=[], help="family:kind buckets kept whole (v29 lost prefix filters and releases at 35%%)")
     parser.add_argument("families", nargs="+")
     args = parser.parse_args()
 
@@ -60,7 +64,7 @@ def main():
                 buckets[k][org(name, family, k)].append(name)
         for k, by_org in sorted(buckets.items()):
             total = sum(len(v) for v in by_org.values())
-            want = math.ceil(total * args.keep)
+            want = total if f"{family}:{k}" in args.full else math.ceil(total * args.keep)
             queues = {o: order(v, args.seed) for o, v in by_org.items()}
             kept = []
             while len(kept) < want:
