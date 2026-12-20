@@ -195,7 +195,13 @@ def train(config_path):
         eval_dataset=datasets["validation"], compute_loss_func=loss_func,
         preprocess_logits_for_metrics=preprocess, compute_metrics=metrics,
         data_collator=lambda features: collate(features, tokenizer.pad_token_id))
-    trainer.train()
+    # "resume_from_checkpoint": "last" continues an interrupted run from its newest checkpoint
+    # (v30 died at step 1790/2894 on a GPU MMU fault, Xid 31) with the same optimizer state.
+    resume = config.get("resume_from_checkpoint")
+    if resume == "last":
+        from transformers.trainer_utils import get_last_checkpoint
+        resume = get_last_checkpoint(config["output_dir"])
+    trainer.train(resume_from_checkpoint=resume)
     trainer.save_model(config["output_dir"])
     tokenizer.save_pretrained(config["output_dir"])
     data_manifest = Path(config["data_dir"], "manifest.json")

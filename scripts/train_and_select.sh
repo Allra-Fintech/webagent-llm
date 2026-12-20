@@ -20,7 +20,8 @@ out="$("$python" -c 'import json,sys; print(json.load(open(sys.argv[1]))["output
 # Checkpoints left by an earlier run would compete in `select` (v18 and v19 both
 # picked v17's checkpoint-964). Each run's chosen adapter is already kept in
 # artifacts/github-lora-NAME, so the previous run's checkpoints move to $out.prev.
-if compgen -G "$out/checkpoint-*" > /dev/null; then
+resume="$("$python" -c 'import json,sys; print(json.load(open(sys.argv[1])).get("resume_from_checkpoint") or "")' "$config")"
+if [ -z "$resume" ] && compgen -G "$out/checkpoint-*" > /dev/null; then
   rm -rf "$out.prev" && mkdir -p "$out.prev" && mv "$out"/checkpoint-* "$out.prev"/
 fi
 TRAINING_PYTHON="${TRAINING_PYTHON:-$python}" bash scripts/train_gpu.sh "$config"
