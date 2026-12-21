@@ -12,9 +12,17 @@ At the ``instruction>`` prompt, type an instruction to run it from the current p
 During a run, at each step: Enter = run the action, o = show the outline the model saw,
 e = replace the action with your own JSON, a = run the rest without asking, s = stop (finish failed).
 Ctrl-C also stops the current run. Every run is saved under runs/interactive/.
+After a run, give a verdict for the review: g = good, b = bad, then an optional note ("b clicked Issues tab").
+
+The whole session is logged step by step to runs/interactive/sessions/<start time>.jsonl: every prompt sent to
+the model, its raw reply (also when it was not JSON), token usage and latency, the action you ran instead (e/s),
+your verdicts and the console commands. Lines are written as they happen, so a crash or Ctrl-C keeps them.
+Summarise sessions with `python scripts/review_interactive.py`.
 """
 import argparse
 import json
+import queue
+import threading
 import time
 from datetime import datetime
 from pathlib import Path
@@ -32,11 +40,68 @@ except ImportError:
     pass
 
 
-class StepPolicy:
-    """Wraps the model: prints each proposed action and lets the user approve, edit or stop it."""
+class Console:
+    """``input()`` that keeps the browser alive while it waits.
 
-    def __init__(self, inner, step_mode):
+    Sync Playwright runs the context's route handler only while Python is inside a Playwright call, so a
+    plain ``input()`` froze every request the page made meanwhile (the signed-in dashboard spun forever).
+    One reader thread does the blocking reads; the main thread pumps Playwright until a line arrives.
+    After Ctrl-C the pending read stays and answers the next prompt."""
+
+    def __init__(self):
+        self.page, self.lines, self.wanted, self.pending = None, queue.Queue(), threading.Event(), False
+        threading.Thread(target=self._read, daemon=True).start()
+
+    def _read(self):
+        while True:
+            self.wanted.wait()
+            self.wanted.clear()
+            try:
+                self.lines.put(input())
+            except BaseException as exc:  # EOFError: hand it to the caller
+                self.lines.put(exc)
+
+    def __call__(self, prompt=""):
+        print(prompt, end="", flush=True)
+        if not self.pending:
+            self.pending = True
+            self.wanted.set()
+        while True:
+            try:
+                line = self.lines.get(timeout=0.05)
+            except queue.Empty:
+                if self.page is not None:
+                    self.page.wait_for_timeout(50)  # lets queued route handlers and events run
+                continue
+            self.pending = False
+            if isinstance(line, BaseException):
+                raise line
+            return line
+
+
+ask = Console()
+
+
+class SessionLog:
+    """Append-only JSONL: one object per line, flushed at once."""
+
+    def __init__(self, path):
+        self.path = Path(path)
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+
+    def write(self, kind, **fields):
+        line = {"kind": kind, "at": datetime.now().astimezone().isoformat(timespec="seconds"), **fields}
+        with self.path.open("a") as handle:
+            handle.write(json.dumps(line, ensure_ascii=False) + "\n")
+
+
+class StepPolicy:
+    """Wraps the model: prints each proposed action and lets the user approve, edit or stop it.
+    ``trace`` keeps, per step, the prompt, the raw reply, the model's action and what was run instead."""
+
+    def __init__(self, inner, step_mode, log=None, run_id=None):
         self.inner, self.step_mode, self.step = inner, step_mode, 0
+        self.log, self.run_id, self.trace = log, run_id, []
 
     def set_context(self, observation, domains, records, record_type=None):
         self.observation, self.records = observation, records
@@ -44,28 +109,90 @@ class StepPolicy:
     def predict(self, messages):
         self.step += 1
         started = time.monotonic()
-        action = self.inner.predict(messages)
         obs = self.observation
+        entry = {"run": self.run_id, "step": self.step, "url": obs["url"], "window": obs["window"],
+                 "windows": obs["windows"], "collected": len(self.records), "messages": messages}
+        try:
+            model_action = self.inner.predict(messages)
+        except Exception as exc:
+            entry.update(self._reply(started), error=f"{type(exc).__name__}: {exc}", decision="model_error")
+            self._keep(entry)
+            raise
+        entry.update(self._reply(started), model_action=model_action)
         print(f"\n[step {self.step}] {obs['url']}  window {obs['window'] + 1}/{obs['windows']}  "
-              f"collected {len(self.records)}  ({time.monotonic() - started:.1f}s)")
-        print("  model:", json.dumps(action, ensure_ascii=False))
-        while self.step_mode:
-            choice = input("  [Enter] run  o outline  e edit  a auto  s stop > ").strip().lower()
-            if choice == "":
-                break
-            if choice == "o":
-                print(short_ids(obs)[0])  # the IDs the model and an edited action use
-            elif choice == "a":
-                self.step_mode = False
-            elif choice == "s":
-                return {"type": "finish", "status": "failed"}
-            elif choice == "e":
-                try:
-                    action = json.loads(input("  action JSON> "))
-                    print("  using:", json.dumps(action, ensure_ascii=False))
-                except json.JSONDecodeError as exc:
-                    print("  not JSON:", exc)
+              f"collected {len(self.records)}  ({entry['seconds']:.1f}s)")
+        print("  model:", json.dumps(model_action, ensure_ascii=False))
+        action, decision = model_action, "run" if self.step_mode else "auto"
+        try:
+            while self.step_mode:
+                choice = ask("  [Enter] run  o outline  e edit  a auto  s stop > ").strip().lower()
+                if choice == "":
+                    break
+                if choice == "o":
+                    print(short_ids(obs)[0])  # the IDs the model and an edited action use
+                elif choice == "a":
+                    self.step_mode, decision = False, "auto"
+                elif choice == "s":
+                    action, decision = {"type": "finish", "status": "failed"}, "stop"
+                    break
+                elif choice == "e":
+                    try:
+                        action, decision = json.loads(ask("  action JSON> ")), "edit"
+                        print("  using:", json.dumps(action, ensure_ascii=False))
+                    except json.JSONDecodeError as exc:
+                        print("  not JSON:", exc)
+        except KeyboardInterrupt:
+            entry.update(action=None, decision="interrupted")
+            self._keep(entry)
+            raise
+        entry.update(action=action, decision=decision)
+        self._keep(entry)
         return action
+
+    def _reply(self, started):
+        last = getattr(self.inner, "last", None) or {}
+        return {"raw": last.get("raw"), "finish_reason": last.get("finish_reason"), "usage": last.get("usage"),
+                "seconds": last.get("seconds", round(time.monotonic() - started, 2))}
+
+    def _keep(self, entry):
+        self.trace.append(entry)
+        if self.log:
+            self.log.write("step", **entry)
+
+
+def ask_verdict():
+    """g/b plus an optional note, e.g. "b picked the Issues tab"; Enter skips."""
+    try:
+        text = ask("   verdict [g good / b bad + note, Enter skip]> ").strip()
+    except (EOFError, KeyboardInterrupt):
+        return None
+    if not text:
+        return None
+    head, _, note = text.partition(" ")
+    verdict = {"g": "good", "b": "bad"}.get(head.lower())
+    return {"verdict": verdict, "note": note.strip() if verdict else text}
+
+
+def finish_run(episode, policy, instruction, record_type, args, output, log, browser, signed_in):
+    """Show the result, ask for a verdict, save the episode (with the trace) and log the run."""
+    episode["inference"] = {"endpoint": args.endpoint, "model": args.model}
+    if signed_in:
+        episode["signed_in"] = True
+    path = output / f"{datetime.now():%Y%m%d-%H%M%S}.json"
+    print(f"\n== {episode['status']}" + (f"  error: {episode['error']}" if episode["error"] else ""))
+    if episode.get("answer"):
+        print("   answer:", episode["answer"])
+    for record in episode["records"]:
+        extra = {k: v for k, v in record.items() if k not in ("url", "evidence", "source_url")}
+        print("  ", record["url"], json.dumps(extra, ensure_ascii=False))
+    print(f"   {len(episode['records'])} records, {len(episode['steps'])} steps -> {path}")
+    episode["trace"], episode["review"] = policy.trace, ask_verdict()
+    save_episode(episode, path)
+    log.write("run", run=policy.run_id, instruction=instruction, record_type=record_type, status=episode["status"],
+              error=episode["error"], answer=episode.get("answer"), records=len(episode["records"]),
+              steps=len(episode["steps"]), url=browser.page.url, episode=str(path), review=episode["review"],
+              signed_in=bool(signed_in))
+    return episode
 
 
 def main():
@@ -84,19 +211,26 @@ def main():
     model = HTTPPolicy(args.endpoint, args.model)
     record_type, step_mode = None, True
     output = Path("runs/interactive")
+    log = SessionLog(output / "sessions" / f"{datetime.now():%Y%m%d-%H%M%S}.jsonl")
     session = args.session if Path(args.session).exists() else None
+    log.write("session", endpoint=args.endpoint, model=args.model, start=args.start, domains=args.domains,
+              history=args.history, max_steps=args.max_steps, signed_in=bool(session))
+    runs = 0
     with Browser(args.domains, headed=not args.headless, session=session) as browser:
+        ask.page = browser.page
         browser.open(args.start)
         print(__doc__.split("\n\n", 2)[2])
         while True:
             try:
-                line = input(f"\ninstruction ({record_type or 'repository'}, "
+                line = ask(f"\ninstruction ({record_type or 'repository'}, "
                              f"{'step' if step_mode else 'auto'})> ").strip()
             except (EOFError, KeyboardInterrupt):
                 print()
                 break
             if not line:
                 continue
+            if line.startswith(":"):
+                log.write("command", text=line)
             try:
                 if line in (":q", ":quit"):
                     break
@@ -121,34 +255,26 @@ def main():
             except Exception as exc:
                 print(f"  {type(exc).__name__}: {exc}")
                 continue
-            policy = StepPolicy(model, step_mode)
+            runs += 1
+            policy = StepPolicy(model, step_mode, log, runs)
             try:
                 episode = run(browser, policy, line, args.domains, args.max_steps, "manual", record_type, history=args.history)
             except KeyboardInterrupt:
                 print("\n  stopped")
+                log.write("run", run=runs, instruction=line, record_type=record_type, status="interrupted",
+                          steps=len(policy.trace), review=ask_verdict())
                 continue
-            episode["inference"] = {"endpoint": args.endpoint, "model": args.model}
-            if session:
-                episode["signed_in"] = True
-            path = output / f"{datetime.now():%Y%m%d-%H%M%S}.json"
-            save_episode(episode, path)
-            print(f"\n== {episode['status']}" + (f"  error: {episode['error']}" if episode["error"] else ""))
-            if episode.get("answer"):
-                print("   answer:", episode["answer"])
+            episode = finish_run(episode, policy, line, record_type, args, output, log, browser, session)
             if episode["status"] == "blocked" and episode.get("answer") and not args.headless \
-                    and input("   sign in now in the browser window and run it again? [y/N] ").strip().lower() == "y":
+                    and ask("   sign in now in the browser window and run it again? [y/N] ").strip().lower() == "y":
                 here = browser.page.url
                 print("   session saved to", browser.login("https://github.com/login", args.session))
                 browser.open(here)
+                runs += 1
+                policy = StepPolicy(model, policy.step_mode, log, runs)
                 episode = run(browser, policy, line, args.domains, args.max_steps, "manual", record_type, history=args.history)
-                episode["signed_in"] = True
-                path = output / f"{datetime.now():%Y%m%d-%H%M%S}.json"
-                save_episode(episode, path)
-                print(f"\n== {episode['status']}" + (f"  answer: {episode['answer']}" if episode.get("answer") else ""))
-            for record in episode["records"]:
-                extra = {k: v for k, v in record.items() if k not in ("url", "evidence", "source_url")}
-                print("  ", record["url"], json.dumps(extra, ensure_ascii=False))
-            print(f"   {len(episode['records'])} records, {len(episode['steps'])} steps -> {path}")
+                finish_run(episode, policy, line, record_type, args, output, log, browser, True)
+    print("session log:", log.path)
 
 
 if __name__ == "__main__":
