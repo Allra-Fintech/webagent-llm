@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize the current GitHub Actions status.",
+  "start_url": "https://github.com/trpc/trpc/pull/8358",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_runs": {
+    "repo": "trpc/trpc",
+    "count": 3
+  }
+}

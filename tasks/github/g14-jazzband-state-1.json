@@ -1,0 +1,11 @@
+{
+  "instruction": "commit count of this PR?",
+  "start_url": "https://github.com/jazzband/django-silk/pull/950",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer": [
+    "1 commit"
+  ]
+}

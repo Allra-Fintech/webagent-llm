@@ -1,0 +1,11 @@
+{
+  "instruction": "is this pr merged",
+  "start_url": "https://github.com/woowabros/nestjs-library-crud/pull/743",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_answer": [
+    "No"
+  ]
+}

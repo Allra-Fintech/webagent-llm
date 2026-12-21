@@ -1,0 +1,12 @@
+{
+  "instruction": "Show the GitHub Actions status for this repo.",
+  "start_url": "https://github.com/kakao/khaiii",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_runs": {
+    "repo": "kakao/khaiii",
+    "count": 3
+  }
+}

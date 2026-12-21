@@ -1,0 +1,11 @@
+{
+  "instruction": "is this pr merged",
+  "start_url": "https://github.com/nuxt/nuxt/pull/37671",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_answer": [
+    "No"
+  ]
+}

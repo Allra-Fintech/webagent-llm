@@ -1,0 +1,11 @@
+{
+  "instruction": "Was this PR merged yet?",
+  "start_url": "https://github.com/woowabros/critical-script/pull/54",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_answer": [
+    "No"
+  ]
+}

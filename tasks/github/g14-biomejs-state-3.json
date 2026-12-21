@@ -1,0 +1,11 @@
+{
+  "instruction": "How many commits are in this PR?",
+  "start_url": "https://github.com/biomejs/gritql/pull/720",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_answer": [
+    "1 commit"
+  ]
+}

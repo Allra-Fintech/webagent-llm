@@ -1,0 +1,11 @@
+{
+  "instruction": "Is this PR merged?",
+  "start_url": "https://github.com/oxc-project/tsrs/pull/1464",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_answer": [
+    "No"
+  ]
+}

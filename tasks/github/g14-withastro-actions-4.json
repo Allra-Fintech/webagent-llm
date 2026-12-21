@@ -1,0 +1,12 @@
+{
+  "instruction": "Check the recent CI runs.",
+  "start_url": "https://github.com/withastro/starlight/pull/4529",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_runs": {
+    "repo": "withastro/starlight",
+    "count": 3
+  }
+}

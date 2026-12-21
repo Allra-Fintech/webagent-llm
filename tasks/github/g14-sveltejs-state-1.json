@@ -1,0 +1,11 @@
+{
+  "instruction": "How many commits does this pull request have?",
+  "start_url": "https://github.com/sveltejs/svelte/pull/19918",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "2 commit"
+  ]
+}

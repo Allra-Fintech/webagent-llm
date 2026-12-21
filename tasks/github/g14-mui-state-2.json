@@ -1,0 +1,11 @@
+{
+  "instruction": "What's the target branch of this pull request?",
+  "start_url": "https://github.com/mui/material-ui/pull/50198",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_answer": [
+    "v9.x"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "instruction": "what files did this pr change",
+  "start_url": "https://github.com/hyperconnect/HypeUI/pull/5",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_answer": [
+    "8 file",
+    "HypeUI.podspec",
+    "README.md",
+    "Alignment.swift",
+    "AlignmentView.swift",
+    "ScrollView.swift",
+    "View.swift",
+    "AlignmentTests.swift",
+    "ViewTests.swift"
+  ]
+}

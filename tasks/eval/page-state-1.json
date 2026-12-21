@@ -1,0 +1,12 @@
+{
+  "purpose": "answer: is the open pull request merged",
+  "instruction": "is this PR merged already?",
+  "start_url": "https://github.com/pallets/flask/pull/6176",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_answer": [
+    "Yes"
+  ]
+}

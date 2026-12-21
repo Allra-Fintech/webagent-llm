@@ -1,0 +1,11 @@
+{
+  "instruction": "What's the target branch of this pull request?",
+  "start_url": "https://github.com/sveltejs/svelte/pull/19916",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "main"
+  ]
+}

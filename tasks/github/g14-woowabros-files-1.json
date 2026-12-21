@@ -1,0 +1,18 @@
+{
+  "instruction": "what changed in this PR",
+  "start_url": "https://github.com/woowabros/critical-script/pull/55",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_answer": [
+    "7 file",
+    "caveats.md",
+    "tanstack-query-and-swr.md",
+    "use-cases.md",
+    "caveats.md",
+    "tanstack-query-and-swr.md",
+    "use-cases.md",
+    "astro.config.ts"
+  ]
+}

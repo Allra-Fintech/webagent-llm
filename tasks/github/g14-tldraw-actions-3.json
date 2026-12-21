@@ -1,0 +1,12 @@
+{
+  "instruction": "What do the latest GitHub Actions runs say?",
+  "start_url": "https://github.com/tldraw/obsidian-plugin",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_runs": {
+    "repo": "tldraw/obsidian-plugin",
+    "count": 3
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "instruction": "Summarize what this PR modifies.",
+  "start_url": "https://github.com/toss/es-toolkit/pull/2284",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_answer": [
+    "8 file",
+    "lowerFirst.spec.ts",
+    "lowerFirst.ts",
+    "upperFirst.spec.ts",
+    "upperFirst.ts",
+    "lowerFirst.spec.ts",
+    "lowerFirst.ts",
+    "upperFirst.spec.ts",
+    "upperFirst.ts"
+  ]
+}

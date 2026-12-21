@@ -1,0 +1,12 @@
+{
+  "instruction": "Check the recent CI runs.",
+  "start_url": "https://github.com/sveltejs/kit/pull/18099",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_runs": {
+    "repo": "sveltejs/kit",
+    "count": 3
+  }
+}

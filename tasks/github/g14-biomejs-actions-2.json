@@ -1,0 +1,12 @@
+{
+  "instruction": "What's the CI status of this repository?",
+  "start_url": "https://github.com/biomejs/biome/pull/13827",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_runs": {
+    "repo": "biomejs/biome",
+    "count": 3
+  }
+}

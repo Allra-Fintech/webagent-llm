@@ -1,0 +1,11 @@
+{
+  "instruction": "base branch of this PR?",
+  "start_url": "https://github.com/encode/django-rest-framework/pull/10168",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_answer": [
+    "main"
+  ]
+}

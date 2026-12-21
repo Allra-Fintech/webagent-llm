@@ -1,0 +1,11 @@
+{
+  "instruction": "Was this PR merged yet?",
+  "start_url": "https://github.com/trpc/trpc/pull/8355",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_answer": [
+    "No"
+  ]
+}

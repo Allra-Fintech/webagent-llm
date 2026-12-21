@@ -1,0 +1,12 @@
+{
+  "instruction": "How are the Actions runs going here?",
+  "start_url": "https://github.com/tldraw/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_runs": {
+    "repo": "tldraw/tldraw",
+    "count": 3
+  }
+}

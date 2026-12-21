@@ -1,0 +1,14 @@
+{
+  "instruction": "Show me the changes in this pull request.",
+  "start_url": "https://github.com/jazzband/django-silk/pull/949",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer": [
+    "3 file",
+    "test_execute_sql.py",
+    "middleware.py",
+    "sql.py"
+  ]
+}

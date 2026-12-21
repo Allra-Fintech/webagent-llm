@@ -1,0 +1,16 @@
+{
+  "instruction": "what files did this pr change",
+  "start_url": "https://github.com/oxc-project/oxc/pull/31925",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_answer": [
+    "5 file",
+    "release_napi_minify.yml",
+    "release_napi_parser.yml",
+    "release_napi_transform.yml",
+    "release_napi_transform_react.yml",
+    "release_napi_transform_relay.yml"
+  ]
+}

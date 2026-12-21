@@ -1,0 +1,12 @@
+{
+  "instruction": "is CI green?",
+  "start_url": "https://github.com/withastro/astro/pull/19144",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_runs": {
+    "repo": "withastro/astro",
+    "count": 3
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Check the recent CI runs.",
+  "start_url": "https://github.com/psf/black/pull/5915",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_runs": {
+    "repo": "psf/black",
+    "count": 3
+  }
+}

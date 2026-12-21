@@ -1,0 +1,12 @@
+{
+  "purpose": "answer: the open pull request's commit count",
+  "instruction": "How many commits are in this pull request?",
+  "start_url": "https://github.com/vitejs/vite/pull/24549",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_answer": [
+    "1 commit"
+  ]
+}

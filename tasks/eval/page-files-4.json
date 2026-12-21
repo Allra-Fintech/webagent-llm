@@ -1,0 +1,16 @@
+{
+  "purpose": "answer: the open pull request's changed files",
+  "instruction": "show me what this PR changes",
+  "start_url": "https://github.com/python-poetry/poetry/pull/11339",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_answer": [
+    "4 file",
+    "provider.py",
+    "solver.py",
+    "test_solver.py",
+    "test_solver_internals.py"
+  ]
+}

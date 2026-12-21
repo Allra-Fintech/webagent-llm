@@ -1,0 +1,12 @@
+{
+  "instruction": "What's in this PR?",
+  "start_url": "https://github.com/encode/django-rest-framework/pull/10166",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_answer": [
+    "1 file",
+    "serializers.md"
+  ]
+}

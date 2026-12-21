@@ -1,0 +1,12 @@
+{
+  "instruction": "What files were changed in the current PR?",
+  "start_url": "https://github.com/Buzzvil/recovergoroutine/pull/38",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_answer": [
+    "1 file",
+    "test.yml"
+  ]
+}

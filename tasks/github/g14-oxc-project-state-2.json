@@ -1,0 +1,11 @@
+{
+  "instruction": "commit count of this PR?",
+  "start_url": "https://github.com/oxc-project/oxc/pull/31925",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_answer": [
+    "1 commit"
+  ]
+}

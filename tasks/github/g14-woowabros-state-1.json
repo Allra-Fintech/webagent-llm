@@ -1,0 +1,11 @@
+{
+  "instruction": "How many commits are in this PR?",
+  "start_url": "https://github.com/woowabros/critical-script/pull/55",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_answer": [
+    "2 commit"
+  ]
+}

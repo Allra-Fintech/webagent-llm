@@ -1,0 +1,12 @@
+{
+  "instruction": "Show me the latest workflow runs.",
+  "start_url": "https://github.com/jazzband/tablib/pull/794",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_runs": {
+    "repo": "jazzband/tablib",
+    "count": 3
+  }
+}

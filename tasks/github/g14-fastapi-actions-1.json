@@ -1,0 +1,12 @@
+{
+  "instruction": "summarize current github action status",
+  "start_url": "https://github.com/fastapi/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_runs": {
+    "repo": "fastapi/fastapi",
+    "count": 3
+  }
+}

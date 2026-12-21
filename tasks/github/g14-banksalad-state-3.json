@@ -1,0 +1,11 @@
+{
+  "instruction": "Has this pull request been merged?",
+  "start_url": "https://github.com/banksalad/AXSnapshot/pull/15",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_answer": [
+    "No"
+  ]
+}

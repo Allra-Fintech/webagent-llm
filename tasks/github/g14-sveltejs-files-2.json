@@ -1,0 +1,14 @@
+{
+  "instruction": "List the files changed by this pull request.",
+  "start_url": "https://github.com/sveltejs/svelte/pull/19918",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "3 file",
+    "fuzzy-springs-grow.md",
+    "spring.js",
+    "test.ts"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "instruction": "How many commits does this pull request have?",
+  "start_url": "https://github.com/fastapi/fastapi/pull/16992",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_answer": [
+    "1 commit"
+  ]
+}

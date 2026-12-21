@@ -1,0 +1,13 @@
+{
+  "instruction": "What does this PR change?",
+  "start_url": "https://github.com/fastapi/full-stack-fastapi-template/pull/2558",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_answer": [
+    "2 file",
+    "compose.yml",
+    "uv.lock"
+  ]
+}

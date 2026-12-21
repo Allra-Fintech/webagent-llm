@@ -274,6 +274,32 @@ GITHUB_CARD = """- banner [ref=e1]:
 """
 
 
+class PinnedTests(unittest.TestCase):
+    ARIA = """- banner [ref=e1]:
+  - navigation "Repository" [ref=e2]:
+    - list [ref=e3]:
+      - listitem [ref=e4]:
+        - link "Code" [ref=e5]:
+          - /url: /o/r
+      - listitem [ref=e6]:
+        - link "Actions" [ref=e7]:
+          - /url: /o/r/actions
+- main [ref=e8]:
+  - link "Checks (2)" [ref=e9]:
+    - /url: /o/r/pull/1/checks"""
+
+    def test_repository_tabs_sit_above_every_window(self):
+        text = render({"url": "https://github.com/o/r/pull/1", "aria": self.ARIA})["text"].splitlines()
+        self.assertEqual(text[:3], ["# Repository navigation", '[e5] link "Code" https://github.com/o/r',
+                                    '[e7] link "Actions" https://github.com/o/r/actions'])
+        self.assertEqual(text[3], '[e9] link "Checks (2)" https://github.com/o/r/pull/1/checks')
+
+    def test_not_pinned_twice_or_off_site(self):
+        inside = self.ARIA.replace("- banner [ref=e1]:\n  - navigation", "- main [ref=e1]:\n  - navigation")
+        self.assertEqual(render({"url": "https://github.com/o/r", "aria": inside})["text"].count('"Actions"'), 1)
+        self.assertNotIn("Repository navigation", render({"url": "https://example.com/", "aria": self.ARIA})["text"])
+
+
 class SignInTests(unittest.TestCase):
     ARIA = """- banner [ref=e1]:
   - link "Sign in" [ref=e2]:

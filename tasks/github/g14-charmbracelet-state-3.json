@@ -1,0 +1,11 @@
+{
+  "instruction": "commit count of this PR?",
+  "start_url": "https://github.com/charmbracelet/crush/pull/4826",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_answer": [
+    "1 commit"
+  ]
+}

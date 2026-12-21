@@ -1,0 +1,14 @@
+{
+  "instruction": "What files were changed in the current PR?",
+  "start_url": "https://github.com/sveltejs/svelte/pull/19918",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "3 file",
+    "fuzzy-springs-grow.md",
+    "spring.js",
+    "test.ts"
+  ]
+}

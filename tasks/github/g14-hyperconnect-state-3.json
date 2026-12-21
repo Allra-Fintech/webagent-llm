@@ -1,0 +1,11 @@
+{
+  "instruction": "How many commits are in this PR?",
+  "start_url": "https://github.com/hyperconnect/HypeUI/pull/5",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_answer": [
+    "12 commit"
+  ]
+}

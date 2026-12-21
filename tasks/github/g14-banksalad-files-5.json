@@ -1,0 +1,17 @@
+{
+  "instruction": "What did this pull request change?",
+  "start_url": "https://github.com/banksalad/AXSnapshot/pull/15",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_answer": [
+    "6 file",
+    "ci.yml",
+    "test.yml",
+    "AXSnapshot.podspec",
+    "Package.swift",
+    "AccessibilityDescription.swift",
+    "AXSnapshotTests.swift"
+  ]
+}

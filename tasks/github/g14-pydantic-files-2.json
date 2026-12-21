@@ -1,0 +1,13 @@
+{
+  "instruction": "what files did this pr change",
+  "start_url": "https://github.com/pydantic/pydantic/pull/14615",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_answer": [
+    "2 file",
+    "json_schema.py",
+    "test_json_schema.py"
+  ]
+}

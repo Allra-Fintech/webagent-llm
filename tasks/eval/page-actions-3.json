@@ -1,0 +1,13 @@
+{
+  "purpose": "navigate + answer: the repository's Actions tab",
+  "instruction": "Show me the latest GitHub Actions runs.",
+  "start_url": "https://github.com/python-poetry/poetry",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_runs": {
+    "repo": "python-poetry/poetry",
+    "count": 3
+  }
+}

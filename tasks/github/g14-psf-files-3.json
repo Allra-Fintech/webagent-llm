@@ -1,0 +1,16 @@
+{
+  "instruction": "Which files does this PR touch?",
+  "start_url": "https://github.com/psf/requests/pull/7640",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_answer": [
+    "5 file",
+    "lint.yml",
+    "publish.yml",
+    "run-tests.yml",
+    "typecheck.yml",
+    "zizmor.yml"
+  ]
+}

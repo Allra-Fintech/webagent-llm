@@ -1,0 +1,11 @@
+{
+  "instruction": "How many commits are in this PR?",
+  "start_url": "https://github.com/toss/es-toolkit/pull/2283",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_answer": [
+    "1 commit"
+  ]
+}

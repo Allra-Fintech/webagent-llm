@@ -1,0 +1,12 @@
+{
+  "instruction": "Show me the changes in this pull request.",
+  "start_url": "https://github.com/nuxt/ui/pull/7677",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_answer": [
+    "1 file",
+    "editor.md"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "instruction": "commit count of this PR?",
+  "start_url": "https://github.com/psf/requests/pull/7660",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_answer": [
+    "1 commit"
+  ]
+}

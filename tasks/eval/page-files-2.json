@@ -1,0 +1,17 @@
+{
+  "purpose": "answer: the open pull request's changed files",
+  "instruction": "Which files does this pull request change?",
+  "start_url": "https://github.com/vitejs/vite/pull/24549",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_answer": [
+    "5 file",
+    "wasm.ts",
+    "wasm.spec.ts",
+    "index.html",
+    "reserved-names.wasm",
+    "reserved-names.wat"
+  ]
+}

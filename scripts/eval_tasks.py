@@ -249,6 +249,17 @@ def named_paths(answer, paths):
     return {p for p in paths if re.search(rf"(?<![\w./-]){re.escape(p)}(?![\w/-]|\.\w)", answer)}
 
 
+def runs_check(spec, episode):
+    """An Actions answer: the final page is the repository's Actions tab and the answer links exactly ``count``
+    workflow runs, all among the API's latest 30 (runs keep coming, so not "the latest 3" exactly)."""
+    repo, answer = spec["repo"], episode.get("answer") or ""
+    linked = re.findall(rf"https://github\.com/{re.escape(repo)}/actions/runs/(\d+)", answer)
+    latest = {str(r["id"]) for r in gh_api(f"repos/{repo}/actions/runs?per_page=30")["workflow_runs"]}
+    at = re.fullmatch(rf"https://github\.com/{re.escape(repo)}/actions/?(\?.*)?", final_url(episode) or "", re.I)
+    ok = episode["status"] == "complete" and bool(at) and len(set(linked)) == spec["count"] and set(linked) <= latest
+    return ok, f"final {final_url(episode)}, runs {linked} (in latest 30: {sorted(set(linked) & latest)})\n   answer: {answer!r}"
+
+
 def judge_live(task, episode):
     """Use-case checks computed from the API when the eval runs (sites change; stored answers go stale)."""
     status, answer = episode["status"], episode.get("answer") or ""
@@ -263,6 +274,8 @@ def judge_live(task, episode):
         ok = status == "complete" and bool(linked) and not wrong and not unlinked and len(linked) <= spec.get("max", 3)
         return ok, (f"{len(matches)} open matches; answer links {sorted(linked)}" + (f"  not matches {wrong}" if wrong else "")
                     + (f"  without link {sorted(unlinked)}" if unlinked else "") + f"\n   answer: {answer!r}")
+    if "expected_runs" in task:
+        return runs_check(task["expected_runs"], episode)
     if "expected_release_notes" in task:
         ok, report = release_check(task["expected_release_notes"]["repo"], answer)
         return status == "complete" and ok, report
@@ -371,7 +384,7 @@ def judge(task, episode):
 
 CHECKS = ("expected", "expected_url", "expected_answer", "expected_status", "expected_issue_search", "expected_merged",
           "expected_release_notes", "expected_compare", "expected_commit", "expected_pr_search", "expected_code",
-          "expected_first_page", "expected_latest_commits")
+          "expected_first_page", "expected_latest_commits", "expected_runs")
 
 
 def main():

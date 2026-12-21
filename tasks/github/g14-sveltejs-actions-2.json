@@ -1,0 +1,12 @@
+{
+  "instruction": "is CI green?",
+  "start_url": "https://github.com/sveltejs/svelte/pull/19918",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_runs": {
+    "repo": "sveltejs/svelte",
+    "count": 3
+  }
+}

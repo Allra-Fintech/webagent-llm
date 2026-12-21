@@ -12,7 +12,7 @@ from functools import lru_cache
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
-VERSION = 7  # bump whenever rendering changes what the model sees
+VERSION = 8  # bump whenever rendering changes what the model sees
 INTERACTIVE = {"link", "button", "textbox", "searchbox", "combobox", "checkbox", "radio",
                "switch", "tab", "menuitem", "option", "spinbutton", "slider"}
 FILLABLE = {"textbox", "searchbox", "combobox", "spinbutton"}
@@ -260,10 +260,41 @@ def session_lines(snapshot, url, rules):
     return ["# Not signed in"] + [line for _, line in out]
 
 
+def _find_named(node, role, name):
+    if node["role"] == role and node["name"] == name:
+        return node
+    return next((found for child in node["children"] for found in [_find_named(child, role, name)] if found), None)
+
+
+def _contains(node, target):
+    return node is target or any(_contains(child, target) for child in node["children"])
+
+
+def pinned_lines(snapshot, url, rules):
+    """Landmarks outside the ``main`` scope that every window shows on top (``pinned``: [role, name] pairs),
+    e.g. GitHub's repository tabs (Code, Issues, Pull requests, Actions…): they sit in the page header, so
+    the model never saw an Actions tab and answered "Actions status" from /settings."""
+    if not rules.get("pinned"):
+        return []
+    tree = parse(snapshot["aria"] if isinstance(snapshot, dict) else snapshot)
+    scope = rules.get("scope") and _find(tree, rules["scope"])
+    out = []
+    for role, name in rules["pinned"]:
+        node = _find_named(tree, role, name)
+        if not node or (scope and _contains(scope, node)):
+            continue
+        entries = []
+        _lines(node, rules, url, entries)
+        lines = [line for _, line in _merge(entries)]
+        if lines:
+            out += [f"# {name} {role}"] + lines
+    return out
+
+
 def render(snapshot, window=0):
     """Return the model-facing observation for one window of the outline.
 
-    Session lines sit above every window and outside its size budget, so they never move window breaks."""
+    Session and pinned lines sit above every window and outside its size budget, so they never move window breaks."""
     rules = rules_for(snapshot["url"])
     chunks, current, size = [], [], 0
     for block in outline_blocks(snapshot, snapshot["url"], rules):
@@ -277,7 +308,7 @@ def render(snapshot, window=0):
     window = max(0, min(window, len(chunks) - 1))
     above = sum(len(c) for c in chunks[:window])
     below = sum(len(c) for c in chunks[window+1:])
-    body = session_lines(snapshot, snapshot["url"], rules) + \
+    body = session_lines(snapshot, snapshot["url"], rules) + pinned_lines(snapshot, snapshot["url"], rules) + \
            ([f"… {above} lines above (scroll up)"] if above else []) + chunks[window] + \
            ([f"… {below} more lines below (scroll down)"] if below else [])
     return {"url": snapshot["url"], "text": "\n".join(body), "window": window, "windows": len(chunks)}

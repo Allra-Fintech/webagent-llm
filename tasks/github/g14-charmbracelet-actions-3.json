@@ -1,0 +1,12 @@
+{
+  "instruction": "Check the recent CI runs.",
+  "start_url": "https://github.com/charmbracelet/crush",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_runs": {
+    "repo": "charmbracelet/crush",
+    "count": 3
+  }
+}

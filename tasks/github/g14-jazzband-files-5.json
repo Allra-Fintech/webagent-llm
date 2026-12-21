@@ -1,0 +1,13 @@
+{
+  "instruction": "Which files does this PR touch?",
+  "start_url": "https://github.com/jazzband/tablib/pull/794",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer": [
+    "2 file",
+    "AUTHORS",
+    "test_csv_import_regressions.py"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "instruction": "Which files does this PR touch?",
+  "start_url": "https://github.com/biomejs/biome/pull/13826",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_answer": [
+    "6 file",
+    "fix-no-misplaced-assertion-skip-if.md",
+    "invalidVitestConditional.js",
+    "invalidVitestConditional.js.snap",
+    "validVitestConditional.js",
+    "validVitestConditional.js.snap",
+    "expr_ext.rs"
+  ]
+}

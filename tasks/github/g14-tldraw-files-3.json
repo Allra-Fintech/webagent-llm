@@ -1,0 +1,13 @@
+{
+  "instruction": "What does this PR change?",
+  "start_url": "https://github.com/tldraw/tldraw/pull/11957",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_answer": [
+    "2 file",
+    "assetUrls.ts",
+    "asset-urls.tsx"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "What's the CI status of this repository?",
+  "start_url": "https://github.com/encode/django-rest-framework",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_runs": {
+    "repo": "encode/django-rest-framework",
+    "count": 3
+  }
+}

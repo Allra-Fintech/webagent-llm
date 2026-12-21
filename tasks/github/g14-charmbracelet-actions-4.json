@@ -1,0 +1,12 @@
+{
+  "instruction": "How are the Actions runs going here?",
+  "start_url": "https://github.com/charmbracelet/crush/pull/4826",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_runs": {
+    "repo": "charmbracelet/crush",
+    "count": 3
+  }
+}

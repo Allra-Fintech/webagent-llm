@@ -1,0 +1,16 @@
+{
+  "instruction": "what files did this pr change",
+  "start_url": "https://github.com/mui/base-ui/pull/6639",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_answer": [
+    "5 file",
+    "ContextMenuRoot.test.tsx",
+    "DialogRoot.test.tsx",
+    "DrawerVirtualKeyboardProvider.test.tsx",
+    "MenuFilterRoot.scoping.test.tsx",
+    "NumberFieldScrubArea.test.tsx"
+  ]
+}

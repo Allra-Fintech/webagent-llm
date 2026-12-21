@@ -1,0 +1,16 @@
+{
+  "instruction": "What's in this PR?",
+  "start_url": "https://github.com/nuxt/nuxt/pull/37673",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_answer": [
+    "5 file",
+    "app-manifest.ts",
+    "nitro-config.test.ts",
+    "payload-route-rules.test.ts",
+    "schema.ts",
+    "runtime-config-schema.test.ts"
+  ]
+}

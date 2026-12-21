@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize the current GitHub Actions status.",
+  "start_url": "https://github.com/Buzzvil/buzz-sdk-samples/pull/302",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_runs": {
+    "repo": "Buzzvil/buzz-sdk-samples",
+    "count": 3
+  }
+}

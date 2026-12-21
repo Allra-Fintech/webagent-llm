@@ -1,0 +1,11 @@
+{
+  "instruction": "commit count of this PR?",
+  "start_url": "https://github.com/Buzzvil/recovergoroutine/pull/38",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_answer": [
+    "1 commit"
+  ]
+}

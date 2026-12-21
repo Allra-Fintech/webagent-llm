@@ -1,0 +1,11 @@
+{
+  "instruction": "Has this pull request been merged?",
+  "start_url": "https://github.com/oxc-project/oxc/pull/31926",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_answer": [
+    "Yes"
+  ]
+}

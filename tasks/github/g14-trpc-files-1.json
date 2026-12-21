@@ -1,0 +1,13 @@
+{
+  "instruction": "what does this PR changed?",
+  "start_url": "https://github.com/trpc/trpc/pull/8358",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_answer": [
+    "2 file",
+    "httpBatchStreamLink.ts",
+    "issue-8357-stream-link-non-2xx-status.test.ts"
+  ]
+}

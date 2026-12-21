@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize the current GitHub Actions status.",
+  "start_url": "https://github.com/honojs/honox",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_runs": {
+    "repo": "honojs/honox",
+    "count": 3
+  }
+}

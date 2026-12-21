@@ -1,0 +1,17 @@
+{
+  "instruction": "what changed in this PR",
+  "start_url": "https://github.com/charmbracelet/bubbletea/pull/1952",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_answer": [
+    "6 file",
+    "image_render.go",
+    "image_test.go",
+    "Sixel.golden",
+    "Sixel.golden",
+    "Sixel.golden",
+    "TestImagesOverlap.golden"
+  ]
+}

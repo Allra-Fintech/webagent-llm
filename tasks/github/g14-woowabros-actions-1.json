@@ -1,0 +1,12 @@
+{
+  "instruction": "What do the latest GitHub Actions runs say?",
+  "start_url": "https://github.com/woowabros/critical-script",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_runs": {
+    "repo": "woowabros/critical-script",
+    "count": 3
+  }
+}

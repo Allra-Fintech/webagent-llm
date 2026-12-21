@@ -32,6 +32,9 @@ Each step is resolved against the current outline, scrolling down until its targ
      and "files": true with answer_from r"# (\\d+) files?" (a code search: {files}: "path (URL)" of every
      matching file, which must all be on this view; {s}/{s1}: plural endings for the count)
      and "commits": {"target": T, "max": n} ({commits}: 'SHA7 "title" (URL)' of the first n commits listed)
+     and "diff_files": true with answer_from whose LAST group is the "Files changed (N)" count (a pull request's
+     files page: {diff_files}: every changed file's name in the file tree, which must all be on this view)
+     and "runs": n ({runs}: 'WORKFLOW #N "title" STATUS (URL)' of an Actions page's first n workflow runs)
   {"op": "open_repo", "repo": "OWNER/NAME", "missing": M}   click the repository's link on the current page (a
                                                     repository list is scrolled for it). Not there: M "org" searches the
                                                     owner's repositories, "github" all of GitHub, none fails the demo
@@ -209,6 +212,27 @@ def latest_commits(links, target, limit):
     return "; ".join(out)
 
 
+DIFF = re.compile(r"https://github\.com/[^/]+/[^/]+/pull/\d+/(?:files|changes)#diff-[0-9a-f]{64}")
+RUN = re.compile(r'^\d+\. \[[\w-]+\] link "(?P<title>(?:[^"\\]|\\.)*)" (?P<url>https://github\.com/[^/]+/[^/]+/actions/runs/\d+)\n'
+                 r'   (?P<status>[^:\n]+): · (?P<workflow>.+?) · #(?P<n>\d+)', re.M)
+
+
+def diff_files(links):
+    """A pull request's changed files, by the file tree's names: the first link to each ``#diff-`` anchor
+    (the tree comes before the diffs, whose headers link the same anchors by full path)."""
+    seen = {}
+    for ref, item, url, *_ in links:
+        if DIFF.fullmatch(url) and url not in seen:
+            seen[url] = item["name"]
+    return list(seen.values())
+
+
+def workflow_runs(text, limit):
+    """'WORKFLOW #N "title" STATUS (URL)' of the first ``limit`` runs listed on an Actions page."""
+    runs = [f'{m["workflow"]} #{m["n"]} "{m["title"]}" {m["status"].strip()} ({m["url"]})' for m in RUN.finditer(text)]
+    return runs[:limit]
+
+
 def release_body(text, limit=5, width=400):
     """A release page's notes (between the "Commit abc1234" link and the Assets button): its first
     ``limit`` numbered items when the notes are a list, else the notes' text (links by name)."""
@@ -332,7 +356,7 @@ class StepOracle(Oracle):
             if op == "finish":
                 if step.get("answer_from") or step.get("links") or "from_records" in step \
                         or step.get("release_notes") or step.get("from_notes") or step.get("commit") or step.get("files") \
-                        or step.get("commits"):
+                        or step.get("commits") or step.get("diff_files") or step.get("runs"):
                     groups, fmt = [], {"n": len(self.records)}
                     if step.get("answer_from"):
                         found = re.search(step["answer_from"], self.obs["text"])
@@ -365,6 +389,19 @@ class StepOracle(Oracle):
                         fmt["commits"] = latest_commits(self._links(), step["commits"]["target"], step["commits"]["max"])
                         if fmt["commits"].count("/commit/") != step["commits"]["max"]:
                             raise RuntimeError("too few commits on the page")
+                    if step.get("diff_files"):
+                        names = diff_files(self._links())
+                        if len(names) != int(groups[-1]):
+                            if more_below:
+                                return {"type": "scroll", "direction": "down"}
+                            raise RuntimeError(f"{len(names)} changed files in the tree, the page counts {groups[-1]}")
+                        fmt["diff_files"] = ", ".join(names)
+                        fmt["s"] = "" if groups[-1] == "1" else "s"
+                    if step.get("runs"):
+                        runs = workflow_runs(self.obs["text"], step["runs"])
+                        if len(runs) < step["runs"]:
+                            raise RuntimeError(f"{len(runs)} workflow runs on this view")
+                        fmt["runs"] = "; ".join(runs)
                     if step.get("files"):  # code search: every matching file, linked to its first match
                         found = {}
                         for ref, item, url, *_ in self._links():

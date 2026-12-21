@@ -1,0 +1,11 @@
+{
+  "instruction": "Is this PR merged?",
+  "start_url": "https://github.com/psf/requests/pull/7640",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_answer": [
+    "Yes"
+  ]
+}

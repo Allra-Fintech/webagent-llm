@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize the current GitHub Actions status.",
+  "start_url": "https://github.com/psf/requests",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_runs": {
+    "repo": "psf/requests",
+    "count": 3
+  }
+}

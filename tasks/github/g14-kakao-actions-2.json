@@ -1,0 +1,12 @@
+{
+  "instruction": "What do the latest GitHub Actions runs say?",
+  "start_url": "https://github.com/kakao/khaiii/pull/128",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_runs": {
+    "repo": "kakao/khaiii",
+    "count": 3
+  }
+}

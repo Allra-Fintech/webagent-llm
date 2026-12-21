@@ -1,0 +1,12 @@
+{
+  "instruction": "How are the Actions runs going here?",
+  "start_url": "https://github.com/trpc/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_runs": {
+    "repo": "trpc/trpc",
+    "count": 3
+  }
+}

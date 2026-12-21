@@ -1,0 +1,12 @@
+{
+  "instruction": "What's the CI status of this repository?",
+  "start_url": "https://github.com/fastapi/fastapi/pull/16996",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_runs": {
+    "repo": "fastapi/fastapi",
+    "count": 3
+  }
+}

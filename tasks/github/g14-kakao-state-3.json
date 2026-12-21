@@ -1,0 +1,11 @@
+{
+  "instruction": "Has this pull request been merged?",
+  "start_url": "https://github.com/kakao/n2/pull/57",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "No"
+  ]
+}

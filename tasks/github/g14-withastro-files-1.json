@@ -1,0 +1,14 @@
+{
+  "instruction": "What files were changed in the current PR?",
+  "start_url": "https://github.com/withastro/astro/pull/19144",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_answer": [
+    "3 file",
+    "env-prefix-default-guard.md",
+    "validators.ts",
+    "env-validators.test.ts"
+  ]
+}

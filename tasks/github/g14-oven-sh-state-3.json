@@ -1,0 +1,11 @@
+{
+  "instruction": "What's the target branch of this pull request?",
+  "start_url": "https://github.com/oven-sh/awesome-bun/pull/194",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_answer": [
+    "main"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "instruction": "How many commits does this pull request have?",
+  "start_url": "https://github.com/withastro/starlight/pull/4529",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_answer": [
+    "1 commit"
+  ]
+}

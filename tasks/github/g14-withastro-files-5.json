@@ -1,0 +1,16 @@
+{
+  "instruction": "What does this PR change?",
+  "start_url": "https://github.com/withastro/starlight/pull/4529",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_answer": [
+    "5 file",
+    "tidy-codes-speak.md",
+    "preprocessor.test.ts",
+    "translations-ec.test.ts",
+    "preprocessor.ts",
+    "translations.ts"
+  ]
+}

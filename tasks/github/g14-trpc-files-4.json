@@ -1,0 +1,15 @@
+{
+  "instruction": "what files did this pr change",
+  "start_url": "https://github.com/trpc/trpc/pull/8355",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_answer": [
+    "4 file",
+    "generate.ts",
+    "document.spec.ts",
+    "procedures.spec.ts",
+    "openapi.md"
+  ]
+}

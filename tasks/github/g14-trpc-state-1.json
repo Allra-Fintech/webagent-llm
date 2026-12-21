@@ -1,0 +1,11 @@
+{
+  "instruction": "How many commits does this pull request have?",
+  "start_url": "https://github.com/trpc/trpc/pull/8358",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_answer": [
+    "2 commit"
+  ]
+}

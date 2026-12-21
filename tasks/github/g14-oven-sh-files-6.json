@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize what this PR modifies.",
+  "start_url": "https://github.com/oven-sh/awesome-bun/pull/194",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_answer": [
+    "1 file",
+    "README.md"
+  ]
+}

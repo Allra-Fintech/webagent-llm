@@ -1,0 +1,11 @@
+{
+  "instruction": "is this pr merged",
+  "start_url": "https://github.com/banksalad/awesome-banksalad/pull/8",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_answer": [
+    "Yes"
+  ]
+}

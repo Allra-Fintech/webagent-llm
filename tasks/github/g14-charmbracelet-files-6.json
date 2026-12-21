@@ -1,0 +1,13 @@
+{
+  "instruction": "List the files changed by this pull request.",
+  "start_url": "https://github.com/charmbracelet/crush/pull/4826",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_answer": [
+    "2 file",
+    "load.go",
+    "load_test.go"
+  ]
+}

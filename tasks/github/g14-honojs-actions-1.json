@@ -1,0 +1,12 @@
+{
+  "instruction": "What do the latest GitHub Actions runs say?",
+  "start_url": "https://github.com/honojs/hono",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_runs": {
+    "repo": "honojs/hono",
+    "count": 3
+  }
+}

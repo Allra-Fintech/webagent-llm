@@ -67539,5 +67539,4116 @@
     "answer_template": "No open issue matches \"relation performance\"; searching \"relation\" alone, {0} open issues match. {items}"
    }
   ]
+ },
+ "g14-banksalad-files-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/banksalad/awesome\\-banksalad/pull/8/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-banksalad-files-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/banksalad/awesome\\-banksalad/pull/8/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-banksalad-state-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "Yes: it was merged into master.",
+    "evidence": [
+     "Merged"
+    ]
+   }
+  ]
+ },
+ "g14-banksalad-files-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/banksalad/awesome\\-banksalad/pull/7/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-banksalad-files-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/banksalad/awesome\\-banksalad/pull/7/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-banksalad-state-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "Yes: it was merged into master.",
+    "evidence": [
+     "Merged"
+    ]
+   }
+  ]
+ },
+ "g14-banksalad-files-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/banksalad/AXSnapshot/pull/15/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-banksalad-files-6": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/banksalad/AXSnapshot/pull/15/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-banksalad-state-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "No: it is still open.",
+    "evidence": [
+     "Open"
+    ]
+   }
+  ]
+ },
+ "g14-biomejs-files-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/biome/pull/13827/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-biomejs-files-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/biome/pull/13827/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-biomejs-state-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "It merges into main.",
+    "evidence": [
+     "link \"main\""
+    ]
+   }
+  ]
+ },
+ "g14-biomejs-files-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/biome/pull/13826/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-biomejs-files-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/biome/pull/13826/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-biomejs-state-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "It merges into main.",
+    "evidence": [
+     "link \"main\""
+    ]
+   }
+  ]
+ },
+ "g14-biomejs-files-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/gritql/pull/720/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-biomejs-files-6": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/gritql/pull/720/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-biomejs-state-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "Commits \\(?(\\d+)\\)?\"",
+    "answer_template": "This pull request has {0} commit."
+   }
+  ]
+ },
+ "g14-biomejs-actions-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/biomejs/biome/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-biomejs-actions-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/biomejs/biome/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-biomejs-actions-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/biomejs/gritql/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-biomejs-actions-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/biomejs/gritql/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-buzzvil-files-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/Buzzvil/recovergoroutine/pull/39/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-buzzvil-files-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/Buzzvil/recovergoroutine/pull/39/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-buzzvil-state-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "Yes: it was merged into main.",
+    "evidence": [
+     "Merged"
+    ]
+   }
+  ]
+ },
+ "g14-buzzvil-files-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/Buzzvil/recovergoroutine/pull/38/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-buzzvil-files-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/Buzzvil/recovergoroutine/pull/38/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-buzzvil-state-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "Commits \\(?(\\d+)\\)?\"",
+    "answer_template": "This pull request has {0} commit."
+   }
+  ]
+ },
+ "g14-buzzvil-files-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/Buzzvil/buzz\\-sdk\\-samples/pull/302/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-buzzvil-files-6": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/Buzzvil/buzz\\-sdk\\-samples/pull/302/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-buzzvil-state-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "It merges into master.",
+    "evidence": [
+     "link \"master\""
+    ]
+   }
+  ]
+ },
+ "g14-buzzvil-actions-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/Buzzvil/recovergoroutine/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-buzzvil-actions-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/Buzzvil/recovergoroutine/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-buzzvil-actions-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/Buzzvil/buzz\\-sdk\\-samples/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-buzzvil-actions-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/Buzzvil/buzz\\-sdk\\-samples/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-charmbracelet-files-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/bubbletea/pull/1953/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-charmbracelet-files-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/bubbletea/pull/1953/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-charmbracelet-state-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "Commits \\(?(\\d+)\\)?\"",
+    "answer_template": "This pull request has {0} commit."
+   }
+  ]
+ },
+ "g14-charmbracelet-files-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/bubbletea/pull/1952/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-charmbracelet-files-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/bubbletea/pull/1952/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-charmbracelet-state-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "Commits \\(?(\\d+)\\)?\"",
+    "answer_template": "This pull request has {0} commit."
+   }
+  ]
+ },
+ "g14-charmbracelet-files-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/crush/pull/4826/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-charmbracelet-files-6": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/crush/pull/4826/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-charmbracelet-state-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "Commits \\(?(\\d+)\\)?\"",
+    "answer_template": "This pull request has {0} commit."
+   }
+  ]
+ },
+ "g14-charmbracelet-actions-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/charmbracelet/bubbletea/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-charmbracelet-actions-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/charmbracelet/bubbletea/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-charmbracelet-actions-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/charmbracelet/crush/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-charmbracelet-actions-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/charmbracelet/crush/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-drizzle-team-files-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/drizzle\\-orm/pull/6843/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-drizzle-team-files-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/drizzle\\-orm/pull/6843/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-drizzle-team-state-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "It merges into kit-parser-view-order.",
+    "evidence": [
+     "link \"kit-parser-view-order\""
+    ]
+   }
+  ]
+ },
+ "g14-drizzle-team-files-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/drizzle\\-orm/pull/6842/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-drizzle-team-files-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/drizzle\\-orm/pull/6842/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-drizzle-team-state-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "Commits \\(?(\\d+)\\)?\"",
+    "answer_template": "This pull request has {0} commit."
+   }
+  ]
+ },
+ "g14-drizzle-team-files-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/brocli/pull/8/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-drizzle-team-files-6": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/brocli/pull/8/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-drizzle-team-state-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "It merges into main.",
+    "evidence": [
+     "link \"main\""
+    ]
+   }
+  ]
+ },
+ "g14-drizzle-team-actions-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/drizzle\\-team/drizzle\\-orm/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-drizzle-team-actions-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/drizzle\\-team/drizzle\\-orm/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-drizzle-team-actions-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/drizzle\\-team/brocli/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-drizzle-team-actions-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/drizzle\\-team/brocli/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-encode-files-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/django\\-rest\\-framework/pull/10168/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-encode-files-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/django\\-rest\\-framework/pull/10168/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-encode-state-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "It merges into main.",
+    "evidence": [
+     "link \"main\""
+    ]
+   }
+  ]
+ },
+ "g14-encode-files-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/django\\-rest\\-framework/pull/10166/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-encode-files-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/django\\-rest\\-framework/pull/10166/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-encode-state-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "Commits \\(?(\\d+)\\)?\"",
+    "answer_template": "This pull request has {0} commit."
+   }
+  ]
+ },
+ "g14-encode-files-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/httpx/pull/3974/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-encode-files-6": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/httpx/pull/3974/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-encode-state-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "No: it is still open.",
+    "evidence": [
+     "Open"
+    ]
+   }
+  ]
+ },
+ "g14-encode-actions-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/encode/django\\-rest\\-framework/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-encode-actions-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/encode/django\\-rest\\-framework/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-encode-actions-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/encode/httpx/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-encode-actions-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/encode/httpx/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-fastapi-files-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/fastapi/pull/16996/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-fastapi-files-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/fastapi/pull/16996/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-fastapi-state-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "No: it is still open.",
+    "evidence": [
+     "Open"
+    ]
+   }
+  ]
+ },
+ "g14-fastapi-files-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/fastapi/pull/16992/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-fastapi-files-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/fastapi/pull/16992/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-fastapi-state-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "Commits \\(?(\\d+)\\)?\"",
+    "answer_template": "This pull request has {0} commit."
+   }
+  ]
+ },
+ "g14-fastapi-files-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/full\\-stack\\-fastapi\\-template/pull/2558/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-fastapi-files-6": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/full\\-stack\\-fastapi\\-template/pull/2558/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-fastapi-state-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "It merges into master.",
+    "evidence": [
+     "link \"master\""
+    ]
+   }
+  ]
+ },
+ "g14-fastapi-actions-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/fastapi/fastapi/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-fastapi-actions-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/fastapi/fastapi/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-fastapi-actions-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/fastapi/full\\-stack\\-fastapi\\-template/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-fastapi-actions-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/fastapi/full\\-stack\\-fastapi\\-template/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-honojs-files-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/hono/pull/5790/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-honojs-files-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/hono/pull/5790/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-honojs-state-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "No: it is still open.",
+    "evidence": [
+     "Open"
+    ]
+   }
+  ]
+ },
+ "g14-honojs-files-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/hono/pull/5788/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-honojs-files-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/hono/pull/5788/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-honojs-state-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "Commits \\(?(\\d+)\\)?\"",
+    "answer_template": "This pull request has {0} commit."
+   }
+  ]
+ },
+ "g14-honojs-files-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/honox/pull/395/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-honojs-files-6": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/honox/pull/395/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-honojs-state-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "Commits \\(?(\\d+)\\)?\"",
+    "answer_template": "This pull request has {0} commit."
+   }
+  ]
+ },
+ "g14-honojs-actions-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/honojs/hono/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-honojs-actions-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/honojs/hono/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-honojs-actions-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/honojs/honox/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-honojs-actions-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/honojs/honox/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-hyperconnect-files-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/hyperconnect/TC\\-ResNet/pull/34/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-hyperconnect-files-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/hyperconnect/TC\\-ResNet/pull/34/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-hyperconnect-state-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "It merges into master.",
+    "evidence": [
+     "link \"master\""
+    ]
+   }
+  ]
+ },
+ "g14-hyperconnect-files-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/hyperconnect/TC\\-ResNet/pull/33/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-hyperconnect-files-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/hyperconnect/TC\\-ResNet/pull/33/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-hyperconnect-state-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "No: it is still open.",
+    "evidence": [
+     "Open"
+    ]
+   }
+  ]
+ },
+ "g14-hyperconnect-files-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/hyperconnect/HypeUI/pull/5/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-hyperconnect-files-6": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/hyperconnect/HypeUI/pull/5/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-hyperconnect-state-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "Commits \\(?(\\d+)\\)?\"",
+    "answer_template": "This pull request has {0} commits."
+   }
+  ]
+ },
+ "g14-jazzband-files-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/django\\-silk/pull/950/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-jazzband-files-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/django\\-silk/pull/950/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-jazzband-state-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "Commits \\(?(\\d+)\\)?\"",
+    "answer_template": "This pull request has {0} commit."
+   }
+  ]
+ },
+ "g14-jazzband-files-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/django\\-silk/pull/949/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-jazzband-files-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/django\\-silk/pull/949/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-jazzband-state-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "No: it is still open.",
+    "evidence": [
+     "Open"
+    ]
+   }
+  ]
+ },
+ "g14-jazzband-files-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/tablib/pull/794/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-jazzband-files-6": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/tablib/pull/794/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-jazzband-state-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "It merges into master.",
+    "evidence": [
+     "link \"master\""
+    ]
+   }
+  ]
+ },
+ "g14-jazzband-actions-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/jazzband/django\\-silk/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-jazzband-actions-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/jazzband/django\\-silk/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-jazzband-actions-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/jazzband/tablib/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-jazzband-actions-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/jazzband/tablib/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-kakao-files-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/kakao/khaiii/pull/128/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-kakao-files-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/kakao/khaiii/pull/128/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-kakao-state-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "It merges into master.",
+    "evidence": [
+     "link \"master\""
+    ]
+   }
+  ]
+ },
+ "g14-kakao-files-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/kakao/khaiii/pull/127/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-kakao-files-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/kakao/khaiii/pull/127/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-kakao-state-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "It merges into master.",
+    "evidence": [
+     "link \"master\""
+    ]
+   }
+  ]
+ },
+ "g14-kakao-files-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/kakao/n2/pull/57/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-kakao-files-6": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/kakao/n2/pull/57/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-kakao-state-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "No: it is still open.",
+    "evidence": [
+     "Open"
+    ]
+   }
+  ]
+ },
+ "g14-kakao-actions-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/kakao/khaiii/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-kakao-actions-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/kakao/khaiii/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-kakao-actions-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/kakao/buffalo/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-mui-files-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/material\\-ui/pull/50199/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-mui-files-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/material\\-ui/pull/50199/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-mui-state-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "Commits \\(?(\\d+)\\)?\"",
+    "answer_template": "This pull request has {0} commit."
+   }
+  ]
+ },
+ "g14-mui-files-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/material\\-ui/pull/50198/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-mui-files-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/material\\-ui/pull/50198/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-mui-state-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "It merges into v9.x.",
+    "evidence": [
+     "link \"v9.x\""
+    ]
+   }
+  ]
+ },
+ "g14-mui-files-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/base\\-ui/pull/6639/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-mui-files-6": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/base\\-ui/pull/6639/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-mui-state-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "Commits \\(?(\\d+)\\)?\"",
+    "answer_template": "This pull request has {0} commit."
+   }
+  ]
+ },
+ "g14-mui-actions-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/mui/material\\-ui/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-mui-actions-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/mui/material\\-ui/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-mui-actions-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/mui/base\\-ui/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-mui-actions-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/mui/base\\-ui/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-nuxt-files-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/nuxt/pull/37673/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-nuxt-files-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/nuxt/pull/37673/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-nuxt-state-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "It merges into fix/json-payloads.",
+    "evidence": [
+     "link \"fix/json-payloads\""
+    ]
+   }
+  ]
+ },
+ "g14-nuxt-files-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/nuxt/pull/37671/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-nuxt-files-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/nuxt/pull/37671/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-nuxt-state-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "No: it is still open.",
+    "evidence": [
+     "Open"
+    ]
+   }
+  ]
+ },
+ "g14-nuxt-files-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/ui/pull/7677/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-nuxt-files-6": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/ui/pull/7677/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-nuxt-state-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "Commits \\(?(\\d+)\\)?\"",
+    "answer_template": "This pull request has {0} commit."
+   }
+  ]
+ },
+ "g14-nuxt-actions-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/nuxt/nuxt/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-nuxt-actions-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/nuxt/nuxt/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-nuxt-actions-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/nuxt/ui/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-nuxt-actions-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/nuxt/ui/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-oven-sh-files-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/bun/pull/51548/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-oven-sh-files-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/bun/pull/51548/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-oven-sh-state-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "No: it is still open.",
+    "evidence": [
+     "Open"
+    ]
+   }
+  ]
+ },
+ "g14-oven-sh-files-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/bun/pull/51547/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-oven-sh-files-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/bun/pull/51547/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-oven-sh-state-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "Commits \\(?(\\d+)\\)?\"",
+    "answer_template": "This pull request has {0} commits."
+   }
+  ]
+ },
+ "g14-oven-sh-files-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/awesome\\-bun/pull/194/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-oven-sh-files-6": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/awesome\\-bun/pull/194/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-oven-sh-state-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "It merges into main.",
+    "evidence": [
+     "link \"main\""
+    ]
+   }
+  ]
+ },
+ "g14-oven-sh-actions-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/oven\\-sh/bun/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-oven-sh-actions-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/oven\\-sh/bun/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-oven-sh-actions-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/oven\\-sh/awesome\\-bun/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-oven-sh-actions-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/oven\\-sh/awesome\\-bun/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-oxc-project-files-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/oxc/pull/31926/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-oxc-project-files-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/oxc/pull/31926/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-oxc-project-state-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "Yes: it was merged into main.",
+    "evidence": [
+     "Merged"
+    ]
+   }
+  ]
+ },
+ "g14-oxc-project-files-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/oxc/pull/31925/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-oxc-project-files-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/oxc/pull/31925/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-oxc-project-state-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "Commits \\(?(\\d+)\\)?\"",
+    "answer_template": "This pull request has {0} commit."
+   }
+  ]
+ },
+ "g14-oxc-project-files-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/tsrs/pull/1464/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-oxc-project-files-6": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/tsrs/pull/1464/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-oxc-project-state-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "No: it is still open.",
+    "evidence": [
+     "Open"
+    ]
+   }
+  ]
+ },
+ "g14-oxc-project-actions-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/oxc\\-project/oxc/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-oxc-project-actions-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/oxc\\-project/oxc/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-oxc-project-actions-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/oxc\\-project/tsrs/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-oxc-project-actions-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/oxc\\-project/tsrs/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-psf-files-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/requests/pull/7660/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-psf-files-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/requests/pull/7660/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-psf-state-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "Commits \\(?(\\d+)\\)?\"",
+    "answer_template": "This pull request has {0} commit."
+   }
+  ]
+ },
+ "g14-psf-files-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/requests/pull/7640/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-psf-files-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/requests/pull/7640/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-psf-state-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "Yes: it was merged into main.",
+    "evidence": [
+     "Merged"
+    ]
+   }
+  ]
+ },
+ "g14-psf-files-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/black/pull/5915/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-psf-files-6": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/black/pull/5915/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-psf-state-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "Commits \\(?(\\d+)\\)?\"",
+    "answer_template": "This pull request has {0} commit."
+   }
+  ]
+ },
+ "g14-psf-actions-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/psf/requests/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-psf-actions-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/psf/requests/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-psf-actions-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/psf/black/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-psf-actions-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/psf/black/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-pydantic-files-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/pydantic/pull/14615/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-pydantic-files-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/pydantic/pull/14615/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-pydantic-state-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "Commits \\(?(\\d+)\\)?\"",
+    "answer_template": "This pull request has {0} commit."
+   }
+  ]
+ },
+ "g14-pydantic-files-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/pydantic/pull/14614/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-pydantic-files-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/pydantic/pull/14614/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-pydantic-state-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "Commits \\(?(\\d+)\\)?\"",
+    "answer_template": "This pull request has {0} commit."
+   }
+  ]
+ },
+ "g14-pydantic-files-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/pydantic\\-ai/pull/19321/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-pydantic-files-6": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/pydantic\\-ai/pull/19321/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-pydantic-state-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "No: it is still open.",
+    "evidence": [
+     "Open"
+    ]
+   }
+  ]
+ },
+ "g14-pydantic-actions-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/pydantic/pydantic/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-pydantic-actions-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/pydantic/pydantic/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-pydantic-actions-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/pydantic/pydantic\\-ai/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-pydantic-actions-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/pydantic/pydantic\\-ai/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-sveltejs-files-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/svelte/pull/19918/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-sveltejs-files-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/svelte/pull/19918/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-sveltejs-state-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "Commits \\(?(\\d+)\\)?\"",
+    "answer_template": "This pull request has {0} commits."
+   }
+  ]
+ },
+ "g14-sveltejs-files-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/svelte/pull/19916/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-sveltejs-files-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/svelte/pull/19916/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-sveltejs-state-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "It merges into main.",
+    "evidence": [
+     "link \"main\""
+    ]
+   }
+  ]
+ },
+ "g14-sveltejs-files-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/kit/pull/18099/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-sveltejs-files-6": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/kit/pull/18099/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-sveltejs-state-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "Commits \\(?(\\d+)\\)?\"",
+    "answer_template": "This pull request has {0} commit."
+   }
+  ]
+ },
+ "g14-sveltejs-actions-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/sveltejs/svelte/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-sveltejs-actions-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/sveltejs/svelte/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-sveltejs-actions-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/sveltejs/kit/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-sveltejs-actions-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/sveltejs/kit/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-tldraw-files-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/tldraw/pull/11958/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-tldraw-files-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/tldraw/pull/11958/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-tldraw-state-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "No: it was closed without being merged.",
+    "evidence": [
+     "Closed"
+    ]
+   }
+  ]
+ },
+ "g14-tldraw-files-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/tldraw/pull/11957/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-tldraw-files-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/tldraw/pull/11957/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-tldraw-state-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "It merges into main.",
+    "evidence": [
+     "link \"main\""
+    ]
+   }
+  ]
+ },
+ "g14-tldraw-files-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/make\\-real\\-starter/pull/31/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-tldraw-files-6": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/make\\-real\\-starter/pull/31/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-tldraw-state-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "It merges into main.",
+    "evidence": [
+     "link \"main\""
+    ]
+   }
+  ]
+ },
+ "g14-tldraw-actions-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/tldraw/tldraw/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-tldraw-actions-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/tldraw/tldraw/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-tldraw-actions-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/tldraw/obsidian\\-plugin/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-toss-files-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/es\\-toolkit/pull/2284/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-toss-files-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/es\\-toolkit/pull/2284/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-toss-state-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "No: it is still open.",
+    "evidence": [
+     "Open"
+    ]
+   }
+  ]
+ },
+ "g14-toss-files-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/es\\-toolkit/pull/2283/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-toss-files-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/es\\-toolkit/pull/2283/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-toss-state-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "Commits \\(?(\\d+)\\)?\"",
+    "answer_template": "This pull request has {0} commit."
+   }
+  ]
+ },
+ "g14-toss-files-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/frontend\\-fundamentals/pull/870/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-toss-files-6": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/frontend\\-fundamentals/pull/870/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-toss-state-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "It merges into main.",
+    "evidence": [
+     "link \"main\""
+    ]
+   }
+  ]
+ },
+ "g14-toss-actions-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/toss/es\\-toolkit/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-toss-actions-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/toss/es\\-toolkit/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-toss-actions-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/toss/frontend\\-fundamentals/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-toss-actions-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/toss/frontend\\-fundamentals/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-trpc-files-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/trpc/trpc/pull/8358/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-trpc-files-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/trpc/trpc/pull/8358/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-trpc-state-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "Commits \\(?(\\d+)\\)?\"",
+    "answer_template": "This pull request has {0} commits."
+   }
+  ]
+ },
+ "g14-trpc-files-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/trpc/trpc/pull/8355/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-trpc-files-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/trpc/trpc/pull/8355/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-trpc-state-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "No: it is still open.",
+    "evidence": [
+     "Open"
+    ]
+   }
+  ]
+ },
+ "g14-trpc-files-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/trpc/examples\\-next\\-prisma\\-starter/pull/156/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-trpc-files-6": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/trpc/examples\\-next\\-prisma\\-starter/pull/156/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-trpc-state-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "No: it was closed without being merged.",
+    "evidence": [
+     "Closed"
+    ]
+   }
+  ]
+ },
+ "g14-trpc-actions-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/trpc/trpc/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-trpc-actions-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/trpc/trpc/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-trpc-actions-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/trpc/examples\\-next\\-prisma\\-starter/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-trpc-actions-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/trpc/examples\\-next\\-prisma\\-starter/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-withastro-files-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/astro/pull/19144/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-withastro-files-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/astro/pull/19144/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-withastro-state-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "Commits \\(?(\\d+)\\)?\"",
+    "answer_template": "This pull request has {0} commit."
+   }
+  ]
+ },
+ "g14-withastro-files-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/astro/pull/19143/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-withastro-files-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/astro/pull/19143/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-withastro-state-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "No: it was closed without being merged.",
+    "evidence": [
+     "Closed"
+    ]
+   }
+  ]
+ },
+ "g14-withastro-files-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/starlight/pull/4529/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-withastro-files-6": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/starlight/pull/4529/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-withastro-state-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "Commits \\(?(\\d+)\\)?\"",
+    "answer_template": "This pull request has {0} commit."
+   }
+  ]
+ },
+ "g14-withastro-actions-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/withastro/astro/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-withastro-actions-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/withastro/astro/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-withastro-actions-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/withastro/starlight/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-withastro-actions-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/withastro/starlight/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-woowabros-files-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/woowabros/critical\\-script/pull/55/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-woowabros-files-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/woowabros/critical\\-script/pull/55/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-woowabros-state-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "Commits \\(?(\\d+)\\)?\"",
+    "answer_template": "This pull request has {0} commits."
+   }
+  ]
+ },
+ "g14-woowabros-files-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/woowabros/critical\\-script/pull/54/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-woowabros-files-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/woowabros/critical\\-script/pull/54/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-woowabros-state-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "No: it is still open.",
+    "evidence": [
+     "Open"
+    ]
+   }
+  ]
+ },
+ "g14-woowabros-files-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/woowabros/nestjs\\-library\\-crud/pull/743/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-woowabros-files-6": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/woowabros/nestjs\\-library\\-crud/pull/743/files"
+    }
+   },
+   {
+    "op": "finish",
+    "answer_from": "(?s)\\+([\\d,]+) (?:· )?[−-]([\\d,]+).*?Files changed \\(?(\\d+)",
+    "diff_files": true,
+    "answer_template": "This pull request changes {2} file{s} (+{0} −{1}): {diff_files}."
+   }
+  ]
+ },
+ "g14-woowabros-state-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer": "No: it is still open.",
+    "evidence": [
+     "Open"
+    ]
+   }
+  ]
+ },
+ "g14-woowabros-actions-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/woowabros/critical\\-script/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
+ },
+ "g14-woowabros-actions-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github.com/woowabros/critical\\-script/actions"
+    }
+   },
+   {
+    "op": "finish",
+    "runs": 3,
+    "answer_template": "Latest GitHub Actions runs: {runs}."
+   }
+  ]
  }
 }

@@ -1,0 +1,12 @@
+{
+  "instruction": "what changed in this PR",
+  "start_url": "https://github.com/woowabros/nestjs-library-crud/pull/743",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_answer": [
+    "1 file",
+    "yarn.lock"
+  ]
+}

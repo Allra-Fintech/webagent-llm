@@ -1,0 +1,14 @@
+{
+  "instruction": "what does this PR changed?",
+  "start_url": "https://github.com/drizzle-team/drizzle-orm/pull/6842",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_answer": [
+    "3 file",
+    "drizzle.ts",
+    "diff.ts",
+    "pg-views.test.ts"
+  ]
+}

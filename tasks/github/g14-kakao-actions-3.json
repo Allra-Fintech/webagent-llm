@@ -1,0 +1,12 @@
+{
+  "instruction": "summarize current github action status",
+  "start_url": "https://github.com/kakao/buffalo",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_runs": {
+    "repo": "kakao/buffalo",
+    "count": 3
+  }
+}

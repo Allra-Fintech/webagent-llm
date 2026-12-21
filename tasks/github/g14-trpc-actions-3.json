@@ -1,0 +1,12 @@
+{
+  "instruction": "Show the GitHub Actions status for this repo.",
+  "start_url": "https://github.com/trpc/examples-next-prisma-starter",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_runs": {
+    "repo": "trpc/examples-next-prisma-starter",
+    "count": 3
+  }
+}

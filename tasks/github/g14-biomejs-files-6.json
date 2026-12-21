@@ -1,0 +1,12 @@
+{
+  "instruction": "List the files changed by this pull request.",
+  "start_url": "https://github.com/biomejs/gritql/pull/720",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_answer": [
+    "1 file",
+    "bubble.mdoc"
+  ]
+}

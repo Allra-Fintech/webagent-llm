@@ -1,0 +1,17 @@
+{
+  "instruction": "what does this PR changed?",
+  "start_url": "https://github.com/sveltejs/svelte/pull/19916",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "6 file",
+    "elements-missing-types.md",
+    "elements.d.ts",
+    "utils.js",
+    "_expected.html",
+    "main.svelte",
+    "elements.ts"
+  ]
+}

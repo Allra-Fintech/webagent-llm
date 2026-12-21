@@ -1,0 +1,11 @@
+{
+  "instruction": "How many commits are in this PR?",
+  "start_url": "https://github.com/charmbracelet/bubbletea/pull/1953",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_answer": [
+    "1 commit"
+  ]
+}

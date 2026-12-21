@@ -1,0 +1,12 @@
+{
+  "instruction": "Check the recent CI runs.",
+  "start_url": "https://github.com/encode/django-rest-framework/pull/10168",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_runs": {
+    "repo": "encode/django-rest-framework",
+    "count": 3
+  }
+}

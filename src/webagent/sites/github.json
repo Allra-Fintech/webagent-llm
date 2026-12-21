@@ -9,5 +9,11 @@
   "drop_url": [
     "^/search\\?q=topic",
     "/(stargazers|forks|graphs/commit-activity)$"
+  ],
+  "pinned": [
+    [
+      "navigation",
+      "Repository"
+    ]
   ]
 }

@@ -1,0 +1,19 @@
+{
+  "instruction": "Which files are modified in this pull request?",
+  "start_url": "https://github.com/oven-sh/bun/pull/51547",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_answer": [
+    "8 file",
+    "webkit.sha256",
+    "webkit.ts",
+    "BunPlugin.cpp",
+    "BunPlugin.h",
+    "ZigGlobalObject.cpp",
+    "plugins.test.ts",
+    "mock-module.test.ts",
+    "51487.test.ts"
+  ]
+}

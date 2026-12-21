@@ -1,0 +1,12 @@
+{
+  "instruction": "what files did this pr change",
+  "start_url": "https://github.com/hyperconnect/TC-ResNet/pull/33",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_answer": [
+    "1 file",
+    "py36-gpu.txt"
+  ]
+}

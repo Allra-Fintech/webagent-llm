@@ -1,0 +1,12 @@
+{
+  "instruction": "Are the GitHub Actions workflows passing?",
+  "start_url": "https://github.com/mui/base-ui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_runs": {
+    "repo": "mui/base-ui",
+    "count": 3
+  }
+}

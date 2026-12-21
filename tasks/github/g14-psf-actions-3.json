@@ -1,0 +1,12 @@
+{
+  "instruction": "summarize current github action status",
+  "start_url": "https://github.com/psf/black",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_runs": {
+    "repo": "psf/black",
+    "count": 3
+  }
+}

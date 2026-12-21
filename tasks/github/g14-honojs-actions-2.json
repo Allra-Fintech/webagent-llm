@@ -1,0 +1,12 @@
+{
+  "instruction": "Show the GitHub Actions status for this repo.",
+  "start_url": "https://github.com/honojs/hono/pull/5790",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_runs": {
+    "repo": "honojs/hono",
+    "count": 3
+  }
+}

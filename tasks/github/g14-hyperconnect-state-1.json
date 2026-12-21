@@ -1,0 +1,11 @@
+{
+  "instruction": "base branch of this PR?",
+  "start_url": "https://github.com/hyperconnect/TC-ResNet/pull/34",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_answer": [
+    "master"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "instruction": "Summarize what this PR modifies.",
+  "start_url": "https://github.com/Buzzvil/recovergoroutine/pull/39",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_answer": [
+    "3 file",
+    "README.md",
+    "main.go",
+    "main_test.go"
+  ]
+}

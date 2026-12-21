@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize the current GitHub Actions status.",
+  "start_url": "https://github.com/pydantic/pydantic-ai/pull/19321",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_runs": {
+    "repo": "pydantic/pydantic-ai",
+    "count": 3
+  }
+}

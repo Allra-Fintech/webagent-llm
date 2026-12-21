@@ -1,0 +1,12 @@
+{
+  "instruction": "Which files does this PR touch?",
+  "start_url": "https://github.com/kakao/khaiii/pull/128",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "1 file",
+    "requirements.txt"
+  ]
+}

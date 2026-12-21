@@ -1,0 +1,12 @@
+{
+  "instruction": "Show me the latest workflow runs.",
+  "start_url": "https://github.com/oven-sh/bun",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_runs": {
+    "repo": "oven-sh/bun",
+    "count": 3
+  }
+}

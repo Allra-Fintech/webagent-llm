@@ -1,0 +1,13 @@
+{
+  "instruction": "Which files does this PR touch?",
+  "start_url": "https://github.com/encode/httpx/pull/3974",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_answer": [
+    "2 file",
+    "_models.py",
+    "test_headers.py"
+  ]
+}

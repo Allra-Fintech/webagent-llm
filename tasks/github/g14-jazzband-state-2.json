@@ -1,0 +1,11 @@
+{
+  "instruction": "Is this PR merged?",
+  "start_url": "https://github.com/jazzband/django-silk/pull/949",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer": [
+    "No"
+  ]
+}

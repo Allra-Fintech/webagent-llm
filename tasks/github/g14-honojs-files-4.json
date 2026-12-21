@@ -1,0 +1,12 @@
+{
+  "instruction": "What does this PR change?",
+  "start_url": "https://github.com/honojs/hono/pull/5788",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_answer": [
+    "1 file",
+    "render.ts"
+  ]
+}

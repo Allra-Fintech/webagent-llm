@@ -1,0 +1,13 @@
+{
+  "instruction": "Summarize what this PR modifies.",
+  "start_url": "https://github.com/kakao/n2/pull/57",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "2 file",
+    "n2.pyx",
+    "test_n2.py"
+  ]
+}

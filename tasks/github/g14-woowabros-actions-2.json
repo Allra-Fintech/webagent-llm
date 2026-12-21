@@ -1,0 +1,12 @@
+{
+  "instruction": "Show me the latest workflow runs.",
+  "start_url": "https://github.com/woowabros/critical-script/pull/55",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_runs": {
+    "repo": "woowabros/critical-script",
+    "count": 3
+  }
+}

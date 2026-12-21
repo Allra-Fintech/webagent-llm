@@ -1,0 +1,17 @@
+{
+  "instruction": "What does this PR change?",
+  "start_url": "https://github.com/toss/es-toolkit/pull/2283",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_answer": [
+    "6 file",
+    "isEqual.spec.ts",
+    "baseIsEqualWith.ts",
+    "tags.ts",
+    "isEqual.spec.ts",
+    "isEqual.spec.ts",
+    "isEqualWith.ts"
+  ]
+}

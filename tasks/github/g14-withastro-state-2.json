@@ -1,0 +1,11 @@
+{
+  "instruction": "is this pr merged",
+  "start_url": "https://github.com/withastro/astro/pull/19143",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_answer": [
+    "No"
+  ]
+}

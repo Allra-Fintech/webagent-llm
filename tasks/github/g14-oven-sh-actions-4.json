@@ -1,0 +1,12 @@
+{
+  "instruction": "What do the latest GitHub Actions runs say?",
+  "start_url": "https://github.com/oven-sh/awesome-bun/pull/194",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_runs": {
+    "repo": "oven-sh/awesome-bun",
+    "count": 3
+  }
+}

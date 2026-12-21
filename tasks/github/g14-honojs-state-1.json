@@ -1,0 +1,11 @@
+{
+  "instruction": "Has this pull request been merged?",
+  "start_url": "https://github.com/honojs/hono/pull/5790",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_answer": [
+    "No"
+  ]
+}

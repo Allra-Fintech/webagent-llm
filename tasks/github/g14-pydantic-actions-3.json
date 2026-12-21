@@ -1,0 +1,12 @@
+{
+  "instruction": "Show me the latest workflow runs.",
+  "start_url": "https://github.com/pydantic/pydantic-ai",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_runs": {
+    "repo": "pydantic/pydantic-ai",
+    "count": 3
+  }
+}

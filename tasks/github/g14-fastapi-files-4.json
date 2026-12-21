@@ -1,0 +1,13 @@
+{
+  "instruction": "What files were changed in the current PR?",
+  "start_url": "https://github.com/fastapi/fastapi/pull/16992",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_answer": [
+    "2 file",
+    "release-notes.md",
+    "__init__.py"
+  ]
+}

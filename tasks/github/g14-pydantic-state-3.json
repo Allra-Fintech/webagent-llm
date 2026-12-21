@@ -1,0 +1,11 @@
+{
+  "instruction": "Was this PR merged yet?",
+  "start_url": "https://github.com/pydantic/pydantic-ai/pull/19321",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_answer": [
+    "No"
+  ]
+}

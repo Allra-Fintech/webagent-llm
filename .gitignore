@@ -17,3 +17,4 @@ data/processed-*/
 tasks/github/g8-*.json
 tasks/eval/uc6-*.json
 tasks/github/g10-*.json
+tasks/github/g14-nerdyfactory-*.json

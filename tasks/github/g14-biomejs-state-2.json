@@ -1,0 +1,11 @@
+{
+  "instruction": "base branch of this PR?",
+  "start_url": "https://github.com/biomejs/biome/pull/13826",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_answer": [
+    "main"
+  ]
+}

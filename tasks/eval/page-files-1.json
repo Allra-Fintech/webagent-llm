@@ -1,0 +1,13 @@
+{
+  "purpose": "answer: the open pull request's changed files",
+  "instruction": "what does this PR changed?",
+  "start_url": "https://github.com/pallets/flask/pull/6176",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_answer": [
+    "1 file",
+    "app.py"
+  ]
+}

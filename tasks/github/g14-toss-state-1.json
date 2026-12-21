@@ -1,0 +1,11 @@
+{
+  "instruction": "Was this PR merged yet?",
+  "start_url": "https://github.com/toss/es-toolkit/pull/2284",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_answer": [
+    "No"
+  ]
+}

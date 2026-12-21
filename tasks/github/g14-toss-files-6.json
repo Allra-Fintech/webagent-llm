@@ -1,0 +1,13 @@
+{
+  "instruction": "what does this PR changed?",
+  "start_url": "https://github.com/toss/frontend-fundamentals/pull/870",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_answer": [
+    "2 file",
+    "CONTRIBUTING.md",
+    "README.md"
+  ]
+}

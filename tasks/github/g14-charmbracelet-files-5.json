@@ -1,0 +1,13 @@
+{
+  "instruction": "What did this pull request change?",
+  "start_url": "https://github.com/charmbracelet/crush/pull/4826",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_answer": [
+    "2 file",
+    "load.go",
+    "load_test.go"
+  ]
+}

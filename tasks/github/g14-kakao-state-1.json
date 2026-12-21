@@ -1,0 +1,11 @@
+{
+  "instruction": "What's the target branch of this pull request?",
+  "start_url": "https://github.com/kakao/khaiii/pull/128",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "master"
+  ]
+}

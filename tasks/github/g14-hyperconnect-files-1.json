@@ -1,0 +1,12 @@
+{
+  "instruction": "what does this PR changed?",
+  "start_url": "https://github.com/hyperconnect/TC-ResNet/pull/34",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_answer": [
+    "1 file",
+    "py36-cpu.txt"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "instruction": "Which branch does this PR merge into?",
+  "start_url": "https://github.com/Buzzvil/buzz-sdk-samples/pull/302",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_answer": [
+    "master"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "What's the CI status of this repository?",
+  "start_url": "https://github.com/biomejs/gritql",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_runs": {
+    "repo": "biomejs/gritql",
+    "count": 3
+  }
+}

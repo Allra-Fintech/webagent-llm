@@ -1,0 +1,15 @@
+{
+  "instruction": "Show me the changes in this pull request.",
+  "start_url": "https://github.com/drizzle-team/brocli/pull/8",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_answer": [
+    "4 file",
+    "README.md",
+    "event-handler.ts",
+    "option-builder.ts",
+    "main.test.ts"
+  ]
+}

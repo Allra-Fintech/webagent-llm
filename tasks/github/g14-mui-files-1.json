@@ -1,0 +1,16 @@
+{
+  "instruction": "what files did this pr change",
+  "start_url": "https://github.com/mui/material-ui/pull/50199",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_answer": [
+    "5 file",
+    "SessionsChart.js",
+    "SessionsChart.tsx",
+    "dataGrid.ts",
+    "XGridGlobalStyles.tsx",
+    "ThemeDatePicker.tsx"
+  ]
+}

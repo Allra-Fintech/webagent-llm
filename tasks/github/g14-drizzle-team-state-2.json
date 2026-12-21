@@ -1,0 +1,11 @@
+{
+  "instruction": "How many commits does this pull request have?",
+  "start_url": "https://github.com/drizzle-team/drizzle-orm/pull/6842",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_answer": [
+    "1 commit"
+  ]
+}

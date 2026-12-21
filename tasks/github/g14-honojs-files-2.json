@@ -1,0 +1,14 @@
+{
+  "instruction": "What files were changed in the current PR?",
+  "start_url": "https://github.com/honojs/hono/pull/5790",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_answer": [
+    "3 file",
+    "components.test.tsx",
+    "components.ts",
+    "streaming.test.tsx"
+  ]
+}

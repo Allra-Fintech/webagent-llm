@@ -1,0 +1,12 @@
+{
+  "instruction": "Show the GitHub Actions status for this repo.",
+  "start_url": "https://github.com/Buzzvil/recovergoroutine/pull/39",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_runs": {
+    "repo": "Buzzvil/recovergoroutine",
+    "count": 3
+  }
+}

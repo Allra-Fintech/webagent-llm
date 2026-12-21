@@ -1,0 +1,11 @@
+{
+  "instruction": "Which branch does this PR merge into?",
+  "start_url": "https://github.com/toss/frontend-fundamentals/pull/870",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_answer": [
+    "main"
+  ]
+}

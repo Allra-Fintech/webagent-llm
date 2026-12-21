@@ -1,0 +1,13 @@
+{
+  "instruction": "What does this PR change?",
+  "start_url": "https://github.com/charmbracelet/bubbletea/pull/1953",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_answer": [
+    "2 file",
+    "commands.go",
+    "commands_test.go"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Show me the latest workflow runs.",
+  "start_url": "https://github.com/oxc-project/oxc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_runs": {
+    "repo": "oxc-project/oxc",
+    "count": 3
+  }
+}

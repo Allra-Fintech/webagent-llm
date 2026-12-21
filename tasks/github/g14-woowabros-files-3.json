@@ -1,0 +1,13 @@
+{
+  "instruction": "what does this PR changed?",
+  "start_url": "https://github.com/woowabros/critical-script/pull/54",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_answer": [
+    "2 file",
+    "package.json",
+    "pnpm-lock.yaml"
+  ]
+}

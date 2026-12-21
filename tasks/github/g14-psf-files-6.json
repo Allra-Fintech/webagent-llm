@@ -1,0 +1,14 @@
+{
+  "instruction": "Which files does this PR touch?",
+  "start_url": "https://github.com/psf/black/pull/5915",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_answer": [
+    "3 file",
+    "CHANGES.md",
+    "handle_ipynb_magics.py",
+    "test_ipynb.py"
+  ]
+}

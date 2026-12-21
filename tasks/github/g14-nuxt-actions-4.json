@@ -1,0 +1,12 @@
+{
+  "instruction": "Show me the latest workflow runs.",
+  "start_url": "https://github.com/nuxt/ui/pull/7677",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_runs": {
+    "repo": "nuxt/ui",
+    "count": 3
+  }
+}

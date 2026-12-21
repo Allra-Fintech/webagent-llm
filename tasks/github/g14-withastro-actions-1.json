@@ -1,0 +1,12 @@
+{
+  "instruction": "Are the GitHub Actions workflows passing?",
+  "start_url": "https://github.com/withastro/astro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_runs": {
+    "repo": "withastro/astro",
+    "count": 3
+  }
+}

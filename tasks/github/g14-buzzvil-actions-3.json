@@ -1,0 +1,12 @@
+{
+  "instruction": "is CI green?",
+  "start_url": "https://github.com/Buzzvil/buzz-sdk-samples",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_runs": {
+    "repo": "Buzzvil/buzz-sdk-samples",
+    "count": 3
+  }
+}

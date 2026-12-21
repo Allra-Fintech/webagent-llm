@@ -1,0 +1,12 @@
+{
+  "instruction": "How are the Actions runs going here?",
+  "start_url": "https://github.com/drizzle-team/drizzle-orm/pull/6843",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_runs": {
+    "repo": "drizzle-team/drizzle-orm",
+    "count": 3
+  }
+}

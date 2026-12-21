@@ -1,0 +1,12 @@
+{
+  "instruction": "summarize current github action status",
+  "start_url": "https://github.com/nuxt/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_runs": {
+    "repo": "nuxt/nuxt",
+    "count": 3
+  }
+}

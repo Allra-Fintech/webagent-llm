@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize the current GitHub Actions status.",
+  "start_url": "https://github.com/toss/es-toolkit/pull/2284",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_runs": {
+    "repo": "toss/es-toolkit",
+    "count": 3
+  }
+}

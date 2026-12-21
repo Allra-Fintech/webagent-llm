@@ -1,0 +1,14 @@
+{
+  "instruction": "What files were changed in the current PR?",
+  "start_url": "https://github.com/drizzle-team/drizzle-orm/pull/6843",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_answer": [
+    "3 file",
+    "diff.ts",
+    "view-changes.ts",
+    "pg-views.test.ts"
+  ]
+}

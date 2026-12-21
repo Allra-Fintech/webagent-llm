@@ -1,0 +1,11 @@
+{
+  "instruction": "is this pr merged",
+  "start_url": "https://github.com/oven-sh/bun/pull/51548",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_answer": [
+    "No"
+  ]
+}

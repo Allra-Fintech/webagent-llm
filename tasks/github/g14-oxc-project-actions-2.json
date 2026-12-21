@@ -1,0 +1,12 @@
+{
+  "instruction": "Show the GitHub Actions status for this repo.",
+  "start_url": "https://github.com/oxc-project/oxc/pull/31926",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_runs": {
+    "repo": "oxc-project/oxc",
+    "count": 3
+  }
+}

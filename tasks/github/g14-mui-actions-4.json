@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize the current GitHub Actions status.",
+  "start_url": "https://github.com/mui/base-ui/pull/6639",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_runs": {
+    "repo": "mui/base-ui",
+    "count": 3
+  }
+}

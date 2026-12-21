@@ -1,0 +1,16 @@
+{
+  "purpose": "answer: the open pull request's changed files",
+  "instruction": "What did the current PR modify?",
+  "start_url": "https://github.com/excalidraw/excalidraw/pull/13106",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_answer": [
+    "4 file",
+    "renderElement.ts",
+    "types.ts",
+    "tiledPng.ts",
+    "tiledPng.test.ts"
+  ]
+}

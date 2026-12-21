@@ -1,0 +1,11 @@
+{
+  "instruction": "base branch of this PR?",
+  "start_url": "https://github.com/jazzband/tablib/pull/794",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer": [
+    "master"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "List the files changed by this pull request.",
+  "start_url": "https://github.com/kakao/khaiii/pull/127",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "1 file",
+    "requirements.txt"
+  ]
+}

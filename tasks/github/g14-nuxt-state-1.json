@@ -1,0 +1,11 @@
+{
+  "instruction": "What's the target branch of this pull request?",
+  "start_url": "https://github.com/nuxt/nuxt/pull/37673",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_answer": [
+    "fix/json-payloads"
+  ]
+}

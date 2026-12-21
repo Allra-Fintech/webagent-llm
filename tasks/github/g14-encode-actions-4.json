@@ -1,0 +1,12 @@
+{
+  "instruction": "summarize current github action status",
+  "start_url": "https://github.com/encode/httpx/pull/3974",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_runs": {
+    "repo": "encode/httpx",
+    "count": 3
+  }
+}

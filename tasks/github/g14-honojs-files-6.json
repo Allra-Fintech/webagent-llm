@@ -1,0 +1,13 @@
+{
+  "instruction": "Show me the changes in this pull request.",
+  "start_url": "https://github.com/honojs/honox/pull/395",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_answer": [
+    "2 file",
+    "island-components.test.ts",
+    "island-components.ts"
+  ]
+}

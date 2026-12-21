@@ -1,0 +1,11 @@
+{
+  "instruction": "base branch of this PR?",
+  "start_url": "https://github.com/kakao/khaiii/pull/127",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "master"
+  ]
+}

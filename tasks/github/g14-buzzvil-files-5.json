@@ -1,0 +1,12 @@
+{
+  "instruction": "what changed in this PR",
+  "start_url": "https://github.com/Buzzvil/buzz-sdk-samples/pull/302",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_answer": [
+    "1 file",
+    "package-lock.json"
+  ]
+}

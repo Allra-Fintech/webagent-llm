@@ -1,0 +1,13 @@
+{
+  "purpose": "navigate + answer: the repository's Actions tab",
+  "instruction": "Are the CI workflows passing?",
+  "start_url": "https://github.com/pallets/flask",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_runs": {
+    "repo": "pallets/flask",
+    "count": 3
+  }
+}

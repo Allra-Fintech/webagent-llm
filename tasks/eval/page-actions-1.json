@@ -1,0 +1,13 @@
+{
+  "purpose": "navigate + answer: the repository's Actions tab",
+  "instruction": "summrize current github action status",
+  "start_url": "https://github.com/vitejs/vite/pull/24549",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_runs": {
+    "repo": "vitejs/vite",
+    "count": 3
+  }
+}

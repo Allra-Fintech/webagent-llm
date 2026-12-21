@@ -1,0 +1,12 @@
+{
+  "instruction": "what does this PR changed?",
+  "start_url": "https://github.com/banksalad/awesome-banksalad/pull/8",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_answer": [
+    "1 file",
+    "README.md"
+  ]
+}

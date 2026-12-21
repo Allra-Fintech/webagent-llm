@@ -1,0 +1,12 @@
+{
+  "instruction": "Show me the latest workflow runs.",
+  "start_url": "https://github.com/fastapi/full-stack-fastapi-template/pull/2558",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_runs": {
+    "repo": "fastapi/full-stack-fastapi-template",
+    "count": 3
+  }
+}

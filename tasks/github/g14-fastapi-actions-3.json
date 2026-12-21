@@ -1,0 +1,12 @@
+{
+  "instruction": "What's the CI status of this repository?",
+  "start_url": "https://github.com/fastapi/full-stack-fastapi-template",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_runs": {
+    "repo": "fastapi/full-stack-fastapi-template",
+    "count": 3
+  }
+}
