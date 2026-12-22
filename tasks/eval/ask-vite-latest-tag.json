@@ -7,7 +7,7 @@
   ],
   "group": "eval",
   "expected_answer": [
-    "v8.4.4"
+    "v8.4.5"
   ],
   "note": "latest = v8.4.4 per the API on 2026-12-16; update when vite releases"
 }

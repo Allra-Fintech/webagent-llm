@@ -9,6 +9,36 @@
   "record_type": "release",
   "expected": [
     {
+      "tag": "plugin-legacy@8.2.7",
+      "title": "plugin-legacy@8.2.7",
+      "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.7"
+    },
+    {
+      "tag": "plugin-legacy@7.2.2",
+      "title": "plugin-legacy@7.2.2",
+      "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%407.2.2"
+    },
+    {
+      "tag": "plugin-legacy@6.1.2",
+      "title": "plugin-legacy@6.1.2",
+      "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%406.1.2"
+    },
+    {
+      "tag": "v8.4.5",
+      "title": "v8.4.5",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.5"
+    },
+    {
+      "tag": "plugin-legacy@8.2.6",
+      "title": "plugin-legacy@8.2.6",
+      "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.6"
+    },
+    {
+      "tag": "create-vite@9.4.2",
+      "title": "create-vite@9.4.2",
+      "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.2"
+    },
+    {
       "tag": "v8.4.4",
       "title": "v8.4.4",
       "url": "https://github.com/vitejs/vite/releases/tag/v8.4.4"
@@ -27,36 +57,6 @@
       "tag": "plugin-legacy@8.2.5",
       "title": "plugin-legacy@8.2.5",
       "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.5"
-    },
-    {
-      "tag": "v8.4.2",
-      "title": "v8.4.2",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2"
-    },
-    {
-      "tag": "v8.4.1",
-      "title": "v8.4.1",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.1"
-    },
-    {
-      "tag": "v8.4.0",
-      "title": "v8.4.0",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.0"
-    },
-    {
-      "tag": "create-vite@9.4.0",
-      "title": "create-vite@9.4.0",
-      "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.0"
-    },
-    {
-      "tag": "v8.4.0-beta.2",
-      "title": "v8.4.0-beta.2",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.0-beta.2"
-    },
-    {
-      "tag": "v8.4.0-beta.1",
-      "title": "v8.4.0-beta.1",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.0-beta.1"
     }
   ],
   "note": "first page of releases as of 2026-12-15 (volatile: regenerate when vitejs/vite publishes a release)"
