@@ -130,16 +130,21 @@ asking the user to sign in and ask again. Never type into a sign-in form.
 _ANSWER_URL = re.compile(r"https?://[^\s)\]>,;\"']+")
 
 
+def _trim_url(url):
+    """Without a trailing slash or the punctuation of the sentence around it ("https://github.com/o/r: About")."""
+    return url.rstrip("/.:")
+
+
 def page_urls(observation):
     """URLs shown in an outline view (element lines) and the view's own URL (a commit page opened by a
     short SHA links itself nowhere)."""
-    own = {observation["url"].rstrip("/.")} if observation.get("url") else set()
-    return {u.rstrip("/.") for u in _ANSWER_URL.findall(observation["text"])} | own
+    own = {_trim_url(observation["url"])} if observation.get("url") else set()
+    return {_trim_url(u) for u in _ANSWER_URL.findall(observation["text"])} | own
 
 
 def check_answer_urls(answer, seen):
     """Every URL in an answer must have been on a page the agent saw (``seen``: page_urls so far)."""
-    unseen = [u for u in _ANSWER_URL.findall(answer or "") if u.rstrip("/.") not in seen]
+    unseen = [u for u in _ANSWER_URL.findall(answer or "") if _trim_url(u) not in seen]
     if unseen:
         raise ValueError(f"answer links a URL not seen on any page: {unseen[0]}")
 

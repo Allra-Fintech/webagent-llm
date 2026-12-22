@@ -4,7 +4,7 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 from .contracts import check_answer_urls, check_note, describe_action, messages, page_urls, require_progress, resolve_records, to_page, validate_action
-from .outline import render, rules_hash
+from .outline import render, rules_hash, start_window
 from .schemas import DEFAULT, schema
 
 
@@ -37,6 +37,8 @@ def run(browser, policy, task, domains, max_steps=30, group="unknown", record_ty
             if snapshot.get("blocked"):
                 status = "blocked"
                 break
+            if not steps and not getattr(policy, "page_ids", False):  # recorded plans scroll by themselves
+                window = start_window(snapshot, task)
             observation = render(snapshot, window)
             window = observation["window"]
             seen |= page_urls(observation)

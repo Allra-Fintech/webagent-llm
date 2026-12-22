@@ -22,6 +22,9 @@ Summarise sessions with `python scripts/review_interactive.py`.
 import argparse
 import json
 import queue
+import shutil
+import sys
+import textwrap
 import threading
 import time
 from datetime import datetime
@@ -38,6 +41,64 @@ try:
     import readline  # noqa: F401  (line editing and history for input())
 except ImportError:
     pass
+try:
+    import termios
+except ImportError:  # Windows: keys typed early are not discarded
+    termios = None
+
+
+def drop_typed_keys():
+    """Discard keys typed before a prompt shows: an Enter pressed while the model was thinking would
+    otherwise run its next action unseen."""
+    if termios and sys.stdin.isatty():
+        termios.tcflush(sys.stdin, termios.TCIFLUSH)
+
+
+class NoEcho:
+    """Keys typed while waiting for the model are not echoed (and are dropped at the next prompt).
+    Ctrl-C still works."""
+
+    def __enter__(self):
+        self.saved = None
+        if termios and sys.stdin.isatty():
+            self.saved = termios.tcgetattr(sys.stdin)
+            quiet = termios.tcgetattr(sys.stdin)
+            quiet[3] &= ~(termios.ECHO | termios.ICANON)
+            termios.tcsetattr(sys.stdin, termios.TCSANOW, quiet)
+        return self
+
+    def __exit__(self, *exc):
+        if self.saved is not None:
+            termios.tcsetattr(sys.stdin, termios.TCSANOW, self.saved)
+        drop_typed_keys()
+
+
+class Waiting:
+    """A spinner with the elapsed seconds while the server is answering; the line is erased afterwards.
+    Nothing is printed when the output is not a terminal."""
+
+    def __init__(self, label):
+        self.label, self.done = label, threading.Event()
+        self.thread = threading.Thread(target=self._spin, daemon=True)
+
+    def _spin(self):
+        started, frame = time.monotonic(), 0
+        while not self.done.is_set():
+            mark = "⠋⠙⠹⠸⠼⠴⠦⠧⠇⠏"[frame % 10]
+            print(f"\r\033[K  {mark} {self.label} {time.monotonic() - started:.1f}s", end="", flush=True)
+            frame += 1
+            self.done.wait(0.1)
+        print("\r\033[K", end="", flush=True)
+
+    def __enter__(self):
+        if sys.stdout.isatty():
+            self.thread.start()
+        return self
+
+    def __exit__(self, *exc):
+        self.done.set()
+        if self.thread.ident:
+            self.thread.join()
 
 
 class Console:
@@ -50,6 +111,7 @@ class Console:
 
     def __init__(self):
         self.page, self.lines, self.wanted, self.pending = None, queue.Queue(), threading.Event(), False
+        self.prompt = ""
         threading.Thread(target=self._read, daemon=True).start()
 
     def _read(self):
@@ -57,14 +119,16 @@ class Console:
             self.wanted.wait()
             self.wanted.clear()
             try:
-                self.lines.put(input())
+                self.lines.put(input(self.prompt))  # readline must know the prompt, or backspace erases it
             except BaseException as exc:  # EOFError: hand it to the caller
                 self.lines.put(exc)
 
     def __call__(self, prompt=""):
-        print(prompt, end="", flush=True)
-        if not self.pending:
-            self.pending = True
+        if self.pending:  # a read left over from Ctrl-C is already showing its own prompt
+            print(prompt, end="", flush=True)
+        else:
+            drop_typed_keys()
+            self.prompt, self.pending = prompt, True
             self.wanted.set()
         while True:
             try:
@@ -80,6 +144,36 @@ class Console:
 
 
 ask = Console()
+
+
+def wrap(text, indent):
+    """Long text over several lines at the terminal's width, every line indented."""
+    width = max(40, shutil.get_terminal_size((100, 24)).columns - 1)
+    lines = []
+    for part in str(text).splitlines() or [""]:
+        lines += textwrap.wrap(part, width, initial_indent=indent, subsequent_indent=indent,
+                               break_long_words=True, break_on_hyphens=False) or [indent]
+    return "\n".join(lines)
+
+
+def show_action(label, action):
+    """One field per line; a long answer or record list wraps instead of running off one line."""
+    if not isinstance(action, dict):
+        print(f"  {label}:", action)
+        return
+    print(f"  {label}: {action.get('type')}")
+    for key, value in action.items():
+        if key == "type":
+            continue
+        if key == "records" and isinstance(value, list):
+            print(f"    records ({len(value)}):")
+            for record in value:
+                print(wrap(json.dumps(record, ensure_ascii=False), "      "))
+        elif isinstance(value, str) and len(value) > 60:
+            print(f"    {key}:")
+            print(wrap(value, "      "))
+        else:
+            print(f"    {key}: {json.dumps(value, ensure_ascii=False)}")
 
 
 class SessionLog:
@@ -113,7 +207,8 @@ class StepPolicy:
         entry = {"run": self.run_id, "step": self.step, "url": obs["url"], "window": obs["window"],
                  "windows": obs["windows"], "collected": len(self.records), "messages": messages}
         try:
-            model_action = self.inner.predict(messages)
+            with NoEcho(), Waiting("waiting for the model…"):
+                model_action = self.inner.predict(messages)
         except Exception as exc:
             entry.update(self._reply(started), error=f"{type(exc).__name__}: {exc}", decision="model_error")
             self._keep(entry)
@@ -121,7 +216,7 @@ class StepPolicy:
         entry.update(self._reply(started), model_action=model_action)
         print(f"\n[step {self.step}] {obs['url']}  window {obs['window'] + 1}/{obs['windows']}  "
               f"collected {len(self.records)}  ({entry['seconds']:.1f}s)")
-        print("  model:", json.dumps(model_action, ensure_ascii=False))
+        show_action("model", model_action)
         action, decision = model_action, "run" if self.step_mode else "auto"
         try:
             while self.step_mode:
@@ -138,7 +233,7 @@ class StepPolicy:
                 elif choice == "e":
                     try:
                         action, decision = json.loads(ask("  action JSON> ")), "edit"
-                        print("  using:", json.dumps(action, ensure_ascii=False))
+                        show_action("using", action)
                     except json.JSONDecodeError as exc:
                         print("  not JSON:", exc)
         except KeyboardInterrupt:
@@ -181,10 +276,13 @@ def finish_run(episode, policy, instruction, record_type, args, output, log, bro
     path = output / f"{datetime.now():%Y%m%d-%H%M%S}.json"
     print(f"\n== {episode['status']}" + (f"  error: {episode['error']}" if episode["error"] else ""))
     if episode.get("answer"):
-        print("   answer:", episode["answer"])
+        print("   answer:")
+        print(wrap(episode["answer"], "     "))
     for record in episode["records"]:
         extra = {k: v for k, v in record.items() if k not in ("url", "evidence", "source_url")}
-        print("  ", record["url"], json.dumps(extra, ensure_ascii=False))
+        print("  ", record["url"])
+        if extra:
+            print(wrap(json.dumps(extra, ensure_ascii=False), "     "))
     print(f"   {len(episode['records'])} records, {len(episode['steps'])} steps -> {path}")
     episode["trace"], episode["review"] = policy.trace, ask_verdict()
     save_episode(episode, path)
@@ -223,7 +321,7 @@ def main():
         while True:
             try:
                 line = ask(f"\ninstruction ({record_type or 'repository'}, "
-                             f"{'step' if step_mode else 'auto'})> ").strip()
+                             f"{'step' if step_mode else 'auto'}, :q to quit)> ").strip()
             except (EOFError, KeyboardInterrupt):
                 print()
                 break

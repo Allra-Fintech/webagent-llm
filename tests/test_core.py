@@ -4,11 +4,11 @@ import tempfile
 import unittest
 from pathlib import Path
 from webagent.agent import run
-from webagent.contracts import allowed_url, resolve_records, validate_action
+from webagent.contracts import allowed_url, check_answer_urls, page_urls, resolve_records, validate_action
 from webagent.data import build, held_out
 from webagent.demo import demo, EXTRACT, FixtureBrowser, RECORD
 from webagent.evaluation import score_records, offline
-from webagent.outline import elements, render, rules_for, rules_hash
+from webagent.outline import elements, render, rules_for, rules_hash, start_window
 from webagent.policy import ScriptPolicy
 from webagent.training import encode_example
 
@@ -294,10 +294,57 @@ class PinnedTests(unittest.TestCase):
                                     '[e7] link "Actions" https://github.com/o/r/actions'])
         self.assertEqual(text[3], '[e9] link "Checks (2)" https://github.com/o/r/pull/1/checks')
 
+    def test_dashboard_menu_and_repositories_are_pinned(self):
+        aria = """- navigation "Site navigation" [ref=e1]:
+  - link "Feed" [ref=e2]:
+    - /url: /feed
+- list "Top repositories" [ref=e3]:
+""" + "".join(f"""  - listitem [ref=e{n}0]:
+    - link "o/r{n}" [ref=e{n}1]:
+      - /url: /o/r{n}
+""" for n in (1, 2, 3)) + """- main [ref=e4]:
+  - heading "Dashboard" [ref=e5]"""
+        text = render({"url": "https://github.com/", "aria": aria})["text"].splitlines()
+        self.assertEqual(text, ["# Site navigation navigation", '[e2] link "Feed" https://github.com/feed',
+                                "# Top repositories list", '[e11] link "o/r1" https://github.com/o/r1',
+                                '[e21] link "o/r2" https://github.com/o/r2', '[e31] link "o/r3" https://github.com/o/r3',
+                                "# Dashboard"])
+
     def test_not_pinned_twice_or_off_site(self):
         inside = self.ARIA.replace("- banner [ref=e1]:\n  - navigation", "- main [ref=e1]:\n  - navigation")
         self.assertEqual(render({"url": "https://github.com/o/r", "aria": inside})["text"].count('"Actions"'), 1)
         self.assertNotIn("Repository navigation", render({"url": "https://example.com/", "aria": self.ARIA})["text"])
+
+
+class StartWindowTests(unittest.TestCase):
+    SNAPSHOT = {"url": "https://github.com/o", "aria": "- main [ref=e1]:\n" + "".join(
+        f"""  - link "{name}" [ref=e{n}]:
+    - /url: {url}
+  - text: {"x" * 6000}
+""" for n, (name, url) in enumerate([("o/top-one", "/o/top-one"), ("o/deep-one", "/o/deep-one"), ("click", "/o/click"),
+                                    ("Fix the parser for tabs", "/o/r/pull/7")], 2))}
+
+    def window_of(self, text):
+        return next(w for w in range(9) if text in render(self.SNAPSHOT, w)["text"])
+
+    def test_starts_where_the_named_link_is(self):
+        for task, link in [("in deep-one repo, give me 3 recent commits", "o/deep-one"), ("open the click repo", '"click"'),
+                           ('open the PR "Fix the parser"', "Fix the parser"), ("open fix the parser for tabs", "Fix the parser")]:
+            self.assertEqual(start_window(self.SNAPSHOT, task), self.window_of(link), task)
+            self.assertGreater(start_window(self.SNAPSHOT, task), 0, task)
+
+    def test_starts_at_the_top_otherwise(self):
+        for task in ("click the first link", "open the top-one repo", "open deep-one-more", "find x/deep-one", 'open "Nothing here"',
+                     'issues labeled "parser"'):
+            self.assertEqual(start_window(self.SNAPSHOT, task), 0, task)
+
+
+class AnswerUrlTests(unittest.TestCase):
+    def test_colon_after_a_url_is_punctuation(self):
+        seen = page_urls({"url": "https://github.com/dashboard", "text": ""})
+        check_answer_urls("https://github.com/dashboard: Dashboard", seen)
+        with self.assertRaises(ValueError):
+            check_answer_urls("https://github.com/other: Other", seen)
 
 
 class SignInTests(unittest.TestCase):

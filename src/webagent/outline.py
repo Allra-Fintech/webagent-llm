@@ -12,7 +12,7 @@ from functools import lru_cache
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
-VERSION = 8  # bump whenever rendering changes what the model sees
+VERSION = 9  # bump whenever rendering changes what the model sees
 INTERACTIVE = {"link", "button", "textbox", "searchbox", "combobox", "checkbox", "radio",
                "switch", "tab", "menuitem", "option", "spinbutton", "slider"}
 FILLABLE = {"textbox", "searchbox", "combobox", "spinbutton"}
@@ -284,7 +284,7 @@ def pinned_lines(snapshot, url, rules):
         if not node or (scope and _contains(scope, node)):
             continue
         entries = []
-        _lines(node, rules, url, entries)
+        _lines(node, rules, url, entries, in_nav=True)  # a pinned list is a menu, not numbered records
         lines = [line for _, line in _merge(entries)]
         if lines:
             out += [f"# {name} {role}"] + lines
@@ -324,6 +324,43 @@ def elements(observation):
                           "url": url[1] if url else None,
                           "line": m.group(0)[m.group(0).index("] ") + 2:]}
     return found
+
+
+_QUOTED = re.compile(r'"([^"]{4,})"|“([^”]{4,})”')
+_RECORD_URL = re.compile(r"^https://github\.com/[\w.-]+/([\w.-]+)(/(?:pull|issues|commit)/\w+)?/?$")
+
+
+def _names_link(task, quoted, element):
+    """Whether the instruction names this repository, pull request, issue or commit link."""
+    match = _RECORD_URL.match(element["url"] or "") if element["role"] == "link" else None
+    if not match:
+        return False
+    name = " ".join(element["name"].lower().split())
+    if match[2]:
+        # A quoted single word is often a label or a search term: it has to be the whole name.
+        return any(q == name or (" " in q and q in name) for q in quoted) or (len(name.split()) >= 3 and name in task)
+    repo = re.escape(match[1].lower())
+    if not re.search(rf"(?<![\w./-]){repo}(?![\w/-])", task):
+        return False
+    # "click" or "history" is also a plain word: then only "click repo" / "repository click" names it.
+    return bool(re.search(r"[-_]", match[1]) or re.search(rf"(?<![\w./-]){repo} repo|repo(?:sitory)? {repo}(?![\w/-])", task))
+
+
+def start_window(snapshot, task):
+    """Window to show first: the one with a link the instruction names, when the top window has none.
+
+    The model clicks a named link it sees, but searched GitHub instead of scrolling when the link was
+    further down the open page (v31: 1 of 18)."""
+    task = " ".join(task.lower().split())
+    quoted = [" ".join((a or b).split()) for a, b in _QUOTED.findall(task)]
+    window, windows = 0, 1
+    while window < windows:
+        observation = render(snapshot, window)
+        windows = observation["windows"]
+        if any(_names_link(task, quoted, e) for e in elements(observation).values()):
+            return window
+        window += 1
+    return 0
 
 
 def item_pieces(observation, ref):
