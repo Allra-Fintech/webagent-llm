@@ -1,0 +1,13 @@
+{
+  "instruction": "give me all commits of this pull request",
+  "start_url": "https://github.com/pydantic/pydantic-ai/pull/19719",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_answer": [
+    "2 commits",
+    "https://github.com/pydantic/pydantic-ai/pull/19719/commits/bb7dc07983a03ab7f3d1dbcb9d46ef7ea729b7f1",
+    "https://github.com/pydantic/pydantic-ai/pull/19719/commits/c6d06c7039de06d54b0feb9b1ce9336a10b2c200"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"Drop support for Python\".",
+  "start_url": "https://github.com/fastapi/typer/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_url": "https://github\\.com/fastapi/typer/commit/9d9e0b33726d45fdaa914aa596595aa077ac468b"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"added standalone sql tests for durable-sqlite\"",
+  "start_url": "https://github.com/drizzle-team/waddler/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_url": "https://github\\.com/drizzle\\-team/waddler/commit/ead27b310169e779a41a974b16a4595ca265d67c"
+}

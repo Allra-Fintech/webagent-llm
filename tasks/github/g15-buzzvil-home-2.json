@@ -1,0 +1,9 @@
+{
+  "instruction": "Go to the GitHub home page.",
+  "start_url": "https://github.com/Buzzvil/buzz-max-n-ios-sdk/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_url": "https://github\\.com/?"
+}

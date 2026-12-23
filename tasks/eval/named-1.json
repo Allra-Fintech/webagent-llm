@@ -1,0 +1,10 @@
+{
+  "purpose": "g15 named: click an item of the open page named by part of its title",
+  "instruction": "open the commit \"generate markdown docs from jsdocs\"",
+  "start_url": "https://github.com/remix-run/react-router/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/remix\\-run/react\\-router/commit/95d255f751f2cdff8630b6b0ee70a9bb90873e61"
+}

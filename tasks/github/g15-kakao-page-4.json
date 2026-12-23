@@ -1,0 +1,12 @@
+{
+  "instruction": "describe the current page",
+  "start_url": "https://github.com/kakao/kakao_flutter_sdk/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "kakao/kakao_flutter_sdk",
+    "issue"
+  ]
+}

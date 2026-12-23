@@ -1,0 +1,14 @@
+{
+  "instruction": "What commits are in this PR?",
+  "start_url": "https://github.com/withastro/astro/pull/19149",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_answer": [
+    "3 commits",
+    "https://github.com/withastro/astro/pull/19149/commits/bbe8ae46034c7b6ccc8e280e91c05f4e5c0a4096",
+    "https://github.com/withastro/astro/pull/19149/commits/ecc79f5196868877cf2a0755f09e73c5e3011183",
+    "https://github.com/withastro/astro/pull/19149/commits/f49c8e32c5cc7eb382f81d7cb54354a5a49209d1"
+  ]
+}

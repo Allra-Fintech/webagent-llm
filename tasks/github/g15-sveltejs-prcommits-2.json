@@ -1,0 +1,14 @@
+{
+  "instruction": "show me the commits in this PR",
+  "start_url": "https://github.com/sveltejs/svelte-preprocess/pull/692",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "3 commits",
+    "https://github.com/sveltejs/svelte-preprocess/pull/692/commits/8a02f51c24d373957a130b9dcb1094a124fc5db2",
+    "https://github.com/sveltejs/svelte-preprocess/pull/692/commits/5af0c69c17e36e9348245f014c3c113ef9ad65fb",
+    "https://github.com/sveltejs/svelte-preprocess/pull/692/commits/d703c2c84f6ebc92e8d7af3d8167e6479e5170d7"
+  ]
+}

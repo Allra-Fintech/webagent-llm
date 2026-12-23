@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about Bump mui-public flake-fix.",
+  "start_url": "https://github.com/mui/material-ui/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_url": "https://github\\.com/mui/material\\-ui/commit/0c4b622e967918ed5a78cc2c8c721661be977639"
+}

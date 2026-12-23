@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the issue \"Intl.Locale don't apply CLDR locale\".",
+  "start_url": "https://github.com/oven-sh/bun/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_url": "https://github\\.com/oven\\-sh/bun/issues/51539"
+}

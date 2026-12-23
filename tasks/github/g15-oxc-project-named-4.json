@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about union constituents by discriminants.",
+  "start_url": "https://github.com/oxc-project/tsgolint/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/oxc\\-project/tsgolint/pull/1572"
+}

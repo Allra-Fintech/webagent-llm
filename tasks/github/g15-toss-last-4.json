@@ -1,0 +1,13 @@
+{
+  "instruction": "what changed in the last commit?",
+  "start_url": "https://github.com/toss/es-toolkit/pull/2285/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_answer": [
+    "e62fb7a",
+    "test: update the cloneDeep bundle size snapshot",
+    "https://github.com/toss/es-toolkit/pull/2285/commits/e62fb7af039fd4fefb9e99fbb648c5a7e54ae124"
+  ]
+}

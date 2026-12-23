@@ -1,0 +1,13 @@
+{
+  "instruction": "what changed in the last commit?",
+  "start_url": "https://github.com/drizzle-team/brocli/pull/8/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_answer": [
+    "7c58e88",
+    "docs(readme): improve optionTypeText API description",
+    "https://github.com/drizzle-team/brocli/pull/8/commits/7c58e88916fbb885c0b35d12d9e5b4cef7ddd412"
+  ]
+}

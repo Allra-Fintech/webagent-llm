@@ -1,0 +1,12 @@
+{
+  "instruction": "describe the current page",
+  "start_url": "https://github.com/pydantic/logfire-rust/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_answer": [
+    "pydantic/logfire-rust",
+    "issue"
+  ]
+}

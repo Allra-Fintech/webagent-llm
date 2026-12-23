@@ -1,0 +1,13 @@
+{
+  "instruction": "what was the newest commit?",
+  "start_url": "https://github.com/oxc-project/tsgolint/pull/1634/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_answer": [
+    "a45864c",
+    "fix(prefer-optional-chain): keep comments between `&&` operands without breaking `return`",
+    "https://github.com/oxc-project/tsgolint/pull/1634/commits/a45864cd1fce5d96bae5d0670b95226d1e6f6fa0"
+  ]
+}

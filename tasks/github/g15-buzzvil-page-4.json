@@ -1,0 +1,13 @@
+{
+  "instruction": "what's current page about?",
+  "start_url": "https://github.com/Buzzvil/RxSwift/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_answer": [
+    "Buzzvil/RxSwift",
+    "main",
+    "https://github.com/Buzzvil/RxSwift/commit/"
+  ]
+}

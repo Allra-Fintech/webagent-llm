@@ -1,0 +1,12 @@
+{
+  "instruction": "describe the current page",
+  "start_url": "https://github.com/nuxt/ui/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_answer": [
+    "nuxt/ui",
+    "issue"
+  ]
+}

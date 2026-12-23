@@ -1,0 +1,13 @@
+{
+  "instruction": "what's current page about?",
+  "start_url": "https://github.com/biomejs/resources/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_answer": [
+    "biomejs/resources",
+    "main",
+    "https://github.com/biomejs/resources/commit/"
+  ]
+}

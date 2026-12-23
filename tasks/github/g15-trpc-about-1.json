@@ -1,0 +1,12 @@
+{
+  "instruction": "check the examples-next-prisma-starter repo and tell me what it is",
+  "start_url": "https://github.com/orgs/trpc/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_answer": [
+    "🚀 tRPC starter repo with E2E-testing",
+    "https://github.com/trpc/examples-next-prisma-starter"
+  ]
+}

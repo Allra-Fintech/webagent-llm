@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the issue \"Getting started isn't so easy\".",
+  "start_url": "https://github.com/biomejs/gritql/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/biomejs/gritql/issues/662"
+}

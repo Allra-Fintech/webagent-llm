@@ -1,0 +1,13 @@
+{
+  "instruction": "What commits are in this PR?",
+  "start_url": "https://github.com/oxc-project/tsgolint/pull/1635",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_answer": [
+    "2 commits",
+    "https://github.com/oxc-project/tsgolint/pull/1635/commits/ebd09fe001a3f1fa1185d46388d0e0f27b1f63a4",
+    "https://github.com/oxc-project/tsgolint/pull/1635/commits/e07c548785b1819e959e0004baa62c8098ffa88b"
+  ]
+}

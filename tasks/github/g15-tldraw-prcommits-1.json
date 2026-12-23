@@ -1,0 +1,14 @@
+{
+  "instruction": "get the commits in the current PR",
+  "start_url": "https://github.com/tldraw/make-real-starter/pull/26",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_answer": [
+    "3 commits",
+    "https://github.com/tldraw/make-real-starter/pull/26/commits/5343de40bd561a3954f45f76219a0bf79e3d8353",
+    "https://github.com/tldraw/make-real-starter/pull/26/commits/03fdfb63073e5a8af0d61f4b72c22fdd6faaf78c",
+    "https://github.com/tldraw/make-real-starter/pull/26/commits/abbbeed9d9f3c1180ccdfba5cef6c0f636d76d39"
+  ]
+}

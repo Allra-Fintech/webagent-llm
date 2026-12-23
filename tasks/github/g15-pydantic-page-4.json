@@ -1,0 +1,12 @@
+{
+  "instruction": "what's current page about?",
+  "start_url": "https://github.com/pydantic/logfire-rust/pull/167",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_answer": [
+    "Support the OTLP certificate environment variables for TLS exports",
+    "https://github.com/pydantic/logfire-rust/pull/167"
+  ]
+}

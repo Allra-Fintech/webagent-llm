@@ -1,0 +1,9 @@
+{
+  "instruction": "Go back to github.com.",
+  "start_url": "https://github.com/tldraw/signia/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/?"
+}

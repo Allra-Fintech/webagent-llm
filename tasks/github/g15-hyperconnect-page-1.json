@@ -1,0 +1,12 @@
+{
+  "instruction": "Tell me about this page.",
+  "start_url": "https://github.com/hyperconnect/MMNet/issues/15",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_answer": [
+    "The inference script for an image",
+    "https://github.com/hyperconnect/MMNet/issues/15"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "what changed in the last commit?",
+  "start_url": "https://github.com/toss/frontend-fundamentals/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_commit": {
+    "repo": "toss/frontend-fundamentals",
+    "sha": "161d3d6a0d6d372eacd75036de567511643f6265"
+  }
+}

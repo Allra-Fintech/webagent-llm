@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the main page of this repository.",
+  "start_url": "https://github.com/charmbracelet/bubbletea/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/charmbracelet/bubbletea"
+}

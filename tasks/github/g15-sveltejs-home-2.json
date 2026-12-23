@@ -1,0 +1,9 @@
+{
+  "instruction": "Go back to github.com.",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/?"
+}

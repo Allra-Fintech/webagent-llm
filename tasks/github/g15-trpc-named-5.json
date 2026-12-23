@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"remove versions from private workspaces\".",
+  "start_url": "https://github.com/trpc/examples-next-minimal-starter/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_url": "https://github\\.com/trpc/examples\\-next\\-minimal\\-starter/commit/d04e675a16d3065bc9580fc49358d3938bbfc346"
+}

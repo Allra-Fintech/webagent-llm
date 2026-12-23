@@ -1,0 +1,9 @@
+{
+  "instruction": "return to the home page",
+  "start_url": "https://github.com/tldraw/image-pipeline-template/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/?"
+}

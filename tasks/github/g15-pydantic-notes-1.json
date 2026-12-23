@@ -1,0 +1,11 @@
+{
+  "instruction": "Give me the latest release notes of pydantic/ollama-action.",
+  "start_url": "https://github.com/pydantic/ollama-action",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_release_notes": {
+    "repo": "pydantic/ollama-action"
+  }
+}

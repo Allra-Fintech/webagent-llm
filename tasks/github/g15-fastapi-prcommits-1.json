@@ -1,0 +1,13 @@
+{
+  "instruction": "show me the commits in this PR",
+  "start_url": "https://github.com/fastapi/asyncer/pull/691",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_answer": [
+    "2 commits",
+    "https://github.com/fastapi/asyncer/pull/691/commits/453fc2e171b8a763aae63e7476dff24231410353",
+    "https://github.com/fastapi/asyncer/pull/691/commits/bba74bc91e9bbf19fc7079caf25bc083643ad5ba"
+  ]
+}

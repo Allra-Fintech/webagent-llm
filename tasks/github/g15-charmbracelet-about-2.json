@@ -1,0 +1,12 @@
+{
+  "instruction": "What is crush for?",
+  "start_url": "https://github.com/orgs/charmbracelet/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_answer": [
+    "Glamourous agentic coding for all 💘",
+    "https://github.com/charmbracelet/crush"
+  ]
+}

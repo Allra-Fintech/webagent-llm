@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"plugin update instructions\".",
+  "start_url": "https://github.com/pydantic/claude-code-logfire-plugin/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_url": "https://github\\.com/pydantic/claude\\-code\\-logfire\\-plugin/commit/9b814a4be80806b9095af7c866c1e8981d9ae33d"
+}

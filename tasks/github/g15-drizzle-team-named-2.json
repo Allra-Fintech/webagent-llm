@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"Merge pull request #5087 from drizzle-team/main-workflows\".",
+  "start_url": "https://github.com/drizzle-team/drizzle-orm/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_url": "https://github\\.com/drizzle\\-team/drizzle\\-orm/commit/45a1ffbcbfdd96772d0aba7d9e43744db2dce471"
+}

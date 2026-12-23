@@ -1,0 +1,12 @@
+{
+  "instruction": "what's this page",
+  "start_url": "https://github.com/banksalad/awesome-banksalad/issues/2",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_answer": [
+    "do things that don't scale의 한글 번역글을 함께 올려주시길 요청드립니다.",
+    "https://github.com/banksalad/awesome-banksalad/issues/2"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "open the issue \"scrolling and wrapping because pager\"",
+  "start_url": "https://github.com/charmbracelet/glow/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/charmbracelet/glow/issues/1089"
+}

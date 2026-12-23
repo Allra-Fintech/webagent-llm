@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the Improve error related end-user PR",
+  "start_url": "https://github.com/jazzband/django-configurations/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/jazzband/django\\-configurations/pull/333"
+}

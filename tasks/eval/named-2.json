@@ -1,0 +1,10 @@
+{
+  "purpose": "g15 named: click an item of the open page named by part of its title",
+  "instruction": "Take me to the pull request \"dependencies on lock\".",
+  "start_url": "https://github.com/python-poetry/poetry/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/python\\-poetry/poetry/pull/11366"
+}

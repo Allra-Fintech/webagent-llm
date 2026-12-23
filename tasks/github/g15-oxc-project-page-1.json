@@ -1,0 +1,12 @@
+{
+  "instruction": "What is this page about?",
+  "start_url": "https://github.com/oxc-project/tsrs/pull/1466",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_answer": [
+    "fix(lint): use flow types for optional chain receivers in no-unnecessary-condition",
+    "https://github.com/oxc-project/tsrs/pull/1466"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Tell me about this page.",
+  "start_url": "https://github.com/toss/overlay-kit/issues/178",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_answer": [
+    "Explicitly throw an error when overlay-kit cannot be used",
+    "https://github.com/toss/overlay-kit/issues/178"
+  ]
+}

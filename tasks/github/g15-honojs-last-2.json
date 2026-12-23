@@ -1,0 +1,13 @@
+{
+  "instruction": "what does the last commit do",
+  "start_url": "https://github.com/honojs/vscode/pull/11/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_answer": [
+    "5072c0a",
+    "refactor: run `bun run format:fix && bun run lint:fix`",
+    "https://github.com/honojs/vscode/pull/11/commits/5072c0abcf8cba36ac8b81f48831fc955190ea32"
+  ]
+}

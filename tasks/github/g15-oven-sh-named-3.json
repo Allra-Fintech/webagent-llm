@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"Merge pull request\".",
+  "start_url": "https://github.com/oven-sh/bun-ecosystem-ci/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_url": "https://github\\.com/oven\\-sh/bun\\-ecosystem\\-ci/commit/1b166984e8206f910ae8022c4cc45c3397d3bc76"
+}

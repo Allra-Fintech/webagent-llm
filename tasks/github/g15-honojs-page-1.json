@@ -1,0 +1,12 @@
+{
+  "instruction": "what am I looking at?",
+  "start_url": "https://github.com/honojs/honox-website",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_answer": [
+    "WIP",
+    "https://github.com/honojs/honox-website"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "back to home",
+  "start_url": "https://github.com/woowabros/ramo-harness/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_url": "https://github\\.com/?"
+}

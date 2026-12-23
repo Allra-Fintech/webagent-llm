@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the issue about don't works as expected.",
+  "start_url": "https://github.com/sveltejs/svelte-preprocess/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/svelte\\-preprocess/issues/661"
+}

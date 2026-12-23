@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the issue \"Render lines between table rows\".",
+  "start_url": "https://github.com/charmbracelet/glow/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/charmbracelet/glow/issues/1044"
+}

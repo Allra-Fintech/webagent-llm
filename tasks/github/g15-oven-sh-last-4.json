@@ -1,0 +1,13 @@
+{
+  "instruction": "what does the last commit do",
+  "start_url": "https://github.com/oven-sh/bun/pull/51647/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_answer": [
+    "4676400",
+    "fmt: leave comparisons with `infer[0]` or `infer!` as they are",
+    "https://github.com/oven-sh/bun/pull/51647/commits/4676400b1bb5de6b7696425989aad6af8f36cba5"
+  ]
+}

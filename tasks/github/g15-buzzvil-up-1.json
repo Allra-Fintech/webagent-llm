@@ -1,0 +1,9 @@
+{
+  "instruction": "return to the repository",
+  "start_url": "https://github.com/Buzzvil/RxSwift/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_url": "https://github\\.com/Buzzvil/RxSwift"
+}

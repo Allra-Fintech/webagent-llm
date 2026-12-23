@@ -1,0 +1,13 @@
+{
+  "instruction": "what's current page about?",
+  "start_url": "https://github.com/mui/mui-x/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_answer": [
+    "mui/mui-x",
+    "master",
+    "https://github.com/mui/mui-x/commit/"
+  ]
+}

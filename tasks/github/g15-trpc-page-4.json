@@ -1,0 +1,12 @@
+{
+  "instruction": "what's this page",
+  "start_url": "https://github.com/trpc/trpc/issues/8363",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_answer": [
+    "bug(tanstack-react-query): subscriptionOptions({ enabled: undefined }) disables the subscription",
+    "https://github.com/trpc/trpc/issues/8363"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about Always on Kotlin.",
+  "start_url": "https://github.com/banksalad/styleguide/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_url": "https://github\\.com/banksalad/styleguide/commit/beb5e9eacf8be70e6c592a9229dabac017f66f2f"
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "show me the commits in this PR",
+  "start_url": "https://github.com/banksalad/awesome-banksalad/pull/6",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_answer": [
+    "2 commits",
+    "https://github.com/banksalad/awesome-banksalad/pull/6/commits/24b5946bae840ba0440527c99abd1458acde6661",
+    "https://github.com/banksalad/awesome-banksalad/pull/6/commits/4e70f6cf676a10bfec318cfe47cce6754472c4ae"
+  ]
+}

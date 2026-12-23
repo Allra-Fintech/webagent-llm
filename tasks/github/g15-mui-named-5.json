@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the CSS/emotion/CSS modules to work issue",
+  "start_url": "https://github.com/mui/tech-challenge-react/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_url": "https://github\\.com/mui/tech\\-challenge\\-react/issues/32"
+}

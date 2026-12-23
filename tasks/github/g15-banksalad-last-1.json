@@ -1,0 +1,13 @@
+{
+  "instruction": "Explain the most recent commit.",
+  "start_url": "https://github.com/banksalad/docker-python/pull/1/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_answer": [
+    "5152243",
+    "Be independent from centos",
+    "https://github.com/banksalad/docker-python/pull/1/commits/5152243416ab63972e8e3683172b16df7d2090a7"
+  ]
+}

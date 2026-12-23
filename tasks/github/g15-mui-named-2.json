@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"Improve candidate submissions\".",
+  "start_url": "https://github.com/mui/tech-challenge-full-stack/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_url": "https://github\\.com/mui/tech\\-challenge\\-full\\-stack/commit/0628a9ad4242380a86ac598539579785ce889f46"
+}

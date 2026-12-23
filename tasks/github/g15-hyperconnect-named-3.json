@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"Large file included\"",
+  "start_url": "https://github.com/hyperconnect/pypipeline-tutorial/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_url": "https://github\\.com/hyperconnect/pypipeline\\-tutorial/commit/3e29e7d4c90b7d0ff17f0ffbc0b0a149c890ea29"
+}

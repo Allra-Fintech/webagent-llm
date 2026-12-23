@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the Swift Package Manager issue",
+  "start_url": "https://github.com/kakao/kakao_flutter_sdk/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github\\.com/kakao/kakao_flutter_sdk/issues/215"
+}

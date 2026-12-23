@@ -1,0 +1,9 @@
+{
+  "instruction": "return to the repository",
+  "start_url": "https://github.com/trpc/examples-next-minimal-starter/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_url": "https://github\\.com/trpc/examples\\-next\\-minimal\\-starter"
+}

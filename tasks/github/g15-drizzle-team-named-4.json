@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the should be using flyctl auth login issue",
+  "start_url": "https://github.com/drizzle-team/drizzle-flyio-litefs/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_url": "https://github\\.com/drizzle\\-team/drizzle\\-flyio\\-litefs/issues/1"
+}

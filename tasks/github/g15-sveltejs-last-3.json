@@ -1,0 +1,13 @@
+{
+  "instruction": "what was the newest commit?",
+  "start_url": "https://github.com/sveltejs/svelte-preprocess/pull/692/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "d703c2c",
+    "Match :global in parsed selectors and keep native wrapping blocks in mixed styles",
+    "https://github.com/sveltejs/svelte-preprocess/pull/692/commits/d703c2c84f6ebc92e8d7af3d8167e6479e5170d7"
+  ]
+}

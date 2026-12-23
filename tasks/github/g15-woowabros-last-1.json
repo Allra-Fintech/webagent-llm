@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain the most recent commit.",
+  "start_url": "https://github.com/woowabros/tomcat-jdbc-pool-sql-caller-info-comment/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_commit": {
+    "repo": "woowabros/tomcat-jdbc-pool-sql-caller-info-comment",
+    "sha": "08d17e58df162713c1b900a42d13f399ef483b9f"
+  }
+}

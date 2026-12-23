@@ -1,0 +1,14 @@
+{
+  "instruction": "extract the commits in the PR",
+  "start_url": "https://github.com/pydantic/monty/pull/1720",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_answer": [
+    "3 commits",
+    "https://github.com/pydantic/monty/pull/1720/commits/879ae5716d82739a39b4bcc6c0c1e32a59fc1e16",
+    "https://github.com/pydantic/monty/pull/1720/commits/59d3913a052f35c2518b68f693455969915b1e3d",
+    "https://github.com/pydantic/monty/pull/1720/commits/99894f770e7e3df50fe595c0eb11d46106303f01"
+  ]
+}

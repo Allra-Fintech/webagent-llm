@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"room against the visible\"",
+  "start_url": "https://github.com/nuxt/ui/commits/v4/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/nuxt/ui/commit/4da48924cd9404da561d62170383df7a0474dd07"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the area in the contrib docs issue",
+  "start_url": "https://github.com/jazzband/django-admin2/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/jazzband/django\\-admin2/issues/350"
+}

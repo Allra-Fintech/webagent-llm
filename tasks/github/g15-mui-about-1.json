@@ -1,0 +1,12 @@
+{
+  "instruction": "check the tech-challenge-full-stack repo and tell me what it is",
+  "start_url": "https://github.com/orgs/mui/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_answer": [
+    "This challenge is part of the hiring process for some of the Software Engineer positions at MUI.",
+    "https://github.com/mui/tech-challenge-full-stack"
+  ]
+}

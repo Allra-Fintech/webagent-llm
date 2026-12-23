@@ -1,0 +1,12 @@
+{
+  "instruction": "what's last commit about?",
+  "start_url": "https://github.com/kakao/kakao_flutter_sdk/commits/develop/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_commit": {
+    "repo": "kakao/kakao_flutter_sdk",
+    "sha": "abae860c633d7264b7731538ffb8fe2c1c774acb"
+  }
+}

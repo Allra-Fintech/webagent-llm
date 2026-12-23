@@ -1,0 +1,19 @@
+{
+  "instruction": "show me the commits in this PR",
+  "start_url": "https://github.com/kakao/buffalo/pull/99",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "8 commits",
+    "https://github.com/kakao/buffalo/pull/99/commits/e5397f31c87d0e34ed9460eadd2b5aeee499f080",
+    "https://github.com/kakao/buffalo/pull/99/commits/32212404e6c18aef45136aad62c3843add900521",
+    "https://github.com/kakao/buffalo/pull/99/commits/361420e1b1a8897d5ffcdd0e31bbde260f9aa026",
+    "https://github.com/kakao/buffalo/pull/99/commits/52c3274c5eeb6860bffadea30b5dd3f4ad5e6363",
+    "https://github.com/kakao/buffalo/pull/99/commits/37692ecfbf4e8a1b216dbfefbd8ccb17a35179fd",
+    "https://github.com/kakao/buffalo/pull/99/commits/d17fbd3605aa63e348bb00c04c13a5764ea2b613",
+    "https://github.com/kakao/buffalo/pull/99/commits/4a2d54991ce1b9d95de6e311ecd0f567a36c6c3c",
+    "https://github.com/kakao/buffalo/pull/99/commits/f3a08d6d34ab129888110c4c5966a43265b460ec"
+  ]
+}

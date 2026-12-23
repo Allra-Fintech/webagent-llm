@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"bump tailwindcss from 3.3.0 to 3.3.3\"",
+  "start_url": "https://github.com/trpc/examples-next-prisma-websockets-starter/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_url": "https://github\\.com/trpc/examples\\-next\\-prisma\\-websockets\\-starter/pull/72"
+}

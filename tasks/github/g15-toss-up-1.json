@@ -1,0 +1,9 @@
+{
+  "instruction": "go back to the repo",
+  "start_url": "https://github.com/toss/overlay-kit/pull/230/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_url": "https://github\\.com/toss/overlay\\-kit"
+}

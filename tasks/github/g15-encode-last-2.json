@@ -1,0 +1,13 @@
+{
+  "instruction": "Tell me about the last commit.",
+  "start_url": "https://github.com/encode/mkdocs/pull/62/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_answer": [
+    "793a610",
+    "chore: remove accidentally committed .DS_Store",
+    "https://github.com/encode/mkdocs/pull/62/commits/793a6104b633df245581953a6b1c66f663a4acf1"
+  ]
+}

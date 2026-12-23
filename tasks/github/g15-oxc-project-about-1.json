@@ -1,0 +1,12 @@
+{
+  "instruction": "what does oxc-walker do?",
+  "start_url": "https://github.com/orgs/oxc-project/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_answer": [
+    "A wrapper around `estree-walker` that accepts an `oxc` AST and alternatively uses `oxc-parser` to parse code.",
+    "https://github.com/oxc-project/oxc-walker"
+  ]
+}

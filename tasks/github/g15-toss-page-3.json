@@ -1,0 +1,12 @@
+{
+  "instruction": "Tell me about this page.",
+  "start_url": "https://github.com/toss/yarn-plugin-workspace-since/pull/19",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_answer": [
+    "fix: 서브 디렉토리의 yarn 지원",
+    "https://github.com/toss/yarn-plugin-workspace-since/pull/19"
+  ]
+}

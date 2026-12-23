@@ -1,0 +1,13 @@
+{
+  "instruction": "what's this page",
+  "start_url": "https://github.com/banksalad/AXSnapshot/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_answer": [
+    "banksalad/AXSnapshot",
+    "main",
+    "https://github.com/banksalad/AXSnapshot/commit/"
+  ]
+}

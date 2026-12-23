@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about failing due to misconfigured linters.",
+  "start_url": "https://github.com/charmbracelet/bubbletea-app-template/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/charmbracelet/bubbletea\\-app\\-template/pull/93"
+}

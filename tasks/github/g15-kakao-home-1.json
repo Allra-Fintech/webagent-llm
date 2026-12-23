@@ -1,0 +1,9 @@
+{
+  "instruction": "back to github main page",
+  "start_url": "https://github.com/kakao/kanana/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github\\.com/?"
+}

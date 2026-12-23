@@ -1,0 +1,12 @@
+{
+  "instruction": "what changed in the last commit?",
+  "start_url": "https://github.com/kakao/kanana/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_commit": {
+    "repo": "kakao/kanana",
+    "sha": "f064aae7aa006a953f397e0d6e6fc2886017e057"
+  }
+}

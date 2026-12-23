@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the Support site navigation on homepage commit",
+  "start_url": "https://github.com/encode/mkdocs/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/encode/mkdocs/commit/9a2d54916741348a1caf11ab4cbccd23fd64dde0"
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "what's pydantic-ai about",
+  "start_url": "https://github.com/orgs/pydantic/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_answer": [
+    "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
+    "https://github.com/pydantic/pydantic-ai"
+  ]
+}

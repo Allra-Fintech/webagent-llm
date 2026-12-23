@@ -1,0 +1,17 @@
+{
+  "purpose": "g15 prcommits: answer with a pull request's commits",
+  "instruction": "give me all commits of this pull request",
+  "start_url": "https://github.com/pallets/flask/pull/6144",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_answer": [
+    "5 commits",
+    "https://github.com/pallets/flask/pull/6144/commits/3dcc03d967715510d5cc6269fd1a7d35c44700b1",
+    "https://github.com/pallets/flask/pull/6144/commits/f1252c73633f71150d32e8c1b8c416290ef5871e",
+    "https://github.com/pallets/flask/pull/6144/commits/5f503652eb6bd01eebc4e0b80ced9dee1667144c",
+    "https://github.com/pallets/flask/pull/6144/commits/c809c06d2f0f6a168dc3cf211dc60455059ebeb0",
+    "https://github.com/pallets/flask/pull/6144/commits/80d2383dfc43ece6ec9e460b63dc7f2f997d3732"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the issue about Float multiple_of validator silently accepts.",
+  "start_url": "https://github.com/pydantic/pydantic/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_url": "https://github\\.com/pydantic/pydantic/issues/14591"
+}

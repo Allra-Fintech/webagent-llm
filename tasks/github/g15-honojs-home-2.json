@@ -1,0 +1,9 @@
+{
+  "instruction": "go back to main page",
+  "start_url": "https://github.com/honojs/cli/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/?"
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Tell me about this page.",
+  "start_url": "https://github.com/biomejs/gritql/pull/701",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_answer": [
+    "chore(docs): upgrade dependencies",
+    "https://github.com/biomejs/gritql/pull/701"
+  ]
+}

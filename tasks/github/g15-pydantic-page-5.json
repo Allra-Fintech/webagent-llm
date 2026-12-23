@@ -1,0 +1,12 @@
+{
+  "instruction": "what am I looking at?",
+  "start_url": "https://github.com/pydantic/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_answer": [
+    "Data validation using Python type hints",
+    "https://github.com/pydantic/pydantic"
+  ]
+}

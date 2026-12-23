@@ -1,0 +1,9 @@
+{
+  "instruction": "back to home",
+  "start_url": "https://github.com/trpc/examples-minimal/pull/1/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_url": "https://github\\.com/?"
+}

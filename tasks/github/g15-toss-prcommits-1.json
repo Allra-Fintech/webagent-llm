@@ -1,0 +1,13 @@
+{
+  "instruction": "What commits are in this PR?",
+  "start_url": "https://github.com/toss/frontend-fundamentals/pull/843",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_answer": [
+    "2 commits",
+    "https://github.com/toss/frontend-fundamentals/pull/843/commits/2d6b5774d3096320ca74d5f67ed79b09e10b8492",
+    "https://github.com/toss/frontend-fundamentals/pull/843/commits/d10cc373ba6b4f5065dd032932d3d797c9f869ad"
+  ]
+}

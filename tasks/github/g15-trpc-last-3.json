@@ -1,0 +1,13 @@
+{
+  "instruction": "Explain the most recent commit.",
+  "start_url": "https://github.com/trpc/examples-next-prisma-starter/pull/155/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_answer": [
+    "1e25f52",
+    "fix it",
+    "https://github.com/trpc/examples-next-prisma-starter/pull/155/commits/1e25f526893b5014a3b78f52e35c4864e4b871fd"
+  ]
+}

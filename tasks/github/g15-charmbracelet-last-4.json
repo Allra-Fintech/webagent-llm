@@ -1,0 +1,13 @@
+{
+  "instruction": "what changed in the last commit?",
+  "start_url": "https://github.com/charmbracelet/lipgloss/pull/809/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_answer": [
+    "b55e63f",
+    "test(compositor): cover a MinInt background below a positive z-index",
+    "https://github.com/charmbracelet/lipgloss/pull/809/commits/b55e63f206e7e4fcf56239b1f5028c3a447c36f5"
+  ]
+}

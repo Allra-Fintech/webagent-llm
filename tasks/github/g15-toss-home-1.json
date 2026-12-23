@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the GitHub homepage.",
+  "start_url": "https://github.com/toss/es-hangul/pull/409",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_url": "https://github\\.com/?"
+}

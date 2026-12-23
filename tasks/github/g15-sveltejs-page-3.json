@@ -1,0 +1,12 @@
+{
+  "instruction": "What is this page about?",
+  "start_url": "https://github.com/sveltejs/svelte-preprocess",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "A ✨ magical ✨ Svelte preprocessor with sensible defaults and support for: PostCSS, SCSS, Less, Stylus, Coffeescript, TypeScript, Pug and much more.",
+    "https://github.com/sveltejs/svelte-preprocess"
+  ]
+}

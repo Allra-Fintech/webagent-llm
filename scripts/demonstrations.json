@@ -71650,5 +71650,8379 @@
     "answer_template": "Latest GitHub Actions runs: {runs}."
    }
   ]
+ },
+ "g15-banksalad-prcommits-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/banksalad/awesome\\-banksalad/pull/6/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/banksalad/awesome\\-banksalad/pull/6/commits/[0-9a-f]{40}"
+     },
+     "max": 2
+    },
+    "answer_template": "This pull request has 2 commits: {commits}"
+   }
+  ]
+ },
+ "g15-banksalad-last-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/banksalad/docker\\-python/pull/1/commits/5152243416ab63972e8e3683172b16df7d2090a7",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "5152243 \"Be independent from centos\" (https://github.com/banksalad/docker-python/pull/1/commits/5152243416ab63972e8e3683172b16df7d2090a7). Files changed: README.md.",
+    "evidence": [
+     "Be independent from centos",
+     "commit 5152243416ab63972e8e3683172b16df7d2090a7",
+     "README.md"
+    ]
+   }
+  ]
+ },
+ "g15-banksalad-page-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Public web monorepo for reproducing and documenting issues to support open-source project troubleshooting and collaboration."
+    ],
+    "answer": "banksalad/mono-web-reproduce-issue: Public web monorepo for reproducing and documenting issues to support open-source project troubleshooting and collaboration. (https://github.com/banksalad/mono-web-reproduce-issue)"
+   }
+  ]
+ },
+ "g15-banksalad-named-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/banksalad/awesome\\-banksalad/issues/2",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-banksalad-named-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/banksalad/AXSnapshot/commit/bd17c89894a751f2b69b6fcb7ec56119f656ca94",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-banksalad-page-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Official code style guide of Banksalad"
+    ],
+    "answer": "banksalad/styleguide: Official code style guide of Banksalad (https://github.com/banksalad/styleguide)"
+   }
+  ]
+ },
+ "g15-banksalad-page-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/banksalad/styleguide/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of banksalad/styleguide on branch master. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-banksalad-about-1": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "banksalad/awesome-banksalad",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     ":sunglasses: A curated list of awesome Banksalad style"
+    ],
+    "answer": "banksalad/awesome-banksalad: :sunglasses: A curated list of awesome Banksalad style (https://github.com/banksalad/awesome-banksalad)"
+   }
+  ]
+ },
+ "g15-banksalad-last-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/banksalad/AXSnapshot/commit/1c00f9b7f5a8eabbf56f201abecd097e83d83439",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "Update README_KR.md",
+     "files": [
+      "README_KR.md"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-banksalad-up-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/banksalad/styleguide",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-banksalad-home-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-banksalad-home-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-banksalad-last-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/banksalad/styleguide/pull/34/commits/988b1663a8d15e558cf161f1cc35cf0f21380734",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "988b166 \"Apply comments\" (https://github.com/banksalad/styleguide/pull/34/commits/988b1663a8d15e558cf161f1cc35cf0f21380734). Files changed: README.md.",
+    "evidence": [
+     "Apply comments",
+     "commit 988b1663a8d15e558cf161f1cc35cf0f21380734",
+     "README.md"
+    ]
+   }
+  ]
+ },
+ "g15-banksalad-home-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-banksalad-last-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/banksalad/styleguide/commit/58d4cf402133b9b3721b2d2f77c8abbe8759aa07",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "Update web styleguide README.md (#46)",
+     "files": [
+      "README.md"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-banksalad-prcommits-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/banksalad/AXSnapshot/pull/14/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/banksalad/AXSnapshot/pull/14/commits/[0-9a-f]{40}"
+     },
+     "max": 4
+    },
+    "answer_template": "This pull request has 4 commits: {commits}"
+   }
+  ]
+ },
+ "g15-banksalad-named-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/banksalad/styleguide/commit/beb5e9eacf8be70e6c592a9229dabac017f66f2f",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-banksalad-page-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/banksalad/AXSnapshot/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of banksalad/AXSnapshot on branch main. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-banksalad-page-5": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "do things that don't scale의 한글 번역글을 함께 올려주시길 요청드립니다.",
+     "khg0712"
+    ],
+    "answer": "Issue #2 \"do things that don't scale의 한글 번역글을 함께 올려주시길 요청드립니다.\" in banksalad/awesome-banksalad by khg0712 (https://github.com/banksalad/awesome-banksalad/issues/2)."
+   }
+  ]
+ },
+ "g15-banksalad-about-2": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "banksalad/mono-web-reproduce-issue",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Public web monorepo for reproducing and documenting issues to support open-source project troubleshooting and collaboration."
+    ],
+    "answer": "banksalad/mono-web-reproduce-issue: Public web monorepo for reproducing and documenting issues to support open-source project troubleshooting and collaboration. (https://github.com/banksalad/mono-web-reproduce-issue)"
+   }
+  ]
+ },
+ "g15-banksalad-up-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/banksalad/awesome\\-banksalad",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-banksalad-named-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/banksalad/docker\\-python/commit/0c3390034cdcda35a393d57e821e1f9719e6e858",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-banksalad-named-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/banksalad/awesome\\-banksalad/commit/f201b46ea9cc94d3af3bb63768fab8ff8a777a94",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-biomejs-home-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-biomejs-page-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/biomejs/resources/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of biomejs/resources on branch main. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-biomejs-page-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "chore(docs): upgrade dependencies",
+     "merged"
+    ],
+    "answer": "Pull request #701 \"chore(docs): upgrade dependencies\" in biomejs/gritql by siketyan, merged (https://github.com/biomejs/gritql/pull/701)."
+   }
+  ]
+ },
+ "g15-biomejs-prcommits-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/gritql/pull/703/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/biomejs/gritql/pull/703/commits/[0-9a-f]{40}"
+     },
+     "max": 2
+    },
+    "answer_template": "This pull request has 2 commits: {commits}"
+   }
+  ]
+ },
+ "g15-biomejs-named-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/gritql\\-stdlib/pull/153",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-biomejs-page-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "Grit checks linting filenames doesn't work for empty files",
+     "TheKnarf"
+    ],
+    "answer": "Issue #638 \"Grit checks linting filenames doesn't work for empty files\" in biomejs/gritql by TheKnarf (https://github.com/biomejs/gritql/issues/638)."
+   }
+  ]
+ },
+ "g15-biomejs-prcommits-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/biome/pull/13833/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/biomejs/biome/pull/13833/commits/[0-9a-f]{40}"
+     },
+     "max": 2
+    },
+    "answer_template": "This pull request has 2 commits: {commits}"
+   }
+  ]
+ },
+ "g15-biomejs-page-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "🐛 Zed biome doesn't work with connecting to remotes on different OS/arch",
+     "anaisbetts"
+    ],
+    "answer": "Issue #195 \"🐛 Zed biome doesn't work with connecting to remotes on different OS/arch\" in biomejs/biome-zed by anaisbetts (https://github.com/biomejs/biome-zed/issues/195)."
+   }
+  ]
+ },
+ "g15-biomejs-last-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/gritql\\-stdlib/commit/42d432f2f70efe8935ec702cf4399770aad8b521",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "feat: add java importing pattern util (#260)",
+     "files": [
+      "_test_java_imports.md",
+      "import.grit",
+      "java.grit"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-biomejs-page-5": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "feat: support additional file types",
+     "merged"
+    ],
+    "answer": "Pull request #220 \"feat: support additional file types\" in biomejs/biome-zed by ematipico, merged (https://github.com/biomejs/biome-zed/pull/220)."
+   }
+  ]
+ },
+ "g15-biomejs-home-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-biomejs-home-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-biomejs-last-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/gritql\\-stdlib/pull/260/commits/8fb3e0c76252b9b957d5240df05a1a4dcb67936d",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "8fb3e0c \"style: improve java import pattern formatting\" (https://github.com/biomejs/gritql-stdlib/pull/260/commits/8fb3e0c76252b9b957d5240df05a1a4dcb67936d). Files changed: _test_java_imports.md, import.grit, java.grit.",
+    "evidence": [
+     "style: improve java import pattern forma",
+     "commit 8fb3e0c76252b9b957d5240df05a1a4dcb67936d",
+     "_test_java_imports.md"
+    ]
+   }
+  ]
+ },
+ "g15-biomejs-named-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/biome/commit/a0ddcf2fd8bca32562b5f6ce46a766fc032c383f",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-biomejs-last-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/resources/pull/2/commits/111a4ebfd8e5f5f85f99b69ecf49fd33d1d669d1",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "111a4eb \"Add minimal instructions.\" (https://github.com/biomejs/resources/pull/2/commits/111a4ebfd8e5f5f85f99b69ecf49fd33d1d669d1). Files changed: README.md.",
+    "evidence": [
+     "Add minimal instructions.",
+     "commit 111a4ebfd8e5f5f85f99b69ecf49fd33d1d669d1",
+     "README.md"
+    ]
+   }
+  ]
+ },
+ "g15-biomejs-named-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/gritql/commit/9b39e5fa56ca38eebfceeeeafd14585fa313b8a4",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-biomejs-up-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/resources",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-biomejs-up-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/biome\\-zed",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-biomejs-about-1": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "biomejs/gritql-stdlib",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "The GritQL standard library provides common patterns for refactoring and upgrading code."
+    ],
+    "answer": "biomejs/gritql-stdlib: The GritQL standard library provides common patterns for refactoring and upgrading code. (https://github.com/biomejs/gritql-stdlib)"
+   }
+  ]
+ },
+ "g15-biomejs-last-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/gritql/pull/708/commits/5aeea66510c272d14f9bfa97594666dbb47fa38e",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "5aeea66 \"chore: use reviewable grammar fork\" (https://github.com/biomejs/gritql/pull/708/commits/5aeea66510c272d14f9bfa97594666dbb47fa38e). Files changed: .gitmodules.",
+    "evidence": [
+     "chore: use reviewable grammar fork",
+     "commit 5aeea66510c272d14f9bfa97594666dbb47fa38e",
+     ".gitmodules"
+    ]
+   }
+  ]
+ },
+ "g15-biomejs-named-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/biome\\-zed/pull/194",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-biomejs-named-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/biome\\-zed/commit/faea10a1f4a525767932ade581bb0643e5999c3b",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-biomejs-about-2": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "biomejs/tree-sitter-gritql",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "The official grammar for GritQL, implemented as a tree sitter parser"
+    ],
+    "answer": "biomejs/tree-sitter-gritql: The official grammar for GritQL, implemented as a tree sitter parser (https://github.com/biomejs/tree-sitter-gritql)"
+   }
+  ]
+ },
+ "g15-biomejs-missing-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/gritql/issues?q=is%3Aissue%20Getting%20started%20isn%27t%20so%20easy"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/gritql/issues/662",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-buzzvil-home-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-buzzvil-last-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/Buzzvil/buzz\\-sdk\\-samples/pull/279/commits/09a2760e31b2cb48195ac6a60967e5f40e0d71ee",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "09a2760 \"Bump BuzzvilSDK to 6.7.10 in the v6 Android sample\" (https://github.com/Buzzvil/buzz-sdk-samples/pull/279/commits/09a2760e31b2cb48195ac6a60967e5f40e0d71ee). Files changed: build.gradle.kts.",
+    "evidence": [
+     "Bump BuzzvilSDK to 6.7.10 in the v6 Andr",
+     "commit 09a2760e31b2cb48195ac6a60967e5f40e0d71ee",
+     "build.gradle.kts"
+    ]
+   }
+  ]
+ },
+ "g15-buzzvil-about-1": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "Buzzvil/buzz-sdk-samples",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Sample apps for publisher"
+    ],
+    "answer": "Buzzvil/buzz-sdk-samples: Sample apps for publisher (https://github.com/Buzzvil/buzz-sdk-samples)"
+   }
+  ]
+ },
+ "g15-buzzvil-page-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Buzz Max N SDK Swift Package distribution"
+    ],
+    "answer": "Buzzvil/buzz-max-n-ios-sdk: Buzz Max N SDK Swift Package distribution (https://github.com/Buzzvil/buzz-max-n-ios-sdk)"
+   }
+  ]
+ },
+ "g15-buzzvil-up-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/Buzzvil/RxSwift",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-buzzvil-about-2": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "Buzzvil/buzzvil-python-styleguide",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Sharable configuration for Python"
+    ],
+    "answer": "Buzzvil/buzzvil-python-styleguide: Sharable configuration for Python (https://github.com/Buzzvil/buzzvil-python-styleguide)"
+   }
+  ]
+ },
+ "g15-buzzvil-prcommits-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/Buzzvil/recovergoroutine/pull/39/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/Buzzvil/recovergoroutine/pull/39/commits/[0-9a-f]{40}"
+     },
+     "max": 2
+    },
+    "answer_template": "This pull request has 2 commits: {commits}"
+   }
+  ]
+ },
+ "g15-buzzvil-home-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-buzzvil-named-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/Buzzvil/buzz\\-sdk\\-samples/commit/f2a85bb6fa64ce1e08d562988ac5dd8277898ff6",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-buzzvil-up-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/Buzzvil/buzz\\-max\\-n\\-ios\\-sdk",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-buzzvil-last-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/Buzzvil/recovergoroutine/commit/05895e4dafde9a63775568fb0ba8afbbd22e4cc6",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "improve: load package syntax for standalone lint",
+     "files": [
+      "README.md",
+      "main.go",
+      "main_test.go"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-buzzvil-last-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/Buzzvil/buzz\\-max\\-n\\-ios\\-sdk/commit/556a8baccb6398eba4b68623b6870278530e564a",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "1.0.3",
+     "files": [
+      "Package.swift"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-buzzvil-last-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/Buzzvil/buzzvil\\-python\\-styleguide/pull/65/commits/ea399c7c4f313866854e38ba01bd2dd6ce86b791",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "ea399c7 \"🔖 - Bump up version to 1.4.2\" (https://github.com/Buzzvil/buzzvil-python-styleguide/pull/65/commits/ea399c7c4f313866854e38ba01bd2dd6ce86b791). Files changed: pyproject.toml.",
+    "evidence": [
+     "🔖 - Bump up version to 1.4.2",
+     "commit ea399c7c4f313866854e38ba01bd2dd6ce86b791",
+     "pyproject.toml"
+    ]
+   }
+  ]
+ },
+ "g15-buzzvil-notes-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/RxSwift/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/Buzzvil/RxSwift/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g15-buzzvil-page-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/Buzzvil/buzz\\-sdk\\-samples/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of Buzzvil/buzz-sdk-samples on branch master. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-buzzvil-home-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-buzzvil-page-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "docs: clarify Go requirements and recovery guarantees",
+     "closed"
+    ],
+    "answer": "Pull request #35 \"docs: clarify Go requirements and recovery guarantees\" in Buzzvil/recovergoroutine by hugehoo, closed (https://github.com/Buzzvil/recovergoroutine/pull/35)."
+   }
+  ]
+ },
+ "g15-buzzvil-named-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/Buzzvil/RxSwift/pull/2",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-buzzvil-named-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/Buzzvil/buzzvil\\-python\\-styleguide/commit/2b9c19f1cffe9305c8e6cef4134226fe3e68b9f5",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-buzzvil-page-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/Buzzvil/RxSwift/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of Buzzvil/RxSwift on branch main. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-buzzvil-page-5": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/Buzzvil/buzzvil\\-python\\-styleguide/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of Buzzvil/buzzvil-python-styleguide on branch master. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-buzzvil-prcommits-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/Buzzvil/buzzvil\\-python\\-styleguide/pull/69/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/Buzzvil/buzzvil\\-python\\-styleguide/pull/69/commits/[0-9a-f]{40}"
+     },
+     "max": 2
+    },
+    "answer_template": "This pull request has 2 commits: {commits}"
+   }
+  ]
+ },
+ "g15-buzzvil-named-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/Buzzvil/recovergoroutine/commit/b5416395212710e8d383848dfa853882d00644fb",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-buzzvil-named-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/Buzzvil/RxSwift/commit/9e182e6bec58fe662978e7e934ab1bd0fd2c758f",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-charmbracelet-up-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/bubbletea",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-charmbracelet-home-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-charmbracelet-page-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "fix(utils): correct rio entry and add rex to hyperlink detection",
+     "open"
+    ],
+    "answer": "Pull request #1137 \"fix(utils): correct rio entry and add rex to hyperlink detection\" in charmbracelet/glow by 0x969, open (https://github.com/charmbracelet/glow/pull/1137)."
+   }
+  ]
+ },
+ "g15-charmbracelet-about-1": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "charmbracelet/bubbletea-app-template",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "A template repository to create Bubble Tea apps."
+    ],
+    "answer": "charmbracelet/bubbletea-app-template: A template repository to create Bubble Tea apps. (https://github.com/charmbracelet/bubbletea-app-template)"
+   }
+  ]
+ },
+ "g15-charmbracelet-named-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/crush/pull/4855",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-charmbracelet-page-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.k]+)\\)\"",
+    "answer_template": "The issue list of charmbracelet/bubbletea: {0} open issues (https://github.com/charmbracelet/bubbletea/issues)."
+   }
+  ]
+ },
+ "g15-charmbracelet-page-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Style definitions for nice terminal layouts 👄"
+    ],
+    "answer": "charmbracelet/lipgloss: Style definitions for nice terminal layouts 👄 (https://github.com/charmbracelet/lipgloss)"
+   }
+  ]
+ },
+ "g15-charmbracelet-named-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/bubbletea\\-app\\-template/pull/93",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-charmbracelet-named-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/bubbletea/issues/1869",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-charmbracelet-last-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/bubbletea\\-app\\-template/commit/21bb878edc9b5920941038cdcf18b98268cfeac7",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "chore(deps): Bump the all group with 3 updates (#99)",
+     "files": [
+      "go.mod",
+      "go.sum"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-charmbracelet-page-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Render markdown on the CLI, with pizzazz! 💅🏻"
+    ],
+    "answer": "charmbracelet/glow: Render markdown on the CLI, with pizzazz! 💅🏻 (https://github.com/charmbracelet/glow)"
+   }
+  ]
+ },
+ "g15-charmbracelet-home-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-charmbracelet-prcommits-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/lipgloss/pull/815/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/charmbracelet/lipgloss/pull/815/commits/[0-9a-f]{40}"
+     },
+     "max": 3
+    },
+    "answer_template": "This pull request has 3 commits: {commits}"
+   }
+  ]
+ },
+ "g15-charmbracelet-named-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/glow/pull/1114",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-charmbracelet-page-5": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/charmbracelet/crush/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of charmbracelet/crush on branch main. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-charmbracelet-named-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/glow/issues/1089",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-charmbracelet-prcommits-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/glow/pull/1127/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/charmbracelet/glow/pull/1127/commits/[0-9a-f]{40}"
+     },
+     "max": 2
+    },
+    "answer_template": "This pull request has 2 commits: {commits}"
+   }
+  ]
+ },
+ "g15-charmbracelet-home-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-charmbracelet-last-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/lipgloss/commit/86d5f7af77b19fd9900cbc6d46ea23dd40ea0d55",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "perf: size the builder in pad (#793)",
+     "files": [
+      "style.go"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-charmbracelet-up-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/wishlist",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-charmbracelet-last-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/lipgloss/pull/815/commits/badc8c9b5e2bcdc24e3171cda899b46bdc6721c8",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "badc8c9 \"fix(style): restore the outer style before a nested SGR after a reset\" (https://github.com/charmbracelet/lipgloss/pull/815/commits/badc8c9b5e2bcdc24e3171cda899b46bdc6721c8). Files changed: style.go, style_test.go.",
+    "evidence": [
+     "fix(style): restore the outer style befo",
+     "commit badc8c9b5e2bcdc24e3171cda899b46bdc6721c8",
+     "style.go"
+    ]
+   }
+  ]
+ },
+ "g15-charmbracelet-about-2": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "charmbracelet/crush",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Glamourous agentic coding for all 💘"
+    ],
+    "answer": "charmbracelet/crush: Glamourous agentic coding for all 💘 (https://github.com/charmbracelet/crush)"
+   }
+  ]
+ },
+ "g15-charmbracelet-last-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/lipgloss/pull/809/commits/b55e63f206e7e4fcf56239b1f5028c3a447c36f5",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "b55e63f \"test(compositor): cover a MinInt background below a positive z-index\" (https://github.com/charmbracelet/lipgloss/pull/809/commits/b55e63f206e7e4fcf56239b1f5028c3a447c36f5). Files changed: compositor_test.go.",
+    "evidence": [
+     "test(compositor): cover a MinInt backgro",
+     "commit b55e63f206e7e4fcf56239b1f5028c3a447c36f5",
+     "compositor_test.go"
+    ]
+   }
+  ]
+ },
+ "g15-charmbracelet-missing-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/glow/issues?q=is%3Aissue%20Render%20lines%20between%20table%20rows"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/glow/issues/1044",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-drizzle-team-prcommits-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/waddler/pull/12/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/drizzle\\-team/waddler/pull/12/commits/[0-9a-f]{40}"
+     },
+     "max": 6
+    },
+    "answer_template": "This pull request has 6 commits: {commits}"
+   }
+  ]
+ },
+ "g15-drizzle-team-last-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/waddler/pull/12/commits/8b656d2aae421be731083e5c2b03ce249a319a06",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "8b656d2 \"move snowflake specific docs\" (https://github.com/drizzle-team/waddler/pull/12/commits/8b656d2aae421be731083e5c2b03ce249a319a06). Files changed: README.md.",
+    "evidence": [
+     "move snowflake specific docs",
+     "commit 8b656d2aae421be731083e5c2b03ce249a319a06",
+     "README.md"
+    ]
+   }
+  ]
+ },
+ "g15-drizzle-team-up-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/waddler",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-drizzle-team-up-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/drizzle\\-orm\\-d1\\-example",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-drizzle-team-page-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.k]+)\\)\"",
+    "answer_template": "The issue list of drizzle-team/drizzle-orm-d1-example: {0} open issues (https://github.com/drizzle-team/drizzle-orm-d1-example/issues)."
+   }
+  ]
+ },
+ "g15-drizzle-team-prcommits-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/brocli/pull/8/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/drizzle\\-team/brocli/pull/8/commits/[0-9a-f]{40}"
+     },
+     "max": 2
+    },
+    "answer_template": "This pull request has 2 commits: {commits}"
+   }
+  ]
+ },
+ "g15-drizzle-team-home-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-drizzle-team-page-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "sql.identifier() does not escape backticks — quoting breakout into SQL text",
+     "danyi1212"
+    ],
+    "answer": "Issue #13 \"sql.identifier() does not escape backticks — quoting breakout into SQL text\" in drizzle-team/waddler by danyi1212 (https://github.com/drizzle-team/waddler/issues/13)."
+   }
+  ]
+ },
+ "g15-drizzle-team-home-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-drizzle-team-named-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/drizzle\\-flyio\\-litefs/commit/2ae3e055bfa6886412a36956a78f5910cc223146",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-drizzle-team-page-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/drizzle\\-team/drizzle\\-orm/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of drizzle-team/drizzle-orm on branch main. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-drizzle-team-named-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/drizzle\\-orm/commit/45a1ffbcbfdd96772d0aba7d9e43744db2dce471",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-drizzle-team-about-1": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "drizzle-team/waddler",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Modern SQL client"
+    ],
+    "answer": "drizzle-team/waddler: Modern SQL client (https://github.com/drizzle-team/waddler)"
+   }
+  ]
+ },
+ "g15-drizzle-team-home-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-drizzle-team-named-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/waddler/issues/11",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-drizzle-team-last-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/brocli/commit/5bfd06b8e322ce757d29afad56bae7dff3d4f4f8",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "DPRINT",
+     "files": [
+      "package.json"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-drizzle-team-page-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/drizzle\\-team/drizzle\\-flyio\\-litefs/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of drizzle-team/drizzle-flyio-litefs on branch main. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-drizzle-team-page-5": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.k]+)\\)\"",
+    "answer_template": "The issue list of drizzle-team/waddler: {0} open issues (https://github.com/drizzle-team/waddler/issues)."
+   }
+  ]
+ },
+ "g15-drizzle-team-last-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/drizzle\\-pulse/pull/2/commits/7362f8cfd7bf86dc45fea6b25a387ec92a6230c8",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "7362f8c \"Make standard schema byte-identical\" (https://github.com/drizzle-team/drizzle-pulse/pull/2/commits/7362f8cfd7bf86dc45fea6b25a387ec92a6230c8). Files changed: standard-schema.ts.",
+    "evidence": [
+     "Make standard schema byte-identical",
+     "commit 7362f8cfd7bf86dc45fea6b25a387ec92a6230c8",
+     "standard-schema.ts"
+    ]
+   }
+  ]
+ },
+ "g15-drizzle-team-named-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/drizzle\\-flyio\\-litefs/issues/1",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-drizzle-team-named-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/waddler/commit/ead27b310169e779a41a974b16a4595ca265d67c",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-drizzle-team-about-2": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "drizzle-team/drizzle-orm",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "ORM"
+    ],
+    "answer": "drizzle-team/drizzle-orm: ORM (https://github.com/drizzle-team/drizzle-orm)"
+   }
+  ]
+ },
+ "g15-drizzle-team-last-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/brocli/pull/8/commits/7c58e88916fbb885c0b35d12d9e5b4cef7ddd412",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "7c58e88 \"docs(readme): improve optionTypeText API description\" (https://github.com/drizzle-team/brocli/pull/8/commits/7c58e88916fbb885c0b35d12d9e5b4cef7ddd412). Files changed: README.md.",
+    "evidence": [
+     "docs(readme): improve optionTypeText API",
+     "commit 7c58e88916fbb885c0b35d12d9e5b4cef7ddd412",
+     "README.md"
+    ]
+   }
+  ]
+ },
+ "g15-drizzle-team-missing-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/drizzle-orm/issues?q=is%3Aissue%20JIT%20mappers%20recompile%20per"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/drizzle\\-orm/issues/6736",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-encode-home-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-encode-home-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-encode-last-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/httpx/commit/e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "Fix Python version in publish.yml (#3872)",
+     "files": [
+      "publish.yml"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-encode-named-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/httpx/pull/3973",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-encode-page-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "Improve Jinja2 support in DRF",
+     "xordoquy"
+    ],
+    "answer": "Issue #4084 \"Improve Jinja2 support in DRF\" in encode/django-rest-framework by xordoquy (https://github.com/encode/django-rest-framework/issues/4084)."
+   }
+  ]
+ },
+ "g15-encode-page-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Web APIs for Django. 🎸"
+    ],
+    "answer": "encode/django-rest-framework: Web APIs for Django. 🎸 (https://github.com/encode/django-rest-framework)"
+   }
+  ]
+ },
+ "g15-encode-home-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-encode-page-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/encode/mkdocs/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of encode/mkdocs on branch main. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-encode-named-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/mkdocs/pull/67",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-encode-named-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/mkdocs/issues/40",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-encode-up-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/mkdocs",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-encode-prcommits-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/mkdocs/pull/62/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/encode/mkdocs/pull/62/commits/[0-9a-f]{40}"
+     },
+     "max": 2
+    },
+    "answer_template": "This pull request has 2 commits: {commits}"
+   }
+  ]
+ },
+ "g15-encode-prcommits-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/django\\-rest\\-framework/pull/10166/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/encode/django\\-rest\\-framework/pull/10166/commits/[0-9a-f]{40}"
+     },
+     "max": 2
+    },
+    "answer_template": "This pull request has 2 commits: {commits}"
+   }
+  ]
+ },
+ "g15-encode-about-1": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "encode/django-rest-framework",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Web APIs for Django. 🎸"
+    ],
+    "answer": "encode/django-rest-framework: Web APIs for Django. 🎸 (https://github.com/encode/django-rest-framework)"
+   }
+  ]
+ },
+ "g15-encode-page-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "Installation docs...",
+     "lovelydinosaur"
+    ],
+    "answer": "Issue #57 \"Installation docs...\" in encode/mkdocs by lovelydinosaur (https://github.com/encode/mkdocs/issues/57)."
+   }
+  ]
+ },
+ "g15-encode-up-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/httpx",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-encode-page-5": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "docs: add Installation guide link to README",
+     "merged"
+    ],
+    "answer": "Pull request #62 \"docs: add Installation guide link to README\" in encode/mkdocs by AllAboutDocs, merged (https://github.com/encode/mkdocs/pull/62)."
+   }
+  ]
+ },
+ "g15-encode-last-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/mkdocs/pull/62/commits/793a6104b633df245581953a6b1c66f663a4acf1",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "793a610 \"chore: remove accidentally committed .DS_Store\" (https://github.com/encode/mkdocs/pull/62/commits/793a6104b633df245581953a6b1c66f663a4acf1). Files changed: .DS_Store, .gitignore.",
+    "evidence": [
+     "chore: remove accidentally committed .DS",
+     "commit 793a6104b633df245581953a6b1c66f663a4acf1",
+     ".DS_Store"
+    ]
+   }
+  ]
+ },
+ "g15-encode-about-2": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "encode/httpx",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "A next generation HTTP client for Python. 🦋"
+    ],
+    "answer": "encode/httpx: A next generation HTTP client for Python. 🦋 (https://github.com/encode/httpx)"
+   }
+  ]
+ },
+ "g15-encode-last-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/httpx/pull/3983/commits/03f1c0c75447ede3d6647f2f9b64037dab83f094",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "03f1c0c \"Fix broken documentation anchors\" (https://github.com/encode/httpx/pull/3983/commits/03f1c0c75447ede3d6647f2f9b64037dab83f094). Files changed: third_party_packages.md.",
+    "evidence": [
+     "Fix broken documentation anchors",
+     "commit 03f1c0c75447ede3d6647f2f9b64037dab83f094",
+     "third_party_packages.md"
+    ]
+   }
+  ]
+ },
+ "g15-encode-last-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/django\\-rest\\-framework/commit/8958b5a6acfd5a73ea03fca236feeb2b2442952e",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "Reject dict input in `MultipleChoiceField` and `ManyRelatedField` (#10149)",
+     "files": [
+      "fields.py",
+      "relations.py",
+      "test_fields.py",
+      "test_relations_pk.py"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-encode-named-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/mkdocs/commit/9a2d54916741348a1caf11ab4cbccd23fd64dde0",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-encode-named-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/django\\-rest\\-framework/issues/5236",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-fastapi-page-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Typer, build great CLIs. Easy to code. Based on Python type hints."
+    ],
+    "answer": "fastapi/typer: Typer, build great CLIs. Easy to code. Based on Python type hints. (https://github.com/fastapi/typer)"
+   }
+  ]
+ },
+ "g15-fastapi-home-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-fastapi-home-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-fastapi-page-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "🚀 Roadmap",
+     "tiangolo"
+    ],
+    "answer": "Issue #10370 \"🚀 Roadmap\" in fastapi/fastapi by tiangolo (https://github.com/fastapi/fastapi/issues/10370)."
+   }
+  ]
+ },
+ "g15-fastapi-last-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/typer/pull/2061/commits/0469581ef8d926fcb40059d60500e2255b3d8ebb",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "0469581 \"🐛 Fix prompting for list and tuple options\" (https://github.com/fastapi/typer/pull/2061/commits/0469581ef8d926fcb40059d60500e2255b3d8ebb). Files changed: test_termui.py.",
+    "evidence": [
+     "🐛 Fix prompting for list and tuple optio",
+     "commit 0469581ef8d926fcb40059d60500e2255b3d8ebb",
+     "test_termui.py"
+    ]
+   }
+  ]
+ },
+ "g15-fastapi-home-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-fastapi-last-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/full\\-stack\\-fastapi\\-template/pull/2554/commits/f621450f76d022fc49e623fa5959873bdaa28481",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "f621450 \"Fix dependency files checked by the guard\" (https://github.com/fastapi/full-stack-fastapi-template/pull/2554/commits/f621450f76d022fc49e623fa5959873bdaa28481). Files changed: guard-dependencies.yml.",
+    "evidence": [
+     "Fix dependency files checked by the guar",
+     "commit f621450f76d022fc49e623fa5959873bdaa28481",
+     "guard-dependencies.yml"
+    ]
+   }
+  ]
+ },
+ "g15-fastapi-last-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/typer/pull/2062/commits/872868e4d886574b00a1a8adbe782e860b88a030",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "872868e \"🎨 Auto format\" (https://github.com/fastapi/typer/pull/2062/commits/872868e4d886574b00a1a8adbe782e860b88a030). Files changed: _param_types.py.",
+    "evidence": [
+     "🎨 Auto format",
+     "commit 872868e4d886574b00a1a8adbe782e860b88a030",
+     "_param_types.py"
+    ]
+   }
+  ]
+ },
+ "g15-fastapi-prcommits-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/asyncer/pull/691/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/fastapi/asyncer/pull/691/commits/[0-9a-f]{40}"
+     },
+     "max": 2
+    },
+    "answer_template": "This pull request has 2 commits: {commits}"
+   }
+  ]
+ },
+ "g15-fastapi-page-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "🚀 Roadmap",
+     "tiangolo"
+    ],
+    "answer": "Issue #91 \"🚀 Roadmap\" in fastapi/asyncer by tiangolo (https://github.com/fastapi/asyncer/issues/91)."
+   }
+  ]
+ },
+ "g15-fastapi-named-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/typer/commit/9d9e0b33726d45fdaa914aa596595aa077ac468b",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-fastapi-prcommits-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/full\\-stack\\-fastapi\\-template/pull/2543/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/fastapi/full\\-stack\\-fastapi\\-template/pull/2543/commits/[0-9a-f]{40}"
+     },
+     "max": 3
+    },
+    "answer_template": "This pull request has 3 commits: {commits}"
+   }
+  ]
+ },
+ "g15-fastapi-page-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.k]+)\\)\"",
+    "answer_template": "The issue list of fastapi/asyncer: {0} open issues (https://github.com/fastapi/asyncer/issues)."
+   }
+  ]
+ },
+ "g15-fastapi-page-5": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/fastapi/fastapi/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of fastapi/fastapi on branch master. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-fastapi-named-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/fastapi/commit/56b9f9f225f86625571c3858d1d9c84f87d3b9ba",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-fastapi-about-1": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "fastapi/fastapi",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "FastAPI framework, high performance, easy to learn, fast to code, ready for production"
+    ],
+    "answer": "fastapi/fastapi: FastAPI framework, high performance, easy to learn, fast to code, ready for production (https://github.com/fastapi/fastapi)"
+   }
+  ]
+ },
+ "g15-fastapi-last-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/typer/commit/22c3b597b15ea3d154108adaff709ac3de299fcb",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "📝 Update release notes",
+     "files": [
+      "release-notes.md"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-fastapi-about-2": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "fastapi/typer",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Typer, build great CLIs. Easy to code. Based on Python type hints."
+    ],
+    "answer": "fastapi/typer: Typer, build great CLIs. Easy to code. Based on Python type hints. (https://github.com/fastapi/typer)"
+   }
+  ]
+ },
+ "g15-fastapi-named-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/typer/pull/1941",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-fastapi-named-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/full\\-stack\\-fastapi\\-template/pull/2239",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-fastapi-named-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/full\\-stack\\-fastapi\\-template/commit/85579cd465fa5964d0785d87163e61ee6fce6420",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-fastapi-up-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/asyncer",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-fastapi-up-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/typer",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-honojs-page-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "WIP"
+    ],
+    "answer": "honojs/honox-website: WIP (https://github.com/honojs/honox-website)"
+   }
+  ]
+ },
+ "g15-honojs-named-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/honox\\-website/commit/4a4992b542d5b787b4fa7dd11bb2ea841898c3dd",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-honojs-named-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/honox\\-website/pull/9",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-honojs-last-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/middleware/commit/38b5fd37d1cd6396a89a92093ff3f2081237242d",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "Version Packages (#2375)",
+     "files": [
+      "swagger-editor-option-literals.md",
+      "CHANGELOG.md",
+      "deno.json",
+      "package.json"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-honojs-home-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-honojs-home-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-honojs-prcommits-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/honox/pull/392/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/honojs/honox/pull/392/commits/[0-9a-f]{40}"
+     },
+     "max": 5
+    },
+    "answer_template": "This pull request has 5 commits: {commits}"
+   }
+  ]
+ },
+ "g15-honojs-page-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "Add VS Code marketplace link in",
+     "recursivezero"
+    ],
+    "answer": "Issue #14 \"Add VS Code marketplace link in\" in honojs/vscode by recursivezero (https://github.com/honojs/vscode/issues/14)."
+   }
+  ]
+ },
+ "g15-honojs-named-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/hono/issues/5765",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-honojs-named-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/cli/issues/64",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-honojs-home-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-honojs-prcommits-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/hono/pull/5795/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/honojs/hono/pull/5795/commits/[0-9a-f]{40}"
+     },
+     "max": 2
+    },
+    "answer_template": "This pull request has 2 commits: {commits}"
+   }
+  ]
+ },
+ "g15-honojs-page-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/honojs/middleware/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of honojs/middleware on branch main. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-honojs-page-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "VSCode extension for Hono development"
+    ],
+    "answer": "honojs/vscode: VSCode extension for Hono development (https://github.com/honojs/vscode)"
+   }
+  ]
+ },
+ "g15-honojs-up-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/hono",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-honojs-page-5": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.k]+)\\)\"",
+    "answer_template": "The issue list of honojs/middleware: {0} open issues (https://github.com/honojs/middleware/issues)."
+   }
+  ]
+ },
+ "g15-honojs-about-1": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "honojs/honox-website",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "WIP"
+    ],
+    "answer": "honojs/honox-website: WIP (https://github.com/honojs/honox-website)"
+   }
+  ]
+ },
+ "g15-honojs-named-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/honox/pull/382",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-honojs-last-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/vscode/pull/11/commits/5072c0abcf8cba36ac8b81f48831fc955190ea32",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "5072c0a \"refactor: run `bun run format:fix && bun run lint:fix`\" (https://github.com/honojs/vscode/pull/11/commits/5072c0abcf8cba36ac8b81f48831fc955190ea32). Files changed: entryPointResolver.test.ts, entryPointResolver.ts.",
+    "evidence": [
+     "refactor: run `bun run format:fix && bun",
+     "commit 5072c0abcf8cba36ac8b81f48831fc955190ea32",
+     "entryPointResolver.test.ts"
+    ]
+   }
+  ]
+ },
+ "g15-honojs-last-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/honox/pull/393/commits/aa6bb52ad254362201841715974d4e8a46ab9ec6",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "aa6bb52 \"chore: update the exports for manifest.ts\" (https://github.com/honojs/honox/pull/393/commits/aa6bb52ad254362201841715974d4e8a46ab9ec6). Files changed: package.json.",
+    "evidence": [
+     "chore: update the exports for manifest.t",
+     "commit aa6bb52ad254362201841715974d4e8a46ab9ec6",
+     "package.json"
+    ]
+   }
+  ]
+ },
+ "g15-honojs-missing-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/middleware/issues?q=is%3Aissue%20returns%20nothing%20skips%20the%20validation"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/middleware/issues/2332",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-honojs-up-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/vscode",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-honojs-about-2": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "honojs/honox",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "HonoX - Hono based meta framework"
+    ],
+    "answer": "honojs/honox: HonoX - Hono based meta framework (https://github.com/honojs/honox)"
+   }
+  ]
+ },
+ "g15-honojs-last-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/cli/pull/203/commits/fb26d89ef7649078cf5c63be52fa7c8245e387fd",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "fb26d89 \"fix(build): keep line numbers and drop the tokenizer test\" (https://github.com/honojs/cli/pull/203/commits/fb26d89ef7649078cf5c63be52fa7c8245e387fd). Files changed: build.test.ts, import-meta.test.ts, import-meta.ts.",
+    "evidence": [
+     "fix(build): keep line numbers and drop t",
+     "commit fb26d89ef7649078cf5c63be52fa7c8245e387fd",
+     "build.test.ts"
+    ]
+   }
+  ]
+ },
+ "g15-hyperconnect-home-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-hyperconnect-home-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-hyperconnect-last-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/hyperconnect/g2r/commit/e9d469889988ab18520288279752377d7d34bf65",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "Update README.md",
+     "files": [
+      "README.md"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-hyperconnect-prcommits-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/hyperconnect/HypeUI/pull/4/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/hyperconnect/HypeUI/pull/4/commits/[0-9a-f]{40}"
+     },
+     "max": 7
+    },
+    "answer_template": "This pull request has 7 commits: {commits}"
+   }
+  ]
+ },
+ "g15-hyperconnect-home-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-hyperconnect-up-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/hyperconnect/g2r",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-hyperconnect-about-1": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "hyperconnect/HypeUI",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "🌺 HypeUI is a implementation of Apple's SwiftUI DSL style based on UIKit"
+    ],
+    "answer": "hyperconnect/HypeUI: 🌺 HypeUI is a implementation of Apple's SwiftUI DSL style based on UIKit (https://github.com/hyperconnect/HypeUI)"
+   }
+  ]
+ },
+ "g15-hyperconnect-named-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/hyperconnect/TC\\-ResNet/issues/10",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-hyperconnect-named-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/hyperconnect/g2r/commit/cbba4c56fd9deab9beb6099c6a34913d5ee8acd3",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-hyperconnect-page-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "The inference script for an image",
+     "rose-jinyang"
+    ],
+    "answer": "Issue #15 \"The inference script for an image\" in hyperconnect/MMNet by rose-jinyang (https://github.com/hyperconnect/MMNet/issues/15)."
+   }
+  ]
+ },
+ "g15-hyperconnect-named-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/hyperconnect/pypipeline\\-tutorial/commit/3e29e7d4c90b7d0ff17f0ffbc0b0a149c890ea29",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-hyperconnect-page-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "SNUCSE Creative Integrated Design Spark Project"
+    ],
+    "answer": "hyperconnect/snucse_cid_spark: SNUCSE Creative Integrated Design Spark Project (https://github.com/hyperconnect/snucse_cid_spark)"
+   }
+  ]
+ },
+ "g15-hyperconnect-page-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "Support LinearGradient",
+     "merged"
+    ],
+    "answer": "Pull request #4 \"Support LinearGradient\" in hyperconnect/HypeUI by cruisediary, merged (https://github.com/hyperconnect/HypeUI/pull/4)."
+   }
+  ]
+ },
+ "g15-hyperconnect-page-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/hyperconnect/g2r/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of hyperconnect/g2r on branch main. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-hyperconnect-named-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/hyperconnect/TC\\-ResNet/commit/4267801a2b8332c58b4cf50b2bbf42364a40a8c0",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-hyperconnect-page-5": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Code for Towards Real-Time Automatic Portrait Matting on Mobile Devices"
+    ],
+    "answer": "hyperconnect/MMNet: Code for Towards Real-Time Automatic Portrait Matting on Mobile Devices (https://github.com/hyperconnect/MMNet)"
+   }
+  ]
+ },
+ "g15-hyperconnect-up-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/hyperconnect/HypeUI",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-hyperconnect-last-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/hyperconnect/HypeUI/pull/4/commits/9ad2b4a585693949cb96407b3e1ec0519788c726",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "9ad2b4a \"Add Gradient type modifier\" (https://github.com/hyperconnect/HypeUI/pull/4/commits/9ad2b4a585693949cb96407b3e1ec0519788c726). Files changed: GradientView.swift.",
+    "evidence": [
+     "Add Gradient type modifier",
+     "commit 9ad2b4a585693949cb96407b3e1ec0519788c726",
+     "GradientView.swift"
+    ]
+   }
+  ]
+ },
+ "g15-hyperconnect-named-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/hyperconnect/TC\\-ResNet/pull/34",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-hyperconnect-prcommits-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/hyperconnect/HypeUI/pull/1/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/hyperconnect/HypeUI/pull/1/commits/[0-9a-f]{40}"
+     },
+     "max": 6
+    },
+    "answer_template": "This pull request has 6 commits: {commits}"
+   }
+  ]
+ },
+ "g15-hyperconnect-last-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/hyperconnect/HypeUI/pull/1/commits/f398964d4c99120555c23c3445b56315bc4abb20",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "f398964 \"Update README.md\" (https://github.com/hyperconnect/HypeUI/pull/1/commits/f398964d4c99120555c23c3445b56315bc4abb20). Files changed: README.md.",
+    "evidence": [
+     "Update README.md",
+     "commit f398964d4c99120555c23c3445b56315bc4abb20",
+     "README.md"
+    ]
+   }
+  ]
+ },
+ "g15-hyperconnect-about-2": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "hyperconnect/snucse_cid_spark",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "SNUCSE Creative Integrated Design Spark Project"
+    ],
+    "answer": "hyperconnect/snucse_cid_spark: SNUCSE Creative Integrated Design Spark Project (https://github.com/hyperconnect/snucse_cid_spark)"
+   }
+  ]
+ },
+ "g15-hyperconnect-last-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/hyperconnect/MMNet/commit/aa423b598f38e051fcf46914cf8a7765458c09d2",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "adding demo movie",
+     "files": [
+      "demo.mp4",
+      "readme.md"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-jazzband-named-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/tablib/commit/64f0201ef1570719a21ec5af00ae1b8902182b17",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-jazzband-up-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/djangorestframework\\-simplejwt",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-jazzband-home-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-jazzband-page-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/jazzband/tablib/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of jazzband/tablib on branch master. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-jazzband-page-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.k]+)\\)\"",
+    "answer_template": "The issue list of jazzband/tablib: {0} open issues (https://github.com/jazzband/tablib/issues)."
+   }
+  ]
+ },
+ "g15-jazzband-page-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Silky smooth profiling for Django"
+    ],
+    "answer": "django-commons/django-silk: Silky smooth profiling for Django (https://github.com/django-commons/django-silk)"
+   }
+  ]
+ },
+ "g15-jazzband-missing-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/djangorestframework-simplejwt/issues?q=is%3Aissue%20archive%20the%20two%20cookie"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/djangorestframework\\-simplejwt/issues/522",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-jazzband-home-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-jazzband-notes-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-admin2/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/jazzband/django\\-admin2/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g15-jazzband-page-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/jazzband/django\\-authority/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of jazzband/django-authority on branch master. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-jazzband-up-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/django\\-configurations",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-jazzband-named-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/django\\-commons/django\\-silk/issues/675",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-jazzband-page-5": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Extendable, adaptable rewrite of django.contrib.admin"
+    ],
+    "answer": "jazzband/django-admin2: Extendable, adaptable rewrite of django.contrib.admin (https://github.com/jazzband/django-admin2)"
+   }
+  ]
+ },
+ "g15-jazzband-about-1": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "jazzband/django-configurations",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "A helper for organizing Django project settings by relying on well established programming patterns."
+    ],
+    "answer": "jazzband/django-configurations: A helper for organizing Django project settings by relying on well established programming patterns. (https://github.com/jazzband/django-configurations)"
+   }
+  ]
+ },
+ "g15-jazzband-last-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/django\\-authority/commit/f58bbef27eca18a818fce6f5c25e651c552386c1",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "Jazzband: Created local 'CODE_OF_CONDUCT.md' from remote 'CODE_OF_CONDUCT.md'",
+     "files": [
+      "CODE_OF_CONDUCT.md"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-jazzband-named-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/django\\-admin2/commit/39c6d80b7bff86e45053ad955ef178949f986be3",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-jazzband-last-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/tablib/pull/788/commits/50aad6d9f6e6c82101d54fa49c74b3567a5b4cc7",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "50aad6d \"Show how to filter a subset by tag in the tutorial\" (https://github.com/jazzband/tablib/pull/788/commits/50aad6d9f6e6c82101d54fa49c74b3567a5b4cc7). Files changed: tutorial.rst.",
+    "evidence": [
+     "Show how to filter a subset by tag in th",
+     "commit 50aad6d9f6e6c82101d54fa49c74b3567a5b4cc7",
+     "tutorial.rst"
+    ]
+   }
+  ]
+ },
+ "g15-jazzband-named-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/django\\-configurations/pull/333",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-jazzband-named-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/django\\-admin2/issues/350",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-jazzband-about-2": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "django-commons/django-silk",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Silky smooth profiling for Django"
+    ],
+    "answer": "django-commons/django-silk: Silky smooth profiling for Django (https://github.com/django-commons/django-silk)"
+   }
+  ]
+ },
+ "g15-jazzband-home-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-jazzband-last-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/django\\-authority/pull/69/commits/be36893f636fcfef552fbe1d73b0a9a752a4e684",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "be36893 \"The fix\" (https://github.com/jazzband/django-authority/pull/69/commits/be36893f636fcfef552fbe1d73b0a9a752a4e684). Files changed: admin.py.",
+    "evidence": [
+     "The fix",
+     "commit be36893f636fcfef552fbe1d73b0a9a752a4e684",
+     "admin.py"
+    ]
+   }
+  ]
+ },
+ "g15-jazzband-last-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/django\\-authority/pull/76/commits/c30c03c3e867ba6f9f43412662c0eaa91177b38a",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "c30c03c \"Replace urlquote with urllib.parse.quote\" (https://github.com/jazzband/django-authority/pull/76/commits/c30c03c3e867ba6f9f43412662c0eaa91177b38a). Files changed: decorators.py.",
+    "evidence": [
+     "Replace urlquote with urllib.parse.quote",
+     "commit c30c03c3e867ba6f9f43412662c0eaa91177b38a",
+     "decorators.py"
+    ]
+   }
+  ]
+ },
+ "g15-jazzband-prcommits-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/tablib/pull/792/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/jazzband/tablib/pull/792/commits/[0-9a-f]{40}"
+     },
+     "max": 2
+    },
+    "answer_template": "This pull request has 2 commits: {commits}"
+   }
+  ]
+ },
+ "g15-jazzband-prcommits-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/django\\-authority/pull/69/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/jazzband/django\\-authority/pull/69/commits/[0-9a-f]{40}"
+     },
+     "max": 4
+    },
+    "answer_template": "This pull request has 4 commits: {commits}"
+   }
+  ]
+ },
+ "g15-kakao-prcommits-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/kakao/buffalo/pull/99/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/kakao/buffalo/pull/99/commits/[0-9a-f]{40}"
+     },
+     "max": 8
+    },
+    "answer_template": "This pull request has 8 commits: {commits}"
+   }
+  ]
+ },
+ "g15-kakao-named-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/kakao/kubectl\\-cilium/commit/e8c8bbde017e3b3162f777a58748aa9ac43b1822",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-kakao-page-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "`save_factors` parameter no longer functional in v2.0.2",
+     "masonstack"
+    ],
+    "answer": "Issue #72 \"`save_factors` parameter no longer functional in v2.0.2\" in kakao/buffalo by masonstack (https://github.com/kakao/buffalo/issues/72)."
+   }
+  ]
+ },
+ "g15-kakao-home-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-kakao-up-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/kakao/khaiii",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-kakao-page-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "TOROS Buffalo: A fast and scalable production-ready open source project for recommender systems"
+    ],
+    "answer": "kakao/buffalo: TOROS Buffalo: A fast and scalable production-ready open source project for recommender systems (https://github.com/kakao/buffalo)"
+   }
+  ]
+ },
+ "g15-kakao-prcommits-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/kakao/n2/pull/22/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/kakao/n2/pull/22/commits/[0-9a-f]{40}"
+     },
+     "max": 4
+    },
+    "answer_template": "This pull request has 4 commits: {commits}"
+   }
+  ]
+ },
+ "g15-kakao-home-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-kakao-page-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Kanana: Compute-efficient Bilingual Language Models"
+    ],
+    "answer": "kakao/kanana: Kanana: Compute-efficient Bilingual Language Models (https://github.com/kakao/kanana)"
+   }
+  ]
+ },
+ "g15-kakao-up-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/kakao/kubectl\\-cilium",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-kakao-last-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/kakao/khaiii/pull/98/commits/4fa1c347c377539ad23a30914171b1ddfc335812",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "4fa1c34 \"Remove .clabot; It should be maintained in master branch only\" (https://github.com/kakao/khaiii/pull/98/commits/4fa1c347c377539ad23a30914171b1ddfc335812). Files changed: .clabot.",
+    "evidence": [
+     "Remove .clabot; It should be maintained ",
+     "commit 4fa1c347c377539ad23a30914171b1ddfc335812",
+     ".clabot"
+    ]
+   }
+  ]
+ },
+ "g15-kakao-page-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.k]+)\\)\"",
+    "answer_template": "The issue list of kakao/kakao_flutter_sdk: {0} open issues (https://github.com/kakao/kakao_flutter_sdk/issues)."
+   }
+  ]
+ },
+ "g15-kakao-named-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/kakao/buffalo/commit/14a2fb3e2323836cca571958ff278b083e15d975",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-kakao-page-5": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.k]+)\\)\"",
+    "answer_template": "The issue list of kakao/n2: {0} open issues (https://github.com/kakao/n2/issues)."
+   }
+  ]
+ },
+ "g15-kakao-last-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/kakao/kanana/commit/f064aae7aa006a953f397e0d6e6fc2886017e057",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "Update repository for integrating Kanana-1.5-15.7B-A3B (#3)",
+     "files": [
+      "README.md"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-kakao-home-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-kakao-last-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/kakao/kubectl\\-cilium/commit/1c4fc42508a88fb2dd91f88e3cecb40a73f55a0e",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "feat: Add bpf-map-pressure command to scan core Cilium BPF maps",
+     "files": [
+      "README.md",
+      "bpf_map_pressure.go",
+      "capture.png",
+      "snat_capture.png",
+      "pressure.go"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-kakao-named-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/kakao/n2/issues/4",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-kakao-named-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/kakao/kakao_flutter_sdk/issues/215",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-kakao-about-1": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "kakao/kakao_flutter_sdk",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Flutter SDK for Kakao Open API"
+    ],
+    "answer": "kakao/kakao_flutter_sdk: Flutter SDK for Kakao Open API (https://github.com/kakao/kakao_flutter_sdk)"
+   }
+  ]
+ },
+ "g15-kakao-named-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/kakao/buffalo/issues/72",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-kakao-about-2": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "kakao/n2",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "TOROS N2 - lightweight approximate Nearest Neighbor library which runs fast even with large datasets"
+    ],
+    "answer": "kakao/n2: TOROS N2 - lightweight approximate Nearest Neighbor library which runs fast even with large datasets (https://github.com/kakao/n2)"
+   }
+  ]
+ },
+ "g15-kakao-last-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/kakao/kakao_flutter_sdk/commit/abae860c633d7264b7731538ffb8fe2c1c774acb",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "chore: remove publish warning",
+     "files": [
+      "picker_settings.dart"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-kakao-notes-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/kubectl-cilium/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/kakao/kubectl\\-cilium/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g15-mui-prcommits-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/base\\-ui/pull/6658/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/mui/base\\-ui/pull/6658/commits/[0-9a-f]{40}"
+     },
+     "max": 2
+    },
+    "answer_template": "This pull request has 2 commits: {commits}"
+   }
+  ]
+ },
+ "g15-mui-prcommits-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/material\\-ui/pull/50209/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/mui/material\\-ui/pull/50209/commits/[0-9a-f]{40}"
+     },
+     "max": 2
+    },
+    "answer_template": "This pull request has 2 commits: {commits}"
+   }
+  ]
+ },
+ "g15-mui-page-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "This challenge is part of the hiring process for some of the Software Engineer positions at MUI."
+    ],
+    "answer": "mui/tech-challenge-react: This challenge is part of the hiring process for some of the Software Engineer positions at MUI. (https://github.com/mui/tech-challenge-react)"
+   }
+  ]
+ },
+ "g15-mui-last-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/mui\\-x/pull/24652/commits/b6fb2293f371cb7e10249446c7f69b9f5f325967",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "b6fb229 \"[l10n] Update he-IL missing keys count\" (https://github.com/mui/mui-x/pull/24652/commits/b6fb2293f371cb7e10249446c7f69b9f5f325967). Files changed: data.json.",
+    "evidence": [
+     "[l10n] Update he-IL missing keys count",
+     "commit b6fb2293f371cb7e10249446c7f69b9f5f325967",
+     "data.json"
+    ]
+   }
+  ]
+ },
+ "g15-mui-last-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/tech\\-challenge\\-react/commit/98994bc2c30e61ad696fab2bdfef8df7dbaa3c4d",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "[core] Add 'packageManager' field (#34)",
+     "files": [
+      "package.json"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-mui-home-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-mui-named-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/material\\-ui/commit/0c4b622e967918ed5a78cc2c8c721661be977639",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-mui-up-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/material\\-ui",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-mui-named-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/tech\\-challenge\\-full\\-stack/commit/0628a9ad4242380a86ac598539579785ce889f46",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-mui-missing-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/mui-x/issues?q=is%3Aissue%20Pro%20and%20Premium%20types%20import"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/mui\\-x/issues/24572",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-mui-page-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.k]+)\\)\"",
+    "answer_template": "The issue list of mui/base-ui: {0} open issues (https://github.com/mui/base-ui/issues)."
+   }
+  ]
+ },
+ "g15-mui-home-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-mui-page-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "Refresh challenge",
+     "oliviertassinari"
+    ],
+    "answer": "Issue #3 \"Refresh challenge\" in mui/tech-challenge-full-stack by oliviertassinari (https://github.com/mui/tech-challenge-full-stack/issues/3)."
+   }
+  ]
+ },
+ "g15-mui-home-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-mui-page-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/mui/mui\\-x/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of mui/mui-x on branch master. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-mui-page-5": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "[scheduler] `CalendarView`, `SchedulerEventId` and `SchedulerDataSource` are not exported",
+     "rita-codes"
+    ],
+    "answer": "Issue #24640 \"[scheduler] `CalendarView`, `SchedulerEventId` and `SchedulerDataSource` are not exported\" in mui/mui-x by rita-codes (https://github.com/mui/mui-x/issues/24640)."
+   }
+  ]
+ },
+ "g15-mui-named-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/base\\-ui/pull/6645",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-mui-last-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/tech\\-challenge\\-react/pull/31/commits/4c0fd09d5d3b27a373a8639e838277a79eeb4cf4",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "4c0fd09 \"Update README.md\" (https://github.com/mui/tech-challenge-react/pull/31/commits/4c0fd09d5d3b27a373a8639e838277a79eeb4cf4). Files changed: README.md.",
+    "evidence": [
+     "Update README.md",
+     "commit 4c0fd09d5d3b27a373a8639e838277a79eeb4cf4",
+     "README.md"
+    ]
+   }
+  ]
+ },
+ "g15-mui-last-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/tech\\-challenge\\-full\\-stack/commit/855e033ba71099687eb7b56b26b823016b47224a",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "Polish (#5)",
+     "files": [
+      "README.md"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-mui-named-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/material\\-ui/pull/50190",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-mui-named-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/tech\\-challenge\\-react/issues/32",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-mui-up-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/mui\\-x",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-mui-about-1": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "mui/tech-challenge-full-stack",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "This challenge is part of the hiring process for some of the Software Engineer positions at MUI."
+    ],
+    "answer": "mui/tech-challenge-full-stack: This challenge is part of the hiring process for some of the Software Engineer positions at MUI. (https://github.com/mui/tech-challenge-full-stack)"
+   }
+  ]
+ },
+ "g15-mui-about-2": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "mui/material-ui",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever."
+    ],
+    "answer": "mui/material-ui: Material UI: Comprehensive React component library that implements Google's Material Design. Free forever. (https://github.com/mui/material-ui)"
+   }
+  ]
+ },
+ "g15-nuxt-home-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-nuxt-prcommits-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/bridge/pull/1944/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/nuxt/bridge/pull/1944/commits/[0-9a-f]{40}"
+     },
+     "max": 4
+    },
+    "answer_template": "This pull request has 4 commits: {commits}"
+   }
+  ]
+ },
+ "g15-nuxt-named-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/ui/pull/7646",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-nuxt-about-1": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "nuxt/awesome",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "A curated list of awesome things related to Nuxt.js"
+    ],
+    "answer": "nuxt/awesome: A curated list of awesome things related to Nuxt.js (https://github.com/nuxt/awesome)"
+   }
+  ]
+ },
+ "g15-nuxt-named-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/bridge/commit/ed74e0a491ce05e9798aad064259a1d32a4186be",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-nuxt-home-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-nuxt-named-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/bridge/issues/1007",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-nuxt-last-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/awesome/commit/93fde2a729a073df8b7a46a05d4e515d019d03f9",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "fix: remove faker.js (#589)",
+     "files": [
+      "README.md"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-nuxt-page-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "chore(deps): bump vite from 7.3.5 to 7.3.7",
+     "open"
+    ],
+    "answer": "Pull request #1934 \"chore(deps): bump vite from 7.3.5 to 7.3.7\" in nuxt/bridge by dependabot[bot], open (https://github.com/nuxt/bridge/pull/1934)."
+   }
+  ]
+ },
+ "g15-nuxt-page-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "fix(SelectMenu/InputMenu): keep label of selected items missing from …",
+     "open"
+    ],
+    "answer": "Pull request #7684 \"fix(SelectMenu/InputMenu): keep label of selected items missing from …\" in nuxt/ui by Zisan-uzum, open (https://github.com/nuxt/ui/pull/7684)."
+   }
+  ]
+ },
+ "g15-nuxt-last-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/devtools/pull/1199/commits/9a3dac02bf58af9b235741fc3a4308813531c1b6",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "9a3dac0 \"chore: use pnpm catalogs in nuxt 5 playground\" (https://github.com/nuxt/devtools/pull/1199/commits/9a3dac02bf58af9b235741fc3a4308813531c1b6). Files changed: package.json, pnpm-lock.yaml, pnpm-workspace.yaml.",
+    "evidence": [
+     "chore: use pnpm catalogs in nuxt 5 playg",
+     "commit 9a3dac02bf58af9b235741fc3a4308813531c1b6",
+     "package.json"
+    ]
+   }
+  ]
+ },
+ "g15-nuxt-page-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/nuxt/ui/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of nuxt/ui on branch v4. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-nuxt-prcommits-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/devtools/pull/1197/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/nuxt/devtools/pull/1197/commits/[0-9a-f]{40}"
+     },
+     "max": 4
+    },
+    "answer_template": "This pull request has 4 commits: {commits}"
+   }
+  ]
+ },
+ "g15-nuxt-up-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/awesome",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-nuxt-page-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.k]+)\\)\"",
+    "answer_template": "The issue list of nuxt/ui: {0} open issues (https://github.com/nuxt/ui/issues)."
+   }
+  ]
+ },
+ "g15-nuxt-page-5": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Unleash Nuxt Developer Experience"
+    ],
+    "answer": "nuxt/devtools: Unleash Nuxt Developer Experience (https://github.com/nuxt/devtools)"
+   }
+  ]
+ },
+ "g15-nuxt-last-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/ui/pull/7684/commits/e1d1150d760b8c84511b5b9c7ac9204768809363",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "e1d1150 \"fix(SelectMenu/InputMenu): use label added in place to the model value\" (https://github.com/nuxt/ui/pull/7684/commits/e1d1150d760b8c84511b5b9c7ac9204768809363). Files changed: useSelectedItemsCache.ts, SelectMenu.spec.ts.",
+    "evidence": [
+     "fix(SelectMenu/InputMenu): use label add",
+     "commit e1d1150d760b8c84511b5b9c7ac9204768809363",
+     "useSelectedItemsCache.ts"
+    ]
+   }
+  ]
+ },
+ "g15-nuxt-home-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-nuxt-missing-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/devtools/issues?q=is%3Aissue%20error%20occurs%20in%20the%20Fonts"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/devtools/issues/863",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-nuxt-last-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/nuxt/commit/3eac79cc4dc27abaaa50d3aaa92407cae17232fb",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "fix(vite,nitro,nitropack): don't leave output wrapped after builds (#37704)",
+     "files": [
+      "legacy.ts",
+      "legacy.test.ts",
+      "index.ts",
+      "build-report.test.ts",
+      "vite.ts",
+      "sourcemap-options.test.ts",
+      "setup-renderer-prepare.ts"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-nuxt-up-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/bridge",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-nuxt-named-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/devtools/issues/785",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-nuxt-named-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/ui/commit/4da48924cd9404da561d62170383df7a0474dd07",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-nuxt-about-2": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "nuxt/nuxt",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "The full-stack Vue framework."
+    ],
+    "answer": "nuxt/nuxt: The full-stack Vue framework. (https://github.com/nuxt/nuxt)"
+   }
+  ]
+ },
+ "g15-oven-sh-named-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/awesome\\-bun/pull/171",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-oven-sh-named-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/bun\\-ecosystem\\-ci/pull/13",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-oven-sh-named-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/bun\\-ecosystem\\-ci/commit/1b166984e8206f910ae8022c4cc45c3397d3bc76",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-oven-sh-page-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.k]+)\\)\"",
+    "answer_template": "The issue list of oven-sh/bun: {0} open issues (https://github.com/oven-sh/bun/issues)."
+   }
+  ]
+ },
+ "g15-oven-sh-prcommits-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/setup\\-bun/pull/199/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/oven\\-sh/setup\\-bun/pull/199/commits/[0-9a-f]{40}"
+     },
+     "max": 2
+    },
+    "answer_template": "This pull request has 2 commits: {commits}"
+   }
+  ]
+ },
+ "g15-oven-sh-page-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/oven\\-sh/setup\\-bun/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of oven-sh/setup-bun on branch main. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-oven-sh-page-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "Add Tarve",
+     "open"
+    ],
+    "answer": "Pull request #175 \"Add Tarve\" in oven-sh/awesome-bun by omarcosr, open (https://github.com/oven-sh/awesome-bun/pull/175)."
+   }
+  ]
+ },
+ "g15-oven-sh-last-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/setup\\-bun/pull/185/commits/461e9f0bda8c834040fc1ed6fc6cca29f662b6b5",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "461e9f0 \"docs: add `.mise.toml` to supported version file examples\" (https://github.com/oven-sh/setup-bun/pull/185/commits/461e9f0bda8c834040fc1ed6fc6cca29f662b6b5). Files changed: README.md.",
+    "evidence": [
+     "docs: add `.mise.toml` to supported vers",
+     "commit 461e9f0bda8c834040fc1ed6fc6cca29f662b6b5",
+     "README.md"
+    ]
+   }
+  ]
+ },
+ "g15-oven-sh-page-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/oven\\-sh/awesome\\-bun/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of oven-sh/awesome-bun on branch main. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-oven-sh-prcommits-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/bun/pull/51647/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/oven\\-sh/bun/pull/51647/commits/[0-9a-f]{40}"
+     },
+     "max": 2
+    },
+    "answer_template": "This pull request has 2 commits: {commits}"
+   }
+  ]
+ },
+ "g15-oven-sh-page-5": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/oven\\-sh/bun/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of oven-sh/bun on branch main. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-oven-sh-about-1": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "oven-sh/awesome-bun",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "⚡️ A curated list of awesome things related to Bun"
+    ],
+    "answer": "oven-sh/awesome-bun: ⚡️ A curated list of awesome things related to Bun (https://github.com/oven-sh/awesome-bun)"
+   }
+  ]
+ },
+ "g15-oven-sh-named-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/bun/issues/51565",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-oven-sh-last-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/setup\\-bun/commit/0c5077e51419868618aeaa5fe8019c62421857d6",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "release: v2.2.0 (#177)",
+     "files": [
+      "package.json"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-oven-sh-last-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/bun\\-ecosystem\\-ci/commit/deeb2bfda45be71fdcd5d16c50230042bc69f6e4",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "upload test reports",
+     "files": [
+      "render.ts"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-oven-sh-up-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/awesome\\-bun",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-oven-sh-home-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-oven-sh-home-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-oven-sh-home-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-oven-sh-up-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/bun",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-oven-sh-about-2": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "oven-sh/setup-bun",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Set up your GitHub Actions workflow with a specific version of Bun"
+    ],
+    "answer": "oven-sh/setup-bun: Set up your GitHub Actions workflow with a specific version of Bun (https://github.com/oven-sh/setup-bun)"
+   }
+  ]
+ },
+ "g15-oven-sh-last-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/bun/pull/51647/commits/4676400b1bb5de6b7696425989aad6af8f36cba5",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "4676400 \"fmt: leave comparisons with `infer[0]` or `infer!` as they are\" (https://github.com/oven-sh/bun/pull/51647/commits/4676400b1bb5de6b7696425989aad6af8f36cba5). Files changed: type_arguments.rs, format.test.ts.",
+    "evidence": [
+     "fmt: leave comparisons with `infer[0]` o",
+     "commit 4676400b1bb5de6b7696425989aad6af8f36cba5",
+     "type_arguments.rs"
+    ]
+   }
+  ]
+ },
+ "g15-oven-sh-named-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/setup\\-bun/issues/98",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-oven-sh-missing-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/bun/issues?q=is%3Aissue%20Intl.Locale%20don%27t%20apply%20CLDR%20locale"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/bun/issues/51539",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-oxc-project-up-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/oxc\\-intellij\\-plugin",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-oxc-project-page-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "fix(lint): use flow types for optional chain receivers in no-unnecessary-condition",
+     "merged"
+    ],
+    "answer": "Pull request #1466 \"fix(lint): use flow types for optional chain receivers in no-unnecessary-condition\" in oxc-project/tsrs by ulrichstark, merged (https://github.com/oxc-project/tsrs/pull/1466)."
+   }
+  ]
+ },
+ "g15-oxc-project-page-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.k]+)\\)\"",
+    "answer_template": "The issue list of oxc-project/oxc-walker: {0} open issues (https://github.com/oxc-project/oxc-walker/issues)."
+   }
+  ]
+ },
+ "g15-oxc-project-page-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/oxc\\-project/tsgolint/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of oxc-project/tsgolint on branch main. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-oxc-project-prcommits-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/oxc\\-sourcemap/pull/552/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/oxc\\-project/oxc\\-sourcemap/pull/552/commits/[0-9a-f]{40}"
+     },
+     "max": 3
+    },
+    "answer_template": "This pull request has 3 commits: {commits}"
+   }
+  ]
+ },
+ "g15-oxc-project-named-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/oxc\\-walker/issues/392",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-oxc-project-page-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "sourcemap: investigate support for source-map range mappings",
+     "camc314"
+    ],
+    "answer": "Issue #544 \"sourcemap: investigate support for source-map range mappings\" in oxc-project/oxc-sourcemap by camc314 (https://github.com/oxc-project/oxc-sourcemap/issues/544)."
+   }
+  ]
+ },
+ "g15-oxc-project-page-5": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.k]+)\\)\"",
+    "answer_template": "The issue list of oxc-project/tsrs: {0} open issues (https://github.com/oxc-project/tsrs/issues)."
+   }
+  ]
+ },
+ "g15-oxc-project-last-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/oxc\\-intellij\\-plugin/commit/89cfd7bdddb04c0ee37c3a0c9e5dda6e037ea71c",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "Changelog update - v0.1.1 (#685)",
+     "files": [
+      "CHANGELOG.md"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-oxc-project-named-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/oxc/pull/31972",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-oxc-project-home-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-oxc-project-named-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/oxc\\-sourcemap/pull/551",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-oxc-project-home-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-oxc-project-about-1": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "oxc-project/oxc-walker",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "A wrapper around `estree-walker` that accepts an `oxc` AST and alternatively uses `oxc-parser` to parse code."
+    ],
+    "answer": "oxc-project/oxc-walker: A wrapper around `estree-walker` that accepts an `oxc` AST and alternatively uses `oxc-parser` to parse code. (https://github.com/oxc-project/oxc-walker)"
+   }
+  ]
+ },
+ "g15-oxc-project-home-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-oxc-project-named-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/tsgolint/pull/1572",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-oxc-project-named-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/oxc/commit/4b9ed61cd7bf3aa3f955e028c12e7216554e3f3b",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-oxc-project-last-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/oxc/pull/32065/commits/3f045c3062a7488cf6edaa39c13f77f719081132",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "3f045c3 \"fix(isolated-declarations): remove declare modifiers inside namespaces\" (https://github.com/oxc-project/oxc/pull/32065/commits/3f045c3062a7488cf6edaa39c13f77f719081132). Files changed: declaration.rs.",
+    "evidence": [
+     "fix(isolated-declarations): remove decla",
+     "commit 3f045c3062a7488cf6edaa39c13f77f719081132",
+     "declaration.rs"
+    ]
+   }
+  ]
+ },
+ "g15-oxc-project-up-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/tsgolint",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-oxc-project-last-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/tsgolint/pull/1634/commits/a45864cd1fce5d96bae5d0670b95226d1e6f6fa0",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "a45864c \"fix(prefer-optional-chain): keep comments between `&&` operands without breaking `return`\" (https://github.com/oxc-project/tsgolint/pull/1634/commits/a45864cd1fce5d96bae5d0670b95226d1e6f6fa0). Files changed: prefer-optional-chain.snap, prefer_optional_chain.go, prefer_optional_chain_test.go.",
+    "evidence": [
+     "fix(prefer-optional-chain): keep comment",
+     "commit a45864cd1fce5d96bae5d0670b95226d1e6f6fa0",
+     "prefer-optional-chain.snap"
+    ]
+   }
+  ]
+ },
+ "g15-oxc-project-missing-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/tsrs/issues?q=is%3Aissue%20LSP%20config%20for%20macOS/Linux/Windows"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/tsrs/issues/970",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-oxc-project-last-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/tsgolint/commit/c23e8a47cdec0c7b22e8d78019f923c2eb9f9ed8",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "chore: update Node.js to 26.15.1 (#1619)",
+     "files": [
+      ".node-version"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-oxc-project-prcommits-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/tsgolint/pull/1635/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/oxc\\-project/tsgolint/pull/1635/commits/[0-9a-f]{40}"
+     },
+     "max": 2
+    },
+    "answer_template": "This pull request has 2 commits: {commits}"
+   }
+  ]
+ },
+ "g15-oxc-project-about-2": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "oxc-project/oxc-sourcemap",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Forked version of rust-sourcemap"
+    ],
+    "answer": "oxc-project/oxc-sourcemap: Forked version of rust-sourcemap (https://github.com/oxc-project/oxc-sourcemap)"
+   }
+  ]
+ },
+ "g15-psf-page-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "OSS Fuzz Integration",
+     "ennamarie19"
+    ],
+    "answer": "Issue #584 \"OSS Fuzz Integration\" in psf/requests-html by ennamarie19 (https://github.com/psf/requests-html/issues/584)."
+   }
+  ]
+ },
+ "g15-psf-missing-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/requests-html/issues?q=is%3Aissue%20How%20to%20capture%20XHR%20requests%3F"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/requests\\-html/issues/507",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-psf-last-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/elections/commit/68a6bfc25885bcaad627171c46fa6b65342ec527",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "Important!",
+     "files": [
+      "README.md"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-psf-last-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/policies/pull/67/commits/bc13957e8aa85c680c72fdc1e89486948400e013",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "bc13957 \"Update Rust Code of Conduct link\" (https://github.com/psf/policies/pull/67/commits/bc13957e8aa85c680c72fdc1e89486948400e013). Files changed: index.md.",
+    "evidence": [
+     "Update Rust Code of Conduct link",
+     "commit bc13957e8aa85c680c72fdc1e89486948400e013",
+     "index.md"
+    ]
+   }
+  ]
+ },
+ "g15-psf-last-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/requests\\-html/pull/590/commits/b30323964bd12045c020783bf757189d224d0fd0",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "b303239 \"Update python.html\" (https://github.com/psf/requests-html/pull/590/commits/b30323964bd12045c020783bf757189d224d0fd0). Files changed: python.html.",
+    "evidence": [
+     "Update python.html",
+     "commit b30323964bd12045c020783bf757189d224d0fd0",
+     "python.html"
+    ]
+   }
+  ]
+ },
+ "g15-psf-named-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/requests\\-html/issues/572",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-psf-home-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-psf-prcommits-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/requests\\-html/pull/590/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/psf/requests\\-html/pull/590/commits/[0-9a-f]{40}"
+     },
+     "max": 8
+    },
+    "answer_template": "This pull request has 8 commits: {commits}"
+   }
+  ]
+ },
+ "g15-psf-home-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-psf-about-1": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "psf/requests",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "A simple, yet elegant, HTTP library."
+    ],
+    "answer": "psf/requests: A simple, yet elegant, HTTP library. (https://github.com/psf/requests)"
+   }
+  ]
+ },
+ "g15-psf-last-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/requests/commit/76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "Bump the actions group with 2 updates (#7640)",
+     "files": [
+      "lint.yml",
+      "publish.yml",
+      "run-tests.yml",
+      "typecheck.yml",
+      "zizmor.yml"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-psf-page-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Pythonic HTML Parsing for Humans™"
+    ],
+    "answer": "psf/requests-html: Pythonic HTML Parsing for Humans™ (https://github.com/psf/requests-html)"
+   }
+  ]
+ },
+ "g15-psf-named-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/requests/pull/7415",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-psf-home-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-psf-prcommits-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/elections/pull/6/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/psf/elections/pull/6/commits/[0-9a-f]{40}"
+     },
+     "max": 2
+    },
+    "answer_template": "This pull request has 2 commits: {commits}"
+   }
+  ]
+ },
+ "g15-psf-page-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "A simple, yet elegant, HTTP library."
+    ],
+    "answer": "psf/requests: A simple, yet elegant, HTTP library. (https://github.com/psf/requests)"
+   }
+  ]
+ },
+ "g15-psf-page-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/psf/requests\\-html/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of psf/requests-html on branch master. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-psf-page-5": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "Ijt election",
+     "hanzala-coder"
+    ],
+    "answer": "Issue #7 \"Ijt election\" in psf/elections by hanzala-coder (https://github.com/psf/elections/issues/7)."
+   }
+  ]
+ },
+ "g15-psf-named-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/elections/issues/3",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-psf-named-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/requests/commit/661970d171d9c3e12e4c789c4768db647d8c4da0",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-psf-about-2": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "psf/black",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "The uncompromising Python code formatter"
+    ],
+    "answer": "psf/black: The uncompromising Python code formatter (https://github.com/psf/black)"
+   }
+  ]
+ },
+ "g15-psf-up-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/elections",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-psf-named-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/black/pull/5890",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-psf-up-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/black\\-pre\\-commit\\-mirror",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-pydantic-named-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/claude\\-code\\-logfire\\-plugin/commit/9b814a4be80806b9095af7c866c1e8981d9ae33d",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-pydantic-last-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/monty/pull/1720/commits/99894f770e7e3df50fe595c0eb11d46106303f01",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "99894f7 \"Check that pairwise releases its source after an error\" (https://github.com/pydantic/monty/pull/1720/commits/99894f770e7e3df50fe595c0eb11d46106303f01). Files changed: refcount__itertools_adaptors.py.",
+    "evidence": [
+     "Check that pairwise releases its source ",
+     "commit 99894f770e7e3df50fe595c0eb11d46106303f01",
+     "refcount__itertools_adaptors.py"
+    ]
+   }
+  ]
+ },
+ "g15-pydantic-named-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/ollama\\-action/pull/1",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-pydantic-page-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/pydantic/ollama\\-action/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of pydantic/ollama-action on branch main. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-pydantic-last-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/pydantic\\-ai/pull/19719/commits/c6d06c7039de06d54b0feb9b1ce9336a10b2c200",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "c6d06c7 \"Cover _count_unused with an already-priced compaction record\" (https://github.com/pydantic/pydantic-ai/pull/19719/commits/c6d06c7039de06d54b0feb9b1ce9336a10b2c200). Files changed: test_in_context_compaction.py.",
+    "evidence": [
+     "Cover _count_unused with an already-pric",
+     "commit c6d06c7039de06d54b0feb9b1ce9336a10b2c200",
+     "test_in_context_compaction.py"
+    ]
+   }
+  ]
+ },
+ "g15-pydantic-last-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/pydantic\\-ai/commit/645787afde7e9552a5538ff0bb8ab80cdb26a753",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "Send steering an interrupted Pax turn never read with the next prompt (#19685)",
+     "files": [
+      "1ccd17e7ea4765a7c0f180b26717e8eae4edcf9dedfaf259b16e0eaa53fce2de.json",
+      "reference.md",
+      "session.py",
+      "session_runtime.py",
+      "test_history_readers.py",
+      "reload_script.py",
+      "test_steering.py",
+      "test_terminal_focus.py"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-pydantic-page-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/pydantic/pydantic/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of pydantic/pydantic on branch main. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-pydantic-page-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.k]+)\\)\"",
+    "answer_template": "The issue list of pydantic/logfire-rust: {0} open issues (https://github.com/pydantic/logfire-rust/issues)."
+   }
+  ]
+ },
+ "g15-pydantic-page-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "Support the OTLP certificate environment variables for TLS exports",
+     "merged"
+    ],
+    "answer": "Pull request #167 \"Support the OTLP certificate environment variables for TLS exports\" in pydantic/logfire-rust by MRoci, merged (https://github.com/pydantic/logfire-rust/pull/167)."
+   }
+  ]
+ },
+ "g15-pydantic-prcommits-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/monty/pull/1720/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/pydantic/monty/pull/1720/commits/[0-9a-f]{40}"
+     },
+     "max": 3
+    },
+    "answer_template": "This pull request has 3 commits: {commits}"
+   }
+  ]
+ },
+ "g15-pydantic-up-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/monty",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-pydantic-home-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-pydantic-home-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-pydantic-page-5": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Data validation using Python type hints"
+    ],
+    "answer": "pydantic/pydantic: Data validation using Python type hints (https://github.com/pydantic/pydantic)"
+   }
+  ]
+ },
+ "g15-pydantic-last-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/claude\\-code\\-logfire\\-plugin/pull/6/commits/f6b10517e7099683e630f4136dacfc8b2b1e663b",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "f6b1051 \"Keep SessionEnd hook ahead of the /exit SIGTERM\" (https://github.com/pydantic/claude-code-logfire-plugin/pull/6/commits/f6b10517e7099683e630f4136dacfc8b2b1e663b). Files changed: auth.py, log-event.py, oauth_token.py.",
+    "evidence": [
+     "Keep SessionEnd hook ahead of the /exit ",
+     "commit f6b10517e7099683e630f4136dacfc8b2b1e663b",
+     "auth.py"
+    ]
+   }
+  ]
+ },
+ "g15-pydantic-missing-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/pydantic/issues?q=is%3Aissue%20Float%20multiple_of%20validator%20silently%20accepts"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/pydantic/issues/14591",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-pydantic-home-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-pydantic-prcommits-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/pydantic\\-ai/pull/19719/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/pydantic/pydantic\\-ai/pull/19719/commits/[0-9a-f]{40}"
+     },
+     "max": 2
+    },
+    "answer_template": "This pull request has 2 commits: {commits}"
+   }
+  ]
+ },
+ "g15-pydantic-up-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/ollama\\-action",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-pydantic-named-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/logfire\\-rust/issues/50",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-pydantic-named-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/pydantic/pull/14357",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-pydantic-about-1": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "pydantic/pydantic-ai",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end."
+    ],
+    "answer": "pydantic/pydantic-ai: How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end. (https://github.com/pydantic/pydantic-ai)"
+   }
+  ]
+ },
+ "g15-pydantic-named-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/pydantic\\-ai/issues/19682",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-pydantic-about-2": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "pydantic/claude-code-logfire-plugin",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Claude Code plugin that sends OpenTelemetry traces to Logfire."
+    ],
+    "answer": "pydantic/claude-code-logfire-plugin: Claude Code plugin that sends OpenTelemetry traces to Logfire. (https://github.com/pydantic/claude-code-logfire-plugin)"
+   }
+  ]
+ },
+ "g15-pydantic-notes-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/ollama-action/releases/latest"
+   },
+   {
+    "op": "finish",
+    "release_notes": 5,
+    "answer_template": "{0} ({1}). Changes: {list}",
+    "answer_from": "\\[\\w+\\] link \"([^\"]+)\" (https://github\\.com/pydantic/ollama\\-action/releases/tag/\\S+)\\n# "
+   }
+  ]
+ },
+ "g15-sveltejs-page-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/sveltejs/kit/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of sveltejs/kit on branch main. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-sveltejs-page-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.k]+)\\)\"",
+    "answer_template": "The issue list of sveltejs/svelte-eslint-parser: {0} open issues (https://github.com/sveltejs/svelte-eslint-parser/issues)."
+   }
+  ]
+ },
+ "g15-sveltejs-last-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/svelte/pull/19946/commits/cb8548b9f1f143d00596d5021aa6a0dcf86261a2",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "cb8548b \"test is overkill\" (https://github.com/sveltejs/svelte/pull/19946/commits/cb8548b9f1f143d00596d5021aa6a0dcf86261a2). Files changed: class-private-names.test.ts.",
+    "evidence": [
+     "test is overkill",
+     "commit cb8548b9f1f143d00596d5021aa6a0dcf86261a2",
+     "class-private-names.test.ts"
+    ]
+   }
+  ]
+ },
+ "g15-sveltejs-home-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-sveltejs-named-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/svelte\\-preprocess/commit/9d49f3d1e15f702fab1b9facccb2153d05eb725d",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-sveltejs-last-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/kit/commit/611769717a82a3f61e41190add0af7b4597ba5c5",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "Version Packages (#18106)",
+     "files": [
+      "cloudflare-inspector-port.md",
+      "enhance-attachment-messages.md",
+      "keyed-preflight-stale-issues.md",
+      "CHANGELOG.md",
+      "package.json",
+      "CHANGELOG.md",
+      "package.json",
+      "version.js"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-sveltejs-last-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/svelte\\-preprocess/pull/692/commits/d703c2c84f6ebc92e8d7af3d8167e6479e5170d7",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "d703c2c \"Match :global in parsed selectors and keep native wrapping blocks in mixed styles\" (https://github.com/sveltejs/svelte-preprocess/pull/692/commits/d703c2c84f6ebc92e8d7af3d8167e6479e5170d7). Files changed: globalStyle.ts, globalStyle.test.ts.",
+    "evidence": [
+     "Match :global in parsed selectors and ke",
+     "commit d703c2c84f6ebc92e8d7af3d8167e6479e5170d7",
+     "globalStyle.ts"
+    ]
+   }
+  ]
+ },
+ "g15-sveltejs-page-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "A ✨ magical ✨ Svelte preprocessor with sensible defaults and support for: PostCSS, SCSS, Less, Stylus, Coffeescript, TypeScript, Pug and much more."
+    ],
+    "answer": "sveltejs/svelte-preprocess: A ✨ magical ✨ Svelte preprocessor with sensible defaults and support for: PostCSS, SCSS, Less, Stylus, Coffeescript, TypeScript, Pug and much more. (https://github.com/sveltejs/svelte-preprocess)"
+   }
+  ]
+ },
+ "g15-sveltejs-last-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/svelte\\-eslint\\-parser/pull/1132/commits/29466ed107ac0d15dabae1bcd641b62f2d1a1969",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "29466ed \"fix: address review of attachment types\" (https://github.com/sveltejs/svelte-eslint-parser/pull/1132/commits/29466ed107ac0d15dabae1bcd641b62f2d1a1969). Files changed: attr.ts, component-props.ts, ts-sys-hook.ts.",
+    "evidence": [
+     "fix: address review of attachment types",
+     "commit 29466ed107ac0d15dabae1bcd641b62f2d1a1969",
+     "attr.ts"
+    ]
+   }
+  ]
+ },
+ "g15-sveltejs-prcommits-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/svelte\\-eslint\\-parser/pull/1137/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/sveltejs/svelte\\-eslint\\-parser/pull/1137/commits/[0-9a-f]{40}"
+     },
+     "max": 3
+    },
+    "answer_template": "This pull request has 3 commits: {commits}"
+   }
+  ]
+ },
+ "g15-sveltejs-prcommits-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/svelte\\-preprocess/pull/692/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/sveltejs/svelte\\-preprocess/pull/692/commits/[0-9a-f]{40}"
+     },
+     "max": 3
+    },
+    "answer_template": "This pull request has 3 commits: {commits}"
+   }
+  ]
+ },
+ "g15-sveltejs-named-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/devalue/pull/254",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-sveltejs-page-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.k]+)\\)\"",
+    "answer_template": "The issue list of sveltejs/kit: {0} open issues (https://github.com/sveltejs/kit/issues)."
+   }
+  ]
+ },
+ "g15-sveltejs-page-5": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "`generics` type parameters are treated as their constraint, so `no-unnecessary-type-arguments` reports them",
+     "that-richan"
+    ],
+    "answer": "Issue #1141 \"`generics` type parameters are treated as their constraint, so `no-unnecessary-type-arguments` reports them\" in sveltejs/svelte-eslint-parser by that-richan (https://github.com/sveltejs/svelte-eslint-parser/issues/1141)."
+   }
+  ]
+ },
+ "g15-sveltejs-up-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/svelte",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-sveltejs-home-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-sveltejs-home-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-sveltejs-named-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/svelte\\-preprocess/issues/661",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-sveltejs-about-1": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "sveltejs/devalue",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Gets the job done when JSON.stringify can't"
+    ],
+    "answer": "sveltejs/devalue: Gets the job done when JSON.stringify can't (https://github.com/sveltejs/devalue)"
+   }
+  ]
+ },
+ "g15-sveltejs-named-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/svelte/commit/2770001f33a76475294ebf567f32b2fe5ccaf97f",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-sveltejs-missing-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/kit/issues?q=is%3Aissue%20returns%20undefined%20instead"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/kit/issues/18091",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-sveltejs-named-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/svelte\\-eslint\\-parser/issues/713",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-sveltejs-up-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/devalue",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-sveltejs-about-2": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "sveltejs/svelte-eslint-parser",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Svelte parser for ESLint"
+    ],
+    "answer": "sveltejs/svelte-eslint-parser: Svelte parser for ESLint (https://github.com/sveltejs/svelte-eslint-parser)"
+   }
+  ]
+ },
+ "g15-tldraw-page-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.k]+)\\)\"",
+    "answer_template": "The issue list of tldraw/signia: {0} open issues (https://github.com/tldraw/signia/issues)."
+   }
+  ]
+ },
+ "g15-tldraw-about-1": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "tldraw/tldraw",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK."
+    ],
+    "answer": "tldraw/tldraw: Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK. (https://github.com/tldraw/tldraw)"
+   }
+  ]
+ },
+ "g15-tldraw-home-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-tldraw-named-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/make\\-real\\-starter/commit/9e37ec893170c68f2c12037e58165ec2d080d8da",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-tldraw-page-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/tldraw/make\\-real\\-starter/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of tldraw/make-real-starter on branch main. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-tldraw-up-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/nextjs\\-template",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-tldraw-page-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/tldraw/image\\-pipeline\\-template/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of tldraw/image-pipeline-template on branch main. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-tldraw-home-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-tldraw-named-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/image\\-pipeline\\-template/commit/22a301c4f32d1c4d5631006889b8e8621a1e8e00",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-tldraw-prcommits-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/make\\-real\\-starter/pull/26/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/tldraw/make\\-real\\-starter/pull/26/commits/[0-9a-f]{40}"
+     },
+     "max": 3
+    },
+    "answer_template": "This pull request has 3 commits: {commits}"
+   }
+  ]
+ },
+ "g15-tldraw-last-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/tldraw\\-sync\\-cloudflare/pull/6/commits/59c38183a951bc775720fb863e867e17003130e7",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "59c3818 \"I have enabled CORS for all routes.\" (https://github.com/tldraw/tldraw-sync-cloudflare/pull/6/commits/59c38183a951bc775720fb863e867e17003130e7). Files changed: worker.ts.",
+    "evidence": [
+     "I have enabled CORS for all routes.",
+     "commit 59c38183a951bc775720fb863e867e17003130e7",
+     "worker.ts"
+    ]
+   }
+  ]
+ },
+ "g15-tldraw-page-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Image pipeline starter kit for tldraw"
+    ],
+    "answer": "tldraw/image-pipeline-template: Image pipeline starter kit for tldraw (https://github.com/tldraw/image-pipeline-template)"
+   }
+  ]
+ },
+ "g15-tldraw-home-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-tldraw-last-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/tldraw/pull/11945/commits/c8a924118afcc7b996d94024409d5134541a05a0",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "c8a9241 \"fix(tldraw): hide video controls when the selected shape disappears\" (https://github.com/tldraw/tldraw/pull/11945/commits/c8a924118afcc7b996d94024409d5134541a05a0). Files changed: DefaultVideoToolbarContent.tsx.",
+    "evidence": [
+     "fix(tldraw): hide video controls when th",
+     "commit c8a924118afcc7b996d94024409d5134541a05a0",
+     "DefaultVideoToolbarContent.tsx"
+    ]
+   }
+  ]
+ },
+ "g15-tldraw-named-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/nextjs\\-template/issues/1",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-tldraw-about-2": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "tldraw/tldraw-sync-cloudflare",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Bring multiplayer mode to your tldraw canvas app. Self-hosted and powered by tldraw sync and Cloudflare Durable Objects."
+    ],
+    "answer": "tldraw/tldraw-sync-cloudflare: Bring multiplayer mode to your tldraw canvas app. Self-hosted and powered by tldraw sync and Cloudflare Durable Objects. (https://github.com/tldraw/tldraw-sync-cloudflare)"
+   }
+  ]
+ },
+ "g15-tldraw-named-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/image\\-pipeline\\-template/issues/1",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-tldraw-page-5": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "Add .env.example",
+     "Taha-Hassan-Git"
+    ],
+    "answer": "Issue #11 \"Add .env.example\" in tldraw/make-real-starter by Taha-Hassan-Git (https://github.com/tldraw/make-real-starter/issues/11)."
+   }
+  ]
+ },
+ "g15-tldraw-up-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/tldraw\\-sync\\-cloudflare",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-tldraw-last-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/image\\-pipeline\\-template/commit/06aa30d1bf8c345a3eb4772588c28617d9e1165b",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "update from tldraw 5.7.0",
+     "files": [
+      "package.json"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-tldraw-named-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/signia/commit/42c97f972d650d6c47b21cfc32e277b5185390ea",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-tldraw-last-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/nextjs\\-template/commit/b5f655614fde9021aab03a570062380ac154741f",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "update from tldraw 5.7.0",
+     "files": [
+      "package.json"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-tldraw-prcommits-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/tldraw/pull/11945/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/tldraw/tldraw/pull/11945/commits/[0-9a-f]{40}"
+     },
+     "max": 2
+    },
+    "answer_template": "This pull request has 2 commits: {commits}"
+   }
+  ]
+ },
+ "g15-tldraw-missing-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/tldraw/issues?q=is%3Aissue%20badge%20to%20README"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/tldraw/issues/11398",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-toss-named-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/es\\-hangul/issues/319",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-toss-home-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-toss-page-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "Explicitly throw an error when overlay-kit cannot be used",
+     "ono-eth"
+    ],
+    "answer": "Issue #178 \"Explicitly throw an error when overlay-kit cannot be used\" in toss/overlay-kit by ono-eth (https://github.com/toss/overlay-kit/issues/178)."
+   }
+  ]
+ },
+ "g15-toss-last-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/frontend\\-fundamentals/commit/161d3d6a0d6d372eacd75036de567511643f6265",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "fix: update marketplace.json to latest Claude Code schema (#842)",
+     "files": [
+      "marketplace.json"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-toss-named-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/overlay\\-kit/issues/177",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-toss-named-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/es\\-hangul/commit/738c8c79a17e656f17c7cb71a37d63f80526d34e",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-toss-page-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "A modern JavaScript utility library that's 2-3 times faster and up to 97% smaller, a major upgrade to lodash."
+    ],
+    "answer": "toss/es-toolkit: A modern JavaScript utility library that's 2-3 times faster and up to 97% smaller, a major upgrade to lodash. (https://github.com/toss/es-toolkit)"
+   }
+  ]
+ },
+ "g15-toss-prcommits-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/frontend\\-fundamentals/pull/843/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/toss/frontend\\-fundamentals/pull/843/commits/[0-9a-f]{40}"
+     },
+     "max": 2
+    },
+    "answer_template": "This pull request has 2 commits: {commits}"
+   }
+  ]
+ },
+ "g15-toss-up-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/overlay\\-kit",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-toss-home-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-toss-up-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/yarn\\-plugin\\-workspace\\-since",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-toss-page-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "fix: 서브 디렉토리의 yarn 지원",
+     "merged"
+    ],
+    "answer": "Pull request #19 \"fix: 서브 디렉토리의 yarn 지원\" in toss/yarn-plugin-workspace-since by jungpaeng, merged (https://github.com/toss/yarn-plugin-workspace-since/pull/19)."
+   }
+  ]
+ },
+ "g15-toss-page-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "모노레포를 위한 yarn berry plugin"
+    ],
+    "answer": "toss/yarn-plugin-workspace-since: 모노레포를 위한 yarn berry plugin (https://github.com/toss/yarn-plugin-workspace-since)"
+   }
+  ]
+ },
+ "g15-toss-last-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/es\\-toolkit/pull/2287/commits/33c358bcedb9135084dc47b4508751986ee064ef",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "33c358b \"Add test for TimeoutError name property\" (https://github.com/toss/es-toolkit/pull/2287/commits/33c358bcedb9135084dc47b4508751986ee064ef). Files changed: TimeoutError.spec.ts.",
+    "evidence": [
+     "Add test for TimeoutError name property",
+     "commit 33c358bcedb9135084dc47b4508751986ee064ef",
+     "TimeoutError.spec.ts"
+    ]
+   }
+  ]
+ },
+ "g15-toss-home-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-toss-last-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/es\\-hangul/pull/419/commits/24a45d917cde9b49603ad17d7be2c1d010f5d020",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "24a45d9 \"docs: explain the josa option in English and Korean\" (https://github.com/toss/es-hangul/pull/419/commits/24a45d917cde9b49603ad17d7be2c1d010f5d020). Files changed: josa.en.mdx, josa.ko.mdx.",
+    "evidence": [
+     "docs: explain the josa option in English",
+     "commit 24a45d917cde9b49603ad17d7be2c1d010f5d020",
+     "josa.en.mdx"
+    ]
+   }
+  ]
+ },
+ "g15-toss-named-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/overlay\\-kit/pull/217",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-toss-last-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/es\\-toolkit/pull/2285/commits/e62fb7af039fd4fefb9e99fbb648c5a7e54ae124",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "e62fb7a \"test: update the cloneDeep bundle size snapshot\" (https://github.com/toss/es-toolkit/pull/2285/commits/e62fb7af039fd4fefb9e99fbb648c5a7e54ae124). Files changed: cloneDeep.spec.ts.",
+    "evidence": [
+     "test: update the cloneDeep bundle size s",
+     "commit e62fb7af039fd4fefb9e99fbb648c5a7e54ae124",
+     "cloneDeep.spec.ts"
+    ]
+   }
+  ]
+ },
+ "g15-toss-named-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/es\\-toolkit/commit/c2b0ee66362d40759ecc5847a57b646bf7d03004",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-toss-page-5": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/toss/overlay\\-kit/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of toss/overlay-kit on branch main. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-toss-missing-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/es-toolkit/issues?q=is%3Aissue%20Debounce%20async%20functions"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/es\\-toolkit/issues/898",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-toss-prcommits-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/es\\-hangul/pull/419/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/toss/es\\-hangul/pull/419/commits/[0-9a-f]{40}"
+     },
+     "max": 2
+    },
+    "answer_template": "This pull request has 2 commits: {commits}"
+   }
+  ]
+ },
+ "g15-toss-about-1": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "toss/es-hangul",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "A modern JavaScript library for handling Hangul characters."
+    ],
+    "answer": "toss/es-hangul: A modern JavaScript library for handling Hangul characters. (https://github.com/toss/es-hangul)"
+   }
+  ]
+ },
+ "g15-toss-about-2": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "toss/yarn-plugin-workspace-since",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "모노레포를 위한 yarn berry plugin"
+    ],
+    "answer": "toss/yarn-plugin-workspace-since: 모노레포를 위한 yarn berry plugin (https://github.com/toss/yarn-plugin-workspace-since)"
+   }
+  ]
+ },
+ "g15-trpc-prcommits-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/trpc/examples\\-next\\-minimal\\-starter/pull/4/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/trpc/examples\\-next\\-minimal\\-starter/pull/4/commits/[0-9a-f]{40}"
+     },
+     "max": 6
+    },
+    "answer_template": "This pull request has 6 commits: {commits}"
+   }
+  ]
+ },
+ "g15-trpc-last-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/trpc/examples\\-next\\-prisma\\-starter/pull/156/commits/6ff43af31dcb7cb4088d8c8802a09016703b7ac5",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "6ff43af \"feat(ui): replace loading text with spinner in Latest Posts\" (https://github.com/trpc/examples-next-prisma-starter/pull/156/commits/6ff43af31dcb7cb4088d8c8802a09016703b7ac5). Files changed: next-env.d.ts, index.tsx.",
+    "evidence": [
+     "feat(ui): replace loading text with spin",
+     "commit 6ff43af31dcb7cb4088d8c8802a09016703b7ac5",
+     "next-env.d.ts"
+    ]
+   }
+  ]
+ },
+ "g15-trpc-page-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "fix(server): preserve leading-zero FormData record keys",
+     "open"
+    ],
+    "answer": "Pull request #8360 \"fix(server): preserve leading-zero FormData record keys\" in trpc/trpc by PedroHenrique0713, open (https://github.com/trpc/trpc/pull/8360)."
+   }
+  ]
+ },
+ "g15-trpc-home-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-trpc-named-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/trpc/examples\\-next\\-prisma\\-websockets\\-starter/pull/72",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-trpc-page-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "🚀 tRPC starter repo with E2E-testing"
+    ],
+    "answer": "trpc/examples-next-prisma-starter: 🚀 tRPC starter repo with E2E-testing (https://github.com/trpc/examples-next-prisma-starter)"
+   }
+  ]
+ },
+ "g15-trpc-last-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/trpc/trpc/commit/cc244082da130563811707d8d3bd0bbfef1c99dd",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "chore: release v11.37.2",
+     "files": [
+      "package.json",
+      "package.json",
+      "package.json",
+      "package.json",
+      "package.json",
+      "package.json",
+      "package.json",
+      "package.json"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-trpc-named-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/trpc/trpc/issues/8354",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-trpc-last-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/trpc/examples\\-next\\-prisma\\-starter/pull/155/commits/1e25f526893b5014a3b78f52e35c4864e4b871fd",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "1e25f52 \"fix it\" (https://github.com/trpc/examples-next-prisma-starter/pull/155/commits/1e25f526893b5014a3b78f52e35c4864e4b871fd). Files changed: package.json, pnpm-lock.yaml.",
+    "evidence": [
+     "fix it",
+     "commit 1e25f526893b5014a3b78f52e35c4864e4b871fd",
+     "package.json"
+    ]
+   }
+  ]
+ },
+ "g15-trpc-page-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/trpc/examples\\-next\\-minimal\\-starter/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of trpc/examples-next-minimal-starter on branch main. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-trpc-prcommits-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/trpc/examples\\-next\\-prisma\\-websockets\\-starter/pull/72/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/trpc/examples\\-next\\-prisma\\-websockets\\-starter/pull/72/commits/[0-9a-f]{40}"
+     },
+     "max": 2
+    },
+    "answer_template": "This pull request has 2 commits: {commits}"
+   }
+  ]
+ },
+ "g15-trpc-up-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/trpc/examples\\-minimal",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-trpc-page-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "bug(tanstack-react-query): subscriptionOptions({ enabled: undefined }) disables the subscription",
+     "arturict"
+    ],
+    "answer": "Issue #8363 \"bug(tanstack-react-query): subscriptionOptions({ enabled: undefined }) disables the subscription\" in trpc/trpc by arturict (https://github.com/trpc/trpc/issues/8363)."
+   }
+  ]
+ },
+ "g15-trpc-home-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-trpc-last-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/trpc/examples\\-minimal/commit/6e29dff77387e0fc438bb94eb015d1c19832b0fa",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "chore: sync lockfile",
+     "files": [
+      "package.json"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-trpc-page-5": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/trpc/trpc/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of trpc/trpc on branch main. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-trpc-home-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-trpc-named-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/trpc/examples\\-next\\-prisma\\-starter/pull/151",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-trpc-named-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/trpc/examples\\-next\\-prisma\\-starter/commit/44c778b2c721e418b8e933e2d354127bfaa061a7",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-trpc-named-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/trpc/examples\\-next\\-minimal\\-starter/commit/d04e675a16d3065bc9580fc49358d3938bbfc346",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-trpc-up-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/trpc/examples\\-next\\-minimal\\-starter",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-trpc-about-1": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "trpc/examples-next-prisma-starter",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "🚀 tRPC starter repo with E2E-testing"
+    ],
+    "answer": "trpc/examples-next-prisma-starter: 🚀 tRPC starter repo with E2E-testing (https://github.com/trpc/examples-next-prisma-starter)"
+   }
+  ]
+ },
+ "g15-trpc-about-2": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "trpc/trpc",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "🧙‍♀️ Move Fast and Break Nothing. End-to-end typesafe APIs made easy."
+    ],
+    "answer": "trpc/trpc: 🧙‍♀️ Move Fast and Break Nothing. End-to-end typesafe APIs made easy. (https://github.com/trpc/trpc)"
+   }
+  ]
+ },
+ "g15-withastro-named-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/flue/commit/12cdb9707eda28c1aafbee7c8d055554cd49b7df",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-withastro-home-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-withastro-last-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/wormhole/pull/3/commits/945a6e6e2d8ecaba22480de23b4a331c42c8da2d",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "945a6e6 \"Apply suggestions from code review\" (https://github.com/withastro/wormhole/pull/3/commits/945a6e6e2d8ecaba22480de23b4a331c42c8da2d). Files changed: README.md.",
+    "evidence": [
+     "Apply suggestions from code review",
+     "commit 945a6e6e2d8ecaba22480de23b4a331c42c8da2d",
+     "README.md"
+    ]
+   }
+  ]
+ },
+ "g15-withastro-page-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.k]+)\\)\"",
+    "answer_template": "The issue list of withastro/flue: {0} open issues (https://github.com/withastro/flue/issues)."
+   }
+  ]
+ },
+ "g15-withastro-page-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "Notification error",
+     "a-man-called-q"
+    ],
+    "answer": "Issue #2 \"Notification error\" in withastro/docs-mcp by a-man-called-q (https://github.com/withastro/docs-mcp/issues/2)."
+   }
+  ]
+ },
+ "g15-withastro-last-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/docs\\-mcp/pull/1/commits/37531e0514d27fb2f6ac6d7578d312cac06aa90e",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "37531e0 \"Update netlify.toml\" (https://github.com/withastro/docs-mcp/pull/1/commits/37531e0514d27fb2f6ac6d7578d312cac06aa90e). Files changed: netlify.toml.",
+    "evidence": [
+     "Update netlify.toml",
+     "commit 37531e0514d27fb2f6ac6d7578d312cac06aa90e",
+     "netlify.toml"
+    ]
+   }
+  ]
+ },
+ "g15-withastro-prcommits-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/wormhole/pull/2/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/withastro/wormhole/pull/2/commits/[0-9a-f]{40}"
+     },
+     "max": 7
+    },
+    "answer_template": "This pull request has 7 commits: {commits}"
+   }
+  ]
+ },
+ "g15-withastro-last-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/astro/commit/0101b4b7a77f747cfa61b72d4dcbe4b5ec2fd74d",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "[ci] release (#19139)",
+     "files": [
+      "quiet-pages-refresh.md",
+      "package.json",
+      "CHANGELOG.md",
+      "package.json",
+      "pnpm-lock.yaml"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-withastro-about-1": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "withastro/docs-mcp",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Astro Docs MCP Server"
+    ],
+    "answer": "withastro/docs-mcp: Astro Docs MCP Server (https://github.com/withastro/docs-mcp)"
+   }
+  ]
+ },
+ "g15-withastro-home-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-withastro-about-2": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "withastro/starlight",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "🌟 Build beautiful, accessible, high-performance documentation websites with Astro"
+    ],
+    "answer": "withastro/starlight: 🌟 Build beautiful, accessible, high-performance documentation websites with Astro (https://github.com/withastro/starlight)"
+   }
+  ]
+ },
+ "g15-withastro-last-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/starlight/pull/4527/commits/a9087463712a70b90c6488ef487ddc2ab772f3b8",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "a908746 \"Apply review suggestions\" (https://github.com/withastro/starlight/pull/4527/commits/a9087463712a70b90c6488ef487ddc2ab772f3b8). Files changed: toc-custom-heading-id.md, basics.test.ts, starlight-page-custom-heading-id.astro.",
+    "evidence": [
+     "Apply review suggestions",
+     "commit a9087463712a70b90c6488ef487ddc2ab772f3b8",
+     "toc-custom-heading-id.md"
+    ]
+   }
+  ]
+ },
+ "g15-withastro-named-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/docs\\-mcp/issues/11",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-withastro-prcommits-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/astro/pull/19149/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/withastro/astro/pull/19149/commits/[0-9a-f]{40}"
+     },
+     "max": 3
+    },
+    "answer_template": "This pull request has 3 commits: {commits}"
+   }
+  ]
+ },
+ "g15-withastro-named-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/docs\\-mcp/commit/2e08d6814852c7e59e2cfc4fc572823523d5101a",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-withastro-up-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/docs\\-mcp",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-withastro-named-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/wormhole/commit/9ca099732a382bfa337cc2876409b473ba597565",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-withastro-named-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/astro/issues/19085",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-withastro-page-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.k]+)\\)\"",
+    "answer_template": "The issue list of withastro/starlight: {0} open issues (https://github.com/withastro/starlight/issues)."
+   }
+  ]
+ },
+ "g15-withastro-page-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/withastro/wormhole/commit/[0-9a-f]{40}"
+     },
+     "max": 1
+    },
+    "answer_template": "The commit history of withastro/wormhole on branch main. Latest commit: {commits}."
+   }
+  ]
+ },
+ "g15-withastro-page-5": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.k]+)\\)\"",
+    "answer_template": "The issue list of withastro/docs-mcp: {0} open issues (https://github.com/withastro/docs-mcp/issues)."
+   }
+  ]
+ },
+ "g15-withastro-home-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-withastro-up-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/starlight",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-woowabros-home-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-woowabros-page-1": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "Release/0.13.1",
+     "open"
+    ],
+    "answer": "Pull request #721 \"Release/0.13.1\" in woowabros/nestjs-library-crud by Pigrabbit, open (https://github.com/woowabros/nestjs-library-crud/pull/721)."
+   }
+  ]
+ },
+ "g15-woowabros-last-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/woowabros/tomcat\\-jdbc\\-pool\\-sql\\-caller\\-info\\-comment/commit/08d17e58df162713c1b900a42d13f399ef483b9f",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "Update README.md",
+     "files": [
+      "README.md"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-woowabros-last-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/woowabros/nestjs\\-library\\-config/pull/459/commits/eb9426fbcd79125aa967db7b74deea3a8f814de7",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "eb9426f \"docs: remove unnecessary lines\" (https://github.com/woowabros/nestjs-library-config/pull/459/commits/eb9426fbcd79125aa967db7b74deea3a8f814de7). Files changed: README.md.",
+    "evidence": [
+     "docs: remove unnecessary lines",
+     "commit eb9426fbcd79125aa967db7b74deea3a8f814de7",
+     "README.md"
+    ]
+   }
+  ]
+ },
+ "g15-woowabros-named-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/woowabros/nestjs\\-library\\-crud/commit/e9263e9f53715239e65aab256b2ce8e37f928b68",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-woowabros-last-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/woowabros/nestjs\\-library\\-config/commit/337a86f82e410cc8c1705e1c4f61e560e76a1a6f",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "commit": {
+     "title": "chore(deps-dev): bump @types/node from 22.5.2 to 22.10.1 (#453)",
+     "files": [
+      "package.json",
+      "yarn.lock"
+     ]
+    },
+    "answer_template": "{commit}"
+   }
+  ]
+ },
+ "g15-woowabros-about-1": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "woowabros/nestjs-library-config",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "A NestJS module for managing environment variables easily and securely."
+    ],
+    "answer": "woowabros/nestjs-library-config: A NestJS module for managing environment variables easily and securely. (https://github.com/woowabros/nestjs-library-config)"
+   }
+  ]
+ },
+ "g15-woowabros-named-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/woowabros/nestjs\\-library\\-config/commit/e2f4202be1313b5afe446cfcfee5ede4363958a9",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-woowabros-about-2": {
+  "steps": [
+   {
+    "op": "open_repo",
+    "repo": "woowabros/critical-script",
+    "missing": "org"
+   },
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Vite plugin to inline TypeScript modules as critical HTML scripts that run before the main JS bundle - for API prefetch, asset preload, webview bridge, LCP optimization"
+    ],
+    "answer": "woowabros/critical-script: Vite plugin to inline TypeScript modules as critical HTML scripts that run before the main JS bundle - for API prefetch, asset preload, webview bridge, LCP optimization (https://github.com/woowabros/critical-script)"
+   }
+  ]
+ },
+ "g15-woowabros-home-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-woowabros-named-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/woowabros/nestjs\\-library\\-config/pull/442",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-woowabros-last-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/woowabros/critical\\-script/pull/39/commits/1b1bbeb9b7dfb795e9a779dc45c271f0a40ad5e1",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish",
+    "answer": "1b1bbeb \"fix: prevent overriding critical script content\" (https://github.com/woowabros/critical-script/pull/39/commits/1b1bbeb9b7dfb795e9a779dc45c271f0a40ad5e1). Files changed: global.d.ts, script-props.typecheck.ts.",
+    "evidence": [
+     "fix: prevent overriding critical script ",
+     "commit 1b1bbeb9b7dfb795e9a779dc45c271f0a40ad5e1",
+     "global.d.ts"
+    ]
+   }
+  ]
+ },
+ "g15-woowabros-prcommits-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/woowabros/critical\\-script/pull/39/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/woowabros/critical\\-script/pull/39/commits/[0-9a-f]{40}"
+     },
+     "max": 3
+    },
+    "answer_template": "This pull request has 3 commits: {commits}"
+   }
+  ]
+ },
+ "g15-woowabros-up-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/woowabros/ramo\\-harness",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-woowabros-page-2": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "데이터 사이언스 작업을 위한 Claude Code 하네스"
+    ],
+    "answer": "woowabros/ramo-harness: 데이터 사이언스 작업을 위한 Claude Code 하네스 (https://github.com/woowabros/ramo-harness)"
+   }
+  ]
+ },
+ "g15-woowabros-home-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/"
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-woowabros-page-3": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Baemin Font - Yeonsung (Public Repo.)"
+    ],
+    "answer": "woowabros/Yeonsung: Baemin Font - Yeonsung (Public Repo.) (https://github.com/woowabros/Yeonsung)"
+   }
+  ]
+ },
+ "g15-woowabros-page-4": {
+  "steps": [
+   {
+    "op": "finish",
+    "answer_from": "link \"Open \\(([\\d,.k]+)\\)\"",
+    "answer_template": "The issue list of woowabros/nestjs-library-crud: {0} open issues (https://github.com/woowabros/nestjs-library-crud/issues)."
+   }
+  ]
+ },
+ "g15-woowabros-page-5": {
+  "steps": [
+   {
+    "op": "finish",
+    "evidence": [
+     "# About",
+     "Vite plugin to inline TypeScript modules as critical HTML scripts that run before the main JS bundle - for API prefetch, asset preload, webview bridge, LCP optimization"
+    ],
+    "answer": "woowabros/critical-script: Vite plugin to inline TypeScript modules as critical HTML scripts that run before the main JS bundle - for API prefetch, asset preload, webview bridge, LCP optimization (https://github.com/woowabros/critical-script)"
+   }
+  ]
+ },
+ "g15-woowabros-up-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/woowabros/critical\\-script",
+     "name": "^Code$"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-woowabros-named-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/woowabros/critical\\-script/pull/49",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g15-woowabros-prcommits-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/woowabros/critical\\-script/pull/55/commits"
+    }
+   },
+   {
+    "op": "finish",
+    "commits": {
+     "target": {
+      "url": "https://github\\.com/woowabros/critical\\-script/pull/55/commits/[0-9a-f]{40}"
+     },
+     "max": 2
+    },
+    "answer_template": "This pull request has 2 commits: {commits}"
+   }
+  ]
+ },
+ "g15-woowabros-named-5": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/woowabros/nestjs\\-library\\-crud/pull/718",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
  }
 }

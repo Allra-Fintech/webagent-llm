@@ -1,0 +1,19 @@
+{
+  "instruction": "extract the commits in the PR",
+  "start_url": "https://github.com/psf/requests-html/pull/590",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_answer": [
+    "8 commits",
+    "https://github.com/psf/requests-html/pull/590/commits/a05e8a6e5a55ba40171ab956703347c588a0c894",
+    "https://github.com/psf/requests-html/pull/590/commits/db4cabf956a68eb87d362face326a6559303a060",
+    "https://github.com/psf/requests-html/pull/590/commits/f05210bc3d8cdc204e43ffbde508d9f88f9b5127",
+    "https://github.com/psf/requests-html/pull/590/commits/34462f61cae7521494a9bdbc9750172f6735317e",
+    "https://github.com/psf/requests-html/pull/590/commits/4d297f502166d037d8bc0008de1ea5ad2a01567c",
+    "https://github.com/psf/requests-html/pull/590/commits/cc762ae540cde5065572b7848a8c2bbcf376c73a",
+    "https://github.com/psf/requests-html/pull/590/commits/b941f4b7700ffe829add2505161503c2bf58df4a",
+    "https://github.com/psf/requests-html/pull/590/commits/b30323964bd12045c020783bf757189d224d0fd0"
+  ]
+}

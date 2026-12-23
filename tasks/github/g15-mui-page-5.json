@@ -1,0 +1,12 @@
+{
+  "instruction": "what's this page",
+  "start_url": "https://github.com/mui/mui-x/issues/24640",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_answer": [
+    "[scheduler] `CalendarView`, `SchedulerEventId` and `SchedulerDataSource` are not exported",
+    "https://github.com/mui/mui-x/issues/24640"
+  ]
+}

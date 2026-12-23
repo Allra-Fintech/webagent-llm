@@ -1,0 +1,12 @@
+{
+  "instruction": "what does the last commit do",
+  "start_url": "https://github.com/biomejs/gritql-stdlib/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_commit": {
+    "repo": "biomejs/gritql-stdlib",
+    "sha": "42d432f2f70efe8935ec702cf4399770aad8b521"
+  }
+}

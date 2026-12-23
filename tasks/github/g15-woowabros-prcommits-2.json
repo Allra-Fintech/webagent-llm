@@ -1,0 +1,13 @@
+{
+  "instruction": "give me all commits of this pull request",
+  "start_url": "https://github.com/woowabros/critical-script/pull/55",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_answer": [
+    "2 commits",
+    "https://github.com/woowabros/critical-script/pull/55/commits/eb6d52494c55b484f3cf9cc91bd4510bb0c7c43a",
+    "https://github.com/woowabros/critical-script/pull/55/commits/a48545215e19c605c76f2daa0d871b9f4c8d4c67"
+  ]
+}

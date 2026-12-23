@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the GitHub homepage.",
+  "start_url": "https://github.com/sveltejs/svelte-preprocess",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/?"
+}

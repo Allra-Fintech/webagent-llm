@@ -1,0 +1,12 @@
+{
+  "instruction": "What is tldraw-sync-cloudflare for?",
+  "start_url": "https://github.com/orgs/tldraw/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_answer": [
+    "Bring multiplayer mode to your tldraw canvas app. Self-hosted and powered by tldraw sync and Cloudflare Durable Objects.",
+    "https://github.com/tldraw/tldraw-sync-cloudflare"
+  ]
+}

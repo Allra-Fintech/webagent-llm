@@ -1,0 +1,13 @@
+{
+  "instruction": "Tell me about the last commit.",
+  "start_url": "https://github.com/tldraw/tldraw-sync-cloudflare/pull/6/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_answer": [
+    "59c3818",
+    "I have enabled CORS for all routes.",
+    "https://github.com/tldraw/tldraw-sync-cloudflare/pull/6/commits/59c38183a951bc775720fb863e867e17003130e7"
+  ]
+}

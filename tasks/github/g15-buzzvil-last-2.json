@@ -1,0 +1,12 @@
+{
+  "instruction": "what was the newest commit?",
+  "start_url": "https://github.com/Buzzvil/recovergoroutine/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_commit": {
+    "repo": "Buzzvil/recovergoroutine",
+    "sha": "05895e4dafde9a63775568fb0ba8afbbd22e4cc6"
+  }
+}

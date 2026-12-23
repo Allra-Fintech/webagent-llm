@@ -1,0 +1,13 @@
+{
+  "instruction": "what was the newest commit?",
+  "start_url": "https://github.com/honojs/honox/pull/393/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_answer": [
+    "aa6bb52",
+    "chore: update the exports for manifest.ts",
+    "https://github.com/honojs/honox/pull/393/commits/aa6bb52ad254362201841715974d4e8a46ab9ec6"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "what's current page about?",
+  "start_url": "https://github.com/oxc-project/oxc-sourcemap/issues/544",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_answer": [
+    "sourcemap: investigate support for source-map range mappings",
+    "https://github.com/oxc-project/oxc-sourcemap/issues/544"
+  ]
+}

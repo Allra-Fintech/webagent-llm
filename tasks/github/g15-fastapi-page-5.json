@@ -1,0 +1,13 @@
+{
+  "instruction": "Summarize the current page.",
+  "start_url": "https://github.com/fastapi/fastapi/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_answer": [
+    "fastapi/fastapi",
+    "master",
+    "https://github.com/fastapi/fastapi/commit/"
+  ]
+}

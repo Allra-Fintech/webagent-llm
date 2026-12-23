@@ -1,0 +1,9 @@
+{
+  "instruction": "take me back to the repo page",
+  "start_url": "https://github.com/pydantic/ollama-action/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_url": "https://github\\.com/pydantic/ollama\\-action"
+}

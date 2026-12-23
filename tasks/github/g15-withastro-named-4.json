@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"allow no path\"",
+  "start_url": "https://github.com/withastro/wormhole/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/withastro/wormhole/commit/9ca099732a382bfa337cc2876409b473ba597565"
+}

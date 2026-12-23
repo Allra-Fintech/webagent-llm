@@ -1,0 +1,13 @@
+{
+  "instruction": "List the commits of this pull request.",
+  "start_url": "https://github.com/oven-sh/bun/pull/51647",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_answer": [
+    "2 commits",
+    "https://github.com/oven-sh/bun/pull/51647/commits/23446f3a32c0c0af9033060bbab569219a1503bb",
+    "https://github.com/oven-sh/bun/pull/51647/commits/4676400b1bb5de6b7696425989aad6af8f36cba5"
+  ]
+}

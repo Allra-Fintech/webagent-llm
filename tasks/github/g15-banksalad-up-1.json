@@ -1,0 +1,9 @@
+{
+  "instruction": "Back to the repository's main page.",
+  "start_url": "https://github.com/banksalad/styleguide/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_url": "https://github\\.com/banksalad/styleguide"
+}

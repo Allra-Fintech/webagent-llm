@@ -1,0 +1,13 @@
+{
+  "instruction": "what does the last commit do",
+  "start_url": "https://github.com/tldraw/tldraw/pull/11945/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_answer": [
+    "c8a9241",
+    "fix(tldraw): hide video controls when the selected shape disappears",
+    "https://github.com/tldraw/tldraw/pull/11945/commits/c8a924118afcc7b996d94024409d5134541a05a0"
+  ]
+}

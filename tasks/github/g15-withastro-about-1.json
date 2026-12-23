@@ -1,0 +1,12 @@
+{
+  "instruction": "check the docs-mcp repo and tell me what it is",
+  "start_url": "https://github.com/orgs/withastro/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_answer": [
+    "Astro Docs MCP Server",
+    "https://github.com/withastro/docs-mcp"
+  ]
+}

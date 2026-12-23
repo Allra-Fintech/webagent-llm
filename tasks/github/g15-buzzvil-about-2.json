@@ -1,0 +1,12 @@
+{
+  "instruction": "what does buzzvil-python-styleguide do?",
+  "start_url": "https://github.com/orgs/Buzzvil/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_answer": [
+    "Sharable configuration for Python",
+    "https://github.com/Buzzvil/buzzvil-python-styleguide"
+  ]
+}

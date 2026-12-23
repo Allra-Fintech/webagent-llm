@@ -1,0 +1,13 @@
+{
+  "instruction": "Tell me about the last commit.",
+  "start_url": "https://github.com/charmbracelet/lipgloss/pull/815/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_answer": [
+    "badc8c9",
+    "fix(style): restore the outer style before a nested SGR after a reset",
+    "https://github.com/charmbracelet/lipgloss/pull/815/commits/badc8c9b5e2bcdc24e3171cda899b46bdc6721c8"
+  ]
+}

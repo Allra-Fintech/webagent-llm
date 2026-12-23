@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the issue about resolves default-parameter references to function-body.",
+  "start_url": "https://github.com/oxc-project/oxc-walker/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/oxc\\-project/oxc\\-walker/issues/392"
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain the most recent commit.",
+  "start_url": "https://github.com/encode/httpx/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_commit": {
+    "repo": "encode/httpx",
+    "sha": "e347fb5e93b91f7cf63a575f595f33db8d90fe20"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "describe the current page",
+  "start_url": "https://github.com/encode/mkdocs/pull/62",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_answer": [
+    "docs: add Installation guide link to README",
+    "https://github.com/encode/mkdocs/pull/62"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "What is es-hangul for?",
+  "start_url": "https://github.com/orgs/toss/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_answer": [
+    "A modern JavaScript library for handling Hangul characters.",
+    "https://github.com/toss/es-hangul"
+  ]
+}

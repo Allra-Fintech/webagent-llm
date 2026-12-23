@@ -1,0 +1,12 @@
+{
+  "instruction": "what was the newest commit?",
+  "start_url": "https://github.com/charmbracelet/bubbletea-app-template/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_commit": {
+    "repo": "charmbracelet/bubbletea-app-template",
+    "sha": "21bb878edc9b5920941038cdcf18b98268cfeac7"
+  }
+}

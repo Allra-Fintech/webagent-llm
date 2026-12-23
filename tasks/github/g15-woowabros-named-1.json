@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"Searching with parameters is not used\".",
+  "start_url": "https://github.com/woowabros/nestjs-library-crud/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_url": "https://github\\.com/woowabros/nestjs\\-library\\-crud/commit/e9263e9f53715239e65aab256b2ce8e37f928b68"
+}

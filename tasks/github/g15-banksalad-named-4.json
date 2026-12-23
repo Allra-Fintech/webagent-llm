@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about Change a docker badge url.",
+  "start_url": "https://github.com/banksalad/docker-python/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_url": "https://github\\.com/banksalad/docker\\-python/commit/0c3390034cdcda35a393d57e821e1f9719e6e858"
+}

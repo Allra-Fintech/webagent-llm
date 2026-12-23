@@ -1,0 +1,12 @@
+{
+  "instruction": "what does snucse_cid_spark do?",
+  "start_url": "https://github.com/orgs/hyperconnect/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_answer": [
+    "SNUCSE Creative Integrated Design Spark Project",
+    "https://github.com/hyperconnect/snucse_cid_spark"
+  ]
+}

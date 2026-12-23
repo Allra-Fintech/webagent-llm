@@ -1,0 +1,15 @@
+{
+  "instruction": "List the commits of this pull request.",
+  "start_url": "https://github.com/kakao/n2/pull/22",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "4 commits",
+    "https://github.com/kakao/n2/pull/22/commits/0b0517b7ba90ca41a3127db97b9c91ec4fd0e8fe",
+    "https://github.com/kakao/n2/pull/22/commits/f63a4cffef7e7fa17c402cc92d6cd0ff53aa4cf1",
+    "https://github.com/kakao/n2/pull/22/commits/de94ddb86149e6974ebba090859395f892fe896f",
+    "https://github.com/kakao/n2/pull/22/commits/d11d38fae14c13a131e56289f50ecb52fb960970"
+  ]
+}

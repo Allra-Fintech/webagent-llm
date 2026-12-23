@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the links in readme commit",
+  "start_url": "https://github.com/tldraw/make-real-starter/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/tldraw/make\\-real\\-starter/commit/9e37ec893170c68f2c12037e58165ec2d080d8da"
+}

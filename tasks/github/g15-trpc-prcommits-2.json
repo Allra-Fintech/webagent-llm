@@ -1,0 +1,13 @@
+{
+  "instruction": "extract the commits in the PR",
+  "start_url": "https://github.com/trpc/examples-next-prisma-websockets-starter/pull/72",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_answer": [
+    "2 commits",
+    "https://github.com/trpc/examples-next-prisma-websockets-starter/pull/72/commits/a20fc3735b9129977e9d6375695f898ea2021bbf",
+    "https://github.com/trpc/examples-next-prisma-websockets-starter/pull/72/commits/8fdc9f911c8805c43638a6f0ab1bf6c2fa6c099e"
+  ]
+}

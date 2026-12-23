@@ -1,0 +1,12 @@
+{
+  "instruction": "what's current page about?",
+  "start_url": "https://github.com/nuxt/ui/pull/7684",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_answer": [
+    "fix(SelectMenu/InputMenu): keep label of selected items missing from …",
+    "https://github.com/nuxt/ui/pull/7684"
+  ]
+}

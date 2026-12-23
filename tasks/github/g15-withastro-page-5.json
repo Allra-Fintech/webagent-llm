@@ -1,0 +1,12 @@
+{
+  "instruction": "Tell me about this page.",
+  "start_url": "https://github.com/withastro/docs-mcp/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_answer": [
+    "withastro/docs-mcp",
+    "issue"
+  ]
+}

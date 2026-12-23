@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the issue \"next to the prompt\".",
+  "start_url": "https://github.com/charmbracelet/bubbletea/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/charmbracelet/bubbletea/issues/1869"
+}

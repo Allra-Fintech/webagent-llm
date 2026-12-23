@@ -1,0 +1,12 @@
+{
+  "instruction": "what am I looking at?",
+  "start_url": "https://github.com/Buzzvil/recovergoroutine/pull/35",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_answer": [
+    "docs: clarify Go requirements and recovery guarantees",
+    "https://github.com/Buzzvil/recovergoroutine/pull/35"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Summarize the current page.",
+  "start_url": "https://github.com/pydantic/ollama-action/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_answer": [
+    "pydantic/ollama-action",
+    "main",
+    "https://github.com/pydantic/ollama-action/commit/"
+  ]
+}

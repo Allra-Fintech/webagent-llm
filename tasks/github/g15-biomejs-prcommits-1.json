@@ -1,0 +1,13 @@
+{
+  "instruction": "get the commits in the current PR",
+  "start_url": "https://github.com/biomejs/gritql/pull/703",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_answer": [
+    "2 commits",
+    "https://github.com/biomejs/gritql/pull/703/commits/b79b2c424fe380f19fc3986ffb3abe4b9db102f9",
+    "https://github.com/biomejs/gritql/pull/703/commits/99bab357fc7845df19b534a21ba9344995490a39"
+  ]
+}

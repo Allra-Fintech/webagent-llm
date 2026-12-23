@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"placeholders to accept\".",
+  "start_url": "https://github.com/toss/es-toolkit/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_url": "https://github\\.com/toss/es\\-toolkit/commit/c2b0ee66362d40759ecc5847a57b646bf7d03004"
+}

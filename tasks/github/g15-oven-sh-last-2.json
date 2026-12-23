@@ -1,0 +1,12 @@
+{
+  "instruction": "What is the latest commit about?",
+  "start_url": "https://github.com/oven-sh/setup-bun/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_commit": {
+    "repo": "oven-sh/setup-bun",
+    "sha": "0c5077e51419868618aeaa5fe8019c62421857d6"
+  }
+}

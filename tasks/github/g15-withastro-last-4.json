@@ -1,0 +1,13 @@
+{
+  "instruction": "Explain the most recent commit.",
+  "start_url": "https://github.com/withastro/starlight/pull/4527/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_answer": [
+    "a908746",
+    "Apply review suggestions",
+    "https://github.com/withastro/starlight/pull/4527/commits/a9087463712a70b90c6488ef487ddc2ab772f3b8"
+  ]
+}

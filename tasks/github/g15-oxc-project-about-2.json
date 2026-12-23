@@ -1,0 +1,12 @@
+{
+  "instruction": "check the oxc-sourcemap repo and tell me what it is",
+  "start_url": "https://github.com/orgs/oxc-project/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_answer": [
+    "Forked version of rust-sourcemap",
+    "https://github.com/oxc-project/oxc-sourcemap"
+  ]
+}

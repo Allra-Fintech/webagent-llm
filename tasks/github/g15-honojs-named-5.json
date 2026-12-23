@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"support pluggable island renderers with matching root IDs\"",
+  "start_url": "https://github.com/honojs/honox/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/honojs/honox/pull/382"
+}

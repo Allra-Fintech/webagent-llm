@@ -1,0 +1,10 @@
+{
+  "purpose": "g15 home: back to github.com",
+  "instruction": "go back to main page",
+  "start_url": "https://github.com/excalidraw/excalidraw/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/?"
+}

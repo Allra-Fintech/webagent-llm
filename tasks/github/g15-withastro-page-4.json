@@ -1,0 +1,13 @@
+{
+  "instruction": "Tell me about this page.",
+  "start_url": "https://github.com/withastro/wormhole/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_answer": [
+    "withastro/wormhole",
+    "main",
+    "https://github.com/withastro/wormhole/commit/"
+  ]
+}

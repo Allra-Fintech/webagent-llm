@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the every animation wait PR",
+  "start_url": "https://github.com/mui/base-ui/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_url": "https://github\\.com/mui/base\\-ui/pull/6645"
+}

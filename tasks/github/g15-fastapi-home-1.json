@@ -1,0 +1,9 @@
+{
+  "instruction": "Go back to github.com.",
+  "start_url": "https://github.com/fastapi/typer/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_url": "https://github\\.com/?"
+}

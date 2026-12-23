@@ -1,0 +1,12 @@
+{
+  "instruction": "what's fastapi about",
+  "start_url": "https://github.com/orgs/fastapi/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_answer": [
+    "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
+    "https://github.com/fastapi/fastapi"
+  ]
+}

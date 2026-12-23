@@ -1,0 +1,13 @@
+{
+  "instruction": "Tell me about the last commit.",
+  "start_url": "https://github.com/pydantic/claude-code-logfire-plugin/pull/6/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_answer": [
+    "f6b1051",
+    "Keep SessionEnd hook ahead of the /exit SIGTERM",
+    "https://github.com/pydantic/claude-code-logfire-plugin/pull/6/commits/f6b10517e7099683e630f4136dacfc8b2b1e663b"
+  ]
+}

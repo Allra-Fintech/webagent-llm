@@ -1,0 +1,13 @@
+{
+  "instruction": "what's last commit about?",
+  "start_url": "https://github.com/biomejs/resources/pull/2/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_answer": [
+    "111a4eb",
+    "Add minimal instructions.",
+    "https://github.com/biomejs/resources/pull/2/commits/111a4ebfd8e5f5f85f99b69ecf49fd33d1d669d1"
+  ]
+}

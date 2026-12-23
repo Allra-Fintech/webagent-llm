@@ -1,0 +1,14 @@
+{
+  "purpose": "g15 last: open the newest commit and describe it",
+  "instruction": "what was the newest commit?",
+  "start_url": "https://github.com/python-poetry/poetry/pull/11381/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_answer": [
+    "a03c630",
+    "test: isolate simulated platform markers from sysconfig",
+    "https://github.com/python-poetry/poetry/pull/11381/commits/a03c6306c924a92d4771c60cc826f4f322a6268a"
+  ]
+}

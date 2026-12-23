@@ -1,0 +1,12 @@
+{
+  "instruction": "check the nuxt repo and tell me what it is",
+  "start_url": "https://github.com/orgs/nuxt/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_answer": [
+    "The full-stack Vue framework.",
+    "https://github.com/nuxt/nuxt"
+  ]
+}

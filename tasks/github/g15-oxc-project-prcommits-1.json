@@ -1,0 +1,14 @@
+{
+  "instruction": "show me the commits in this PR",
+  "start_url": "https://github.com/oxc-project/oxc-sourcemap/pull/552",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_answer": [
+    "3 commits",
+    "https://github.com/oxc-project/oxc-sourcemap/pull/552/commits/663cc23469db569e0fc2065e842695dd3108d191",
+    "https://github.com/oxc-project/oxc-sourcemap/pull/552/commits/f3e5a2295dedb397083de4173c56fcf09e29d92d",
+    "https://github.com/oxc-project/oxc-sourcemap/pull/552/commits/9d2c1b41182259a61ffee5991c9b811e709c173d"
+  ]
+}

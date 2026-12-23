@@ -1,0 +1,13 @@
+{
+  "instruction": "What commits are in this PR?",
+  "start_url": "https://github.com/toss/es-hangul/pull/419",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_answer": [
+    "2 commits",
+    "https://github.com/toss/es-hangul/pull/419/commits/fb717230331ba8ed7dd4dfd3db7d21a79e001999",
+    "https://github.com/toss/es-hangul/pull/419/commits/24a45d917cde9b49603ad17d7be2c1d010f5d020"
+  ]
+}

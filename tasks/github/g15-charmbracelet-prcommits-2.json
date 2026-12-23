@@ -1,0 +1,13 @@
+{
+  "instruction": "give me all commits of this pull request",
+  "start_url": "https://github.com/charmbracelet/glow/pull/1127",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_answer": [
+    "2 commits",
+    "https://github.com/charmbracelet/glow/pull/1127/commits/efa1f3edfbf9ba3b51149fe2f07af12c8d6ad61e",
+    "https://github.com/charmbracelet/glow/pull/1127/commits/eec208f29c85e082487cbe8262119e6b2d2796bc"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Explain the most recent commit.",
+  "start_url": "https://github.com/jazzband/django-authority/pull/76/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer": [
+    "c30c03c",
+    "Replace urlquote with urllib.parse.quote",
+    "https://github.com/jazzband/django-authority/pull/76/commits/c30c03c3e867ba6f9f43412662c0eaa91177b38a"
+  ]
+}

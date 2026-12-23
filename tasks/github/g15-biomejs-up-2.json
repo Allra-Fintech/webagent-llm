@@ -1,0 +1,9 @@
+{
+  "instruction": "take me back to the repo page",
+  "start_url": "https://github.com/biomejs/biome-zed/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/biomejs/biome\\-zed"
+}

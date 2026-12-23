@@ -1,0 +1,13 @@
+{
+  "instruction": "what's current page about?",
+  "start_url": "https://github.com/nuxt/ui/commits/v4/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_answer": [
+    "nuxt/ui",
+    "v4",
+    "https://github.com/nuxt/ui/commit/"
+  ]
+}

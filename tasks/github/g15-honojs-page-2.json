@@ -1,0 +1,12 @@
+{
+  "instruction": "what am I looking at?",
+  "start_url": "https://github.com/honojs/vscode/issues/14",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_answer": [
+    "Add VS Code marketplace link in",
+    "https://github.com/honojs/vscode/issues/14"
+  ]
+}

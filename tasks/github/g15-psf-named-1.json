@@ -1,0 +1,9 @@
+{
+  "instruction": "open the issue \"after render without cookie\"",
+  "start_url": "https://github.com/psf/requests-html/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_url": "https://github\\.com/psf/requests\\-html/issues/572"
+}

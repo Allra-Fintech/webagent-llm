@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about Clean comparison operator.",
+  "start_url": "https://github.com/biomejs/gritql-stdlib/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/biomejs/gritql\\-stdlib/pull/153"
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "what's last commit about?",
+  "start_url": "https://github.com/tldraw/nextjs-template/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_commit": {
+    "repo": "tldraw/nextjs-template",
+    "sha": "b5f655614fde9021aab03a570062380ac154741f"
+  }
+}

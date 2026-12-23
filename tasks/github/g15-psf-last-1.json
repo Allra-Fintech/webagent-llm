@@ -1,0 +1,12 @@
+{
+  "instruction": "what's last commit about?",
+  "start_url": "https://github.com/psf/elections/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_commit": {
+    "repo": "psf/elections",
+    "sha": "68a6bfc25885bcaad627171c46fa6b65342ec527"
+  }
+}

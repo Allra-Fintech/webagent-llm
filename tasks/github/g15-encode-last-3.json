@@ -1,0 +1,13 @@
+{
+  "instruction": "what changed in the last commit?",
+  "start_url": "https://github.com/encode/httpx/pull/3983/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_answer": [
+    "03f1c0c",
+    "Fix broken documentation anchors",
+    "https://github.com/encode/httpx/pull/3983/commits/03f1c0c75447ede3d6647f2f9b64037dab83f094"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "describe the current page",
+  "start_url": "https://github.com/hyperconnect/MMNet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_answer": [
+    "Code for Towards Real-Time Automatic Portrait Matting on Mobile Devices",
+    "https://github.com/hyperconnect/MMNet"
+  ]
+}

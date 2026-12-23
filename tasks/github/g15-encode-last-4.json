@@ -1,0 +1,12 @@
+{
+  "instruction": "what's last commit about?",
+  "start_url": "https://github.com/encode/django-rest-framework/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_commit": {
+    "repo": "encode/django-rest-framework",
+    "sha": "8958b5a6acfd5a73ea03fca236feeb2b2442952e"
+  }
+}

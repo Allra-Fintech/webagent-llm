@@ -1,0 +1,12 @@
+{
+  "instruction": "what am I looking at?",
+  "start_url": "https://github.com/jazzband/django-admin2",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer": [
+    "Extendable, adaptable rewrite of django.contrib.admin",
+    "https://github.com/jazzband/django-admin2"
+  ]
+}

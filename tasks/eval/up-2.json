@@ -1,0 +1,10 @@
+{
+  "purpose": "g15 up: back to the repository page",
+  "instruction": "go back to the repo",
+  "start_url": "https://github.com/remix-run/react-router/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/remix\\-run/react\\-router"
+}

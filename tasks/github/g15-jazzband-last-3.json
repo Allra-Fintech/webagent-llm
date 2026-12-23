@@ -1,0 +1,13 @@
+{
+  "instruction": "what changed in the last commit?",
+  "start_url": "https://github.com/jazzband/django-authority/pull/69/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer": [
+    "be36893",
+    "The fix",
+    "https://github.com/jazzband/django-authority/pull/69/commits/be36893f636fcfef552fbe1d73b0a9a752a4e684"
+  ]
+}

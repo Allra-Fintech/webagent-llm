@@ -1,0 +1,13 @@
+{
+  "instruction": "List the commits of this pull request.",
+  "start_url": "https://github.com/Buzzvil/buzzvil-python-styleguide/pull/69",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_answer": [
+    "2 commits",
+    "https://github.com/Buzzvil/buzzvil-python-styleguide/pull/69/commits/4efe30d88994b11e9ed23ee1164ae4ddac2c4c65",
+    "https://github.com/Buzzvil/buzzvil-python-styleguide/pull/69/commits/39f379b419deb30ef2246a4864cd730831930ef6"
+  ]
+}

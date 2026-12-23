@@ -1,0 +1,13 @@
+{
+  "instruction": "what was the newest commit?",
+  "start_url": "https://github.com/psf/policies/pull/67/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_answer": [
+    "bc13957",
+    "Update Rust Code of Conduct link",
+    "https://github.com/psf/policies/pull/67/commits/bc13957e8aa85c680c72fdc1e89486948400e013"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "open the issue \"fallback that throws\"",
+  "start_url": "https://github.com/honojs/hono/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/honojs/hono/issues/5765"
+}

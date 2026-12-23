@@ -1,0 +1,9 @@
+{
+  "instruction": "Go back to github.com.",
+  "start_url": "https://github.com/mui/tech-challenge-full-stack/pull/2",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_url": "https://github\\.com/?"
+}

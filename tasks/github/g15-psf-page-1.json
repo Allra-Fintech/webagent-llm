@@ -1,0 +1,12 @@
+{
+  "instruction": "describe the current page",
+  "start_url": "https://github.com/psf/requests-html/issues/584",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_answer": [
+    "OSS Fuzz Integration",
+    "https://github.com/psf/requests-html/issues/584"
+  ]
+}

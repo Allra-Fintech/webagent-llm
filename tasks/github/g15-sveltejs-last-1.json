@@ -1,0 +1,13 @@
+{
+  "instruction": "what does the last commit do",
+  "start_url": "https://github.com/sveltejs/svelte/pull/19946/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "cb8548b",
+    "test is overkill",
+    "https://github.com/sveltejs/svelte/pull/19946/commits/cb8548b9f1f143d00596d5021aa6a0dcf86261a2"
+  ]
+}

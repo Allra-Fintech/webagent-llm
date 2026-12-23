@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about introduce kubectl-cilium SNAT monitoring.",
+  "start_url": "https://github.com/kakao/kubectl-cilium/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github\\.com/kakao/kubectl\\-cilium/commit/e8c8bbde017e3b3162f777a58748aa9ac43b1822"
+}

@@ -1,0 +1,17 @@
+{
+  "instruction": "show me the commits in this PR",
+  "start_url": "https://github.com/drizzle-team/waddler/pull/12",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_answer": [
+    "6 commits",
+    "https://github.com/drizzle-team/waddler/pull/12/commits/fcbe9e702f81ac65d13b26fa2b1188f3b30d2879",
+    "https://github.com/drizzle-team/waddler/pull/12/commits/92fa17d24d7f79fa50f85297473bddc5c08bef16",
+    "https://github.com/drizzle-team/waddler/pull/12/commits/1803634402bd43e5dc1dfd62bcca931d4da5c76e",
+    "https://github.com/drizzle-team/waddler/pull/12/commits/76200a995d2f31e4b2efd3a90db5df0d4f26ef0e",
+    "https://github.com/drizzle-team/waddler/pull/12/commits/e70cb17bdc8e362528f050895bf915021dd5647e",
+    "https://github.com/drizzle-team/waddler/pull/12/commits/8b656d2aae421be731083e5c2b03ce249a319a06"
+  ]
+}

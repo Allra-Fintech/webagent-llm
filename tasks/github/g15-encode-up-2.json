@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the main page of this repository.",
+  "start_url": "https://github.com/encode/httpx/pull/3970/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/encode/httpx"
+}

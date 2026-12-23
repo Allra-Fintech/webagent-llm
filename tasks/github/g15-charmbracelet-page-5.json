@@ -1,0 +1,13 @@
+{
+  "instruction": "what am I looking at?",
+  "start_url": "https://github.com/charmbracelet/crush/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_answer": [
+    "charmbracelet/crush",
+    "main",
+    "https://github.com/charmbracelet/crush/commit/"
+  ]
+}

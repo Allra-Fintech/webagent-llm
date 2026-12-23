@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me back to the main page.",
+  "start_url": "https://github.com/biomejs/resources/pull/4/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/?"
+}

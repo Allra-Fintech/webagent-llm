@@ -1,0 +1,9 @@
+{
+  "instruction": "return to the repository",
+  "start_url": "https://github.com/oxc-project/oxc-intellij-plugin/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/oxc\\-project/oxc\\-intellij\\-plugin"
+}

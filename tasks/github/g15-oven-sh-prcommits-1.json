@@ -1,0 +1,13 @@
+{
+  "instruction": "show me the commits in this PR",
+  "start_url": "https://github.com/oven-sh/setup-bun/pull/199",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_answer": [
+    "2 commits",
+    "https://github.com/oven-sh/setup-bun/pull/199/commits/d4b266d0d3e5ee8eead92a19a323b6dd2ae1c72e",
+    "https://github.com/oven-sh/setup-bun/pull/199/commits/54f2ec586b65f34e97ab1bcb2e7f740c866c8e05"
+  ]
+}

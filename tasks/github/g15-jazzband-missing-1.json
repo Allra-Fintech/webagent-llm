@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the issue about archive the two cookie.",
+  "start_url": "https://github.com/jazzband/djangorestframework-simplejwt/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/jazzband/djangorestframework\\-simplejwt/issues/522"
+}

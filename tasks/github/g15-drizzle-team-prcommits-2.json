@@ -1,0 +1,13 @@
+{
+  "instruction": "get the commits in the current PR",
+  "start_url": "https://github.com/drizzle-team/brocli/pull/8",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_answer": [
+    "2 commits",
+    "https://github.com/drizzle-team/brocli/pull/8/commits/f6120292a8e7915e1984fc787dc0af345f002307",
+    "https://github.com/drizzle-team/brocli/pull/8/commits/7c58e88916fbb885c0b35d12d9e5b4cef7ddd412"
+  ]
+}

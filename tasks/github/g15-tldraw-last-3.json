@@ -1,0 +1,12 @@
+{
+  "instruction": "what does the last commit do",
+  "start_url": "https://github.com/tldraw/image-pipeline-template/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_commit": {
+    "repo": "tldraw/image-pipeline-template",
+    "sha": "06aa30d1bf8c345a3eb4772588c28617d9e1165b"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "what was the newest commit?",
+  "start_url": "https://github.com/Buzzvil/buzz-max-n-ios-sdk/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_commit": {
+    "repo": "Buzzvil/buzz-max-n-ios-sdk",
+    "sha": "556a8baccb6398eba4b68623b6870278530e564a"
+  }
+}

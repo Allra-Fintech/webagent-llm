@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about Merge pull request #5 from Buzzvil/fix_recover_method_case.",
+  "start_url": "https://github.com/Buzzvil/recovergoroutine/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_url": "https://github\\.com/Buzzvil/recovergoroutine/commit/b5416395212710e8d383848dfa853882d00644fb"
+}

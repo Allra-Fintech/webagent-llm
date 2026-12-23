@@ -1,0 +1,12 @@
+{
+  "instruction": "what does claude-code-logfire-plugin do?",
+  "start_url": "https://github.com/orgs/pydantic/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_answer": [
+    "Claude Code plugin that sends OpenTelemetry traces to Logfire.",
+    "https://github.com/pydantic/claude-code-logfire-plugin"
+  ]
+}

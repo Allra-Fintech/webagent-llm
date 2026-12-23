@@ -1,0 +1,13 @@
+{
+  "instruction": "what was the newest commit?",
+  "start_url": "https://github.com/Buzzvil/buzz-sdk-samples/pull/279/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_answer": [
+    "09a2760",
+    "Bump BuzzvilSDK to 6.7.10 in the v6 Android sample",
+    "https://github.com/Buzzvil/buzz-sdk-samples/pull/279/commits/09a2760e31b2cb48195ac6a60967e5f40e0d71ee"
+  ]
+}

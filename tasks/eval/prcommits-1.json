@@ -1,0 +1,15 @@
+{
+  "purpose": "g15 prcommits: answer with a pull request's commits",
+  "instruction": "What commits are in this PR?",
+  "start_url": "https://github.com/excalidraw/excalidraw/pull/13147",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_answer": [
+    "3 commits",
+    "https://github.com/excalidraw/excalidraw/pull/13147/commits/06ea565cd1a5204060de306d28bc8c2c9f7b7b6c",
+    "https://github.com/excalidraw/excalidraw/pull/13147/commits/8fb5a55204758c28db5b01b4ba16e207e444ed21",
+    "https://github.com/excalidraw/excalidraw/pull/13147/commits/0adbad63d5888bbd408fb787da3bc9665ce2518c"
+  ]
+}

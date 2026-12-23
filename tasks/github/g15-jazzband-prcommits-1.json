@@ -1,0 +1,13 @@
+{
+  "instruction": "List the commits of this pull request.",
+  "start_url": "https://github.com/jazzband/tablib/pull/792",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer": [
+    "2 commits",
+    "https://github.com/jazzband/tablib/pull/792/commits/ac9253db7e3d2b2546e769f24d58df3cb189cfc0",
+    "https://github.com/jazzband/tablib/pull/792/commits/aff4f8e2334caf8450eeeb9b6ced58aaee9e562f"
+  ]
+}

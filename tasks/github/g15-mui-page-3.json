@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize the current page.",
+  "start_url": "https://github.com/mui/tech-challenge-full-stack/issues/3",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_answer": [
+    "Refresh challenge",
+    "https://github.com/mui/tech-challenge-full-stack/issues/3"
+  ]
+}

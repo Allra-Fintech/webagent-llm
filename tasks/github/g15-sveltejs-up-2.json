@@ -1,0 +1,9 @@
+{
+  "instruction": "go back to the repo",
+  "start_url": "https://github.com/sveltejs/devalue/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/devalue"
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "What is nestjs-library-config for?",
+  "start_url": "https://github.com/orgs/woowabros/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_answer": [
+    "A NestJS module for managing environment variables easily and securely.",
+    "https://github.com/woowabros/nestjs-library-config"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "return to the repository",
+  "start_url": "https://github.com/hyperconnect/HypeUI/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_url": "https://github\\.com/hyperconnect/HypeUI"
+}

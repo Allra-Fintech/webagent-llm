@@ -1,0 +1,13 @@
+{
+  "instruction": "Tell me about this page.",
+  "start_url": "https://github.com/oven-sh/setup-bun/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_answer": [
+    "oven-sh/setup-bun",
+    "main",
+    "https://github.com/oven-sh/setup-bun/commit/"
+  ]
+}

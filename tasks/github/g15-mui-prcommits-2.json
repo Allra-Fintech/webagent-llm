@@ -1,0 +1,13 @@
+{
+  "instruction": "give me all commits of this pull request",
+  "start_url": "https://github.com/mui/material-ui/pull/50209",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_answer": [
+    "2 commits",
+    "https://github.com/mui/material-ui/pull/50209/commits/169f11b9e480bdaa6444ff3fa2db3966ebdd6f77",
+    "https://github.com/mui/material-ui/pull/50209/commits/024076606523f6728f012d324dbc1ef5e80cda48"
+  ]
+}

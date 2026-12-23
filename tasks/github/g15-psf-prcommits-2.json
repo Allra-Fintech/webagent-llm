@@ -1,0 +1,13 @@
+{
+  "instruction": "extract the commits in the PR",
+  "start_url": "https://github.com/psf/elections/pull/6",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_answer": [
+    "2 commits",
+    "https://github.com/psf/elections/pull/6/commits/6fc91096606033c891c662a704993820410a8155",
+    "https://github.com/psf/elections/pull/6/commits/ac30982030fb061cc6925e3e2315db4f7ea04004"
+  ]
+}

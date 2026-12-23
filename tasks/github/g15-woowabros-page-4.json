@@ -1,0 +1,12 @@
+{
+  "instruction": "what's current page about?",
+  "start_url": "https://github.com/woowabros/nestjs-library-crud/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_answer": [
+    "woowabros/nestjs-library-crud",
+    "issue"
+  ]
+}

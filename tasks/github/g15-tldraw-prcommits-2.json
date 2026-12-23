@@ -1,0 +1,13 @@
+{
+  "instruction": "give me all commits of this pull request",
+  "start_url": "https://github.com/tldraw/tldraw/pull/11945",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_answer": [
+    "2 commits",
+    "https://github.com/tldraw/tldraw/pull/11945/commits/6d3567529894bbf600b42f79448305e5c01946a1",
+    "https://github.com/tldraw/tldraw/pull/11945/commits/c8a924118afcc7b996d94024409d5134541a05a0"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "what's requests about",
+  "start_url": "https://github.com/orgs/psf/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_answer": [
+    "A simple, yet elegant, HTTP library.",
+    "https://github.com/psf/requests"
+  ]
+}

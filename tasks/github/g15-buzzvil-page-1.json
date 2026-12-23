@@ -1,0 +1,12 @@
+{
+  "instruction": "What is this page about?",
+  "start_url": "https://github.com/Buzzvil/buzz-max-n-ios-sdk",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_answer": [
+    "Buzz Max N SDK Swift Package distribution",
+    "https://github.com/Buzzvil/buzz-max-n-ios-sdk"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the issue \"Need code formatting\".",
+  "start_url": "https://github.com/kakao/n2/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github\\.com/kakao/n2/issues/4"
+}

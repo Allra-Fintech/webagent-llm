@@ -1,0 +1,10 @@
+{
+  "purpose": "g15 missing: not on the page: search the repository",
+  "instruction": "Take me to the issue \"Meta Issue for Project Opinions\".",
+  "start_url": "https://github.com/pallets/click/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/pallets/click/issues/2823"
+}

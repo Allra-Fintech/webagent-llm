@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the keep scaled headings within terminal width PR",
+  "start_url": "https://github.com/charmbracelet/glow/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/charmbracelet/glow/pull/1114"
+}

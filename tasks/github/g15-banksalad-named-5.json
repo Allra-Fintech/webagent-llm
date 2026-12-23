@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"Remove broken link\".",
+  "start_url": "https://github.com/banksalad/awesome-banksalad/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_url": "https://github\\.com/banksalad/awesome\\-banksalad/commit/f201b46ea9cc94d3af3bb63768fab8ff8a777a94"
+}

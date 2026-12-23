@@ -1,0 +1,9 @@
+{
+  "instruction": "open the issue \"Silk not showing\"",
+  "start_url": "https://github.com/django-commons/django-silk/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/django\\-commons/django\\-silk/issues/675"
+}

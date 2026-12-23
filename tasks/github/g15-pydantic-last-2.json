@@ -1,0 +1,13 @@
+{
+  "instruction": "what's last commit about?",
+  "start_url": "https://github.com/pydantic/pydantic-ai/pull/19719/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_answer": [
+    "c6d06c7",
+    "Cover _count_unused with an already-priced compaction record",
+    "https://github.com/pydantic/pydantic-ai/pull/19719/commits/c6d06c7039de06d54b0feb9b1ce9336a10b2c200"
+  ]
+}

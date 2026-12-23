@@ -1,0 +1,11 @@
+{
+  "instruction": "Give me the latest release notes of kakao/kubectl-cilium.",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_release_notes": {
+    "repo": "kakao/kubectl-cilium"
+  }
+}

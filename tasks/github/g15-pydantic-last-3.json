@@ -1,0 +1,12 @@
+{
+  "instruction": "what changed in the last commit?",
+  "start_url": "https://github.com/pydantic/pydantic-ai/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_commit": {
+    "repo": "pydantic/pydantic-ai",
+    "sha": "645787afde7e9552a5538ff0bb8ab80cdb26a753"
+  }
+}

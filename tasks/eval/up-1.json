@@ -1,0 +1,10 @@
+{
+  "purpose": "g15 up: back to the repository page",
+  "instruction": "return to the repository",
+  "start_url": "https://github.com/pallets/click/pull/3911/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/pallets/click"
+}

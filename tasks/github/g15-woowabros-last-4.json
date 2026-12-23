@@ -1,0 +1,13 @@
+{
+  "instruction": "what's last commit about?",
+  "start_url": "https://github.com/woowabros/critical-script/pull/39/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_answer": [
+    "1b1bbeb",
+    "fix: prevent overriding critical script content",
+    "https://github.com/woowabros/critical-script/pull/39/commits/1b1bbeb9b7dfb795e9a779dc45c271f0a40ad5e1"
+  ]
+}

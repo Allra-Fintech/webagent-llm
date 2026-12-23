@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"Decode IDNA host labels\"",
+  "start_url": "https://github.com/encode/httpx/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/encode/httpx/pull/3973"
+}

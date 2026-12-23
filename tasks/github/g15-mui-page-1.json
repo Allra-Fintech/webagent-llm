@@ -1,0 +1,12 @@
+{
+  "instruction": "describe the current page",
+  "start_url": "https://github.com/mui/tech-challenge-react",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_answer": [
+    "This challenge is part of the hiring process for some of the Software Engineer positions at MUI.",
+    "https://github.com/mui/tech-challenge-react"
+  ]
+}

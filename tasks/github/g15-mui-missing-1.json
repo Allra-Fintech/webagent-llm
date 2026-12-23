@@ -1,0 +1,9 @@
+{
+  "instruction": "open the issue \"Pro and Premium types import\"",
+  "start_url": "https://github.com/mui/mui-x/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_url": "https://github\\.com/mui/mui\\-x/issues/24572"
+}

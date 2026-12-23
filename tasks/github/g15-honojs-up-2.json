@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the main page of this repository.",
+  "start_url": "https://github.com/honojs/vscode/pull/8/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/honojs/vscode"
+}

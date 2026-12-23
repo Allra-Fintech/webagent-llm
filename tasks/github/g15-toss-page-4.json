@@ -1,0 +1,12 @@
+{
+  "instruction": "what am I looking at?",
+  "start_url": "https://github.com/toss/yarn-plugin-workspace-since",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_answer": [
+    "모노레포를 위한 yarn berry plugin",
+    "https://github.com/toss/yarn-plugin-workspace-since"
+  ]
+}

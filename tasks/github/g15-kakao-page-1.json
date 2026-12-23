@@ -1,0 +1,12 @@
+{
+  "instruction": "What is this page about?",
+  "start_url": "https://github.com/kakao/buffalo/issues/72",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "`save_factors` parameter no longer functional in v2.0.2",
+    "https://github.com/kakao/buffalo/issues/72"
+  ]
+}

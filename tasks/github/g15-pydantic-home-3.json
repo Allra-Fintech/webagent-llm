@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me back to the main page.",
+  "start_url": "https://github.com/pydantic/pydantic-ai/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_url": "https://github\\.com/?"
+}

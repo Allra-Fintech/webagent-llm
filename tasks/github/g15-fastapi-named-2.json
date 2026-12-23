@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about Update release notes.",
+  "start_url": "https://github.com/fastapi/fastapi/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_url": "https://github\\.com/fastapi/fastapi/commit/56b9f9f225f86625571c3858d1d9c84f87d3b9ba"
+}

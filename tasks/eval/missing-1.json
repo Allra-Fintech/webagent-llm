@@ -1,0 +1,10 @@
+{
+  "purpose": "g15 missing: not on the page: search the repository",
+  "instruction": "Take me to the issue \"Support es2026 in the Lightning\".",
+  "start_url": "https://github.com/vitejs/vite/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/vitejs/vite/issues/24524"
+}

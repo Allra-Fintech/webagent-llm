@@ -1,0 +1,12 @@
+{
+  "instruction": "what's last commit about?",
+  "start_url": "https://github.com/hyperconnect/MMNet/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_commit": {
+    "repo": "hyperconnect/MMNet",
+    "sha": "aa423b598f38e051fcf46914cf8a7765458c09d2"
+  }
+}

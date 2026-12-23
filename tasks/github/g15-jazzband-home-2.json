@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me back to the main page.",
+  "start_url": "https://github.com/jazzband/django-authority/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/?"
+}

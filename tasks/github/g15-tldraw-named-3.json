@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the Why is tldraw issue",
+  "start_url": "https://github.com/tldraw/nextjs-template/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/tldraw/nextjs\\-template/issues/1"
+}

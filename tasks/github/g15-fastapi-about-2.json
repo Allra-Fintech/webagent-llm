@@ -1,0 +1,12 @@
+{
+  "instruction": "What is typer for?",
+  "start_url": "https://github.com/orgs/fastapi/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_answer": [
+    "Typer, build great CLIs. Easy to code. Based on Python type hints.",
+    "https://github.com/fastapi/typer"
+  ]
+}

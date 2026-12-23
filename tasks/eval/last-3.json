@@ -1,0 +1,14 @@
+{
+  "purpose": "g15 last: open the newest commit and describe it",
+  "instruction": "Tell me about the last commit.",
+  "start_url": "https://github.com/vitejs/vite/pull/24560/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_answer": [
+    "0103a2b",
+    "test(bundled-dev): hold the whole connection of a late page",
+    "https://github.com/vitejs/vite/pull/24560/commits/0103a2b7ad4ff73e170ee3c24351ad5aea644c3a"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "instruction": "extract the commits in the PR",
+  "start_url": "https://github.com/charmbracelet/lipgloss/pull/815",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_answer": [
+    "3 commits",
+    "https://github.com/charmbracelet/lipgloss/pull/815/commits/6ff89adf8c816272039047911fc0ad0ca9047d26",
+    "https://github.com/charmbracelet/lipgloss/pull/815/commits/dd4ccf6fab776023eaa0857b953c7983bf28ef99",
+    "https://github.com/charmbracelet/lipgloss/pull/815/commits/badc8c9b5e2bcdc24e3171cda899b46bdc6721c8"
+  ]
+}

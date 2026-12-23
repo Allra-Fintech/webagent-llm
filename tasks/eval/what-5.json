@@ -1,0 +1,13 @@
+{
+  "purpose": "g15 page: describe the open page",
+  "instruction": "what's this page",
+  "start_url": "https://github.com/pallets/flask",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_answer": [
+    "The Python micro framework for building web applications.",
+    "https://github.com/pallets/flask"
+  ]
+}

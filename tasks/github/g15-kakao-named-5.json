@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the issue about parameter no longer functional.",
+  "start_url": "https://github.com/kakao/buffalo/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github\\.com/kakao/buffalo/issues/72"
+}

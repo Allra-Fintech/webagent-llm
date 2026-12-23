@@ -1,0 +1,12 @@
+{
+  "instruction": "what does kakao_flutter_sdk do?",
+  "start_url": "https://github.com/orgs/kakao/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "Flutter SDK for Kakao Open API",
+    "https://github.com/kakao/kakao_flutter_sdk"
+  ]
+}

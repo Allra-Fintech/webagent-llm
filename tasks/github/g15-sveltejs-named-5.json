@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the issue about support for CSS.",
+  "start_url": "https://github.com/sveltejs/svelte-eslint-parser/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/svelte\\-eslint\\-parser/issues/713"
+}

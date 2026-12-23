@@ -1,0 +1,12 @@
+{
+  "instruction": "what's last commit about?",
+  "start_url": "https://github.com/kakao/kubectl-cilium/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_commit": {
+    "repo": "kakao/kubectl-cilium",
+    "sha": "1c4fc42508a88fb2dd91f88e3cecb40a73f55a0e"
+  }
+}

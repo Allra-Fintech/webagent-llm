@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"replace npm-run-all with npm-run-all2\".",
+  "start_url": "https://github.com/trpc/examples-next-prisma-starter/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_url": "https://github\\.com/trpc/examples\\-next\\-prisma\\-starter/commit/44c778b2c721e418b8e933e2d354127bfaa061a7"
+}

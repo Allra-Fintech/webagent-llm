@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize the current page.",
+  "start_url": "https://github.com/charmbracelet/glow",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_answer": [
+    "Render markdown on the CLI, with pizzazz! 💅🏻",
+    "https://github.com/charmbracelet/glow"
+  ]
+}

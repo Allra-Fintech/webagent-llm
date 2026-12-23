@@ -1,0 +1,13 @@
+{
+  "instruction": "describe the current page",
+  "start_url": "https://github.com/tldraw/make-real-starter/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_answer": [
+    "tldraw/make-real-starter",
+    "main",
+    "https://github.com/tldraw/make-real-starter/commit/"
+  ]
+}

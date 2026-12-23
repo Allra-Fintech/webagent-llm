@@ -1,0 +1,12 @@
+{
+  "instruction": "check the awesome-bun repo and tell me what it is",
+  "start_url": "https://github.com/orgs/oven-sh/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_answer": [
+    "⚡️ A curated list of awesome things related to Bun",
+    "https://github.com/oven-sh/awesome-bun"
+  ]
+}

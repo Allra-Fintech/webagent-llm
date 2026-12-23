@@ -1,0 +1,12 @@
+{
+  "instruction": "what does awesome do?",
+  "start_url": "https://github.com/orgs/nuxt/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_answer": [
+    "A curated list of awesome things related to Nuxt.js",
+    "https://github.com/nuxt/awesome"
+  ]
+}

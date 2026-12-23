@@ -1,0 +1,13 @@
+{
+  "instruction": "Explain the most recent commit.",
+  "start_url": "https://github.com/biomejs/gritql/pull/708/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_answer": [
+    "5aeea66",
+    "chore: use reviewable grammar fork",
+    "https://github.com/biomejs/gritql/pull/708/commits/5aeea66510c272d14f9bfa97594666dbb47fa38e"
+  ]
+}

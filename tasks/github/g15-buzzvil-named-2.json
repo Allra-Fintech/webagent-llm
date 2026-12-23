@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about Bump concurrent-ruby from 1.1.8 to 1.3.7.",
+  "start_url": "https://github.com/Buzzvil/RxSwift/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_url": "https://github\\.com/Buzzvil/RxSwift/pull/2"
+}

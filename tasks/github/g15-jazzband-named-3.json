@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about Don't run tests against.",
+  "start_url": "https://github.com/jazzband/django-admin2/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/jazzband/django\\-admin2/commit/39c6d80b7bff86e45053ad955ef178949f986be3"
+}

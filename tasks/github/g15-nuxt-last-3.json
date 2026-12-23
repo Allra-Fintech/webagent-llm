@@ -1,0 +1,13 @@
+{
+  "instruction": "Tell me about the last commit.",
+  "start_url": "https://github.com/nuxt/ui/pull/7684/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_answer": [
+    "e1d1150",
+    "fix(SelectMenu/InputMenu): use label added in place to the model value",
+    "https://github.com/nuxt/ui/pull/7684/commits/e1d1150d760b8c84511b5b9c7ac9204768809363"
+  ]
+}

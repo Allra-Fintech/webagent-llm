@@ -1,0 +1,12 @@
+{
+  "instruction": "what am I looking at?",
+  "start_url": "https://github.com/kakao/buffalo",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "TOROS Buffalo: A fast and scalable production-ready open source project for recommender systems",
+    "https://github.com/kakao/buffalo"
+  ]
+}

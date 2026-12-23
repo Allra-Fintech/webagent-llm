@@ -1,0 +1,13 @@
+{
+  "instruction": "What is this page about?",
+  "start_url": "https://github.com/jazzband/django-authority/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer": [
+    "jazzband/django-authority",
+    "master",
+    "https://github.com/jazzband/django-authority/commit/"
+  ]
+}

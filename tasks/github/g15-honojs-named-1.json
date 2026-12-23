@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"setup eslint and prettier\".",
+  "start_url": "https://github.com/honojs/honox-website/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/honojs/honox\\-website/commit/4a4992b542d5b787b4fa7dd11bb2ea841898c3dd"
+}

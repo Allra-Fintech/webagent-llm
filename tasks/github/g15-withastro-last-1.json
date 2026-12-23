@@ -1,0 +1,13 @@
+{
+  "instruction": "what's last commit about?",
+  "start_url": "https://github.com/withastro/wormhole/pull/3/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_answer": [
+    "945a6e6",
+    "Apply suggestions from code review",
+    "https://github.com/withastro/wormhole/pull/3/commits/945a6e6e2d8ecaba22480de23b4a331c42c8da2d"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "check the django-configurations repo and tell me what it is",
+  "start_url": "https://github.com/orgs/jazzband/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer": [
+    "A helper for organizing Django project settings by relying on well established programming patterns.",
+    "https://github.com/jazzband/django-configurations"
+  ]
+}

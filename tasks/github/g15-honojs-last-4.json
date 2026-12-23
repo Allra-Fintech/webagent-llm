@@ -1,0 +1,13 @@
+{
+  "instruction": "what's last commit about?",
+  "start_url": "https://github.com/honojs/cli/pull/203/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_answer": [
+    "fb26d89",
+    "fix(build): keep line numbers and drop the tokenizer test",
+    "https://github.com/honojs/cli/pull/203/commits/fb26d89ef7649078cf5c63be52fa7c8245e387fd"
+  ]
+}

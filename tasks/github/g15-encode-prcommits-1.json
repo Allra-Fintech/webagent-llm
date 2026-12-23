@@ -1,0 +1,13 @@
+{
+  "instruction": "What commits are in this PR?",
+  "start_url": "https://github.com/encode/mkdocs/pull/62",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_answer": [
+    "2 commits",
+    "https://github.com/encode/mkdocs/pull/62/commits/702f8371d825f8bf6750ae92fb00ff032508dbbc",
+    "https://github.com/encode/mkdocs/pull/62/commits/793a6104b633df245581953a6b1c66f663a4acf1"
+  ]
+}

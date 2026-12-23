@@ -1,0 +1,12 @@
+{
+  "instruction": "what does the last commit do",
+  "start_url": "https://github.com/hyperconnect/g2r/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_commit": {
+    "repo": "hyperconnect/g2r",
+    "sha": "e9d469889988ab18520288279752377d7d34bf65"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "check the awesome-banksalad repo and tell me what it is",
+  "start_url": "https://github.com/orgs/banksalad/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_answer": [
+    ":sunglasses: A curated list of awesome Banksalad style",
+    "https://github.com/banksalad/awesome-banksalad"
+  ]
+}

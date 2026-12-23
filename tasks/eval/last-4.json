@@ -1,0 +1,14 @@
+{
+  "purpose": "g15 last: open the newest commit and describe it",
+  "instruction": "what was the newest commit?",
+  "start_url": "https://github.com/pallets/flask/pull/6144/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_answer": [
+    "80d2383",
+    "style: apply ruff formatting",
+    "https://github.com/pallets/flask/pull/6144/commits/80d2383dfc43ece6ec9e460b63dc7f2f997d3732"
+  ]
+}

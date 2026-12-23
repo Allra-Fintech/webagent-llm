@@ -1,0 +1,13 @@
+{
+  "instruction": "Tell me about the last commit.",
+  "start_url": "https://github.com/withastro/docs-mcp/pull/1/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_answer": [
+    "37531e0",
+    "Update netlify.toml",
+    "https://github.com/withastro/docs-mcp/pull/1/commits/37531e0514d27fb2f6ac6d7578d312cac06aa90e"
+  ]
+}

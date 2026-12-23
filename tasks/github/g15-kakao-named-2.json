@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the Fix lint errors commit",
+  "start_url": "https://github.com/kakao/buffalo/commits/dev/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github\\.com/kakao/buffalo/commit/14a2fb3e2323836cca571958ff278b083e15d975"
+}

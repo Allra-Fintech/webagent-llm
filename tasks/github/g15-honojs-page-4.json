@@ -1,0 +1,12 @@
+{
+  "instruction": "what's this page",
+  "start_url": "https://github.com/honojs/vscode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_answer": [
+    "VSCode extension for Hono development",
+    "https://github.com/honojs/vscode"
+  ]
+}

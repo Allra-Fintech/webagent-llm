@@ -1,0 +1,12 @@
+{
+  "instruction": "check the gritql-stdlib repo and tell me what it is",
+  "start_url": "https://github.com/orgs/biomejs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_answer": [
+    "The GritQL standard library provides common patterns for refactoring and upgrading code.",
+    "https://github.com/biomejs/gritql-stdlib"
+  ]
+}

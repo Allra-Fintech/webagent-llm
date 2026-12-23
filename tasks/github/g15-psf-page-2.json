@@ -1,0 +1,12 @@
+{
+  "instruction": "Tell me about this page.",
+  "start_url": "https://github.com/psf/requests-html",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_answer": [
+    "Pythonic HTML Parsing for Humans™",
+    "https://github.com/psf/requests-html"
+  ]
+}

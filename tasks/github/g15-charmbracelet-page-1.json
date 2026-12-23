@@ -1,0 +1,12 @@
+{
+  "instruction": "What is this page about?",
+  "start_url": "https://github.com/charmbracelet/glow/pull/1137",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_answer": [
+    "fix(utils): correct rio entry and add rex to hyperlink detection",
+    "https://github.com/charmbracelet/glow/pull/1137"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "what's current page about?",
+  "start_url": "https://github.com/oxc-project/oxc-walker/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_answer": [
+    "oxc-project/oxc-walker",
+    "issue"
+  ]
+}

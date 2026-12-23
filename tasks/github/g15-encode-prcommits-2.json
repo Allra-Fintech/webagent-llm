@@ -1,0 +1,13 @@
+{
+  "instruction": "give me all commits of this pull request",
+  "start_url": "https://github.com/encode/django-rest-framework/pull/10166",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_answer": [
+    "2 commits",
+    "https://github.com/encode/django-rest-framework/pull/10166/commits/260c7c30fa129ae054382b053bf8d8f5e5a8da9d",
+    "https://github.com/encode/django-rest-framework/pull/10166/commits/99d34949948c10f3a511662317b1f360ab14f103"
+  ]
+}

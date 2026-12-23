@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the mixins to support svelte-5 syntax commit",
+  "start_url": "https://github.com/sveltejs/svelte-preprocess/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/svelte\\-preprocess/commit/9d49f3d1e15f702fab1b9facccb2153d05eb725d"
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "what does buzz-sdk-samples do?",
+  "start_url": "https://github.com/orgs/Buzzvil/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_answer": [
+    "Sample apps for publisher",
+    "https://github.com/Buzzvil/buzz-sdk-samples"
+  ]
+}

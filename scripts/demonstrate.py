@@ -40,6 +40,7 @@ Each step is resolved against the current outline, scrolling down until its targ
                                                     owner's repositories, "github" all of GitHub, none fails the demo
   A task with "needs_session" records signed in (webagent login), only on webagent.data.SIGNED_IN_REPOS.
   {"op": "expect", "pattern": regex}                 no action; the current view must match (else the demo fails)
+  {"op": "scan"}                                     scroll to the page's last window
   {"op": "note", "answer_from": regex, "template": s}  note = template.format(regex groups; a missing one is 0)
 
     python scripts/demonstrate.py [--tasks DIR] [--plans FILE] [--out DIR] TASK_NAME ...
@@ -344,6 +345,11 @@ class StepOracle(Oracle):
                     raise RuntimeError(f"expected on the page: {step['pattern']}")
                 self.steps.pop(0)
                 continue
+            if op == "scan":  # look through the rest of the page
+                if more_below:
+                    return {"type": "scroll", "direction": "down"}
+                self.steps.pop(0)
+                continue
             if op == "note":
                 found = re.search(step["answer_from"], self.obs["text"])
                 if not found:
@@ -387,7 +393,7 @@ class StepOracle(Oracle):
                         fmt["commit"] = commit_answer(self.obs, **step["commit"])
                     if step.get("commits"):
                         fmt["commits"] = latest_commits(self._links(), step["commits"]["target"], step["commits"]["max"])
-                        if fmt["commits"].count("/commit/") != step["commits"]["max"]:
+                        if len(re.findall(r"/commits?/[0-9a-f]{40}\)", fmt["commits"])) != step["commits"]["max"]:
                             raise RuntimeError("too few commits on the page")
                     if step.get("diff_files"):
                         names = diff_files(self._links())

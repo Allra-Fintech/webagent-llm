@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me back to the main page.",
+  "start_url": "https://github.com/oxc-project/oxc-sourcemap/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/?"
+}

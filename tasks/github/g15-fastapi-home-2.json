@@ -1,0 +1,9 @@
+{
+  "instruction": "Go to the GitHub home page.",
+  "start_url": "https://github.com/fastapi/typer/pull/2062",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_url": "https://github\\.com/?"
+}

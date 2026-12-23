@@ -1,0 +1,13 @@
+{
+  "instruction": "what's last commit about?",
+  "start_url": "https://github.com/drizzle-team/drizzle-pulse/pull/2/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_answer": [
+    "7362f8c",
+    "Make standard schema byte-identical",
+    "https://github.com/drizzle-team/drizzle-pulse/pull/2/commits/7362f8cfd7bf86dc45fea6b25a387ec92a6230c8"
+  ]
+}

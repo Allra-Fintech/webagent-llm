@@ -1,0 +1,11 @@
+{
+  "instruction": "Give me the latest release notes of jazzband/django-admin2.",
+  "start_url": "https://github.com/jazzband/django-admin2",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_release_notes": {
+    "repo": "jazzband/django-admin2"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the issue \"under load packets are dropped\".",
+  "start_url": "https://github.com/oven-sh/bun/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_url": "https://github\\.com/oven\\-sh/bun/issues/51565"
+}

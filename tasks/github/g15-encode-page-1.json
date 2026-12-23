@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize the current page.",
+  "start_url": "https://github.com/encode/django-rest-framework/issues/4084",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_answer": [
+    "Improve Jinja2 support in DRF",
+    "https://github.com/encode/django-rest-framework/issues/4084"
+  ]
+}

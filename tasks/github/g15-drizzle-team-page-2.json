@@ -1,0 +1,12 @@
+{
+  "instruction": "describe the current page",
+  "start_url": "https://github.com/drizzle-team/waddler/issues/13",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_answer": [
+    "sql.identifier() does not escape backticks — quoting breakout into SQL text",
+    "https://github.com/drizzle-team/waddler/issues/13"
+  ]
+}

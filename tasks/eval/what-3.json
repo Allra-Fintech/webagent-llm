@@ -1,0 +1,13 @@
+{
+  "purpose": "g15 page: describe the open page",
+  "instruction": "Tell me about this page.",
+  "start_url": "https://github.com/python-poetry/poetry/issues/11265",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_answer": [
+    "`poetry build` with build script produces generic platform wheels which are unable to be uploaded to PyPI (regression in `poetry-core@2.5.0`)",
+    "https://github.com/python-poetry/poetry/issues/11265"
+  ]
+}

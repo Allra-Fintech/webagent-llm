@@ -1,0 +1,12 @@
+{
+  "instruction": "What is this page about?",
+  "start_url": "https://github.com/sveltejs/svelte-eslint-parser/issues/1141",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "`generics` type parameters are treated as their constraint, so `no-unnecessary-type-arguments` reports them",
+    "https://github.com/sveltejs/svelte-eslint-parser/issues/1141"
+  ]
+}

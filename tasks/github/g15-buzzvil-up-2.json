@@ -1,0 +1,9 @@
+{
+  "instruction": "return to the repository",
+  "start_url": "https://github.com/Buzzvil/buzz-max-n-ios-sdk/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_url": "https://github\\.com/Buzzvil/buzz\\-max\\-n\\-ios\\-sdk"
+}

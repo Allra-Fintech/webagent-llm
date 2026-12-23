@@ -1,0 +1,9 @@
+{
+  "instruction": "back to home",
+  "start_url": "https://github.com/hyperconnect/g2r/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_url": "https://github\\.com/?"
+}

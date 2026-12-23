@@ -1,0 +1,12 @@
+{
+  "instruction": "What is the latest commit about?",
+  "start_url": "https://github.com/withastro/astro/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_commit": {
+    "repo": "withastro/astro",
+    "sha": "0101b4b7a77f747cfa61b72d4dcbe4b5ec2fd74d"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "open the issue \"returns undefined instead\"",
+  "start_url": "https://github.com/sveltejs/kit/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/kit/issues/18091"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the badge to README issue",
+  "start_url": "https://github.com/tldraw/tldraw/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/tldraw/tldraw/issues/11398"
+}

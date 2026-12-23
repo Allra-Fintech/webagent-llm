@@ -1,0 +1,13 @@
+{
+  "instruction": "What is this page about?",
+  "start_url": "https://github.com/oxc-project/tsgolint/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_answer": [
+    "oxc-project/tsgolint",
+    "main",
+    "https://github.com/oxc-project/tsgolint/commit/"
+  ]
+}

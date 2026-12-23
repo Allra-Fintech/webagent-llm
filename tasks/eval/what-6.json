@@ -1,0 +1,13 @@
+{
+  "purpose": "g15 page: describe the open page",
+  "instruction": "Summarize the current page.",
+  "start_url": "https://github.com/python-poetry/poetry",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_answer": [
+    "Python packaging and dependency management made easy",
+    "https://github.com/python-poetry/poetry"
+  ]
+}

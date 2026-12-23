@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the BuzzvilSDK iOS v6.1.0 commit",
+  "start_url": "https://github.com/Buzzvil/buzz-sdk-samples/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_url": "https://github\\.com/Buzzvil/buzz\\-sdk\\-samples/commit/f2a85bb6fa64ce1e08d562988ac5dd8277898ff6"
+}

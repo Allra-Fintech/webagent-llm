@@ -1,0 +1,12 @@
+{
+  "instruction": "describe the current page",
+  "start_url": "https://github.com/biomejs/gritql/issues/638",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_answer": [
+    "Grit checks linting filenames doesn't work for empty files",
+    "https://github.com/biomejs/gritql/issues/638"
+  ]
+}

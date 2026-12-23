@@ -1,0 +1,9 @@
+{
+  "instruction": "go to this repo's main page",
+  "start_url": "https://github.com/withastro/starlight/pull/4527",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/withastro/starlight"
+}

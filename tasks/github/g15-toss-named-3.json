@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about imporved susa/seosusa/days test code.",
+  "start_url": "https://github.com/toss/es-hangul/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_url": "https://github\\.com/toss/es\\-hangul/commit/738c8c79a17e656f17c7cb71a37d63f80526d34e"
+}

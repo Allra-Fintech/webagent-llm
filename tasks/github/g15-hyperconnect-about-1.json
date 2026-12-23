@@ -1,0 +1,12 @@
+{
+  "instruction": "what does HypeUI do?",
+  "start_url": "https://github.com/orgs/hyperconnect/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_answer": [
+    "🌺 HypeUI is a implementation of Apple's SwiftUI DSL style based on UIKit",
+    "https://github.com/hyperconnect/HypeUI"
+  ]
+}

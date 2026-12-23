@@ -1,0 +1,9 @@
+{
+  "instruction": "Go to the GitHub home page.",
+  "start_url": "https://github.com/withastro/wormhole/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/?"
+}

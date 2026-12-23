@@ -1,0 +1,12 @@
+{
+  "instruction": "What is setup-bun for?",
+  "start_url": "https://github.com/orgs/oven-sh/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_answer": [
+    "Set up your GitHub Actions workflow with a specific version of Bun",
+    "https://github.com/oven-sh/setup-bun"
+  ]
+}

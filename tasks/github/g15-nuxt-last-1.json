@@ -1,0 +1,12 @@
+{
+  "instruction": "Tell me about the last commit.",
+  "start_url": "https://github.com/nuxt/awesome/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_commit": {
+    "repo": "nuxt/awesome",
+    "sha": "93fde2a729a073df8b7a46a05d4e515d019d03f9"
+  }
+}

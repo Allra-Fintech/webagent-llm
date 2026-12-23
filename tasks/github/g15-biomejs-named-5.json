@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the support for inline_config commit",
+  "start_url": "https://github.com/biomejs/biome-zed/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/biomejs/biome\\-zed/commit/faea10a1f4a525767932ade581bb0643e5999c3b"
+}

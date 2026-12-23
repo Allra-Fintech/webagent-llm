@@ -1,0 +1,13 @@
+{
+  "instruction": "what am I looking at?",
+  "start_url": "https://github.com/pydantic/pydantic/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_answer": [
+    "pydantic/pydantic",
+    "main",
+    "https://github.com/pydantic/pydantic/commit/"
+  ]
+}

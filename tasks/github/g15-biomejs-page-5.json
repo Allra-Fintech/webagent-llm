@@ -1,0 +1,12 @@
+{
+  "instruction": "describe the current page",
+  "start_url": "https://github.com/biomejs/biome-zed/pull/220",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_answer": [
+    "feat: support additional file types",
+    "https://github.com/biomejs/biome-zed/pull/220"
+  ]
+}

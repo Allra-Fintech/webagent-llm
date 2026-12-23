@@ -1,0 +1,9 @@
+{
+  "instruction": "Go back to github.com.",
+  "start_url": "https://github.com/oxc-project/oxc-intellij-plugin",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/?"
+}

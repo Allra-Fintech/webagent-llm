@@ -1,0 +1,12 @@
+{
+  "instruction": "what does the last commit do",
+  "start_url": "https://github.com/banksalad/AXSnapshot/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_commit": {
+    "repo": "banksalad/AXSnapshot",
+    "sha": "1c00f9b7f5a8eabbf56f201abecd097e83d83439"
+  }
+}

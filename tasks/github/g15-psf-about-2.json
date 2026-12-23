@@ -1,0 +1,12 @@
+{
+  "instruction": "what does black do?",
+  "start_url": "https://github.com/orgs/psf/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_answer": [
+    "The uncompromising Python code formatter",
+    "https://github.com/psf/black"
+  ]
+}

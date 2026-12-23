@@ -1,0 +1,13 @@
+{
+  "instruction": "What is the latest commit about?",
+  "start_url": "https://github.com/banksalad/styleguide/pull/34/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_answer": [
+    "988b166",
+    "Apply comments",
+    "https://github.com/banksalad/styleguide/pull/34/commits/988b1663a8d15e558cf161f1cc35cf0f21380734"
+  ]
+}

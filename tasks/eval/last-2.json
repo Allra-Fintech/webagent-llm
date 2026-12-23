@@ -1,0 +1,13 @@
+{
+  "purpose": "g15 last: open the newest commit and describe it",
+  "instruction": "what changed in the last commit?",
+  "start_url": "https://github.com/remix-run/react-router/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_commit": {
+    "repo": "remix-run/react-router",
+    "path": ""
+  }
+}

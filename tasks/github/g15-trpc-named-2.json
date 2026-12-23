@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the issue about GETs that always return.",
+  "start_url": "https://github.com/trpc/trpc/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_url": "https://github\\.com/trpc/trpc/issues/8354"
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "what's last commit about?",
+  "start_url": "https://github.com/woowabros/nestjs-library-config/pull/459/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_answer": [
+    "eb9426f",
+    "docs: remove unnecessary lines",
+    "https://github.com/woowabros/nestjs-library-config/pull/459/commits/eb9426fbcd79125aa967db7b74deea3a8f814de7"
+  ]
+}

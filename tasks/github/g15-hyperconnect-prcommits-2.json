@@ -1,0 +1,17 @@
+{
+  "instruction": "What commits are in this PR?",
+  "start_url": "https://github.com/hyperconnect/HypeUI/pull/1",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_answer": [
+    "6 commits",
+    "https://github.com/hyperconnect/HypeUI/pull/1/commits/759ca5bf5e1813ab57be7b0d1594d6e171ae1572",
+    "https://github.com/hyperconnect/HypeUI/pull/1/commits/9ac2dd90ec12add99744c580803ece517c0b8076",
+    "https://github.com/hyperconnect/HypeUI/pull/1/commits/1d2a5ece8ab16e758f579030f42528015d52349d",
+    "https://github.com/hyperconnect/HypeUI/pull/1/commits/b604cb9c6f7ceefa493ecd16e14849fa3a0a1e4a",
+    "https://github.com/hyperconnect/HypeUI/pull/1/commits/4ae0f5e5023656e283d9be5bd77410816ca1a596",
+    "https://github.com/hyperconnect/HypeUI/pull/1/commits/f398964d4c99120555c23c3445b56315bc4abb20"
+  ]
+}

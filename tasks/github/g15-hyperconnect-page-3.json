@@ -1,0 +1,12 @@
+{
+  "instruction": "What is this page about?",
+  "start_url": "https://github.com/hyperconnect/HypeUI/pull/4",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_answer": [
+    "Support LinearGradient",
+    "https://github.com/hyperconnect/HypeUI/pull/4"
+  ]
+}

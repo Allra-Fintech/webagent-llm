@@ -1,0 +1,14 @@
+{
+  "purpose": "g15 prcommits: answer with a pull request's commits",
+  "instruction": "What commits are in this PR?",
+  "start_url": "https://github.com/vitejs/vite/pull/24573",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_answer": [
+    "2 commits",
+    "https://github.com/vitejs/vite/pull/24573/commits/4ec6fedd18af97a15dda48b1ee93093761bb257e",
+    "https://github.com/vitejs/vite/pull/24573/commits/c2cf56381c40a97710523f6f30090d158b815e02"
+  ]
+}

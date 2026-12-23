@@ -1,0 +1,9 @@
+{
+  "instruction": "take me back to the repo page",
+  "start_url": "https://github.com/drizzle-team/drizzle-orm-d1-example/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_url": "https://github\\.com/drizzle\\-team/drizzle\\-orm\\-d1\\-example"
+}

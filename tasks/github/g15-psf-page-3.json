@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize the current page.",
+  "start_url": "https://github.com/psf/requests",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_answer": [
+    "A simple, yet elegant, HTTP library.",
+    "https://github.com/psf/requests"
+  ]
+}

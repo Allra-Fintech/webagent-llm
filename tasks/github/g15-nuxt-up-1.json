@@ -1,0 +1,9 @@
+{
+  "instruction": "Back to the repository's main page.",
+  "start_url": "https://github.com/nuxt/awesome/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/nuxt/awesome"
+}

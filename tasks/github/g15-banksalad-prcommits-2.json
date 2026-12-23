@@ -1,0 +1,15 @@
+{
+  "instruction": "give me all commits of this pull request",
+  "start_url": "https://github.com/banksalad/AXSnapshot/pull/14",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_answer": [
+    "4 commits",
+    "https://github.com/banksalad/AXSnapshot/pull/14/commits/adb2e75caf5ada525aa648f804f37115370a55e4",
+    "https://github.com/banksalad/AXSnapshot/pull/14/commits/c4727430cd9ec026fe3db60aaf9d89cd237c7551",
+    "https://github.com/banksalad/AXSnapshot/pull/14/commits/fa2a6f7dec59107f02851d679cd41245048bfe5f",
+    "https://github.com/banksalad/AXSnapshot/pull/14/commits/8771473d031c9bc71f32e683af1d32da18dece10"
+  ]
+}

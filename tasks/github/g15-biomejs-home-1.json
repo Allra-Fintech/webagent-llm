@@ -1,0 +1,9 @@
+{
+  "instruction": "go back to main page",
+  "start_url": "https://github.com/biomejs/gritql-stdlib/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/?"
+}

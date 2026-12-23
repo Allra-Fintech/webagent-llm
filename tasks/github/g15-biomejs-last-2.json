@@ -1,0 +1,13 @@
+{
+  "instruction": "Tell me about the last commit.",
+  "start_url": "https://github.com/biomejs/gritql-stdlib/pull/260/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_answer": [
+    "8fb3e0c",
+    "style: improve java import pattern formatting",
+    "https://github.com/biomejs/gritql-stdlib/pull/260/commits/8fb3e0c76252b9b957d5240df05a1a4dcb67936d"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me back to the main page.",
+  "start_url": "https://github.com/charmbracelet/bubbletea-app-template/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/?"
+}

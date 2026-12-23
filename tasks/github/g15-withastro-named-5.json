@@ -1,0 +1,9 @@
+{
+  "instruction": "open the issue \"incorrect when using the latest Cloudflare\"",
+  "start_url": "https://github.com/withastro/astro/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/withastro/astro/issues/19085"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the issue \"Alternatives to Using break-ties.py\".",
+  "start_url": "https://github.com/psf/elections/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_url": "https://github\\.com/psf/elections/issues/3"
+}

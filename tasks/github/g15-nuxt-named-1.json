@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"rename ContentToc, ContentSurround and ContentNavigation\".",
+  "start_url": "https://github.com/nuxt/ui/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/nuxt/ui/pull/7646"
+}

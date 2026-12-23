@@ -1,0 +1,13 @@
+{
+  "instruction": "Tell me about the last commit.",
+  "start_url": "https://github.com/sveltejs/svelte-eslint-parser/pull/1132/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "29466ed",
+    "fix: address review of attachment types",
+    "https://github.com/sveltejs/svelte-eslint-parser/pull/1132/commits/29466ed107ac0d15dabae1bcd641b62f2d1a1969"
+  ]
+}

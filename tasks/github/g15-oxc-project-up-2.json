@@ -1,0 +1,9 @@
+{
+  "instruction": "take me back to the repo page",
+  "start_url": "https://github.com/oxc-project/tsgolint/pull/1634/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/oxc\\-project/tsgolint"
+}

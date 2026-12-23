@@ -1,0 +1,15 @@
+{
+  "instruction": "What commits are in this PR?",
+  "start_url": "https://github.com/nuxt/devtools/pull/1197",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_answer": [
+    "4 commits",
+    "https://github.com/nuxt/devtools/pull/1197/commits/67b4eedb4947b6af234db940fbe931849aedc1ce",
+    "https://github.com/nuxt/devtools/pull/1197/commits/766e75f06caacb16a1fa9de893e3505e71c664b6",
+    "https://github.com/nuxt/devtools/pull/1197/commits/631c49f0909b615d86dd987c470499aa7f49593a",
+    "https://github.com/nuxt/devtools/pull/1197/commits/3ae8b62d2fc24e5d58a9739443d9af695c9703c2"
+  ]
+}

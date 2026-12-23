@@ -1,0 +1,16 @@
+{
+  "instruction": "extract the commits in the PR",
+  "start_url": "https://github.com/honojs/honox/pull/392",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_answer": [
+    "5 commits",
+    "https://github.com/honojs/honox/pull/392/commits/71ae845054fd0945e7977b944798a1761eacea2f",
+    "https://github.com/honojs/honox/pull/392/commits/4cb2c7a771d69483587bc7068ebfa0812ca8694e",
+    "https://github.com/honojs/honox/pull/392/commits/de85aaf2df9985a9f8cedac534564ee6a6872b62",
+    "https://github.com/honojs/honox/pull/392/commits/9d09767a188174a9d01903cd68927a9bd289c930",
+    "https://github.com/honojs/honox/pull/392/commits/6a54ade62c53043f8341afe5e0b6a49117962cdc"
+  ]
+}

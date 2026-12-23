@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about Disable commonly ignored Pyright.",
+  "start_url": "https://github.com/psf/requests/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_url": "https://github\\.com/psf/requests/commit/661970d171d9c3e12e4c789c4768db647d8c4da0"
+}

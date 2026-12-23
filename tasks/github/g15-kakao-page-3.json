@@ -1,0 +1,12 @@
+{
+  "instruction": "what's current page about?",
+  "start_url": "https://github.com/kakao/kanana",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "Kanana: Compute-efficient Bilingual Language Models",
+    "https://github.com/kakao/kanana"
+  ]
+}

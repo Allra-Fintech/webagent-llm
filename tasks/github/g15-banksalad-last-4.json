@@ -1,0 +1,12 @@
+{
+  "instruction": "what's last commit about?",
+  "start_url": "https://github.com/banksalad/styleguide/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_commit": {
+    "repo": "banksalad/styleguide",
+    "sha": "58d4cf402133b9b3721b2d2f77c8abbe8759aa07"
+  }
+}

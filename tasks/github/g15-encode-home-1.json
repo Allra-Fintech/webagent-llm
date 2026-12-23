@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the GitHub homepage.",
+  "start_url": "https://github.com/encode/django-rest-framework/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/?"
+}

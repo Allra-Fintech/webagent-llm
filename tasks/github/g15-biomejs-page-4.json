@@ -1,0 +1,12 @@
+{
+  "instruction": "What is this page about?",
+  "start_url": "https://github.com/biomejs/biome-zed/issues/195",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_answer": [
+    "🐛 Zed biome doesn't work with connecting to remotes on different OS/arch",
+    "https://github.com/biomejs/biome-zed/issues/195"
+  ]
+}

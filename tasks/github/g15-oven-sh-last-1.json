@@ -1,0 +1,13 @@
+{
+  "instruction": "Explain the most recent commit.",
+  "start_url": "https://github.com/oven-sh/setup-bun/pull/185/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_answer": [
+    "461e9f0",
+    "docs: add `.mise.toml` to supported version file examples",
+    "https://github.com/oven-sh/setup-bun/pull/185/commits/461e9f0bda8c834040fc1ed6fc6cca29f662b6b5"
+  ]
+}

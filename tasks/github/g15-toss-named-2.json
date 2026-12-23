@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the issue \"option and ARIA attribute automation\".",
+  "start_url": "https://github.com/toss/overlay-kit/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_url": "https://github\\.com/toss/overlay\\-kit/issues/177"
+}

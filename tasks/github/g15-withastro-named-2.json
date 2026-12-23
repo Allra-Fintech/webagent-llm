@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the issue \"Create Claude Code plugin marketplace\".",
+  "start_url": "https://github.com/withastro/docs-mcp/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/withastro/docs\\-mcp/issues/11"
+}

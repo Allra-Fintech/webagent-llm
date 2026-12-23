@@ -1,0 +1,14 @@
+{
+  "instruction": "What commits are in this PR?",
+  "start_url": "https://github.com/fastapi/full-stack-fastapi-template/pull/2543",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_answer": [
+    "3 commits",
+    "https://github.com/fastapi/full-stack-fastapi-template/pull/2543/commits/42bc28c83a9c9848936085fc9488a563b28ac98d",
+    "https://github.com/fastapi/full-stack-fastapi-template/pull/2543/commits/1460d1a590a1d9dbfe12abb708cb9c22400fd291",
+    "https://github.com/fastapi/full-stack-fastapi-template/pull/2543/commits/75aa7b29b99cc4f6e299f48013bf611b94e22c29"
+  ]
+}

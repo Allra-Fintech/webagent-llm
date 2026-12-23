@@ -1,0 +1,9 @@
+{
+  "instruction": "take me back to the repo page",
+  "start_url": "https://github.com/jazzband/djangorestframework-simplejwt/pull/978",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/jazzband/djangorestframework\\-simplejwt"
+}

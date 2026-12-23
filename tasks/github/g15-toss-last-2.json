@@ -1,0 +1,13 @@
+{
+  "instruction": "what was the newest commit?",
+  "start_url": "https://github.com/toss/es-toolkit/pull/2287/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_answer": [
+    "33c358b",
+    "Add test for TimeoutError name property",
+    "https://github.com/toss/es-toolkit/pull/2287/commits/33c358bcedb9135084dc47b4508751986ee064ef"
+  ]
+}

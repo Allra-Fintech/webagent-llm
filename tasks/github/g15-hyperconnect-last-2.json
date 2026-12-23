@@ -1,0 +1,13 @@
+{
+  "instruction": "what was the newest commit?",
+  "start_url": "https://github.com/hyperconnect/HypeUI/pull/4/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_answer": [
+    "9ad2b4a",
+    "Add Gradient type modifier",
+    "https://github.com/hyperconnect/HypeUI/pull/4/commits/9ad2b4a585693949cb96407b3e1ec0519788c726"
+  ]
+}

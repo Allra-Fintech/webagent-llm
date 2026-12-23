@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about rule for GET request.",
+  "start_url": "https://github.com/withastro/docs-mcp/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/withastro/docs\\-mcp/commit/2e08d6814852c7e59e2cfc4fc572823523d5101a"
+}

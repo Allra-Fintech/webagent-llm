@@ -1,0 +1,13 @@
+{
+  "purpose": "g15 page: describe the open page",
+  "instruction": "what am I looking at?",
+  "start_url": "https://github.com/vitejs/vite/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_answer": [
+    "vitejs/vite",
+    "issue"
+  ]
+}

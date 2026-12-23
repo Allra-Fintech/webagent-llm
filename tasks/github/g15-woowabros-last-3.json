@@ -1,0 +1,12 @@
+{
+  "instruction": "what changed in the last commit?",
+  "start_url": "https://github.com/woowabros/nestjs-library-config/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_commit": {
+    "repo": "woowabros/nestjs-library-config",
+    "sha": "337a86f82e410cc8c1705e1c4f61e560e76a1a6f"
+  }
+}

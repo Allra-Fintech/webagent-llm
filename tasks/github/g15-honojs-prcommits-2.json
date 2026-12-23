@@ -1,0 +1,13 @@
+{
+  "instruction": "show me the commits in this PR",
+  "start_url": "https://github.com/honojs/hono/pull/5795",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_answer": [
+    "2 commits",
+    "https://github.com/honojs/hono/pull/5795/commits/92123e00ab7502397dd3b2b53c26914b17a33daf",
+    "https://github.com/honojs/hono/pull/5795/commits/f03c8dc29cae04ee6d0f4887c4f0007a725d06cb"
+  ]
+}

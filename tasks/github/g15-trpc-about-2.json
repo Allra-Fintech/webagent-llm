@@ -1,0 +1,12 @@
+{
+  "instruction": "what does trpc do?",
+  "start_url": "https://github.com/orgs/trpc/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_answer": [
+    "🧙‍♀️ Move Fast and Break Nothing. End-to-end typesafe APIs made easy.",
+    "https://github.com/trpc/trpc"
+  ]
+}

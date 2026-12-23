@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the update dependency unimport commit",
+  "start_url": "https://github.com/nuxt/bridge/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/nuxt/bridge/commit/ed74e0a491ce05e9798aad064259a1d32a4186be"
+}

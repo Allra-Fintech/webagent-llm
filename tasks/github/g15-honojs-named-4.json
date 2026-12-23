@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the issue \"body API removal affects outside\".",
+  "start_url": "https://github.com/honojs/cli/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/honojs/cli/issues/64"
+}

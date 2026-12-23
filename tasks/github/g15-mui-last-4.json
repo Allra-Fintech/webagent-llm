@@ -1,0 +1,12 @@
+{
+  "instruction": "Tell me about the last commit.",
+  "start_url": "https://github.com/mui/tech-challenge-full-stack/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_commit": {
+    "repo": "mui/tech-challenge-full-stack",
+    "sha": "855e033ba71099687eb7b56b26b823016b47224a"
+  }
+}

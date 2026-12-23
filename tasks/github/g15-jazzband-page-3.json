@@ -1,0 +1,12 @@
+{
+  "instruction": "what's this page",
+  "start_url": "https://github.com/django-commons/django-silk",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer": [
+    "Silky smooth profiling for Django",
+    "https://github.com/django-commons/django-silk"
+  ]
+}

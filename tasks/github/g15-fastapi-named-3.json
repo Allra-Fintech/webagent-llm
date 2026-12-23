@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"Fix OptionHighlighter regex incorrectly highlighting\"",
+  "start_url": "https://github.com/fastapi/typer/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_url": "https://github\\.com/fastapi/typer/pull/1941"
+}

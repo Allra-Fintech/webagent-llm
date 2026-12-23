@@ -1,0 +1,13 @@
+{
+  "instruction": "what changed in the last commit?",
+  "start_url": "https://github.com/trpc/examples-next-prisma-starter/pull/156/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_answer": [
+    "6ff43af",
+    "feat(ui): replace loading text with spinner in Latest Posts",
+    "https://github.com/trpc/examples-next-prisma-starter/pull/156/commits/6ff43af31dcb7cb4088d8c8802a09016703b7ac5"
+  ]
+}

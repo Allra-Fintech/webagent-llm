@@ -1,0 +1,12 @@
+{
+  "instruction": "what's current page about?",
+  "start_url": "https://github.com/encode/mkdocs/issues/57",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_answer": [
+    "Installation docs...",
+    "https://github.com/encode/mkdocs/issues/57"
+  ]
+}

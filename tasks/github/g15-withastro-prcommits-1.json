@@ -1,0 +1,18 @@
+{
+  "instruction": "List the commits of this pull request.",
+  "start_url": "https://github.com/withastro/wormhole/pull/2",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_answer": [
+    "7 commits",
+    "https://github.com/withastro/wormhole/pull/2/commits/d58c128b33e2b5b70884c544dba94996a21951e3",
+    "https://github.com/withastro/wormhole/pull/2/commits/0d5513d4b7bac5255625f5548ad89524246be54d",
+    "https://github.com/withastro/wormhole/pull/2/commits/cce2e06b2215efe87acfe364c1fe1d541f532c7c",
+    "https://github.com/withastro/wormhole/pull/2/commits/0156c53f230aab4f9917561af8f9de662770421b",
+    "https://github.com/withastro/wormhole/pull/2/commits/02e4d28d60d852b7e728a72feec245dba45b18a9",
+    "https://github.com/withastro/wormhole/pull/2/commits/8997fb6e3c798285aaed699ef7e26745df4af141",
+    "https://github.com/withastro/wormhole/pull/2/commits/fb014c565a3206e365dbb68571d738eb971dfa54"
+  ]
+}

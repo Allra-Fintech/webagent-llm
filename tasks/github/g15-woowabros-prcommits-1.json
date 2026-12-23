@@ -1,0 +1,14 @@
+{
+  "instruction": "What commits are in this PR?",
+  "start_url": "https://github.com/woowabros/critical-script/pull/39",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_answer": [
+    "3 commits",
+    "https://github.com/woowabros/critical-script/pull/39/commits/be226bb8792c1145e71dd1ea36bf7123bda44daf",
+    "https://github.com/woowabros/critical-script/pull/39/commits/097ddf2a179fa731c110fbbfee284bc4ffe7a4ca",
+    "https://github.com/woowabros/critical-script/pull/39/commits/1b1bbeb9b7dfb795e9a779dc45c271f0a40ad5e1"
+  ]
+}

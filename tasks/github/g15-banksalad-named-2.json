@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"change variable names to match Readme\"",
+  "start_url": "https://github.com/banksalad/AXSnapshot/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_url": "https://github\\.com/banksalad/AXSnapshot/commit/bd17c89894a751f2b69b6fcb7ec56119f656ca94"
+}

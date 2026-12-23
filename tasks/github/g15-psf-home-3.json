@@ -1,0 +1,9 @@
+{
+  "instruction": "back to home",
+  "start_url": "https://github.com/psf/requests-html",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_url": "https://github\\.com/?"
+}

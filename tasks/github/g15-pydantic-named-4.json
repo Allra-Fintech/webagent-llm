@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the Stream tagged JSON unions PR",
+  "start_url": "https://github.com/pydantic/pydantic/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_url": "https://github\\.com/pydantic/pydantic/pull/14357"
+}

@@ -1,0 +1,10 @@
+{
+  "purpose": "g15 named: click an item of the open page named by part of its title",
+  "instruction": "go to the latest text element in wysiwyg PR",
+  "start_url": "https://github.com/excalidraw/excalidraw/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/excalidraw/excalidraw/pull/13125"
+}

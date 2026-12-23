@@ -1,0 +1,9 @@
+{
+  "instruction": "return to the home page",
+  "start_url": "https://github.com/jazzband/tablib/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/?"
+}

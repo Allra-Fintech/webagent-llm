@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the GitHub homepage.",
+  "start_url": "https://github.com/kakao/khaiii/pull/79/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github\\.com/?"
+}

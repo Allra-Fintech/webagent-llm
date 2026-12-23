@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the sql.values with duckdb-neo doesn't escape single quotes issue",
+  "start_url": "https://github.com/drizzle-team/waddler/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_url": "https://github\\.com/drizzle\\-team/waddler/issues/11"
+}

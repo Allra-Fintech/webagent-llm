@@ -1,0 +1,13 @@
+{
+  "instruction": "what's current page about?",
+  "start_url": "https://github.com/banksalad/styleguide/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_answer": [
+    "banksalad/styleguide",
+    "master",
+    "https://github.com/banksalad/styleguide/commit/"
+  ]
+}

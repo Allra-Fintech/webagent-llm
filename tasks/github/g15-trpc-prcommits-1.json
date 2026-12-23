@@ -1,0 +1,17 @@
+{
+  "instruction": "What commits are in this PR?",
+  "start_url": "https://github.com/trpc/examples-next-minimal-starter/pull/4",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_answer": [
+    "6 commits",
+    "https://github.com/trpc/examples-next-minimal-starter/pull/4/commits/da3a3aaecbe886a506ff247e532cd1c281f442bb",
+    "https://github.com/trpc/examples-next-minimal-starter/pull/4/commits/39675902fefd653b023f2298b26d202413924545",
+    "https://github.com/trpc/examples-next-minimal-starter/pull/4/commits/b46a8f340c5dc8544e02e22047a4e9da411c84d9",
+    "https://github.com/trpc/examples-next-minimal-starter/pull/4/commits/44773703ffe12a5355ca5f1111ffb88b797fce82",
+    "https://github.com/trpc/examples-next-minimal-starter/pull/4/commits/aecee6fc95aed872b1003ac300a8182fba4159e7",
+    "https://github.com/trpc/examples-next-minimal-starter/pull/4/commits/dd3f32282c265f074ba0b5c8e4ba2710b8687e20"
+  ]
+}

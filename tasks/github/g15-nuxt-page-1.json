@@ -1,0 +1,12 @@
+{
+  "instruction": "Tell me about this page.",
+  "start_url": "https://github.com/nuxt/bridge/pull/1934",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_answer": [
+    "chore(deps): bump vite from 7.3.5 to 7.3.7",
+    "https://github.com/nuxt/bridge/pull/1934"
+  ]
+}

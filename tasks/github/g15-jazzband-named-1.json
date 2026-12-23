@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about improve startup speed.",
+  "start_url": "https://github.com/jazzband/tablib/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/jazzband/tablib/commit/64f0201ef1570719a21ec5af00ae1b8902182b17"
+}

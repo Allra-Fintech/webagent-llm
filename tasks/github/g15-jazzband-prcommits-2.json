@@ -1,0 +1,15 @@
+{
+  "instruction": "show me the commits in this PR",
+  "start_url": "https://github.com/jazzband/django-authority/pull/69",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer": [
+    "4 commits",
+    "https://github.com/jazzband/django-authority/pull/69/commits/9848b54c372e3dda0c2d2a0b0b5cb71a370fd0c0",
+    "https://github.com/jazzband/django-authority/pull/69/commits/8c4fddc89d235c483018792c66d5400337d0a99a",
+    "https://github.com/jazzband/django-authority/pull/69/commits/1a79ee34d8ad675f3d1c0480dd1744a27f80a460",
+    "https://github.com/jazzband/django-authority/pull/69/commits/be36893f636fcfef552fbe1d73b0a9a752a4e684"
+  ]
+}

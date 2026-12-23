@@ -1,0 +1,13 @@
+{
+  "instruction": "Summarize the current page.",
+  "start_url": "https://github.com/sveltejs/kit/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "sveltejs/kit",
+    "main",
+    "https://github.com/sveltejs/kit/commit/"
+  ]
+}

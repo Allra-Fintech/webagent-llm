@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"Infallible versions of combineLatest without resultSelector\".",
+  "start_url": "https://github.com/Buzzvil/RxSwift/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_url": "https://github\\.com/Buzzvil/RxSwift/commit/9e182e6bec58fe662978e7e934ab1bd0fd2c758f"
+}

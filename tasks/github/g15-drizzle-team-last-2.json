@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain the most recent commit.",
+  "start_url": "https://github.com/drizzle-team/brocli/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_commit": {
+    "repo": "drizzle-team/brocli",
+    "sha": "5bfd06b8e322ce757d29afad56bae7dff3d4f4f8"
+  }
+}

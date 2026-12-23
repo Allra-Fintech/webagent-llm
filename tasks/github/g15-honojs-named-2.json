@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"Setup shiki and twoslash\"",
+  "start_url": "https://github.com/honojs/honox-website/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/honojs/honox\\-website/pull/9"
+}

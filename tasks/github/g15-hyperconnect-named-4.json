@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the Add figure at REAMDE.md commit",
+  "start_url": "https://github.com/hyperconnect/TC-ResNet/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_url": "https://github\\.com/hyperconnect/TC\\-ResNet/commit/4267801a2b8332c58b4cf50b2bbf42364a40a8c0"
+}

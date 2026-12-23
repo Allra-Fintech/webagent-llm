@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the 📝 Update release notes commit",
+  "start_url": "https://github.com/fastapi/full-stack-fastapi-template/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_url": "https://github\\.com/fastapi/full\\-stack\\-fastapi\\-template/commit/85579cd465fa5964d0785d87163e61ee6fce6420"
+}

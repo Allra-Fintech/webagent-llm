@@ -1,0 +1,12 @@
+{
+  "instruction": "what's last commit about?",
+  "start_url": "https://github.com/sveltejs/kit/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_commit": {
+    "repo": "sveltejs/kit",
+    "sha": "611769717a82a3f61e41190add0af7b4597ba5c5"
+  }
+}

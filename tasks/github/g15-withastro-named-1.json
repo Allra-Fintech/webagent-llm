@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"values are no longer\".",
+  "start_url": "https://github.com/withastro/flue/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/withastro/flue/commit/12cdb9707eda28c1aafbee7c8d055554cd49b7df"
+}

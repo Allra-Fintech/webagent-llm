@@ -1,0 +1,9 @@
+{
+  "instruction": "Go to the GitHub home page.",
+  "start_url": "https://github.com/encode/rest-framework-tutorial",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/?"
+}

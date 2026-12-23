@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the GitHub homepage.",
+  "start_url": "https://github.com/banksalad/AXSnapshot",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_url": "https://github\\.com/?"
+}

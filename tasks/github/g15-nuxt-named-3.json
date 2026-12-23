@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the element of SVG is treated issue",
+  "start_url": "https://github.com/nuxt/bridge/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/nuxt/bridge/issues/1007"
+}

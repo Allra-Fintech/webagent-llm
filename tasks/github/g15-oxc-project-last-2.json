@@ -1,0 +1,13 @@
+{
+  "instruction": "What is the latest commit about?",
+  "start_url": "https://github.com/oxc-project/oxc/pull/32065/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_answer": [
+    "3f045c3",
+    "fix(isolated-declarations): remove declare modifiers inside namespaces",
+    "https://github.com/oxc-project/oxc/pull/32065/commits/3f045c3062a7488cf6edaa39c13f77f719081132"
+  ]
+}

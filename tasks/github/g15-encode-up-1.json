@@ -1,0 +1,9 @@
+{
+  "instruction": "go back to the repo",
+  "start_url": "https://github.com/encode/mkdocs/pull/62",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/encode/mkdocs"
+}

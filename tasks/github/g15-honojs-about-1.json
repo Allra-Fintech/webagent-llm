@@ -1,0 +1,12 @@
+{
+  "instruction": "What is honox-website for?",
+  "start_url": "https://github.com/orgs/honojs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_answer": [
+    "WIP",
+    "https://github.com/honojs/honox-website"
+  ]
+}

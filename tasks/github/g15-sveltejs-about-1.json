@@ -1,0 +1,12 @@
+{
+  "instruction": "What is devalue for?",
+  "start_url": "https://github.com/orgs/sveltejs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "Gets the job done when JSON.stringify can't",
+    "https://github.com/sveltejs/devalue"
+  ]
+}

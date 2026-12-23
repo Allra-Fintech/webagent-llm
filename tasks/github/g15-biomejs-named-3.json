@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"clean up old\"",
+  "start_url": "https://github.com/biomejs/gritql/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/biomejs/gritql/commit/9b39e5fa56ca38eebfceeeeafd14585fa313b8a4"
+}

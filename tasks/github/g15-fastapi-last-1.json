@@ -1,0 +1,13 @@
+{
+  "instruction": "what's last commit about?",
+  "start_url": "https://github.com/fastapi/typer/pull/2061/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_answer": [
+    "0469581",
+    "🐛 Fix prompting for list and tuple options",
+    "https://github.com/fastapi/typer/pull/2061/commits/0469581ef8d926fcb40059d60500e2255b3d8ebb"
+  ]
+}

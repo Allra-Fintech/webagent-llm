@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about update from tldraw 4.5.10.",
+  "start_url": "https://github.com/tldraw/image-pipeline-template/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/tldraw/image\\-pipeline\\-template/commit/22a301c4f32d1c4d5631006889b8e8621a1e8e00"
+}

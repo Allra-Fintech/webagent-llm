@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"bump eslint-plugin-import from 2.29.1 to 2.31.0\".",
+  "start_url": "https://github.com/woowabros/nestjs-library-config/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_url": "https://github\\.com/woowabros/nestjs\\-library\\-config/pull/442"
+}

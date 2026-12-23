@@ -1,0 +1,12 @@
+{
+  "instruction": "what changed in the last commit?",
+  "start_url": "https://github.com/honojs/middleware/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_commit": {
+    "repo": "honojs/middleware",
+    "sha": "38b5fd37d1cd6396a89a92093ff3f2081237242d"
+  }
+}

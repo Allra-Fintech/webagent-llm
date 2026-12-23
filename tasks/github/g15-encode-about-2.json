@@ -1,0 +1,12 @@
+{
+  "instruction": "what's httpx about",
+  "start_url": "https://github.com/orgs/encode/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_answer": [
+    "A next generation HTTP client for Python. 🦋",
+    "https://github.com/encode/httpx"
+  ]
+}

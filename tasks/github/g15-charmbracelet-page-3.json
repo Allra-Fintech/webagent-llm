@@ -1,0 +1,12 @@
+{
+  "instruction": "what am I looking at?",
+  "start_url": "https://github.com/charmbracelet/lipgloss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_answer": [
+    "Style definitions for nice terminal layouts 👄",
+    "https://github.com/charmbracelet/lipgloss"
+  ]
+}

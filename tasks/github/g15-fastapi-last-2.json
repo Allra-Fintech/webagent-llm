@@ -1,0 +1,13 @@
+{
+  "instruction": "Tell me about the last commit.",
+  "start_url": "https://github.com/fastapi/full-stack-fastapi-template/pull/2554/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_answer": [
+    "f621450",
+    "Fix dependency files checked by the guard",
+    "https://github.com/fastapi/full-stack-fastapi-template/pull/2554/commits/f621450f76d022fc49e623fa5959873bdaa28481"
+  ]
+}

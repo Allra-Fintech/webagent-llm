@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the issue about i18n going to be available.",
+  "start_url": "https://github.com/encode/mkdocs/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/encode/mkdocs/issues/40"
+}

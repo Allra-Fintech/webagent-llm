@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about Add new LICENSE.",
+  "start_url": "https://github.com/hyperconnect/g2r/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_url": "https://github\\.com/hyperconnect/g2r/commit/cbba4c56fd9deab9beb6099c6a34913d5ee8acd3"
+}

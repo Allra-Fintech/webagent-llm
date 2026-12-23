@@ -1,0 +1,10 @@
+{
+  "purpose": "g15 named: click an item of the open page named by part of its title",
+  "instruction": "open the commit \"Help pages no longer break\"",
+  "start_url": "https://github.com/pallets/click/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/pallets/click/commit/a46a95c733d0ed72f63cd2915f2bc4a09a7179f9"
+}

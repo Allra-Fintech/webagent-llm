@@ -1,0 +1,12 @@
+{
+  "instruction": "what's current page about?",
+  "start_url": "https://github.com/tldraw/image-pipeline-template",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_answer": [
+    "Image pipeline starter kit for tldraw",
+    "https://github.com/tldraw/image-pipeline-template"
+  ]
+}

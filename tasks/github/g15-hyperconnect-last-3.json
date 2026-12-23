@@ -1,0 +1,13 @@
+{
+  "instruction": "Tell me about the last commit.",
+  "start_url": "https://github.com/hyperconnect/HypeUI/pull/1/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_answer": [
+    "f398964",
+    "Update README.md",
+    "https://github.com/hyperconnect/HypeUI/pull/1/commits/f398964d4c99120555c23c3445b56315bc4abb20"
+  ]
+}

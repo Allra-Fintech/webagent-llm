@@ -1,0 +1,12 @@
+{
+  "instruction": "Tell me about this page.",
+  "start_url": "https://github.com/psf/elections/issues/7",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_answer": [
+    "Ijt election",
+    "https://github.com/psf/elections/issues/7"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "describe the current page",
+  "start_url": "https://github.com/fastapi/asyncer/issues/91",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_answer": [
+    "🚀 Roadmap",
+    "https://github.com/fastapi/asyncer/issues/91"
+  ]
+}

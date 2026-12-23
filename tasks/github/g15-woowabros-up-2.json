@@ -1,0 +1,9 @@
+{
+  "instruction": "go to this repo's main page",
+  "start_url": "https://github.com/woowabros/critical-script/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_url": "https://github\\.com/woowabros/critical\\-script"
+}

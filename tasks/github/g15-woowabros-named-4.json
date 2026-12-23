@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the bump vitest from 3.2.6 to 4.1.11 in /packages/vite-plugin-critical-script PR",
+  "start_url": "https://github.com/woowabros/critical-script/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_url": "https://github\\.com/woowabros/critical\\-script/pull/49"
+}

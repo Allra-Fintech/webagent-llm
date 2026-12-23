@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about bump formidable from 3.5.1 to 3.5.4.",
+  "start_url": "https://github.com/woowabros/nestjs-library-crud/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_url": "https://github\\.com/woowabros/nestjs\\-library\\-crud/pull/718"
+}

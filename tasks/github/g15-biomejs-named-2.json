@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about ignore script and style elements.",
+  "start_url": "https://github.com/biomejs/biome/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/biomejs/biome/commit/a0ddcf2fd8bca32562b5f6ce46a766fc032c383f"
+}

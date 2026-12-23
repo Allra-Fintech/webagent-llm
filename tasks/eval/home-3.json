@@ -1,0 +1,10 @@
+{
+  "purpose": "g15 home: back to github.com",
+  "instruction": "Take me back to the main page.",
+  "start_url": "https://github.com/python-poetry/poetry/pull/11381/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/?"
+}

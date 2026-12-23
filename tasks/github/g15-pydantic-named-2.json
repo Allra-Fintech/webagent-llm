@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about Add support for multiple models (space-separated).",
+  "start_url": "https://github.com/pydantic/ollama-action/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_url": "https://github\\.com/pydantic/ollama\\-action/pull/1"
+}

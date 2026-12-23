@@ -1,0 +1,13 @@
+{
+  "instruction": "What is the latest commit about?",
+  "start_url": "https://github.com/kakao/khaiii/pull/98/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "4fa1c34",
+    "Remove .clabot; It should be maintained in master branch only",
+    "https://github.com/kakao/khaiii/pull/98/commits/4fa1c347c377539ad23a30914171b1ddfc335812"
+  ]
+}

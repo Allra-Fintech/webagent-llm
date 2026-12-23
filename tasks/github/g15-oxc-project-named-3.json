@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"measure pull requests from forks with Seabed\"",
+  "start_url": "https://github.com/oxc-project/oxc-sourcemap/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/oxc\\-project/oxc\\-sourcemap/pull/551"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about Update CHANGELOG.md [skip ci].",
+  "start_url": "https://github.com/tldraw/signia/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/tldraw/signia/commit/42c97f972d650d6c47b21cfc32e277b5185390ea"
+}

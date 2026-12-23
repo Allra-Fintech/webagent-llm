@@ -1,0 +1,13 @@
+{
+  "instruction": "Tell me about the last commit.",
+  "start_url": "https://github.com/nuxt/devtools/pull/1199/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_answer": [
+    "9a3dac0",
+    "chore: use pnpm catalogs in nuxt 5 playground",
+    "https://github.com/nuxt/devtools/pull/1199/commits/9a3dac02bf58af9b235741fc3a4308813531c1b6"
+  ]
+}

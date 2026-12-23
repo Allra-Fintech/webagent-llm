@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the How to capture XHR requests? issue",
+  "start_url": "https://github.com/psf/requests-html/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_url": "https://github\\.com/psf/requests\\-html/issues/507"
+}

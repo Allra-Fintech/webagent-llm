@@ -1,0 +1,9 @@
+{
+  "instruction": "return to the home page",
+  "start_url": "https://github.com/hyperconnect/pypipeline-tutorial",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_url": "https://github\\.com/?"
+}

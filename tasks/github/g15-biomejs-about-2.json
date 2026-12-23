@@ -1,0 +1,12 @@
+{
+  "instruction": "what does tree-sitter-gritql do?",
+  "start_url": "https://github.com/orgs/biomejs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_answer": [
+    "The official grammar for GritQL, implemented as a tree sitter parser",
+    "https://github.com/biomejs/tree-sitter-gritql"
+  ]
+}

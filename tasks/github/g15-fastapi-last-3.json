@@ -1,0 +1,13 @@
+{
+  "instruction": "Explain the most recent commit.",
+  "start_url": "https://github.com/fastapi/typer/pull/2062/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_answer": [
+    "872868e",
+    "🎨 Auto format",
+    "https://github.com/fastapi/typer/pull/2062/commits/872868e4d886574b00a1a8adbe782e860b88a030"
+  ]
+}

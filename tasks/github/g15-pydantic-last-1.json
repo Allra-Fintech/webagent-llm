@@ -1,0 +1,13 @@
+{
+  "instruction": "what does the last commit do",
+  "start_url": "https://github.com/pydantic/monty/pull/1720/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_answer": [
+    "99894f7",
+    "Check that pairwise releases its source after an error",
+    "https://github.com/pydantic/monty/pull/1720/commits/99894f770e7e3df50fe595c0eb11d46106303f01"
+  ]
+}

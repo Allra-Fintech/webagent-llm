@@ -1,0 +1,12 @@
+{
+  "instruction": "what's bubbletea-app-template about",
+  "start_url": "https://github.com/orgs/charmbracelet/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_answer": [
+    "A template repository to create Bubble Tea apps.",
+    "https://github.com/charmbracelet/bubbletea-app-template"
+  ]
+}

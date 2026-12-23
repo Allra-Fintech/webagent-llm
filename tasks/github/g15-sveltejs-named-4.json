@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the TypeScript-only properties in one commit",
+  "start_url": "https://github.com/sveltejs/svelte/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/svelte/commit/2770001f33a76475294ebf567f32b2fe5ccaf97f"
+}

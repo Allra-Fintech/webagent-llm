@@ -1,0 +1,12 @@
+{
+  "instruction": "What is tldraw for?",
+  "start_url": "https://github.com/orgs/tldraw/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_answer": [
+    "Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK.",
+    "https://github.com/tldraw/tldraw"
+  ]
+}

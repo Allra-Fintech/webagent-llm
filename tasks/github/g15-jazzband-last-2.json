@@ -1,0 +1,13 @@
+{
+  "instruction": "what changed in the last commit?",
+  "start_url": "https://github.com/jazzband/tablib/pull/788/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer": [
+    "50aad6d",
+    "Show how to filter a subset by tag in the tutorial",
+    "https://github.com/jazzband/tablib/pull/788/commits/50aad6d9f6e6c82101d54fa49c74b3567a5b4cc7"
+  ]
+}

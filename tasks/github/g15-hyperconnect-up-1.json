@@ -1,0 +1,9 @@
+{
+  "instruction": "go back to the repo",
+  "start_url": "https://github.com/hyperconnect/g2r/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_url": "https://github\\.com/hyperconnect/g2r"
+}

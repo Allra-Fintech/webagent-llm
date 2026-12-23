@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize the current page.",
+  "start_url": "https://github.com/trpc/examples-next-prisma-starter",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_answer": [
+    "🚀 tRPC starter repo with E2E-testing",
+    "https://github.com/trpc/examples-next-prisma-starter"
+  ]
+}

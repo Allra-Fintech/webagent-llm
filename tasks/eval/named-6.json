@@ -1,0 +1,10 @@
+{
+  "purpose": "g15 named: click an item of the open page named by part of its title",
+  "instruction": "open the PR \"Move parts of the session code to sansio\"",
+  "start_url": "https://github.com/pallets/flask/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/pallets/flask/pull/5660"
+}

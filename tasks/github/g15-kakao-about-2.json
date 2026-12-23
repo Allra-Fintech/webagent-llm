@@ -1,0 +1,12 @@
+{
+  "instruction": "check the n2 repo and tell me what it is",
+  "start_url": "https://github.com/orgs/kakao/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "TOROS N2 - lightweight approximate Nearest Neighbor library which runs fast even with large datasets",
+    "https://github.com/kakao/n2"
+  ]
+}

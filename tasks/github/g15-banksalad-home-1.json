@@ -1,0 +1,9 @@
+{
+  "instruction": "go home",
+  "start_url": "https://github.com/banksalad/docker-python/pull/2/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_url": "https://github\\.com/?"
+}

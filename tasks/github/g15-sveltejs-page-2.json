@@ -1,0 +1,12 @@
+{
+  "instruction": "describe the current page",
+  "start_url": "https://github.com/sveltejs/svelte-eslint-parser/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "sveltejs/svelte-eslint-parser",
+    "issue"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "what does the last commit do",
+  "start_url": "https://github.com/trpc/examples-minimal/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_commit": {
+    "repo": "trpc/examples-minimal",
+    "sha": "6e29dff77387e0fc438bb94eb015d1c19832b0fa"
+  }
+}

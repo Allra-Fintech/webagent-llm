@@ -1,0 +1,13 @@
+{
+  "instruction": "Tell me about the last commit.",
+  "start_url": "https://github.com/psf/requests-html/pull/590/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_answer": [
+    "b303239",
+    "Update python.html",
+    "https://github.com/psf/requests-html/pull/590/commits/b30323964bd12045c020783bf757189d224d0fd0"
+  ]
+}

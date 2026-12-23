@@ -1,0 +1,13 @@
+{
+  "instruction": "extract the commits in the PR",
+  "start_url": "https://github.com/mui/base-ui/pull/6658",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_answer": [
+    "2 commits",
+    "https://github.com/mui/base-ui/pull/6658/commits/a9700897f465172a52f854c1f29d3617d5d63b9d",
+    "https://github.com/mui/base-ui/pull/6658/commits/a473d5e7aeaa8d11a7a373c408cb40505ea3106d"
+  ]
+}

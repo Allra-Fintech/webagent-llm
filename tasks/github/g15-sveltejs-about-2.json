@@ -1,0 +1,12 @@
+{
+  "instruction": "check the svelte-eslint-parser repo and tell me what it is",
+  "start_url": "https://github.com/orgs/sveltejs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "Svelte parser for ESLint",
+    "https://github.com/sveltejs/svelte-eslint-parser"
+  ]
+}

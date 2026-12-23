@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the export config source commit",
+  "start_url": "https://github.com/woowabros/nestjs-library-config/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_url": "https://github\\.com/woowabros/nestjs\\-library\\-config/commit/e2f4202be1313b5afe446cfcfee5ede4363958a9"
+}

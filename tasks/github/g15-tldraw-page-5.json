@@ -1,0 +1,12 @@
+{
+  "instruction": "Summarize the current page.",
+  "start_url": "https://github.com/tldraw/make-real-starter/issues/11",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_answer": [
+    "Add .env.example",
+    "https://github.com/tldraw/make-real-starter/issues/11"
+  ]
+}

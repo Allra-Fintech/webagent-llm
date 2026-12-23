@@ -1,0 +1,12 @@
+{
+  "instruction": "what does critical-script do?",
+  "start_url": "https://github.com/orgs/woowabros/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_answer": [
+    "Vite plugin to inline TypeScript modules as critical HTML scripts that run before the main JS bundle - for API prefetch, asset preload, webview bridge, LCP optimization",
+    "https://github.com/woowabros/critical-script"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "What is this page about?",
+  "start_url": "https://github.com/nuxt/devtools",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_answer": [
+    "Unleash Nuxt Developer Experience",
+    "https://github.com/nuxt/devtools"
+  ]
+}

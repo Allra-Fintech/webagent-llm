@@ -1,0 +1,10 @@
+{
+  "purpose": "g15 home: back to github.com",
+  "instruction": "Open the GitHub homepage.",
+  "start_url": "https://github.com/pallets/click/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/?"
+}
