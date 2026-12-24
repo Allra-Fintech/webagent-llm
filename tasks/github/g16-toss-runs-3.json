@@ -1,0 +1,13 @@
+{
+  "instruction": "any failed CI runs?",
+  "start_url": "https://github.com/toss/es-hangul/actions/runs/51253280247",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_run_status": {
+    "repo": "toss/es-hangul",
+    "status": "failure",
+    "max": 3
+  }
+}

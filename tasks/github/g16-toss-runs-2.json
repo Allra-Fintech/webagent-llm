@@ -1,0 +1,13 @@
+{
+  "instruction": "is a workflow running at the moment",
+  "start_url": "https://github.com/toss/es-toolkit/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_run_status": {
+    "repo": "toss/es-toolkit",
+    "status": "in_progress",
+    "max": 3
+  }
+}

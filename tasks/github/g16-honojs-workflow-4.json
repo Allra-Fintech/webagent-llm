@@ -1,0 +1,12 @@
+{
+  "instruction": "tell me what ci-bun-compress workflow does",
+  "start_url": "https://github.com/honojs/middleware",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_workflow": {
+    "repo": "honojs/middleware",
+    "file": "ci-bun-compress.yml"
+  }
+}

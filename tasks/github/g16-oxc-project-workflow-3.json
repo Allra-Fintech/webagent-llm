@@ -1,0 +1,12 @@
+{
+  "instruction": "What is the CI workflow for?",
+  "start_url": "https://github.com/oxc-project/oxc-sourcemap/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_workflow": {
+    "repo": "oxc-project/oxc-sourcemap",
+    "file": "ci.yml"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "any open issues?",
+  "start_url": "https://github.com/banksalad/styleguide/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_open_list": {
+    "repo": "banksalad/styleguide",
+    "kind": "issue",
+    "max": 3
+  }
+}

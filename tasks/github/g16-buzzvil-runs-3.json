@@ -1,0 +1,13 @@
+{
+  "instruction": "what's queued in Actions?",
+  "start_url": "https://github.com/Buzzvil/buzz-sdk-samples/pull/299",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_run_status": {
+    "repo": "Buzzvil/buzz-sdk-samples",
+    "status": "queued",
+    "max": 3
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain the CI workflow.",
+  "start_url": "https://github.com/toss/es-hangul",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_workflow": {
+    "repo": "toss/es-hangul",
+    "file": "codecov.yml"
+  }
+}

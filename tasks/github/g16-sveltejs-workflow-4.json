@@ -1,0 +1,12 @@
+{
+  "instruction": "tell me what Release workflow does",
+  "start_url": "https://github.com/sveltejs/devalue/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_workflow": {
+    "repo": "sveltejs/devalue",
+    "file": "release.yml"
+  }
+}

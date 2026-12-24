@@ -1,0 +1,13 @@
+{
+  "instruction": "any open PRs?",
+  "start_url": "https://github.com/kakao/kubectl-cilium/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_open_list": {
+    "repo": "kakao/kubectl-cilium",
+    "kind": "pull",
+    "max": 3
+  }
+}

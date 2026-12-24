@@ -1,0 +1,13 @@
+{
+  "instruction": "any failed CI runs?",
+  "start_url": "https://github.com/nuxt/ui/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_run_status": {
+    "repo": "nuxt/ui",
+    "status": "failure",
+    "max": 3
+  }
+}

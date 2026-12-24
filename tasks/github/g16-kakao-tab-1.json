@@ -1,0 +1,13 @@
+{
+  "instruction": "Are there open pull requests here?",
+  "start_url": "https://github.com/kakao/kanana/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_open_list": {
+    "repo": "kakao/kanana",
+    "kind": "pull",
+    "max": 3
+  }
+}

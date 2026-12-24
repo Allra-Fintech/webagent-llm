@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the current issues?",
+  "start_url": "https://github.com/pydantic/monty/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_open_list": {
+    "repo": "pydantic/monty",
+    "kind": "issue",
+    "max": 3
+  }
+}

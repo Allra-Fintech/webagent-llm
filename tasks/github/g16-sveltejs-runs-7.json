@@ -1,0 +1,13 @@
+{
+  "instruction": "is a workflow running at the moment",
+  "start_url": "https://github.com/sveltejs/svelte-preprocess/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_run_status": {
+    "repo": "sveltejs/svelte-preprocess",
+    "status": "in_progress",
+    "max": 3
+  }
+}

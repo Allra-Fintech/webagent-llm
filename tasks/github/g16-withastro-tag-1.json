@@ -1,0 +1,11 @@
+{
+  "instruction": "latest release tag of withastro/astro",
+  "start_url": "https://github.com/withastro/astro/actions/runs/51471656995",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_latest_tag": {
+    "repo": "withastro/astro"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Are there queued workflow runs?",
+  "start_url": "https://github.com/toss/frontend-fundamentals/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_run_status": {
+    "repo": "toss/frontend-fundamentals",
+    "status": "queued",
+    "max": 3
+  }
+}

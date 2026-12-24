@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain the CI workflow.",
+  "start_url": "https://github.com/withastro/prettier-plugin-astro/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_workflow": {
+    "repo": "withastro/prettier-plugin-astro",
+    "file": "ci.yml"
+  }
+}

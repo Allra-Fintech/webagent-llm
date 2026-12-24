@@ -1,0 +1,13 @@
+{
+  "instruction": "what issues are open",
+  "start_url": "https://github.com/pydantic/ollama-action",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_open_list": {
+    "repo": "pydantic/ollama-action",
+    "kind": "issue",
+    "max": 3
+  }
+}

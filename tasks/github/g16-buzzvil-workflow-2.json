@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain the RxSwift workflow.",
+  "start_url": "https://github.com/Buzzvil/RxSwift/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_workflow": {
+    "repo": "Buzzvil/RxSwift",
+    "file": "tests.yml"
+  }
+}

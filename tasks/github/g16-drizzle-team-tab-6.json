@@ -1,0 +1,13 @@
+{
+  "instruction": "what are the current PRs",
+  "start_url": "https://github.com/drizzle-team/waddler/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_open_list": {
+    "repo": "drizzle-team/waddler",
+    "kind": "pull",
+    "max": 3
+  }
+}

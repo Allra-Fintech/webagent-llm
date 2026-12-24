@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain the Release workflow.",
+  "start_url": "https://github.com/jazzband/django-admin2/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_workflow": {
+    "repo": "jazzband/django-admin2",
+    "file": "release.yml"
+  }
+}

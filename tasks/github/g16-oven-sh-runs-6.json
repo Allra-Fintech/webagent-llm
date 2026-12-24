@@ -1,0 +1,13 @@
+{
+  "instruction": "is there any action running now?",
+  "start_url": "https://github.com/oven-sh/bun",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_run_status": {
+    "repo": "oven-sh/bun",
+    "status": "in_progress",
+    "max": 3
+  }
+}

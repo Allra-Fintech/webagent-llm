@@ -1,0 +1,13 @@
+{
+  "instruction": "Which workflow runs are still in progress?",
+  "start_url": "https://github.com/jazzband/tablib/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_run_status": {
+    "repo": "jazzband/tablib",
+    "status": "in_progress",
+    "max": 3
+  }
+}

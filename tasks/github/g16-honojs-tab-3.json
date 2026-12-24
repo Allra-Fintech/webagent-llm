@@ -1,0 +1,13 @@
+{
+  "instruction": "What issues does this repo have?",
+  "start_url": "https://github.com/honojs/cli/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_open_list": {
+    "repo": "honojs/cli",
+    "kind": "issue",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "what's current issue?",
+  "start_url": "https://github.com/pydantic/pydantic-ai/actions/runs/51500803772",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_open_list": {
+    "repo": "pydantic/pydantic-ai",
+    "kind": "issue",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "What issues does this repo have?",
+  "start_url": "https://github.com/encode/django-rest-framework/pull/10181",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_open_list": {
+    "repo": "encode/django-rest-framework",
+    "kind": "issue",
+    "max": 3
+  }
+}

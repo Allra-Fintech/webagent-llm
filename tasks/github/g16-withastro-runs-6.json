@@ -1,0 +1,13 @@
+{
+  "instruction": "Are there queued workflow runs?",
+  "start_url": "https://github.com/withastro/starlight/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_run_status": {
+    "repo": "withastro/starlight",
+    "status": "queued",
+    "max": 3
+  }
+}

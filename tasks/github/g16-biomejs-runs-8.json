@@ -1,0 +1,13 @@
+{
+  "instruction": "what's queued in Actions?",
+  "start_url": "https://github.com/biomejs/biome/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_run_status": {
+    "repo": "biomejs/biome",
+    "status": "queued",
+    "max": 3
+  }
+}

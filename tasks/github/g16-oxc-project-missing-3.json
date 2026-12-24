@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about chains and declarations idempotent.",
+  "start_url": "https://github.com/oxc-project/oxc/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/oxc\\-project/oxc/pull/31828"
+}

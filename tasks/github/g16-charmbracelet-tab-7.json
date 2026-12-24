@@ -1,0 +1,13 @@
+{
+  "instruction": "what's current issue?",
+  "start_url": "https://github.com/charmbracelet/bubbletea-app-template/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_open_list": {
+    "repo": "charmbracelet/bubbletea-app-template",
+    "kind": "issue",
+    "max": 3
+  }
+}

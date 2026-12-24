@@ -1,0 +1,11 @@
+{
+  "instruction": "latest release tag of charmbracelet/bubbletea-app-template",
+  "start_url": "https://github.com/charmbracelet/bubbletea-app-template/actions/runs/50776128507",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_latest_tag": {
+    "repo": "charmbracelet/bubbletea-app-template"
+  }
+}

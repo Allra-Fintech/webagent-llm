@@ -1,0 +1,13 @@
+{
+  "instruction": "is there any action running now?",
+  "start_url": "https://github.com/withastro/prettier-plugin-astro/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_run_status": {
+    "repo": "withastro/prettier-plugin-astro",
+    "status": "in_progress",
+    "max": 3
+  }
+}

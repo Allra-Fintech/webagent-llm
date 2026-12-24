@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the Bump compression from 1.7.4 to 1.8.2 in /archive/buzzbooster-react-native PR",
+  "start_url": "https://github.com/Buzzvil/buzz-sdk-samples/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_url": "https://github\\.com/Buzzvil/buzz\\-sdk\\-samples/pull/294"
+}

@@ -1,0 +1,14 @@
+{
+  "purpose": "g16 runs: is a workflow run in progress, failed or queued?",
+  "instruction": "is a workflow running at the moment",
+  "start_url": "https://github.com/pallets/flask/pull/5918",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_run_status": {
+    "repo": "pallets/flask",
+    "status": "in_progress",
+    "max": 3
+  }
+}

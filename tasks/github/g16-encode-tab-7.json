@@ -1,0 +1,13 @@
+{
+  "instruction": "show me the current issues",
+  "start_url": "https://github.com/encode/mkdocs/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_open_list": {
+    "repo": "encode/mkdocs",
+    "kind": "issue",
+    "max": 3
+  }
+}

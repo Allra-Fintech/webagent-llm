@@ -1,0 +1,13 @@
+{
+  "instruction": "any action queued?",
+  "start_url": "https://github.com/psf/black-pre-commit-mirror/actions/runs/51258974023",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_run_status": {
+    "repo": "psf/black-pre-commit-mirror",
+    "status": "queued",
+    "max": 3
+  }
+}

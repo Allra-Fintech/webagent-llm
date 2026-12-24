@@ -1,0 +1,13 @@
+{
+  "instruction": "What issues does this repo have?",
+  "start_url": "https://github.com/biomejs/gritql-stdlib/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_open_list": {
+    "repo": "biomejs/gritql-stdlib",
+    "kind": "issue",
+    "max": 3
+  }
+}

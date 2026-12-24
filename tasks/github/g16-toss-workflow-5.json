@@ -1,0 +1,12 @@
+{
+  "instruction": "what does the autofix.ci workflow do?",
+  "start_url": "https://github.com/toss/frontend-fundamentals",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_workflow": {
+    "repo": "toss/frontend-fundamentals",
+    "file": "autofix.yml"
+  }
+}

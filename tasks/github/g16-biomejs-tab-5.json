@@ -1,0 +1,13 @@
+{
+  "instruction": "what's current issue?",
+  "start_url": "https://github.com/biomejs/biome",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_open_list": {
+    "repo": "biomejs/biome",
+    "kind": "issue",
+    "max": 3
+  }
+}

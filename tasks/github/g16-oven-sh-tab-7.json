@@ -1,0 +1,13 @@
+{
+  "instruction": "What pull requests are open?",
+  "start_url": "https://github.com/oven-sh/next.js-install-benchmark",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_open_list": {
+    "repo": "oven-sh/next.js-install-benchmark",
+    "kind": "pull",
+    "max": 3
+  }
+}

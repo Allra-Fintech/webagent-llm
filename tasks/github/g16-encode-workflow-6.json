@@ -1,0 +1,12 @@
+{
+  "instruction": "tell me what Test Suite workflow does",
+  "start_url": "https://github.com/encode/httpx/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_workflow": {
+    "repo": "encode/httpx",
+    "file": "test-suite.yml"
+  }
+}

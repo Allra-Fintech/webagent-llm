@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the current issues?",
+  "start_url": "https://github.com/trpc/trpc/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_open_list": {
+    "repo": "trpc/trpc",
+    "kind": "issue",
+    "max": 3
+  }
+}

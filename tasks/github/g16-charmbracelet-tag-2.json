@@ -1,0 +1,11 @@
+{
+  "instruction": "what's the latest version of charmbracelet/wishlist?",
+  "start_url": "https://github.com/charmbracelet/wishlist",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_latest_tag": {
+    "repo": "charmbracelet/wishlist"
+  }
+}

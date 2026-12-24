@@ -1,0 +1,13 @@
+{
+  "instruction": "is any run waiting in the queue?",
+  "start_url": "https://github.com/Buzzvil/recovergoroutine/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_run_status": {
+    "repo": "Buzzvil/recovergoroutine",
+    "status": "queued",
+    "max": 3
+  }
+}

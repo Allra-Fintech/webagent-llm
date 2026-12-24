@@ -1,0 +1,14 @@
+{
+  "purpose": "g16 tab: open issues or pull requests, asked on another page",
+  "instruction": "what are the current PRs",
+  "start_url": "https://github.com/excalidraw/excalidraw/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_open_list": {
+    "repo": "excalidraw/excalidraw",
+    "kind": "pull",
+    "max": 3
+  }
+}

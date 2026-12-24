@@ -1,0 +1,13 @@
+{
+  "instruction": "Are there open issues here?",
+  "start_url": "https://github.com/sveltejs/svelte-eslint-parser/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_open_list": {
+    "repo": "sveltejs/svelte-eslint-parser",
+    "kind": "issue",
+    "max": 3
+  }
+}

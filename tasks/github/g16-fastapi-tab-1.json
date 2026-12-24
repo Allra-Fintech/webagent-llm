@@ -1,0 +1,13 @@
+{
+  "instruction": "what are the current PRs",
+  "start_url": "https://github.com/fastapi/asyncer/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_open_list": {
+    "repo": "fastapi/asyncer",
+    "kind": "pull",
+    "max": 3
+  }
+}

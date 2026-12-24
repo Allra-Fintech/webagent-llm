@@ -1,0 +1,11 @@
+{
+  "instruction": "what's the latest version of django-commons/django-silk?",
+  "start_url": "https://github.com/django-commons/django-silk",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_latest_tag": {
+    "repo": "django-commons/django-silk"
+  }
+}

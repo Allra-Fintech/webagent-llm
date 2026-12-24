@@ -1,0 +1,13 @@
+{
+  "instruction": "Are there failed workflow runs?",
+  "start_url": "https://github.com/encode/mkdocs/pull/67",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_run_status": {
+    "repo": "encode/mkdocs",
+    "status": "failure",
+    "max": 3
+  }
+}

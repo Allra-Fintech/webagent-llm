@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the tag of the latest release of fastapi/fastapi?",
+  "start_url": "https://github.com/fastapi/fastapi/actions/runs/51499564881",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_latest_tag": {
+    "repo": "fastapi/fastapi"
+  }
+}

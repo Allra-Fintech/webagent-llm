@@ -1,0 +1,11 @@
+{
+  "instruction": "what's the latest version of oxc-project/tsrs?",
+  "start_url": "https://github.com/oxc-project/tsrs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_latest_tag": {
+    "repo": "oxc-project/tsrs"
+  }
+}

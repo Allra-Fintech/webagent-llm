@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the newest release of withastro/flue?",
+  "start_url": "https://github.com/withastro/flue",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_latest_tag": {
+    "repo": "withastro/flue"
+  }
+}

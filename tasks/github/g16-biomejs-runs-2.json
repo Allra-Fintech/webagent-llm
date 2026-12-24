@@ -1,0 +1,13 @@
+{
+  "instruction": "Is anything running in Actions?",
+  "start_url": "https://github.com/biomejs/gritql/pull/720",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_run_status": {
+    "repo": "biomejs/gritql",
+    "status": "in_progress",
+    "max": 3
+  }
+}

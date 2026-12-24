@@ -1,0 +1,11 @@
+{
+  "instruction": "explain the first workflow in the list",
+  "start_url": "https://github.com/biomejs/gritql-stdlib/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_workflow": {
+    "repo": "biomejs/gritql-stdlib"
+  }
+}

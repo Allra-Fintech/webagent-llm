@@ -1,0 +1,13 @@
+{
+  "instruction": "Are there open issues here?",
+  "start_url": "https://github.com/sveltejs/devalue/actions/runs/51115119759",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_open_list": {
+    "repo": "sveltejs/devalue",
+    "kind": "issue",
+    "max": 3
+  }
+}

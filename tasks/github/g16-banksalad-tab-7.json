@@ -1,0 +1,13 @@
+{
+  "instruction": "what issues are open",
+  "start_url": "https://github.com/banksalad/mono-web-reproduce-issue",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_open_list": {
+    "repo": "banksalad/mono-web-reproduce-issue",
+    "kind": "issue",
+    "max": 3
+  }
+}

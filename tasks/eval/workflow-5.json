@@ -1,0 +1,13 @@
+{
+  "purpose": "g16 workflow: what a workflow does, from its file",
+  "instruction": "What is the Lock Threads workflow for?",
+  "start_url": "https://github.com/python-poetry/poetry",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_workflow": {
+    "repo": "python-poetry/poetry",
+    "file": "lock-threads.yaml"
+  }
+}

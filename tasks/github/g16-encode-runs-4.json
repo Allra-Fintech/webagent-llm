@@ -1,0 +1,13 @@
+{
+  "instruction": "Are any workflows running right now?",
+  "start_url": "https://github.com/encode/httpx/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_run_status": {
+    "repo": "encode/httpx",
+    "status": "in_progress",
+    "max": 3
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "purpose": "g16 runs: is a workflow run in progress, failed or queued?",
+  "instruction": "is any run waiting in the queue?",
+  "start_url": "https://github.com/vitejs/vite/pull/24591",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_run_status": {
+    "repo": "vitejs/vite",
+    "status": "queued",
+    "max": 3
+  }
+}

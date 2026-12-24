@@ -1,0 +1,12 @@
+{
+  "purpose": "g16 tag: latest release tag, from the releases",
+  "instruction": "what's the latest version of python-poetry/poetry?",
+  "start_url": "https://github.com/python-poetry/poetry/actions/runs/51473001680",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_latest_tag": {
+    "repo": "python-poetry/poetry"
+  }
+}

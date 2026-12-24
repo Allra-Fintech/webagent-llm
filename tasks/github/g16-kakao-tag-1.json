@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the tag of the latest release of kakao/n2?",
+  "start_url": "https://github.com/kakao/n2",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_latest_tag": {
+    "repo": "kakao/n2"
+  }
+}

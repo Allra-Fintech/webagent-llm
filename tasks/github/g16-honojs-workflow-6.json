@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain the CR workflow.",
+  "start_url": "https://github.com/honojs/cli/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_workflow": {
+    "repo": "honojs/cli",
+    "file": "cr.yml"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "instruction": "what's the latest version of oxc-project/oxc?",
+  "start_url": "https://github.com/oxc-project/oxc/actions/runs/51498360213",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_latest_tag": {
+    "repo": "oxc-project/oxc"
+  }
+}

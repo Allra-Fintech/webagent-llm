@@ -1,0 +1,13 @@
+{
+  "instruction": "Are there queued workflow runs?",
+  "start_url": "https://github.com/oven-sh/setup-bun/pull/199",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_run_status": {
+    "repo": "oven-sh/setup-bun",
+    "status": "queued",
+    "max": 3
+  }
+}

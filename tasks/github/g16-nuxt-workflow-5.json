@@ -1,0 +1,11 @@
+{
+  "instruction": "explain the first workflow in the list",
+  "start_url": "https://github.com/nuxt/nuxt/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_workflow": {
+    "repo": "nuxt/nuxt"
+  }
+}

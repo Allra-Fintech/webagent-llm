@@ -1,0 +1,13 @@
+{
+  "instruction": "any open issues?",
+  "start_url": "https://github.com/withastro/astro/pull/19159",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_open_list": {
+    "repo": "withastro/astro",
+    "kind": "issue",
+    "max": 3
+  }
+}

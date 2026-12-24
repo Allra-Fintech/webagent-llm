@@ -1,0 +1,11 @@
+{
+  "instruction": "Which version of pydantic/pydantic-ai was released last?",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_latest_tag": {
+    "repo": "pydantic/pydantic-ai"
+  }
+}

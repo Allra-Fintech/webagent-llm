@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"sync dependabot config\".",
+  "start_url": "https://github.com/charmbracelet/wishlist/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/charmbracelet/wishlist/pull/412"
+}

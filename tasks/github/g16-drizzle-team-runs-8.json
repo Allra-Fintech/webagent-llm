@@ -1,0 +1,13 @@
+{
+  "instruction": "Which workflow runs are still in progress?",
+  "start_url": "https://github.com/drizzle-team/drizzle-orm/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_run_status": {
+    "repo": "drizzle-team/drizzle-orm",
+    "status": "in_progress",
+    "max": 3
+  }
+}

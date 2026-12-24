@@ -1,0 +1,14 @@
+{
+  "purpose": "g16 tab: open issues or pull requests, asked on another page",
+  "instruction": "what are the current PRs",
+  "start_url": "https://github.com/pallets/flask/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_open_list": {
+    "repo": "pallets/flask",
+    "kind": "pull",
+    "max": 3
+  }
+}

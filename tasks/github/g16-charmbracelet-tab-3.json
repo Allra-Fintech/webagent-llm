@@ -1,0 +1,13 @@
+{
+  "instruction": "what's current issue?",
+  "start_url": "https://github.com/charmbracelet/crush",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_open_list": {
+    "repo": "charmbracelet/crush",
+    "kind": "issue",
+    "max": 3
+  }
+}

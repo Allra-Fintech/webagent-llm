@@ -1,0 +1,13 @@
+{
+  "instruction": "What pull requests are open?",
+  "start_url": "https://github.com/trpc/examples-next-prisma-starter/actions/runs/50368303468",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_open_list": {
+    "repo": "trpc/examples-next-prisma-starter",
+    "kind": "pull",
+    "max": 3
+  }
+}

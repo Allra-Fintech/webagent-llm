@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the newest release of psf/black?",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_latest_tag": {
+    "repo": "psf/black"
+  }
+}

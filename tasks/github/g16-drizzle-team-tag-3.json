@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the tag of the latest release of drizzle-team/brocli?",
+  "start_url": "https://github.com/drizzle-team/brocli/actions/runs/33902119007",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_latest_tag": {
+    "repo": "drizzle-team/brocli"
+  }
+}

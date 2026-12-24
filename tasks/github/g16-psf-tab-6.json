@@ -1,0 +1,13 @@
+{
+  "instruction": "what issues are open",
+  "start_url": "https://github.com/psf/policies/pull/66",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_open_list": {
+    "repo": "psf/policies",
+    "kind": "issue",
+    "max": 3
+  }
+}

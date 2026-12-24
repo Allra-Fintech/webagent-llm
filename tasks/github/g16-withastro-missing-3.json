@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about format long last child of block parent idempotently.",
+  "start_url": "https://github.com/withastro/prettier-plugin-astro/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/withastro/prettier\\-plugin\\-astro/pull/458"
+}

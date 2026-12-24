@@ -1,0 +1,13 @@
+{
+  "instruction": "is there any action running now?",
+  "start_url": "https://github.com/banksalad/AXSnapshot/actions/runs/31087125954",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_run_status": {
+    "repo": "banksalad/AXSnapshot",
+    "status": "in_progress",
+    "max": 3
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain the pr-lint workflow.",
+  "start_url": "https://github.com/biomejs/tree-sitter-gritql/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_workflow": {
+    "repo": "biomejs/tree-sitter-gritql",
+    "file": "pr-lint.yml"
+  }
+}

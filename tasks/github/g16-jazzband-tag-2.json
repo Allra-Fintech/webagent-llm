@@ -1,0 +1,11 @@
+{
+  "instruction": "Which version of jazzband/django-configurations was released last?",
+  "start_url": "https://github.com/jazzband/django-configurations",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_latest_tag": {
+    "repo": "jazzband/django-configurations"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"Bump image-size from 1.1.1 to 1.2.1 in /archive/buzzbooster-react-native-nativemodules\"",
+  "start_url": "https://github.com/Buzzvil/buzz-sdk-samples/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_url": "https://github\\.com/Buzzvil/buzz\\-sdk\\-samples/pull/289"
+}

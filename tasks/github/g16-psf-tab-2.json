@@ -1,0 +1,13 @@
+{
+  "instruction": "what's current issue?",
+  "start_url": "https://github.com/psf/policies/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_open_list": {
+    "repo": "psf/policies",
+    "kind": "issue",
+    "max": 3
+  }
+}

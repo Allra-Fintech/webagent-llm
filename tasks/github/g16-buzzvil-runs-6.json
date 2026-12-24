@@ -1,0 +1,13 @@
+{
+  "instruction": "Are there failed workflow runs?",
+  "start_url": "https://github.com/Buzzvil/buzz-sdk-samples/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_run_status": {
+    "repo": "Buzzvil/buzz-sdk-samples",
+    "status": "failure",
+    "max": 3
+  }
+}

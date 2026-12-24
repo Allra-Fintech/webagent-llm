@@ -1,0 +1,11 @@
+{
+  "instruction": "latest release tag of fastapi/full-stack-fastapi-template",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_latest_tag": {
+    "repo": "fastapi/full-stack-fastapi-template"
+  }
+}

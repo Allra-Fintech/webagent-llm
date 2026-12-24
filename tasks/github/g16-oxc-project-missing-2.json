@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"start default value reports\"",
+  "start_url": "https://github.com/oxc-project/tsgolint/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/oxc\\-project/tsgolint/pull/1527"
+}

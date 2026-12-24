@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the remove one-off workflow that copied dotcom staging secrets PR",
+  "start_url": "https://github.com/tldraw/tldraw/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/tldraw/tldraw/pull/11919"
+}

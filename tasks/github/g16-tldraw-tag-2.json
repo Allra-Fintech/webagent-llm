@@ -1,0 +1,11 @@
+{
+  "instruction": "latest release tag of tldraw/tldraw",
+  "start_url": "https://github.com/tldraw/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_latest_tag": {
+    "repo": "tldraw/tldraw"
+  }
+}

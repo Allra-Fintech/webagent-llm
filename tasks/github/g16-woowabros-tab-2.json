@@ -1,0 +1,13 @@
+{
+  "instruction": "what PRs does this repo have now?",
+  "start_url": "https://github.com/woowabros/Yeonsung/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_open_list": {
+    "repo": "woowabros/Yeonsung",
+    "kind": "pull",
+    "max": 3
+  }
+}

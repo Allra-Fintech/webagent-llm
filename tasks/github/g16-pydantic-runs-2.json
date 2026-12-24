@@ -1,0 +1,13 @@
+{
+  "instruction": "What is running in GitHub Actions now?",
+  "start_url": "https://github.com/pydantic/logfire-rust/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_run_status": {
+    "repo": "pydantic/logfire-rust",
+    "status": "in_progress",
+    "max": 3
+  }
+}

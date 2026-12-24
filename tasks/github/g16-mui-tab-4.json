@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the current issues?",
+  "start_url": "https://github.com/mui/base-ui/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_open_list": {
+    "repo": "mui/base-ui",
+    "kind": "issue",
+    "max": 3
+  }
+}

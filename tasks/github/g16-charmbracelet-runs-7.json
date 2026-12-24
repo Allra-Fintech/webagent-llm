@@ -1,0 +1,13 @@
+{
+  "instruction": "show me the failed actions",
+  "start_url": "https://github.com/charmbracelet/lipgloss/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_run_status": {
+    "repo": "charmbracelet/lipgloss",
+    "status": "failure",
+    "max": 3
+  }
+}

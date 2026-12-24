@@ -1,0 +1,13 @@
+{
+  "instruction": "what issues are open",
+  "start_url": "https://github.com/Buzzvil/recovergoroutine/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_open_list": {
+    "repo": "Buzzvil/recovergoroutine",
+    "kind": "issue",
+    "max": 3
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the node to v24.22.2 PR",
+  "start_url": "https://github.com/biomejs/biome-zed/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/biomejs/biome\\-zed/pull/223"
+}

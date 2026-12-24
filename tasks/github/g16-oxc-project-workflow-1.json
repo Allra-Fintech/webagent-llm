@@ -1,0 +1,12 @@
+{
+  "instruction": "tell me what Release workflow does",
+  "start_url": "https://github.com/oxc-project/oxc-walker",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_workflow": {
+    "repo": "oxc-project/oxc-walker",
+    "file": "release.yml"
+  }
+}

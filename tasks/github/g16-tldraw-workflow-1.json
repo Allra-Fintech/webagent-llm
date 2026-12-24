@@ -1,0 +1,12 @@
+{
+  "instruction": "tell me what Close inactive issues workflow does",
+  "start_url": "https://github.com/tldraw/tldraw/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_workflow": {
+    "repo": "tldraw/tldraw",
+    "file": "close-stale-issues.yml"
+  }
+}

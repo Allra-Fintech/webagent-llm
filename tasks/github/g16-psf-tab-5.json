@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the current issues?",
+  "start_url": "https://github.com/psf/black-pre-commit-mirror",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_open_list": {
+    "repo": "psf/black-pre-commit-mirror",
+    "kind": "issue",
+    "max": 3
+  }
+}

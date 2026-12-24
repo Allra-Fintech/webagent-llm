@@ -1,0 +1,12 @@
+{
+  "purpose": "g16 tag: latest release tag, from the releases",
+  "instruction": "What is the tag of the latest release of pallets/click?",
+  "start_url": "https://github.com/pallets",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_latest_tag": {
+    "repo": "pallets/click"
+  }
+}

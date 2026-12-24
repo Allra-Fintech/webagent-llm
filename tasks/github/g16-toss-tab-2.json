@@ -1,0 +1,13 @@
+{
+  "instruction": "Are there open pull requests here?",
+  "start_url": "https://github.com/toss/overlay-kit/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_open_list": {
+    "repo": "toss/overlay-kit",
+    "kind": "pull",
+    "max": 3
+  }
+}

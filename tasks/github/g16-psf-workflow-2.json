@@ -1,0 +1,12 @@
+{
+  "instruction": "what does the Lock Threads workflow do?",
+  "start_url": "https://github.com/psf/requests",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_workflow": {
+    "repo": "psf/requests",
+    "file": "lock-issues.yml"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "any open PRs?",
+  "start_url": "https://github.com/tldraw/image-pipeline-template/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_open_list": {
+    "repo": "tldraw/image-pipeline-template",
+    "kind": "pull",
+    "max": 3
+  }
+}

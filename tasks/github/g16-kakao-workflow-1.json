@@ -1,0 +1,12 @@
+{
+  "instruction": "tell me what Publish SDK workflow does",
+  "start_url": "https://github.com/kakao/kakao_flutter_sdk",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_workflow": {
+    "repo": "kakao/kakao_flutter_sdk",
+    "file": "publish.yml"
+  }
+}

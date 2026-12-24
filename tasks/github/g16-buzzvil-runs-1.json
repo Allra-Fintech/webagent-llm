@@ -1,0 +1,13 @@
+{
+  "instruction": "did any action fail?",
+  "start_url": "https://github.com/Buzzvil/recovergoroutine/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_run_status": {
+    "repo": "Buzzvil/recovergoroutine",
+    "status": "failure",
+    "max": 3
+  }
+}

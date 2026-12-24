@@ -1,0 +1,13 @@
+{
+  "instruction": "what issues are open",
+  "start_url": "https://github.com/biomejs/tree-sitter-gritql/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_open_list": {
+    "repo": "biomejs/tree-sitter-gritql",
+    "kind": "issue",
+    "max": 3
+  }
+}

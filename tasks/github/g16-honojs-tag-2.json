@@ -1,0 +1,11 @@
+{
+  "instruction": "what's the latest version of honojs/honox?",
+  "start_url": "https://github.com/honojs/honox/actions/runs/49983238592",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_latest_tag": {
+    "repo": "honojs/honox"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the current issues?",
+  "start_url": "https://github.com/tldraw/make-real-starter/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_open_list": {
+    "repo": "tldraw/make-real-starter",
+    "kind": "issue",
+    "max": 3
+  }
+}

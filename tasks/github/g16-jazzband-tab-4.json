@@ -1,0 +1,13 @@
+{
+  "instruction": "Are there open issues here?",
+  "start_url": "https://github.com/jazzband/tablib/pull/797",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_open_list": {
+    "repo": "jazzband/tablib",
+    "kind": "issue",
+    "max": 3
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "instruction": "what is the first workflow for?",
+  "start_url": "https://github.com/Buzzvil/RxSwift/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_workflow": {
+    "repo": "Buzzvil/RxSwift"
+  }
+}

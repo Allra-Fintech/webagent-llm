@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about fixes for clang compatibility.",
+  "start_url": "https://github.com/kakao/n2/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github\\.com/kakao/n2/pull/18"
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "show me the failed actions",
+  "start_url": "https://github.com/kakao/kakao_flutter_sdk/commits/develop/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_run_status": {
+    "repo": "kakao/kakao_flutter_sdk",
+    "status": "failure",
+    "max": 3
+  }
+}

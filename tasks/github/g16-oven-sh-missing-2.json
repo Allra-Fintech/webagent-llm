@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the Test the stripped Bun PR",
+  "start_url": "https://github.com/oven-sh/bun/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_url": "https://github\\.com/oven\\-sh/bun/pull/51575"
+}

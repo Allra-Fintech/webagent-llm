@@ -1,0 +1,12 @@
+{
+  "instruction": "what does the Conflict detector workflow do?",
+  "start_url": "https://github.com/fastapi/typer/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_workflow": {
+    "repo": "fastapi/typer",
+    "file": "conflict.yml"
+  }
+}

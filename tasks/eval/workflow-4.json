@@ -1,0 +1,13 @@
+{
+  "purpose": "g16 workflow: what a workflow does, from its file",
+  "instruction": "tell me what Preview release workflow does",
+  "start_url": "https://github.com/vitejs/vite/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_workflow": {
+    "repo": "vitejs/vite",
+    "file": "preview-release.yml"
+  }
+}

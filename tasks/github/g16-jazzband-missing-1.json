@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the tests by allowing for normal PR",
+  "start_url": "https://github.com/django-commons/django-silk/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/django\\-commons/django\\-silk/pull/946"
+}

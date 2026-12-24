@@ -40,6 +40,8 @@ Each step is resolved against the current outline, scrolling down until its targ
                                                     owner's repositories, "github" all of GitHub, none fails the demo
   A task with "needs_session" records signed in (webagent login), only on webagent.data.SIGNED_IN_REPOS.
   {"op": "expect", "pattern": regex}                 no action; the current view must match (else the demo fails)
+     and "runs_max": n ({runs}: up to n runs of a filtered run list; none: "none_if" + "none_answer")
+  {"op": "first", "target": T, "then": {URL: steps}}  click the first match on the page, go on with that URL's steps
   {"op": "scan"}                                     scroll to the page's last window
   {"op": "note", "answer_from": regex, "template": s}  note = template.format(regex groups; a missing one is 0)
 
@@ -214,8 +216,9 @@ def latest_commits(links, target, limit):
 
 
 DIFF = re.compile(r"https://github\.com/[^/]+/[^/]+/pull/\d+/(?:files|changes)#diff-[0-9a-f]{64}")
-RUN = re.compile(r'^\d+\. \[[\w-]+\] link "(?P<title>(?:[^"\\]|\\.)*)" (?P<url>https://github\.com/[^/]+/[^/]+/actions/runs/\d+)\n'
-                 r'   (?P<status>[^:\n]+): · (?P<workflow>.+?) · #(?P<n>\d+)', re.M)
+# One or two runs are not a numbered list.
+RUN = re.compile(r'^(?:\d+\. )?\[[\w-]+\] link "(?P<title>(?:[^"\\]|\\.)*)" (?P<url>https://github\.com/[^/]+/[^/]+/actions/runs/\d+)\n'
+                 r'(?:   )?(?P<status>[^:\n]+): · (?P<workflow>.+?) · #(?P<n>\d+)', re.M)
 
 
 def diff_files(links):
@@ -345,6 +348,12 @@ class StepOracle(Oracle):
                     raise RuntimeError(f"expected on the page: {step['pattern']}")
                 self.steps.pop(0)
                 continue
+            if op == "first":
+                found = next(((ref, url) for ref, item, url, *_ in self._links() if matches(step["target"], item, url)), None)
+                if not found or found[1] not in step["then"]:
+                    raise RuntimeError(f"no steps for the first match: {found and found[1]}")
+                self.steps[:1] = [dict(s) for s in step["then"][found[1]]]
+                return {"type": "click", "target_id": found[0]}
             if op == "scan":  # look through the rest of the page
                 if more_below:
                     return {"type": "scroll", "direction": "down"}
@@ -362,7 +371,7 @@ class StepOracle(Oracle):
             if op == "finish":
                 if step.get("answer_from") or step.get("links") or "from_records" in step \
                         or step.get("release_notes") or step.get("from_notes") or step.get("commit") or step.get("files") \
-                        or step.get("commits") or step.get("diff_files") or step.get("runs"):
+                        or step.get("commits") or step.get("diff_files") or step.get("runs") or step.get("runs_max"):
                     groups, fmt = [], {"n": len(self.records)}
                     if step.get("answer_from"):
                         found = re.search(step["answer_from"], self.obs["text"])
@@ -408,6 +417,9 @@ class StepOracle(Oracle):
                         if len(runs) < step["runs"]:
                             raise RuntimeError(f"{len(runs)} workflow runs on this view")
                         fmt["runs"] = "; ".join(runs)
+                    if step.get("runs_max"):
+                        runs = workflow_runs(self.obs["text"], step["runs_max"])
+                        fmt["runs"], empty = "; ".join(runs), not runs
                     if step.get("files"):  # code search: every matching file, linked to its first match
                         found = {}
                         for ref, item, url, *_ in self._links():

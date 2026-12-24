@@ -1,0 +1,13 @@
+{
+  "instruction": "is a workflow running at the moment",
+  "start_url": "https://github.com/jazzband/django-configurations/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_run_status": {
+    "repo": "jazzband/django-configurations",
+    "status": "in_progress",
+    "max": 3
+  }
+}

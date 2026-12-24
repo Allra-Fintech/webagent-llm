@@ -1,0 +1,13 @@
+{
+  "purpose": "g16 workflow: what a workflow does, from its file",
+  "instruction": "what does the Lock inactive closed issues workflow do?",
+  "start_url": "https://github.com/pallets/flask",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_workflow": {
+    "repo": "pallets/flask",
+    "file": "lock.yaml"
+  }
+}

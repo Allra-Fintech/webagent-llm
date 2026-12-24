@@ -1,0 +1,11 @@
+{
+  "instruction": "latest release tag of biomejs/biome",
+  "start_url": "https://github.com/biomejs/biome",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_latest_tag": {
+    "repo": "biomejs/biome"
+  }
+}

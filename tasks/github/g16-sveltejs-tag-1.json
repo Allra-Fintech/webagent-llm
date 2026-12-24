@@ -1,0 +1,11 @@
+{
+  "instruction": "latest release tag of sveltejs/svelte-preprocess",
+  "start_url": "https://github.com/sveltejs/svelte-preprocess/actions/runs/47677779851",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_latest_tag": {
+    "repo": "sveltejs/svelte-preprocess"
+  }
+}

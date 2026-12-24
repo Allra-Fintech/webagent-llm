@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain the Maintenance workflow.",
+  "start_url": "https://github.com/mui/base-ui/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_workflow": {
+    "repo": "mui/base-ui",
+    "file": "maintenance.yml"
+  }
+}

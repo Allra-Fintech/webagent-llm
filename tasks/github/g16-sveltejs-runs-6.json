@@ -1,0 +1,13 @@
+{
+  "instruction": "Are there queued workflow runs?",
+  "start_url": "https://github.com/sveltejs/kit/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_run_status": {
+    "repo": "sveltejs/kit",
+    "status": "queued",
+    "max": 3
+  }
+}

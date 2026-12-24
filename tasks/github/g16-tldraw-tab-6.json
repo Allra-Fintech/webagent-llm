@@ -1,0 +1,13 @@
+{
+  "instruction": "What issues does this repo have?",
+  "start_url": "https://github.com/tldraw/signia/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_open_list": {
+    "repo": "tldraw/signia",
+    "kind": "issue",
+    "max": 3
+  }
+}

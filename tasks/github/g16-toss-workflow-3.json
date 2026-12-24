@@ -1,0 +1,11 @@
+{
+  "instruction": "What does the first workflow do?",
+  "start_url": "https://github.com/toss/es-hangul/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_workflow": {
+    "repo": "toss/es-hangul"
+  }
+}

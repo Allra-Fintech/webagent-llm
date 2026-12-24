@@ -1,0 +1,13 @@
+{
+  "purpose": "g16 workflow: what a workflow does, from its file",
+  "instruction": "What is the Format workflow for?",
+  "start_url": "https://github.com/remix-run/react-router/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_workflow": {
+    "repo": "remix-run/react-router",
+    "file": "format.yml"
+  }
+}

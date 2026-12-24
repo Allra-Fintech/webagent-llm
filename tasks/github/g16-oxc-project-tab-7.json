@@ -1,0 +1,13 @@
+{
+  "instruction": "what are the current PRs",
+  "start_url": "https://github.com/oxc-project/tsrs/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_open_list": {
+    "repo": "oxc-project/tsrs",
+    "kind": "pull",
+    "max": 3
+  }
+}

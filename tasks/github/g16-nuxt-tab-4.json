@@ -1,0 +1,13 @@
+{
+  "instruction": "What issues does this repo have?",
+  "start_url": "https://github.com/nuxt/bridge/actions/runs/51483316439",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_open_list": {
+    "repo": "nuxt/bridge",
+    "kind": "issue",
+    "max": 3
+  }
+}

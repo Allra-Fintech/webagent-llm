@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"matchers and ignore stale validation\".",
+  "start_url": "https://github.com/sveltejs/kit/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/kit/pull/18042"
+}

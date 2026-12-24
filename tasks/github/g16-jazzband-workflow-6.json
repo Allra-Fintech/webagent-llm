@@ -1,0 +1,11 @@
+{
+  "instruction": "What does the first workflow do?",
+  "start_url": "https://github.com/jazzband/tablib/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_workflow": {
+    "repo": "jazzband/tablib"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "what PRs does this repo have now?",
+  "start_url": "https://github.com/drizzle-team/drizzle-flyio-litefs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_open_list": {
+    "repo": "drizzle-team/drizzle-flyio-litefs",
+    "kind": "pull",
+    "max": 3
+  }
+}

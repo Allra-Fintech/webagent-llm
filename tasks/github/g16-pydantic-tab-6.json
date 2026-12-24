@@ -1,0 +1,13 @@
+{
+  "instruction": "Are there open pull requests here?",
+  "start_url": "https://github.com/pydantic/monty/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_open_list": {
+    "repo": "pydantic/monty",
+    "kind": "pull",
+    "max": 3
+  }
+}

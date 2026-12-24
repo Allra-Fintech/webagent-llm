@@ -1,0 +1,11 @@
+{
+  "instruction": "what's the latest version of biomejs/biome-zed?",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_latest_tag": {
+    "repo": "biomejs/biome-zed"
+  }
+}

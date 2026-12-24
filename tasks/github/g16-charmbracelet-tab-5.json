@@ -1,0 +1,13 @@
+{
+  "instruction": "any open PRs?",
+  "start_url": "https://github.com/charmbracelet/lipgloss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_open_list": {
+    "repo": "charmbracelet/lipgloss",
+    "kind": "pull",
+    "max": 3
+  }
+}

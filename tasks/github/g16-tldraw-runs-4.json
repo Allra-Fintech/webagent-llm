@@ -1,0 +1,13 @@
+{
+  "instruction": "Are there queued workflow runs?",
+  "start_url": "https://github.com/tldraw/tldraw/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_run_status": {
+    "repo": "tldraw/tldraw",
+    "status": "queued",
+    "max": 3
+  }
+}

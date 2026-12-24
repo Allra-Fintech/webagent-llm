@@ -1,0 +1,13 @@
+{
+  "instruction": "is there any action running now?",
+  "start_url": "https://github.com/nuxt/nuxt/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_run_status": {
+    "repo": "nuxt/nuxt",
+    "status": "in_progress",
+    "max": 3
+  }
+}

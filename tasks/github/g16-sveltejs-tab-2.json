@@ -1,0 +1,13 @@
+{
+  "instruction": "what's current issue?",
+  "start_url": "https://github.com/sveltejs/svelte-eslint-parser/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_open_list": {
+    "repo": "sveltejs/svelte-eslint-parser",
+    "kind": "issue",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "is any run waiting in the queue?",
+  "start_url": "https://github.com/psf/black/pull/5946",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_run_status": {
+    "repo": "psf/black",
+    "status": "queued",
+    "max": 3
+  }
+}

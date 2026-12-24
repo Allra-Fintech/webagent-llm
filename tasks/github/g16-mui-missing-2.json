@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"Avoid a container warning\"",
+  "start_url": "https://github.com/mui/material-ui/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_url": "https://github\\.com/mui/material\\-ui/pull/50168"
+}

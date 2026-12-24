@@ -1,0 +1,13 @@
+{
+  "instruction": "what's queued in Actions?",
+  "start_url": "https://github.com/oxc-project/oxc/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_run_status": {
+    "repo": "oxc-project/oxc",
+    "status": "queued",
+    "max": 3
+  }
+}

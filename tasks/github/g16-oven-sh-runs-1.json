@@ -1,0 +1,13 @@
+{
+  "instruction": "what's queued in Actions?",
+  "start_url": "https://github.com/oven-sh/awesome-bun/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_run_status": {
+    "repo": "oven-sh/awesome-bun",
+    "status": "queued",
+    "max": 3
+  }
+}

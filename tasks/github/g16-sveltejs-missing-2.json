@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the fall back to verbatimModuleSyntax if possible PR",
+  "start_url": "https://github.com/sveltejs/svelte-preprocess/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/svelte\\-preprocess/pull/649"
+}

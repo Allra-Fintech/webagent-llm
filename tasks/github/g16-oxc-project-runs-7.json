@@ -1,0 +1,13 @@
+{
+  "instruction": "any action queued?",
+  "start_url": "https://github.com/oxc-project/oxc-intellij-plugin/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_run_status": {
+    "repo": "oxc-project/oxc-intellij-plugin",
+    "status": "queued",
+    "max": 3
+  }
+}

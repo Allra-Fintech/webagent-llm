@@ -1,0 +1,13 @@
+{
+  "instruction": "show me the open pull requests",
+  "start_url": "https://github.com/sveltejs/svelte-eslint-parser/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_open_list": {
+    "repo": "sveltejs/svelte-eslint-parser",
+    "kind": "pull",
+    "max": 3
+  }
+}

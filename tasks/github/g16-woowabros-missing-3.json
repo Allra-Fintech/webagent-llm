@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"bump up nestjs version to 11.0.11\".",
+  "start_url": "https://github.com/woowabros/nestjs-library-crud/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_url": "https://github\\.com/woowabros/nestjs\\-library\\-crud/pull/707"
+}

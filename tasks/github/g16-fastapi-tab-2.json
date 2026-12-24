@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the current issues?",
+  "start_url": "https://github.com/fastapi/asyncer/actions/runs/51500162610",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_open_list": {
+    "repo": "fastapi/asyncer",
+    "kind": "issue",
+    "max": 3
+  }
+}

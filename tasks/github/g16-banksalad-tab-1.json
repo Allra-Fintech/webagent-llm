@@ -1,0 +1,13 @@
+{
+  "instruction": "What pull requests are open?",
+  "start_url": "https://github.com/banksalad/styleguide",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_open_list": {
+    "repo": "banksalad/styleguide",
+    "kind": "pull",
+    "max": 3
+  }
+}

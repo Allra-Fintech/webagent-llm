@@ -1,0 +1,13 @@
+{
+  "instruction": "Are any workflows running right now?",
+  "start_url": "https://github.com/oxc-project/oxc/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_run_status": {
+    "repo": "oxc-project/oxc",
+    "status": "in_progress",
+    "max": 3
+  }
+}

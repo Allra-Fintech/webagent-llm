@@ -1,0 +1,13 @@
+{
+  "instruction": "what are the current PRs",
+  "start_url": "https://github.com/trpc/examples-next-prisma-websockets-starter/actions/runs/50560589860",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_open_list": {
+    "repo": "trpc/examples-next-prisma-websockets-starter",
+    "kind": "pull",
+    "max": 3
+  }
+}

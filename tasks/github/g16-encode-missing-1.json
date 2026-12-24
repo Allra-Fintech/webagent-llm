@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about Bump psycopg[binary] from 3.3.3 to 3.3.4.",
+  "start_url": "https://github.com/encode/rest-framework-tutorial/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/encode/rest\\-framework\\-tutorial/pull/118"
+}

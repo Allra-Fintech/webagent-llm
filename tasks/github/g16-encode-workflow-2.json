@@ -1,0 +1,12 @@
+{
+  "instruction": "what does the Documentation workflow do?",
+  "start_url": "https://github.com/encode/mkdocs/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_workflow": {
+    "repo": "encode/mkdocs",
+    "file": "docs.yml"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "what PRs does this repo have now?",
+  "start_url": "https://github.com/Buzzvil/RxSwift/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_open_list": {
+    "repo": "Buzzvil/RxSwift",
+    "kind": "pull",
+    "max": 3
+  }
+}

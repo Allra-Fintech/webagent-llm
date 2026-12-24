@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"BasePermission.assign for group\"",
+  "start_url": "https://github.com/jazzband/django-authority/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/jazzband/django\\-authority/pull/32"
+}

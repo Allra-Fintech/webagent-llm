@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"Update flake8-bandit requirement from ^2.1.2 to ^3.0.0\"",
+  "start_url": "https://github.com/Buzzvil/buzzvil-python-styleguide/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_url": "https://github\\.com/Buzzvil/buzzvil\\-python\\-styleguide/pull/64"
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "what's current issue?",
+  "start_url": "https://github.com/hyperconnect/TC-ResNet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_open_list": {
+    "repo": "hyperconnect/TC-ResNet",
+    "kind": "issue",
+    "max": 3
+  }
+}

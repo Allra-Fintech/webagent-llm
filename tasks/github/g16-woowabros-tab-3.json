@@ -1,0 +1,13 @@
+{
+  "instruction": "what PRs does this repo have now?",
+  "start_url": "https://github.com/woowabros/critical-script/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_open_list": {
+    "repo": "woowabros/critical-script",
+    "kind": "pull",
+    "max": 3
+  }
+}

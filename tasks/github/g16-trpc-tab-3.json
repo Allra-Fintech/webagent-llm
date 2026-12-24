@@ -1,0 +1,13 @@
+{
+  "instruction": "what are the current PRs",
+  "start_url": "https://github.com/trpc/trpc/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_open_list": {
+    "repo": "trpc/trpc",
+    "kind": "pull",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "any CI run in progress?",
+  "start_url": "https://github.com/kakao/buffalo",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_run_status": {
+    "repo": "kakao/buffalo",
+    "status": "in_progress",
+    "max": 3
+  }
+}

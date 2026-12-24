@@ -1,0 +1,13 @@
+{
+  "instruction": "Is anything running in Actions?",
+  "start_url": "https://github.com/honojs/cli/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_run_status": {
+    "repo": "honojs/cli",
+    "status": "in_progress",
+    "max": 3
+  }
+}

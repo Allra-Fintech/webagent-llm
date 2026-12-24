@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"url-encode redirect_uri in githubAuth redirect\"",
+  "start_url": "https://github.com/honojs/middleware/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/honojs/middleware/pull/2350"
+}

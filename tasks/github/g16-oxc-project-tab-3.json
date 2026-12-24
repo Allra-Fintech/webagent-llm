@@ -1,0 +1,13 @@
+{
+  "instruction": "show me the open pull requests",
+  "start_url": "https://github.com/oxc-project/oxc-intellij-plugin/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_open_list": {
+    "repo": "oxc-project/oxc-intellij-plugin",
+    "kind": "pull",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "what are the current PRs",
+  "start_url": "https://github.com/nuxt/ui/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_open_list": {
+    "repo": "nuxt/ui",
+    "kind": "pull",
+    "max": 3
+  }
+}

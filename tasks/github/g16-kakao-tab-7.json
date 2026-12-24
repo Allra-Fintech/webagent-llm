@@ -1,0 +1,13 @@
+{
+  "instruction": "show me the current issues",
+  "start_url": "https://github.com/kakao/kakao_flutter_sdk",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_open_list": {
+    "repo": "kakao/kakao_flutter_sdk",
+    "kind": "issue",
+    "max": 3
+  }
+}

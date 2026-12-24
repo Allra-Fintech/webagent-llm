@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about fix docs ordering.",
+  "start_url": "https://github.com/tldraw/signia/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/tldraw/signia/pull/45"
+}

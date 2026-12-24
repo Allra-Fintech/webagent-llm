@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"SwiftLint and Swiftformat\"",
+  "start_url": "https://github.com/banksalad/AXSnapshot/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_url": "https://github\\.com/banksalad/AXSnapshot/pull/9"
+}

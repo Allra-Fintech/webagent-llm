@@ -1,0 +1,13 @@
+{
+  "instruction": "Which runs failed recently?",
+  "start_url": "https://github.com/withastro/astro/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_run_status": {
+    "repo": "withastro/astro",
+    "status": "failure",
+    "max": 3
+  }
+}

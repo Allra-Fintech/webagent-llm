@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain the issue-opened workflow.",
+  "start_url": "https://github.com/nuxt/ui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_workflow": {
+    "repo": "nuxt/ui",
+    "file": "issue-opened.yml"
+  }
+}

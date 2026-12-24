@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain the drizzle-pulse publish workflow.",
+  "start_url": "https://github.com/drizzle-team/drizzle-orm/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_workflow": {
+    "repo": "drizzle-team/drizzle-orm",
+    "file": "drizzle-pulse-publish.yml"
+  }
+}

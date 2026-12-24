@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about implementation to Logfire.",
+  "start_url": "https://github.com/pydantic/logfire-rust/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_url": "https://github\\.com/pydantic/logfire\\-rust/pull/148"
+}

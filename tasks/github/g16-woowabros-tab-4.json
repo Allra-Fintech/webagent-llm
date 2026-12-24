@@ -1,0 +1,13 @@
+{
+  "instruction": "What issues does this repo have?",
+  "start_url": "https://github.com/woowabros/Yeonsung",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_open_list": {
+    "repo": "woowabros/Yeonsung",
+    "kind": "issue",
+    "max": 3
+  }
+}

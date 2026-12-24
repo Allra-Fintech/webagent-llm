@@ -1,0 +1,13 @@
+{
+  "instruction": "Are there failed workflow runs?",
+  "start_url": "https://github.com/oxc-project/tsgolint/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_run_status": {
+    "repo": "oxc-project/tsgolint",
+    "status": "failure",
+    "max": 3
+  }
+}

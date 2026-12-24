@@ -1,0 +1,12 @@
+{
+  "instruction": "tell me what lint workflow does",
+  "start_url": "https://github.com/charmbracelet/glow/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_workflow": {
+    "repo": "charmbracelet/glow",
+    "file": "lint.yml"
+  }
+}

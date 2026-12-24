@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"devdependency devalue to v5.9.2\"",
+  "start_url": "https://github.com/nuxt/bridge/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/nuxt/bridge/pull/1916"
+}

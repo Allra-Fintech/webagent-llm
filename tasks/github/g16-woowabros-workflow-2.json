@@ -1,0 +1,11 @@
+{
+  "instruction": "What does the first workflow do?",
+  "start_url": "https://github.com/woowabros/critical-script/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_workflow": {
+    "repo": "woowabros/critical-script"
+  }
+}

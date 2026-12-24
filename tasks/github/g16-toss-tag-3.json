@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the tag of the latest release of toss/overlay-kit?",
+  "start_url": "https://github.com/toss/overlay-kit",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_latest_tag": {
+    "repo": "toss/overlay-kit"
+  }
+}

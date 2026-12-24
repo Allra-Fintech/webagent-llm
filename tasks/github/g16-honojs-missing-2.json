@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the merge header handling in Context.res PR",
+  "start_url": "https://github.com/honojs/hono/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/honojs/hono/pull/5008"
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain the Close stale issues with \"not bug\" label workflow.",
+  "start_url": "https://github.com/honojs/hono/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_workflow": {
+    "repo": "honojs/hono",
+    "file": "no-response.yml"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "What is the release workflow for?",
+  "start_url": "https://github.com/honojs/cli",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_workflow": {
+    "repo": "honojs/cli",
+    "file": "release.yml"
+  }
+}

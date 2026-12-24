@@ -1,0 +1,12 @@
+{
+  "instruction": "what does the grit-check workflow do?",
+  "start_url": "https://github.com/biomejs/gritql-stdlib/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_workflow": {
+    "repo": "biomejs/gritql-stdlib",
+    "file": "gritql.yaml"
+  }
+}

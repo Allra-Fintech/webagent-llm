@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about Allow handlers to be configured.",
+  "start_url": "https://github.com/encode/mkdocs/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/encode/mkdocs/pull/25"
+}

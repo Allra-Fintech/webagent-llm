@@ -1,0 +1,13 @@
+{
+  "instruction": "What issues does this repo have?",
+  "start_url": "https://github.com/encode/httpx/pull/3988",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_open_list": {
+    "repo": "encode/httpx",
+    "kind": "issue",
+    "max": 3
+  }
+}

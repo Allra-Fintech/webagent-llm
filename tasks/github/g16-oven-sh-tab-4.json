@@ -1,0 +1,13 @@
+{
+  "instruction": "show me the current issues",
+  "start_url": "https://github.com/oven-sh/bun-ecosystem-ci",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_open_list": {
+    "repo": "oven-sh/bun-ecosystem-ci",
+    "kind": "issue",
+    "max": 3
+  }
+}

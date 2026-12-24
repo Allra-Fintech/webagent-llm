@@ -1,0 +1,11 @@
+{
+  "instruction": "What does the first workflow do?",
+  "start_url": "https://github.com/withastro/starlight/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_workflow": {
+    "repo": "withastro/starlight"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "what are the current PRs",
+  "start_url": "https://github.com/hyperconnect/MMNet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_open_list": {
+    "repo": "hyperconnect/MMNet",
+    "kind": "pull",
+    "max": 3
+  }
+}

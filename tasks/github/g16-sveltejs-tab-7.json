@@ -1,0 +1,13 @@
+{
+  "instruction": "any open issues?",
+  "start_url": "https://github.com/sveltejs/kit/actions/runs/51492370509",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_open_list": {
+    "repo": "sveltejs/kit",
+    "kind": "issue",
+    "max": 3
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "what does the test release tool workflow do?",
+  "start_url": "https://github.com/psf/black",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_workflow": {
+    "repo": "psf/black",
+    "file": "release_tests.yml"
+  }
+}

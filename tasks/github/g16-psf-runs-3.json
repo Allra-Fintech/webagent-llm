@@ -1,0 +1,13 @@
+{
+  "instruction": "What is running in GitHub Actions now?",
+  "start_url": "https://github.com/psf/policies/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_run_status": {
+    "repo": "psf/policies",
+    "status": "in_progress",
+    "max": 3
+  }
+}

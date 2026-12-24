@@ -1,0 +1,11 @@
+{
+  "instruction": "latest release tag of psf/requests",
+  "start_url": "https://github.com/psf/requests",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_latest_tag": {
+    "repo": "psf/requests"
+  }
+}

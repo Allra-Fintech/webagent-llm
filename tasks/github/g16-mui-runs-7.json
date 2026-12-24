@@ -1,0 +1,13 @@
+{
+  "instruction": "what's queued in Actions?",
+  "start_url": "https://github.com/mui/tech-challenge-design-engineer-base-ui/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_run_status": {
+    "repo": "mui/tech-challenge-design-engineer-base-ui",
+    "status": "queued",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "show me the failed actions",
+  "start_url": "https://github.com/psf/policies/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_run_status": {
+    "repo": "psf/policies",
+    "status": "failure",
+    "max": 3
+  }
+}

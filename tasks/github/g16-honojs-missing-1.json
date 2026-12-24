@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"oops, forgot to bump package-lock.json\".",
+  "start_url": "https://github.com/honojs/vscode/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/honojs/vscode/pull/10"
+}

@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the newest release of mui/material-ui?",
+  "start_url": "https://github.com/mui/material-ui/actions/runs/51500492968",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_latest_tag": {
+    "repo": "mui/material-ui"
+  }
+}

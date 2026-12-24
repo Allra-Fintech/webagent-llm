@@ -1,0 +1,13 @@
+{
+  "instruction": "is any run waiting in the queue?",
+  "start_url": "https://github.com/kakao/kakao_flutter_sdk/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_run_status": {
+    "repo": "kakao/kakao_flutter_sdk",
+    "status": "queued",
+    "max": 3
+  }
+}

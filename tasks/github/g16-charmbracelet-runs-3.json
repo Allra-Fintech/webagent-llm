@@ -1,0 +1,13 @@
+{
+  "instruction": "is any run waiting in the queue?",
+  "start_url": "https://github.com/charmbracelet/lipgloss/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_run_status": {
+    "repo": "charmbracelet/lipgloss",
+    "status": "queued",
+    "max": 3
+  }
+}

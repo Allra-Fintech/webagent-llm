@@ -1,0 +1,12 @@
+{
+  "instruction": "tell me what zizmor workflow does",
+  "start_url": "https://github.com/psf/black/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_workflow": {
+    "repo": "psf/black",
+    "file": "zizmor.yml"
+  }
+}

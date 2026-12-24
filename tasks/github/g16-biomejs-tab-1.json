@@ -1,0 +1,13 @@
+{
+  "instruction": "show me the open pull requests",
+  "start_url": "https://github.com/biomejs/biome/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_open_list": {
+    "repo": "biomejs/biome",
+    "kind": "pull",
+    "max": 3
+  }
+}

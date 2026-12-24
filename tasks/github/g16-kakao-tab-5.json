@@ -1,0 +1,13 @@
+{
+  "instruction": "What issues does this repo have?",
+  "start_url": "https://github.com/kakao/kubectl-cilium/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_open_list": {
+    "repo": "kakao/kubectl-cilium",
+    "kind": "issue",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "any open issues?",
+  "start_url": "https://github.com/mui/mui-x/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_open_list": {
+    "repo": "mui/mui-x",
+    "kind": "issue",
+    "max": 3
+  }
+}

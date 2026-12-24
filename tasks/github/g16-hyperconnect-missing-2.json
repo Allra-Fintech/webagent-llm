@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the Define ViewBuildable protocol PR",
+  "start_url": "https://github.com/hyperconnect/HypeUI/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_url": "https://github\\.com/hyperconnect/HypeUI/pull/1"
+}

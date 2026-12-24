@@ -1,0 +1,13 @@
+{
+  "instruction": "Has any workflow failed lately?",
+  "start_url": "https://github.com/mui/base-ui/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_run_status": {
+    "repo": "mui/base-ui",
+    "status": "failure",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "is a workflow running at the moment",
+  "start_url": "https://github.com/psf/requests/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_run_status": {
+    "repo": "psf/requests",
+    "status": "in_progress",
+    "max": 3
+  }
+}

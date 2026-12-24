@@ -1,0 +1,13 @@
+{
+  "instruction": "Which runs failed recently?",
+  "start_url": "https://github.com/tldraw/tldraw/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_run_status": {
+    "repo": "tldraw/tldraw",
+    "status": "failure",
+    "max": 3
+  }
+}

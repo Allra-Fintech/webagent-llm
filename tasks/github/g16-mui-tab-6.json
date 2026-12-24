@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the current issues?",
+  "start_url": "https://github.com/mui/tech-challenge-react/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_open_list": {
+    "repo": "mui/tech-challenge-react",
+    "kind": "issue",
+    "max": 3
+  }
+}

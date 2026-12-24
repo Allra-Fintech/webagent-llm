@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"Bump github.com/charmbracelet/bubbletea from 1.2.0 to 1.2.1\"",
+  "start_url": "https://github.com/charmbracelet/bubbletea-app-template/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/charmbracelet/bubbletea\\-app\\-template/pull/60"
+}

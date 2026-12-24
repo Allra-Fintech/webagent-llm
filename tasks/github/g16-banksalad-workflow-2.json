@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain the .github/workflows/ci.yml workflow.",
+  "start_url": "https://github.com/banksalad/AXSnapshot/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_workflow": {
+    "repo": "banksalad/AXSnapshot",
+    "file": "ci.yml"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "show me the failed actions",
+  "start_url": "https://github.com/trpc/examples-next-prisma-websockets-starter/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_run_status": {
+    "repo": "trpc/examples-next-prisma-websockets-starter",
+    "status": "failure",
+    "max": 3
+  }
+}

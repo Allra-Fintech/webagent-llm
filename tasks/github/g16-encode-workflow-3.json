@@ -1,0 +1,11 @@
+{
+  "instruction": "explain the first workflow in the list",
+  "start_url": "https://github.com/encode/django-rest-framework/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_workflow": {
+    "repo": "encode/django-rest-framework"
+  }
+}

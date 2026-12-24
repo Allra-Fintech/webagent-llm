@@ -1,0 +1,13 @@
+{
+  "instruction": "What pull requests are open?",
+  "start_url": "https://github.com/hyperconnect/g2r/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_open_list": {
+    "repo": "hyperconnect/g2r",
+    "kind": "pull",
+    "max": 3
+  }
+}

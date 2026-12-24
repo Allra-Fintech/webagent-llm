@@ -1,0 +1,11 @@
+{
+  "instruction": "latest release tag of pydantic/logfire-rust",
+  "start_url": "https://github.com/pydantic/logfire-rust/actions/runs/46750436878",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_latest_tag": {
+    "repo": "pydantic/logfire-rust"
+  }
+}

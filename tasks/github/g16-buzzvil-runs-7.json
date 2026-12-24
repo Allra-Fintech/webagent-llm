@@ -1,0 +1,13 @@
+{
+  "instruction": "what's queued in Actions?",
+  "start_url": "https://github.com/Buzzvil/RxSwift/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_run_status": {
+    "repo": "Buzzvil/RxSwift",
+    "status": "queued",
+    "max": 3
+  }
+}

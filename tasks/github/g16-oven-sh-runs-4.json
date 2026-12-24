@@ -1,0 +1,13 @@
+{
+  "instruction": "Are there failed workflow runs?",
+  "start_url": "https://github.com/oven-sh/awesome-bun",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_run_status": {
+    "repo": "oven-sh/awesome-bun",
+    "status": "failure",
+    "max": 3
+  }
+}

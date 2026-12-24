@@ -1,0 +1,13 @@
+{
+  "instruction": "what's current issue?",
+  "start_url": "https://github.com/fastapi/full-stack-fastapi-template/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_open_list": {
+    "repo": "fastapi/full-stack-fastapi-template",
+    "kind": "issue",
+    "max": 3
+  }
+}

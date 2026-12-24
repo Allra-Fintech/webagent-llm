@@ -1,0 +1,13 @@
+{
+  "instruction": "any CI run in progress?",
+  "start_url": "https://github.com/charmbracelet/glow/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_run_status": {
+    "repo": "charmbracelet/glow",
+    "status": "in_progress",
+    "max": 3
+  }
+}

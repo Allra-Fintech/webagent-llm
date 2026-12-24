@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the tag of the latest release of honojs/cli?",
+  "start_url": "https://github.com/honojs/cli",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_latest_tag": {
+    "repo": "honojs/cli"
+  }
+}

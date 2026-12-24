@@ -1,0 +1,13 @@
+{
+  "instruction": "any open PRs?",
+  "start_url": "https://github.com/fastapi/full-stack-fastapi-template/actions/runs/51499941390",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_open_list": {
+    "repo": "fastapi/full-stack-fastapi-template",
+    "kind": "pull",
+    "max": 3
+  }
+}

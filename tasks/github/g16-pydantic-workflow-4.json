@@ -1,0 +1,11 @@
+{
+  "instruction": "explain the first workflow in the list",
+  "start_url": "https://github.com/pydantic/pydantic/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_workflow": {
+    "repo": "pydantic/pydantic"
+  }
+}

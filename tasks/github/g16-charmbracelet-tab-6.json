@@ -1,0 +1,13 @@
+{
+  "instruction": "show me the current issues",
+  "start_url": "https://github.com/charmbracelet/lipgloss/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_open_list": {
+    "repo": "charmbracelet/lipgloss",
+    "kind": "issue",
+    "max": 3
+  }
+}

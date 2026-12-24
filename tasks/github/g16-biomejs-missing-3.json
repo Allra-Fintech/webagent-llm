@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"SVG file support\".",
+  "start_url": "https://github.com/biomejs/biome-zed/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/biomejs/biome\\-zed/pull/190"
+}

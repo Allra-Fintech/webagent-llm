@@ -1,0 +1,11 @@
+{
+  "instruction": "Which version of withastro/prettier-plugin-astro was released last?",
+  "start_url": "https://github.com/withastro/prettier-plugin-astro/actions/runs/46762988060",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_latest_tag": {
+    "repo": "withastro/prettier-plugin-astro"
+  }
+}

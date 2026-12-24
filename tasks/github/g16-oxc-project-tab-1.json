@@ -1,0 +1,13 @@
+{
+  "instruction": "Are there open pull requests here?",
+  "start_url": "https://github.com/oxc-project/oxc/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_open_list": {
+    "repo": "oxc-project/oxc",
+    "kind": "pull",
+    "max": 3
+  }
+}

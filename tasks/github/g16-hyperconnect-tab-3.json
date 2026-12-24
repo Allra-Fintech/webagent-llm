@@ -1,0 +1,13 @@
+{
+  "instruction": "What pull requests are open?",
+  "start_url": "https://github.com/hyperconnect/snucse_cid_spark/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_open_list": {
+    "repo": "hyperconnect/snucse_cid_spark",
+    "kind": "pull",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Are there failed workflow runs?",
+  "start_url": "https://github.com/sveltejs/svelte-preprocess/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_run_status": {
+    "repo": "sveltejs/svelte-preprocess",
+    "status": "failure",
+    "max": 3
+  }
+}

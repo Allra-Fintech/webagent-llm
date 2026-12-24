@@ -1,0 +1,11 @@
+{
+  "instruction": "what is the first workflow for?",
+  "start_url": "https://github.com/sveltejs/svelte-preprocess/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_workflow": {
+    "repo": "sveltejs/svelte-preprocess"
+  }
+}

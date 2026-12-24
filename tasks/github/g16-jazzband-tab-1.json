@@ -1,0 +1,13 @@
+{
+  "instruction": "What issues does this repo have?",
+  "start_url": "https://github.com/jazzband/djangorestframework-simplejwt/actions/runs/51342556197",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_open_list": {
+    "repo": "jazzband/djangorestframework-simplejwt",
+    "kind": "issue",
+    "max": 3
+  }
+}

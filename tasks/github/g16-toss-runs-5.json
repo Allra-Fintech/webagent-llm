@@ -1,0 +1,13 @@
+{
+  "instruction": "Is anything running in Actions?",
+  "start_url": "https://github.com/toss/es-hangul/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_run_status": {
+    "repo": "toss/es-hangul",
+    "status": "in_progress",
+    "max": 3
+  }
+}

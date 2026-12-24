@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the current issues?",
+  "start_url": "https://github.com/withastro/prettier-plugin-astro/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_open_list": {
+    "repo": "withastro/prettier-plugin-astro",
+    "kind": "issue",
+    "max": 3
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "instruction": "explain the first workflow in the list",
+  "start_url": "https://github.com/encode/rest-framework-tutorial/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_workflow": {
+    "repo": "encode/rest-framework-tutorial"
+  }
+}

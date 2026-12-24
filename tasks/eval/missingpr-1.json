@@ -1,0 +1,10 @@
+{
+  "purpose": "g16 missing: pull request not on the page: search the pull requests",
+  "instruction": "open the PR \"in-run fixture build\"",
+  "start_url": "https://github.com/remix-run/react-router/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/remix\\-run/react\\-router/pull/15960"
+}

@@ -1,0 +1,12 @@
+{
+  "purpose": "g16 tag: latest release tag, from the releases",
+  "instruction": "latest release tag of remix-run/react-router",
+  "start_url": "https://github.com/remix-run",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_latest_tag": {
+    "repo": "remix-run/react-router"
+  }
+}

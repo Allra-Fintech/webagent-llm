@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"Views with Hidden Superviews\".",
+  "start_url": "https://github.com/banksalad/AXSnapshot/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_url": "https://github\\.com/banksalad/AXSnapshot/pull/14"
+}

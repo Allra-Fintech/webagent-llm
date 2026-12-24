@@ -1,0 +1,13 @@
+{
+  "instruction": "Which workflow runs are still in progress?",
+  "start_url": "https://github.com/oxc-project/oxc-walker/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_run_status": {
+    "repo": "oxc-project/oxc-walker",
+    "status": "in_progress",
+    "max": 3
+  }
+}

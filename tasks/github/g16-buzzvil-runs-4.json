@@ -1,0 +1,13 @@
+{
+  "instruction": "Is anything running in Actions?",
+  "start_url": "https://github.com/Buzzvil/buzzvil-python-styleguide/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_run_status": {
+    "repo": "Buzzvil/buzzvil-python-styleguide",
+    "status": "in_progress",
+    "max": 3
+  }
+}

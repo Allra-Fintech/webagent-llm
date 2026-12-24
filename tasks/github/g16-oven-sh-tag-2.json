@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the newest release of oven-sh/bun?",
+  "start_url": "https://github.com/oven-sh/bun/actions/runs/51497143120",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_latest_tag": {
+    "repo": "oven-sh/bun"
+  }
+}

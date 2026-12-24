@@ -1,0 +1,13 @@
+{
+  "instruction": "Are there queued workflow runs?",
+  "start_url": "https://github.com/encode/mkdocs/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_run_status": {
+    "repo": "encode/mkdocs",
+    "status": "queued",
+    "max": 3
+  }
+}

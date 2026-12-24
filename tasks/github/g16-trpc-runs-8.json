@@ -1,0 +1,13 @@
+{
+  "instruction": "is a workflow running at the moment",
+  "start_url": "https://github.com/trpc/trpc/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_run_status": {
+    "repo": "trpc/trpc",
+    "status": "in_progress",
+    "max": 3
+  }
+}

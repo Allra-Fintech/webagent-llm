@@ -1,0 +1,13 @@
+{
+  "instruction": "did any action fail?",
+  "start_url": "https://github.com/biomejs/gritql/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_run_status": {
+    "repo": "biomejs/gritql",
+    "status": "failure",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "What pull requests are open?",
+  "start_url": "https://github.com/kakao/khaiii/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_open_list": {
+    "repo": "kakao/khaiii",
+    "kind": "pull",
+    "max": 3
+  }
+}

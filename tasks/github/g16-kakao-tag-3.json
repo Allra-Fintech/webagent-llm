@@ -1,0 +1,11 @@
+{
+  "instruction": "what's the latest version of kakao/kubectl-cilium?",
+  "start_url": "https://github.com/kakao/kubectl-cilium",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_latest_tag": {
+    "repo": "kakao/kubectl-cilium"
+  }
+}

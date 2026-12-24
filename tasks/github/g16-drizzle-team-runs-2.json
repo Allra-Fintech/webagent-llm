@@ -1,0 +1,13 @@
+{
+  "instruction": "Is anything running in Actions?",
+  "start_url": "https://github.com/drizzle-team/drizzle-pulse/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_run_status": {
+    "repo": "drizzle-team/drizzle-pulse",
+    "status": "in_progress",
+    "max": 3
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "purpose": "g16 tab: open issues or pull requests, asked on another page",
+  "instruction": "What issues does this repo have?",
+  "start_url": "https://github.com/remix-run/react-router/actions/runs/51360977821",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_open_list": {
+    "repo": "remix-run/react-router",
+    "kind": "issue",
+    "max": 3
+  }
+}

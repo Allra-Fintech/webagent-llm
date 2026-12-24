@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the newest release of nuxt/nuxt?",
+  "start_url": "https://github.com/nuxt/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_latest_tag": {
+    "repo": "nuxt/nuxt"
+  }
+}

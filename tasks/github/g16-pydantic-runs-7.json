@@ -1,0 +1,13 @@
+{
+  "instruction": "is a workflow running at the moment",
+  "start_url": "https://github.com/pydantic/monty/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_run_status": {
+    "repo": "pydantic/monty",
+    "status": "in_progress",
+    "max": 3
+  }
+}

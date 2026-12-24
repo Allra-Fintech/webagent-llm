@@ -1,0 +1,14 @@
+{
+  "purpose": "g16 runs: is a workflow run in progress, failed or queued?",
+  "instruction": "Which workflow runs are still in progress?",
+  "start_url": "https://github.com/remix-run/react-router/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_run_status": {
+    "repo": "remix-run/react-router",
+    "status": "in_progress",
+    "max": 3
+  }
+}

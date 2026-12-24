@@ -1,0 +1,13 @@
+{
+  "instruction": "show me the failed actions",
+  "start_url": "https://github.com/pydantic/logfire-rust/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_run_status": {
+    "repo": "pydantic/logfire-rust",
+    "status": "failure",
+    "max": 3
+  }
+}

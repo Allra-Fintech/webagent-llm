@@ -1,0 +1,13 @@
+{
+  "instruction": "Has any workflow failed lately?",
+  "start_url": "https://github.com/withastro/starlight/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_run_status": {
+    "repo": "withastro/starlight",
+    "status": "failure",
+    "max": 3
+  }
+}

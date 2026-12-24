@@ -1,0 +1,13 @@
+{
+  "instruction": "Are there open pull requests here?",
+  "start_url": "https://github.com/mui/tech-challenge-full-stack/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_open_list": {
+    "repo": "mui/tech-challenge-full-stack",
+    "kind": "pull",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Which workflow runs are still in progress?",
+  "start_url": "https://github.com/trpc/trpc/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_run_status": {
+    "repo": "trpc/trpc",
+    "status": "in_progress",
+    "max": 3
+  }
+}

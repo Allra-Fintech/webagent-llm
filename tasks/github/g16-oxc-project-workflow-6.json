@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain the autofix.ci workflow.",
+  "start_url": "https://github.com/oxc-project/oxc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_workflow": {
+    "repo": "oxc-project/oxc",
+    "file": "autofix.yml"
+  }
+}

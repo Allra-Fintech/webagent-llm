@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the newest release of sveltejs/svelte-eslint-parser?",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_latest_tag": {
+    "repo": "sveltejs/svelte-eslint-parser"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "what's current issue?",
+  "start_url": "https://github.com/woowabros/nestjs-library-config/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_open_list": {
+    "repo": "woowabros/nestjs-library-config",
+    "kind": "issue",
+    "max": 3
+  }
+}

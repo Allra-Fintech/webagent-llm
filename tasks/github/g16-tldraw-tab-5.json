@@ -1,0 +1,13 @@
+{
+  "instruction": "any open PRs?",
+  "start_url": "https://github.com/tldraw/tldraw-sync-cloudflare/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_open_list": {
+    "repo": "tldraw/tldraw-sync-cloudflare",
+    "kind": "pull",
+    "max": 3
+  }
+}

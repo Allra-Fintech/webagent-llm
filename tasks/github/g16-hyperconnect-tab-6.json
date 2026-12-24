@@ -1,0 +1,13 @@
+{
+  "instruction": "what's current issue?",
+  "start_url": "https://github.com/hyperconnect/g2r",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_open_list": {
+    "repo": "hyperconnect/g2r",
+    "kind": "issue",
+    "max": 3
+  }
+}

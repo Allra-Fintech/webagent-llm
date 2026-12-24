@@ -1,0 +1,13 @@
+{
+  "instruction": "what's current issue?",
+  "start_url": "https://github.com/django-commons/django-silk/pull/954",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_open_list": {
+    "repo": "django-commons/django-silk",
+    "kind": "issue",
+    "max": 3
+  }
+}

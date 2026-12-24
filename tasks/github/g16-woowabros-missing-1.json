@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about capitalise Vite in prose.",
+  "start_url": "https://github.com/woowabros/critical-script/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_url": "https://github\\.com/woowabros/critical\\-script/pull/35"
+}

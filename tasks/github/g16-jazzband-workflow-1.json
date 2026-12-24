@@ -1,0 +1,11 @@
+{
+  "instruction": "explain the first workflow in the list",
+  "start_url": "https://github.com/jazzband/django-configurations/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_workflow": {
+    "repo": "jazzband/django-configurations"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the newest release of encode/httpx?",
+  "start_url": "https://github.com/encode/httpx/actions/runs/51493650712",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_latest_tag": {
+    "repo": "encode/httpx"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "What pull requests are open?",
+  "start_url": "https://github.com/woowabros/nestjs-library-crud",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_open_list": {
+    "repo": "woowabros/nestjs-library-crud",
+    "kind": "pull",
+    "max": 3
+  }
+}

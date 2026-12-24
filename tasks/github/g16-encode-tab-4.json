@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the current issues?",
+  "start_url": "https://github.com/encode/httpx/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_open_list": {
+    "repo": "encode/httpx",
+    "kind": "issue",
+    "max": 3
+  }
+}

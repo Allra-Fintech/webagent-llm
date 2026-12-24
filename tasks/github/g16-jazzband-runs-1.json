@@ -1,0 +1,13 @@
+{
+  "instruction": "Has any workflow failed lately?",
+  "start_url": "https://github.com/jazzband/django-configurations/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_run_status": {
+    "repo": "jazzband/django-configurations",
+    "status": "failure",
+    "max": 3
+  }
+}

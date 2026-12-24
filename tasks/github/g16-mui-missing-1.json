@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"cursor offsets at viewport edges\"",
+  "start_url": "https://github.com/mui/base-ui/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_url": "https://github\\.com/mui/base\\-ui/pull/6629"
+}

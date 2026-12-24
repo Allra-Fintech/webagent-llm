@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"client banner to build configuration\"",
+  "start_url": "https://github.com/toss/overlay-kit/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_url": "https://github\\.com/toss/overlay\\-kit/pull/190"
+}

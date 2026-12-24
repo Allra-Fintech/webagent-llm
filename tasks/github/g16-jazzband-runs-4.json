@@ -1,0 +1,13 @@
+{
+  "instruction": "Are there failed workflow runs?",
+  "start_url": "https://github.com/jazzband/django-authority/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_run_status": {
+    "repo": "jazzband/django-authority",
+    "status": "failure",
+    "max": 3
+  }
+}

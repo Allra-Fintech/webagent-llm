@@ -1,0 +1,13 @@
+{
+  "instruction": "show me the open pull requests",
+  "start_url": "https://github.com/Buzzvil/buzz-max-n-ios-sdk/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_open_list": {
+    "repo": "Buzzvil/buzz-max-n-ios-sdk",
+    "kind": "pull",
+    "max": 3
+  }
+}

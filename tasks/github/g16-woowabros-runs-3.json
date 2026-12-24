@@ -1,0 +1,13 @@
+{
+  "instruction": "is any run waiting in the queue?",
+  "start_url": "https://github.com/woowabros/critical-script/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_run_status": {
+    "repo": "woowabros/critical-script",
+    "status": "queued",
+    "max": 3
+  }
+}

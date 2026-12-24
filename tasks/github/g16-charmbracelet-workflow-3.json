@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain the golangci-lint workflow.",
+  "start_url": "https://github.com/charmbracelet/bubbletea-app-template/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_workflow": {
+    "repo": "charmbracelet/bubbletea-app-template",
+    "file": "lint.yml"
+  }
+}

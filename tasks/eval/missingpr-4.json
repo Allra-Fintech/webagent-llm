@@ -1,0 +1,10 @@
+{
+  "purpose": "g16 missing: pull request not on the page: search the pull requests",
+  "instruction": "Open the pull request about dev client runtime is installed.",
+  "start_url": "https://github.com/vitejs/vite/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/vitejs/vite/pull/24479"
+}

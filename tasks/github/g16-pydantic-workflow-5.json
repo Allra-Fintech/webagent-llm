@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain the branch diff workflow.",
+  "start_url": "https://github.com/pydantic/monty",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_workflow": {
+    "repo": "pydantic/monty",
+    "file": "branch-diff.yml"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the tag of the latest release of Buzzvil/buzz-sdk-samples?",
+  "start_url": "https://github.com/Buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_latest_tag": {
+    "repo": "Buzzvil/buzz-sdk-samples"
+  }
+}

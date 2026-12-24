@@ -1,0 +1,13 @@
+{
+  "instruction": "Which runs failed recently?",
+  "start_url": "https://github.com/pydantic/pydantic-ai/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_run_status": {
+    "repo": "pydantic/pydantic-ai",
+    "status": "failure",
+    "max": 3
+  }
+}

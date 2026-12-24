@@ -1,0 +1,13 @@
+{
+  "instruction": "is a workflow running at the moment",
+  "start_url": "https://github.com/sveltejs/svelte-eslint-parser/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_run_status": {
+    "repo": "sveltejs/svelte-eslint-parser",
+    "status": "in_progress",
+    "max": 3
+  }
+}

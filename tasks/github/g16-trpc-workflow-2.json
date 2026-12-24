@@ -1,0 +1,11 @@
+{
+  "instruction": "what does first workflow in the list do?",
+  "start_url": "https://github.com/trpc/trpc/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_workflow": {
+    "repo": "trpc/trpc"
+  }
+}

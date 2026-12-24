@@ -1,0 +1,13 @@
+{
+  "instruction": "what PRs does this repo have now?",
+  "start_url": "https://github.com/withastro/prettier-plugin-astro/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_open_list": {
+    "repo": "withastro/prettier-plugin-astro",
+    "kind": "pull",
+    "max": 3
+  }
+}

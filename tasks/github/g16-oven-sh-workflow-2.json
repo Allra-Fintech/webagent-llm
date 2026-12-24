@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain the 🚀 Release new action version workflow.",
+  "start_url": "https://github.com/oven-sh/setup-bun",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_workflow": {
+    "repo": "oven-sh/setup-bun",
+    "file": "release.yml"
+  }
+}

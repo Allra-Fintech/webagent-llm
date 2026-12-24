@@ -1,0 +1,13 @@
+{
+  "instruction": "what are the current PRs",
+  "start_url": "https://github.com/toss/es-hangul",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_open_list": {
+    "repo": "toss/es-hangul",
+    "kind": "pull",
+    "max": 3
+  }
+}

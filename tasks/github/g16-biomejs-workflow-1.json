@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain the Close issues workflow.",
+  "start_url": "https://github.com/biomejs/biome/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_workflow": {
+    "repo": "biomejs/biome",
+    "file": "close-issue.yml"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"servers in WSL with WSL's\".",
+  "start_url": "https://github.com/oxc-project/oxc-intellij-plugin/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/oxc\\-project/oxc\\-intellij\\-plugin/pull/646"
+}

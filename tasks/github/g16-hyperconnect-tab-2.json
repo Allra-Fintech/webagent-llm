@@ -1,0 +1,13 @@
+{
+  "instruction": "What pull requests are open?",
+  "start_url": "https://github.com/hyperconnect/pypipeline-tutorial/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_open_list": {
+    "repo": "hyperconnect/pypipeline-tutorial",
+    "kind": "pull",
+    "max": 3
+  }
+}

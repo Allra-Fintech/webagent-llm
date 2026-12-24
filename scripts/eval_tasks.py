@@ -7,6 +7,7 @@ than the start page, another record type) on organizations kept out of training.
 Episodes are saved under --output (default runs/eval/<timestamp>/) for inspection.
 """
 import argparse
+import base64
 import json
 import re
 import subprocess
@@ -260,6 +261,68 @@ def runs_check(spec, episode):
     return ok, f"final {final_url(episode)}, runs {linked} (in latest 30: {sorted(set(linked) & latest)})\n   answer: {answer!r}"
 
 
+RUN_STATUS = {"in_progress": r"currently running|in progress", "failure": r"failed", "queued": r"queued"}
+
+
+def last_views(episode):
+    """Every outline window of the page the episode ended on."""
+    from webagent.outline import render
+    snapshot, views = episode["steps"][-1]["snapshot"], []
+    while not views or len(views) < views[0]["windows"]:
+        views.append(render(snapshot, len(views)))
+    return views
+
+
+def run_status_check(spec, episode):
+    """Runs with one status, scored against the run list the episode ended on (runs come and go): up to ``max`` of the
+    runs it shows with that status, or a no when it shows none. The list may be filtered or not."""
+    from demonstrate import RUN
+    if not episode["steps"]:
+        return False, "no steps"
+    repo, answer = spec["repo"], episode.get("answer") or ""
+    shown = [m for v in last_views(episode) for m in RUN.finditer(v["text"])]
+    want = [m["url"] for m in shown if re.match(RUN_STATUS[spec["status"]], m["status"].strip(), re.I)]
+    linked = list(dict.fromkeys(re.findall(rf"https://github\.com/{re.escape(repo)}/actions/runs/\d+", answer)))
+    at = re.match(rf"https://github\.com/{re.escape(repo)}/actions/?(\?|$)", final_url(episode) or "", re.I)
+    said = bool(linked) and len(linked) <= spec["max"] and set(linked) <= set(want) if want else NO.search(answer) is not None
+    ok = episode["status"] == "complete" and bool(at) and said
+    return ok, f"final {final_url(episode)}, {len(want)} of {len(shown)} shown runs are {spec['status']}\n   answer: {answer!r}"
+
+
+def open_list_check(spec, episode):
+    """Open issues or pull requests: ended on the list, the answer links 1..max open ones (API), or says no when there are none."""
+    repo, answer = spec["repo"], episode.get("answer") or ""
+    tab, part = ("issues", "issues") if spec["kind"] == "issue" else ("pulls", "pull")
+    listed = {str(i["number"]) for i in gh_api(f"repos/{repo}/{tab}?state=open&per_page=100")
+              if spec["kind"] == "pull" or "pull_request" not in i}
+    linked = set(re.findall(rf"https://github\.com/{re.escape(repo)}/{part}/(\d+)", answer, re.I))
+    at = re.match(rf"https://github\.com/{re.escape(repo)}/{tab}/?(\?|$)", final_url(episode) or "", re.I)
+    for n in sorted(linked - listed):  # older than the first 100, e.g. a pinned issue
+        one = gh_api(f"repos/{repo}/issues/{n}", tries=1)
+        if one["state"] == "open" and ("pull_request" in one) == (spec["kind"] == "pull"):
+            listed.add(n)
+    said = bool(linked) and len(linked) <= spec["max"] and linked <= listed if listed else NO.search(answer) is not None
+    return episode["status"] == "complete" and bool(at) and said, f"final {final_url(episode)}, {len(listed)} open, linked {sorted(linked)}\n   answer: {answer!r}"
+
+
+def workflow_check(spec, episode):
+    """What a workflow does: the answer links its file and names every trigger and job in it. Without ``file``, the
+    workflow is the first one listed on the start page."""
+    from webagent.outline import elements, render
+    from workflow_facts import parse
+    repo, answer, file = spec["repo"], episode.get("answer") or "", spec.get("file")
+    if not file and episode["steps"]:
+        found = [m.group(1) for e in elements(render(episode["steps"][0]["snapshot"])).values()
+                 for m in [re.search(r"/actions/workflows/([^?]+)$", e["url"] or "")] if m]
+        file = found[0] if found and re.fullmatch(r"[^/]+\.ya?ml", found[0]) else None
+    if not file:
+        return False, "no workflow on the start page"
+    facts = parse(base64.b64decode(gh_api(f"repos/{repo}/contents/.github/workflows/{file}")["content"]).decode())
+    want = facts["triggers"] + facts["jobs"] + [f"/.github/workflows/{file}"]
+    missing = [w for w in want if w.lower() not in answer.lower()]
+    return episode["status"] == "complete" and not missing, f"{file}: missing {missing}\n   answer: {answer!r}"
+
+
 def judge_live(task, episode):
     """Use-case checks computed from the API when the eval runs (sites change; stored answers go stale)."""
     status, answer = episode["status"], episode.get("answer") or ""
@@ -274,6 +337,16 @@ def judge_live(task, episode):
         ok = status == "complete" and bool(linked) and not wrong and not unlinked and len(linked) <= spec.get("max", 3)
         return ok, (f"{len(matches)} open matches; answer links {sorted(linked)}" + (f"  not matches {wrong}" if wrong else "")
                     + (f"  without link {sorted(unlinked)}" if unlinked else "") + f"\n   answer: {answer!r}")
+    if "expected_run_status" in task:
+        return run_status_check(task["expected_run_status"], episode)
+    if "expected_open_list" in task:
+        return open_list_check(task["expected_open_list"], episode)
+    if "expected_workflow" in task:
+        return workflow_check(task["expected_workflow"], episode)
+    if "expected_latest_tag" in task:
+        tag = gh_api(f"repos/{task['expected_latest_tag']['repo']}/releases/latest")["tag_name"]
+        ok = status == "complete" and re.search(rf"(?<![\w.@/-]){re.escape(tag)}(?![\w-]|\.\w)", answer) is not None
+        return ok, f"latest {tag}; answer {answer!r}"
     if "expected_runs" in task:
         return runs_check(task["expected_runs"], episode)
     if "expected_release_notes" in task:
@@ -384,7 +457,8 @@ def judge(task, episode):
 
 CHECKS = ("expected", "expected_url", "expected_answer", "expected_status", "expected_issue_search", "expected_merged",
           "expected_release_notes", "expected_compare", "expected_commit", "expected_pr_search", "expected_code",
-          "expected_first_page", "expected_latest_commits", "expected_runs")
+          "expected_first_page", "expected_latest_commits", "expected_runs",
+          "expected_run_status", "expected_open_list", "expected_workflow", "expected_latest_tag")
 
 
 def main():

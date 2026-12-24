@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"bump @prisma/client from 4.14.1 to 5.8.1\"",
+  "start_url": "https://github.com/trpc/examples-next-prisma-starter/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_url": "https://github\\.com/trpc/examples\\-next\\-prisma\\-starter/pull/149"
+}

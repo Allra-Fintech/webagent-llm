@@ -1,0 +1,13 @@
+{
+  "instruction": "what PRs does this repo have now?",
+  "start_url": "https://github.com/jazzband/django-configurations",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_open_list": {
+    "repo": "jazzband/django-configurations",
+    "kind": "pull",
+    "max": 3
+  }
+}

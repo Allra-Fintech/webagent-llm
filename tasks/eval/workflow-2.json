@@ -1,0 +1,12 @@
+{
+  "purpose": "g16 workflow: what a workflow does, from its file",
+  "instruction": "What does the first workflow do?",
+  "start_url": "https://github.com/excalidraw/excalidraw/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_workflow": {
+    "repo": "excalidraw/excalidraw"
+  }
+}

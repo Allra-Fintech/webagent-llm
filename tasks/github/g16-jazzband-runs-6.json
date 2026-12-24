@@ -1,0 +1,13 @@
+{
+  "instruction": "what's queued in Actions?",
+  "start_url": "https://github.com/jazzband/django-admin2/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_run_status": {
+    "repo": "jazzband/django-admin2",
+    "status": "queued",
+    "max": 3
+  }
+}

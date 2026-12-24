@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the tag of the latest release of mui/base-ui?",
+  "start_url": "https://github.com/mui/base-ui/actions/runs/51500696697",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_latest_tag": {
+    "repo": "mui/base-ui"
+  }
+}

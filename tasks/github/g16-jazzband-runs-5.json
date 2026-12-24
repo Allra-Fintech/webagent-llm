@@ -1,0 +1,13 @@
+{
+  "instruction": "What is running in GitHub Actions now?",
+  "start_url": "https://github.com/django-commons/django-silk/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_run_status": {
+    "repo": "django-commons/django-silk",
+    "status": "in_progress",
+    "max": 3
+  }
+}

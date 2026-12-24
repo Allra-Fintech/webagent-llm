@@ -1,0 +1,13 @@
+{
+  "instruction": "Has any workflow failed lately?",
+  "start_url": "https://github.com/sveltejs/devalue/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_run_status": {
+    "repo": "sveltejs/devalue",
+    "status": "failure",
+    "max": 3
+  }
+}

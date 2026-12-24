@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the tag of the latest release of hyperconnect/HypeUI?",
+  "start_url": "https://github.com/hyperconnect/HypeUI/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_latest_tag": {
+    "repo": "hyperconnect/HypeUI"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Are there open pull requests here?",
+  "start_url": "https://github.com/honojs/honox/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_open_list": {
+    "repo": "honojs/honox",
+    "kind": "pull",
+    "max": 3
+  }
+}

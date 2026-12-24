@@ -1,0 +1,12 @@
+{
+  "instruction": "what does the Label PRs workflow do?",
+  "start_url": "https://github.com/withastro/astro/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_workflow": {
+    "repo": "withastro/astro",
+    "file": "label.yml"
+  }
+}

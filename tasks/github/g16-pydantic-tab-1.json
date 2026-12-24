@@ -1,0 +1,13 @@
+{
+  "instruction": "what issues are open",
+  "start_url": "https://github.com/pydantic/logfire-rust/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_open_list": {
+    "repo": "pydantic/logfire-rust",
+    "kind": "issue",
+    "max": 3
+  }
+}

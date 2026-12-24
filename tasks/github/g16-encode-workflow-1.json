@@ -1,0 +1,11 @@
+{
+  "instruction": "What does the first workflow do?",
+  "start_url": "https://github.com/encode/httpx/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_workflow": {
+    "repo": "encode/httpx"
+  }
+}

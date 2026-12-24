@@ -1,0 +1,11 @@
+{
+  "instruction": "what's the latest version of encode/django-rest-framework?",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_latest_tag": {
+    "repo": "encode/django-rest-framework"
+  }
+}

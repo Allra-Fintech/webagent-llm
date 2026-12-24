@@ -1,0 +1,13 @@
+{
+  "instruction": "what's current issue?",
+  "start_url": "https://github.com/fastapi/fastapi/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_open_list": {
+    "repo": "fastapi/fastapi",
+    "kind": "issue",
+    "max": 3
+  }
+}

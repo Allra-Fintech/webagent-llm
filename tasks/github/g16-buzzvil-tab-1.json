@@ -1,0 +1,13 @@
+{
+  "instruction": "Are there open issues here?",
+  "start_url": "https://github.com/Buzzvil/RxSwift/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_open_list": {
+    "repo": "Buzzvil/RxSwift",
+    "kind": "issue",
+    "max": 3
+  }
+}

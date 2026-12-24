@@ -1,0 +1,11 @@
+{
+  "instruction": "what's the latest version of pydantic/monty?",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_latest_tag": {
+    "repo": "pydantic/monty"
+  }
+}

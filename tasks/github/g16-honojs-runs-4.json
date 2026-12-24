@@ -1,0 +1,13 @@
+{
+  "instruction": "Which runs failed recently?",
+  "start_url": "https://github.com/honojs/honox/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_run_status": {
+    "repo": "honojs/honox",
+    "status": "failure",
+    "max": 3
+  }
+}

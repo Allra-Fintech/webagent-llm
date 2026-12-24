@@ -1,0 +1,13 @@
+{
+  "instruction": "What is running in GitHub Actions now?",
+  "start_url": "https://github.com/toss/overlay-kit/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_run_status": {
+    "repo": "toss/overlay-kit",
+    "status": "in_progress",
+    "max": 3
+  }
+}

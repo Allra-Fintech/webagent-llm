@@ -1,0 +1,11 @@
+{
+  "instruction": "latest release tag of kakao/buffalo",
+  "start_url": "https://github.com/kakao/buffalo/actions/runs/41225939986",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_latest_tag": {
+    "repo": "kakao/buffalo"
+  }
+}

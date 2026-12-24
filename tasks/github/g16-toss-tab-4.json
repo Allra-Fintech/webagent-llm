@@ -1,0 +1,13 @@
+{
+  "instruction": "what's current issue?",
+  "start_url": "https://github.com/toss/frontend-fundamentals/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_open_list": {
+    "repo": "toss/frontend-fundamentals",
+    "kind": "issue",
+    "max": 3
+  }
+}

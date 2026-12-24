@@ -1,0 +1,13 @@
+{
+  "instruction": "Is anything running in Actions?",
+  "start_url": "https://github.com/biomejs/tree-sitter-gritql/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_run_status": {
+    "repo": "biomejs/tree-sitter-gritql",
+    "status": "in_progress",
+    "max": 3
+  }
+}

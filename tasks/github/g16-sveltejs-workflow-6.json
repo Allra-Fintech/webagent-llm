@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain the Release workflow.",
+  "start_url": "https://github.com/sveltejs/svelte/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_workflow": {
+    "repo": "sveltejs/svelte",
+    "file": "release.yml"
+  }
+}

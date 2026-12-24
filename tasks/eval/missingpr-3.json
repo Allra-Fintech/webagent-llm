@@ -1,0 +1,10 @@
+{
+  "purpose": "g16 missing: pull request not on the page: search the pull requests",
+  "instruction": "open the PR \"expected priority in source\"",
+  "start_url": "https://github.com/python-poetry/poetry/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/python\\-poetry/poetry/pull/11212"
+}

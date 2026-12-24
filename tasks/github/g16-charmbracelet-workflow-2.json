@@ -1,0 +1,11 @@
+{
+  "instruction": "What does the first workflow do?",
+  "start_url": "https://github.com/charmbracelet/bubbletea/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_workflow": {
+    "repo": "charmbracelet/bubbletea"
+  }
+}

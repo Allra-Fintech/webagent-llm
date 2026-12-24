@@ -1,0 +1,11 @@
+{
+  "instruction": "What does the first workflow do?",
+  "start_url": "https://github.com/fastapi/full-stack-fastapi-template/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_workflow": {
+    "repo": "fastapi/full-stack-fastapi-template"
+  }
+}

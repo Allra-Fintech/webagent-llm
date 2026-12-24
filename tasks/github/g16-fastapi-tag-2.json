@@ -1,0 +1,11 @@
+{
+  "instruction": "Which version of fastapi/typer was released last?",
+  "start_url": "https://github.com/fastapi/typer/actions/runs/51499945664",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_latest_tag": {
+    "repo": "fastapi/typer"
+  }
+}

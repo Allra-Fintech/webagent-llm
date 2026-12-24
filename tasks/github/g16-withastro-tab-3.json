@@ -1,0 +1,13 @@
+{
+  "instruction": "any open PRs?",
+  "start_url": "https://github.com/withastro/starlight/actions/runs/51420930225",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_open_list": {
+    "repo": "withastro/starlight",
+    "kind": "pull",
+    "max": 3
+  }
+}

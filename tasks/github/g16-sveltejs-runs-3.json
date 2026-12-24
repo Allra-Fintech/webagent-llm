@@ -1,0 +1,13 @@
+{
+  "instruction": "Are any workflows running right now?",
+  "start_url": "https://github.com/sveltejs/kit/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_run_status": {
+    "repo": "sveltejs/kit",
+    "status": "in_progress",
+    "max": 3
+  }
+}

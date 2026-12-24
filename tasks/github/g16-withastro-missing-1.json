@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"route middleware running twice\"",
+  "start_url": "https://github.com/withastro/starlight/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/withastro/starlight/pull/4528"
+}

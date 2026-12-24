@@ -1,0 +1,11 @@
+{
+  "instruction": "what's the latest version of banksalad/AXSnapshot?",
+  "start_url": "https://github.com/banksalad/AXSnapshot/actions/runs/31087125954",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_latest_tag": {
+    "repo": "banksalad/AXSnapshot"
+  }
+}

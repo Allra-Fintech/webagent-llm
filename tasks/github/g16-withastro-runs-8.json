@@ -1,0 +1,13 @@
+{
+  "instruction": "any failed CI runs?",
+  "start_url": "https://github.com/withastro/flue/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_run_status": {
+    "repo": "withastro/flue",
+    "status": "failure",
+    "max": 3
+  }
+}

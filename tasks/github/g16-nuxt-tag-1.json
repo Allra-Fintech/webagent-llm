@@ -1,0 +1,11 @@
+{
+  "instruction": "what's the latest version of nuxt/bridge?",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_latest_tag": {
+    "repo": "nuxt/bridge"
+  }
+}

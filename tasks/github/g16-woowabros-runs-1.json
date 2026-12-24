@@ -1,0 +1,13 @@
+{
+  "instruction": "What is running in GitHub Actions now?",
+  "start_url": "https://github.com/woowabros/critical-script/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_run_status": {
+    "repo": "woowabros/critical-script",
+    "status": "in_progress",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Are any workflows running right now?",
+  "start_url": "https://github.com/tldraw/tldraw/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_run_status": {
+    "repo": "tldraw/tldraw",
+    "status": "in_progress",
+    "max": 3
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "tell me what audit workflow does",
+  "start_url": "https://github.com/sveltejs/kit",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_workflow": {
+    "repo": "sveltejs/kit",
+    "file": "audit.yml"
+  }
+}

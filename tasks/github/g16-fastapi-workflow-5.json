@@ -1,0 +1,12 @@
+{
+  "instruction": "what does the Publish workflow do?",
+  "start_url": "https://github.com/fastapi/fastapi/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_workflow": {
+    "repo": "fastapi/fastapi",
+    "file": "publish.yml"
+  }
+}

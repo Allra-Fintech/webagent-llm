@@ -1,0 +1,11 @@
+{
+  "instruction": "what is the first workflow for?",
+  "start_url": "https://github.com/honojs/cli/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_workflow": {
+    "repo": "honojs/cli"
+  }
+}

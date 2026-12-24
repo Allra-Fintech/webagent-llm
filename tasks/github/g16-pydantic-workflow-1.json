@@ -1,0 +1,12 @@
+{
+  "instruction": "tell me what After CI workflow does",
+  "start_url": "https://github.com/pydantic/pydantic-ai/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_workflow": {
+    "repo": "pydantic/pydantic-ai",
+    "file": "after-ci.yml"
+  }
+}

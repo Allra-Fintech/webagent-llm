@@ -1,0 +1,12 @@
+{
+  "instruction": "What is the Test workflow for?",
+  "start_url": "https://github.com/jazzband/tablib",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_workflow": {
+    "repo": "jazzband/tablib",
+    "file": "test.yml"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Are any workflows running right now?",
+  "start_url": "https://github.com/kakao/buffalo/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_run_status": {
+    "repo": "kakao/buffalo",
+    "status": "in_progress",
+    "max": 3
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "instruction": "What is the tag of the latest release of psf/policies?",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_latest_tag": {
+    "repo": "psf/policies"
+  }
+}

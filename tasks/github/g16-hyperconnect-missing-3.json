@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"files not to sync\".",
+  "start_url": "https://github.com/hyperconnect/HypeUI/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_url": "https://github\\.com/hyperconnect/HypeUI/pull/3"
+}

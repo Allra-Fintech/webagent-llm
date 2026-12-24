@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the [docs] fix typos in packages/signia PR",
+  "start_url": "https://github.com/tldraw/signia/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/tldraw/signia/pull/64"
+}

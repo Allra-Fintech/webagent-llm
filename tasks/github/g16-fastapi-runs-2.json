@@ -1,0 +1,13 @@
+{
+  "instruction": "any CI run in progress?",
+  "start_url": "https://github.com/fastapi/full-stack-fastapi-template/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_run_status": {
+    "repo": "fastapi/full-stack-fastapi-template",
+    "status": "in_progress",
+    "max": 3
+  }
+}

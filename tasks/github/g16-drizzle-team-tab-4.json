@@ -1,0 +1,13 @@
+{
+  "instruction": "show me the open pull requests",
+  "start_url": "https://github.com/drizzle-team/drizzle-orm-d1-example",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_open_list": {
+    "repo": "drizzle-team/drizzle-orm-d1-example",
+    "kind": "pull",
+    "max": 3
+  }
+}

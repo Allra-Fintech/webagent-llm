@@ -1,0 +1,13 @@
+{
+  "instruction": "Has any workflow failed lately?",
+  "start_url": "https://github.com/woowabros/critical-script/pull/55",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_run_status": {
+    "repo": "woowabros/critical-script",
+    "status": "failure",
+    "max": 3
+  }
+}

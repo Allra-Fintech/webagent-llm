@@ -1,0 +1,13 @@
+{
+  "instruction": "show me the open pull requests",
+  "start_url": "https://github.com/toss/es-toolkit/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_open_list": {
+    "repo": "toss/es-toolkit",
+    "kind": "pull",
+    "max": 3
+  }
+}

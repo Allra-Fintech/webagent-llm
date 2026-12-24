@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"Report the original line\".",
+  "start_url": "https://github.com/psf/black/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_url": "https://github\\.com/psf/black/pull/5895"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the bump @types/node from 22.5.2 to 22.8.1 PR",
+  "start_url": "https://github.com/woowabros/nestjs-library-config/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_url": "https://github\\.com/woowabros/nestjs\\-library\\-config/pull/446"
+}

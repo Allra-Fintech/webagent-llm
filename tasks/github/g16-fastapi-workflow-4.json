@@ -1,0 +1,12 @@
+{
+  "instruction": "tell me what Publish workflow does",
+  "start_url": "https://github.com/fastapi/asyncer",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_workflow": {
+    "repo": "fastapi/asyncer",
+    "file": "publish.yml"
+  }
+}

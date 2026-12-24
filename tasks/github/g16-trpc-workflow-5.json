@@ -1,0 +1,12 @@
+{
+  "instruction": "What is the E2E-testing workflow for?",
+  "start_url": "https://github.com/trpc/examples-next-prisma-websockets-starter/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_workflow": {
+    "repo": "trpc/examples-next-prisma-websockets-starter",
+    "file": "main.yml"
+  }
+}

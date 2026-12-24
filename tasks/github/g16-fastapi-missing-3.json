@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"actions workflow lockfile and bump\"",
+  "start_url": "https://github.com/fastapi/full-stack-fastapi-template/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_url": "https://github\\.com/fastapi/full\\-stack\\-fastapi\\-template/pull/2530"
+}

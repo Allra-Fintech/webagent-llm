@@ -1,0 +1,13 @@
+{
+  "instruction": "what PRs does this repo have now?",
+  "start_url": "https://github.com/biomejs/gritql-stdlib/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_open_list": {
+    "repo": "biomejs/gritql-stdlib",
+    "kind": "pull",
+    "max": 3
+  }
+}

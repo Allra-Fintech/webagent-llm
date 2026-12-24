@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the read vision support from LiteLLM model info PR",
+  "start_url": "https://github.com/charmbracelet/crush/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/charmbracelet/crush/pull/4848"
+}

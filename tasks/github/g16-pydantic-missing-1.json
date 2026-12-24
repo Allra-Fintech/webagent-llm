@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the Call plain methods without repacking PR",
+  "start_url": "https://github.com/pydantic/monty/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_url": "https://github\\.com/pydantic/monty/pull/1717"
+}

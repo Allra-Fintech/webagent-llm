@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about Bump tensorflow from 1.13.1 to 2.9.3 in /requirements.",
+  "start_url": "https://github.com/hyperconnect/TC-ResNet/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_url": "https://github\\.com/hyperconnect/TC\\-ResNet/pull/31"
+}

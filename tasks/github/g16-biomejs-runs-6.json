@@ -1,0 +1,13 @@
+{
+  "instruction": "any failed CI runs?",
+  "start_url": "https://github.com/biomejs/biome-zed/actions/runs/51243906211",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_run_status": {
+    "repo": "biomejs/biome-zed",
+    "status": "failure",
+    "max": 3
+  }
+}

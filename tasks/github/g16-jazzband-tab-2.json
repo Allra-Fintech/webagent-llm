@@ -1,0 +1,13 @@
+{
+  "instruction": "any open PRs?",
+  "start_url": "https://github.com/jazzband/django-admin2/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_open_list": {
+    "repo": "jazzband/django-admin2",
+    "kind": "pull",
+    "max": 3
+  }
+}

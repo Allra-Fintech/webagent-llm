@@ -1,0 +1,12 @@
+{
+  "purpose": "g16 tag: latest release tag, from the releases",
+  "instruction": "latest release tag of excalidraw/excalidraw",
+  "start_url": "https://github.com/excalidraw/excalidraw/actions/runs/51458716432",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_latest_tag": {
+    "repo": "excalidraw/excalidraw"
+  }
+}

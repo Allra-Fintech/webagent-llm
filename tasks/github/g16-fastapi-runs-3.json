@@ -1,0 +1,13 @@
+{
+  "instruction": "Has any workflow failed lately?",
+  "start_url": "https://github.com/fastapi/fastapi/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_run_status": {
+    "repo": "fastapi/fastapi",
+    "status": "failure",
+    "max": 3
+  }
+}

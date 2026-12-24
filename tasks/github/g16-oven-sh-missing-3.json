@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the undb to oss-apps suite PR",
+  "start_url": "https://github.com/oven-sh/bun-ecosystem-ci/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_url": "https://github\\.com/oven\\-sh/bun\\-ecosystem\\-ci/pull/11"
+}

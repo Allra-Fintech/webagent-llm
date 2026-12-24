@@ -1,0 +1,13 @@
+{
+  "instruction": "show me the failed actions",
+  "start_url": "https://github.com/psf/black-pre-commit-mirror/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_run_status": {
+    "repo": "psf/black-pre-commit-mirror",
+    "status": "failure",
+    "max": 3
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "What is the Publish workflow for?",
+  "start_url": "https://github.com/woowabros/critical-script/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_workflow": {
+    "repo": "woowabros/critical-script",
+    "file": "publish.yml"
+  }
+}

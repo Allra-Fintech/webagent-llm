@@ -1,0 +1,13 @@
+{
+  "instruction": "Are any workflows running right now?",
+  "start_url": "https://github.com/biomejs/gritql-stdlib/pull/241",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_run_status": {
+    "repo": "biomejs/gritql-stdlib",
+    "status": "in_progress",
+    "max": 3
+  }
+}

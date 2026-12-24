@@ -1,0 +1,13 @@
+{
+  "instruction": "Are there open issues here?",
+  "start_url": "https://github.com/kakao/buffalo/commits/dev/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_open_list": {
+    "repo": "kakao/buffalo",
+    "kind": "issue",
+    "max": 3
+  }
+}

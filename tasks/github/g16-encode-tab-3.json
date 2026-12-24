@@ -1,0 +1,13 @@
+{
+  "instruction": "what are the current PRs",
+  "start_url": "https://github.com/encode/httpx/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_open_list": {
+    "repo": "encode/httpx",
+    "kind": "pull",
+    "max": 3
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "instruction": "what's the latest version of woowabros/nestjs-library-config?",
+  "start_url": "https://github.com/woowabros/nestjs-library-config",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_latest_tag": {
+    "repo": "woowabros/nestjs-library-config"
+  }
+}

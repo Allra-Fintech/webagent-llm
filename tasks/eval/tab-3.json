@@ -1,0 +1,14 @@
+{
+  "purpose": "g16 tab: open issues or pull requests, asked on another page",
+  "instruction": "What are the current issues?",
+  "start_url": "https://github.com/python-poetry/poetry/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_open_list": {
+    "repo": "python-poetry/poetry",
+    "kind": "issue",
+    "max": 3
+  }
+}

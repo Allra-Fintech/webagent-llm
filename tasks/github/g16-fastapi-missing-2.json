@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"Qa UI tests\".",
+  "start_url": "https://github.com/fastapi/full-stack-fastapi-template/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_url": "https://github\\.com/fastapi/full\\-stack\\-fastapi\\-template/pull/2548"
+}

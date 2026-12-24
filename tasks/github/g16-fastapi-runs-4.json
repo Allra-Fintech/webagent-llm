@@ -1,0 +1,13 @@
+{
+  "instruction": "any CI run in progress?",
+  "start_url": "https://github.com/fastapi/typer/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_run_status": {
+    "repo": "fastapi/typer",
+    "status": "in_progress",
+    "max": 3
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"➕ refactor(REAME.md): add starter template, and projects\".",
+  "start_url": "https://github.com/nuxt/awesome/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/nuxt/awesome/pull/546"
+}

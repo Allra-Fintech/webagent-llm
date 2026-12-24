@@ -1,0 +1,13 @@
+{
+  "instruction": "is there any action running now?",
+  "start_url": "https://github.com/mui/mui-x/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_run_status": {
+    "repo": "mui/mui-x",
+    "status": "in_progress",
+    "max": 3
+  }
+}

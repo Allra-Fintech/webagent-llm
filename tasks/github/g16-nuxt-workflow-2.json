@@ -1,0 +1,12 @@
+{
+  "instruction": "what does the notify resolved issues workflow do?",
+  "start_url": "https://github.com/nuxt/nuxt/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_workflow": {
+    "repo": "nuxt/nuxt",
+    "file": "notify-resolved-issues.yml"
+  }
+}

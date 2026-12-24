@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"delete sequence expressions\"",
+  "start_url": "https://github.com/biomejs/biome/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/biomejs/biome/pull/13764"
+}

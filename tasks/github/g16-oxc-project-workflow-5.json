@@ -1,0 +1,12 @@
+{
+  "instruction": "tell me what autofix.ci workflow does",
+  "start_url": "https://github.com/oxc-project/tsrs/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_workflow": {
+    "repo": "oxc-project/tsrs",
+    "file": "autofix.yml"
+  }
+}

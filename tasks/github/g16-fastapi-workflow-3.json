@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain the Publish workflow.",
+  "start_url": "https://github.com/fastapi/typer/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_workflow": {
+    "repo": "fastapi/typer",
+    "file": "publish.yml"
+  }
+}
