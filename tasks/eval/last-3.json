@@ -7,8 +7,8 @@
   ],
   "group": "eval",
   "expected_answer": [
-    "0103a2b",
-    "test(bundled-dev): hold the whole connection of a late page",
-    "https://github.com/vitejs/vite/pull/24560/commits/0103a2b7ad4ff73e170ee3c24351ad5aea644c3a"
+    "f0ea978",
+    "chore: use fixture",
+    "https://github.com/vitejs/vite/pull/24560/commits/f0ea978a502a77fa41be56dabba78307e8d41c11"
   ]
 }

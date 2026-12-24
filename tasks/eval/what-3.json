@@ -7,7 +7,7 @@
   ],
   "group": "eval",
   "expected_answer": [
-    "`poetry build` with build script produces generic platform wheels which are unable to be uploaded to PyPI (regression in `poetry-core@2.5.0`)",
+    "poetry build with build script produces generic platform wheels which are unable to be uploaded to PyPI (regression in poetry-core@2.5.0)",
     "https://github.com/python-poetry/poetry/issues/11265"
   ]
 }

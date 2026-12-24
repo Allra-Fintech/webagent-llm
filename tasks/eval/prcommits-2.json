@@ -7,8 +7,9 @@
   ],
   "group": "eval",
   "expected_answer": [
-    "2 commits",
+    "3 commits",
     "https://github.com/vitejs/vite/pull/24573/commits/4ec6fedd18af97a15dda48b1ee93093761bb257e",
-    "https://github.com/vitejs/vite/pull/24573/commits/c2cf56381c40a97710523f6f30090d158b815e02"
+    "https://github.com/vitejs/vite/pull/24573/commits/c2cf56381c40a97710523f6f30090d158b815e02",
+    "https://github.com/vitejs/vite/pull/24573/commits/68aa12e4d975b6f8ad604cd7614e4dfacfc6e66a"
   ]
 }
