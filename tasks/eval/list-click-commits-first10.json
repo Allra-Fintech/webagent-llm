@@ -9,6 +9,16 @@
   "record_type": "commit",
   "expected": [
     {
+      "url": "https://github.com/pallets/click/commit/433aba86a63681012bf7173a8881d3aca0ecc9e8",
+      "sha": "433aba86a63681012bf7173a8881d3aca0ecc9e8",
+      "title": "Uncap `flit_core` version requirement (#3936)"
+    },
+    {
+      "url": "https://github.com/pallets/click/commit/f3028a5341d6c0a3d555498756f7f2cad88759f1",
+      "sha": "f3028a5341d6c0a3d555498756f7f2cad88759f1",
+      "title": "Raise `flit_core` upper bound to `<5`"
+    },
+    {
       "url": "https://github.com/pallets/click/commit/656c391b60c93f2cb052967f7e9c66a8d678900d",
       "sha": "656c391b60c93f2cb052967f7e9c66a8d678900d",
       "title": "Remove deprecations 9.0 (#3929)"
@@ -47,17 +57,7 @@
       "url": "https://github.com/pallets/click/commit/0ba0f958969076b1c7bff3dc7a3bbb27007d3762",
       "sha": "0ba0f958969076b1c7bff3dc7a3bbb27007d3762",
       "title": "Factor into _scan_tokens."
-    },
-    {
-      "url": "https://github.com/pallets/click/commit/4e32cda76eaf0026f58cf70d060a255ebd486e0a",
-      "sha": "4e32cda76eaf0026f58cf70d060a255ebd486e0a",
-      "title": "Use dataclass for tables."
-    },
-    {
-      "url": "https://github.com/pallets/click/commit/0fde8db332b13ea7e9218d895b70ea16ce301930",
-      "sha": "0fde8db332b13ea7e9218d895b70ea16ce301930",
-      "title": "Factor out assign_args."
     }
   ],
-  "note": "from the commit history page on 2026-12-10 (the page order differs from the API's); volatile: regenerate when pallets/click gets new commits"
+  "note": "two commits of 2026-12-24 (API) ahead of the 2026-12-10 page order; volatile: regenerate when pallets/click gets new commits"
 }

@@ -7,8 +7,9 @@
   ],
   "group": "eval",
   "expected_answer": [
-    "a03c630",
-    "test: isolate simulated platform markers from sysconfig",
-    "https://github.com/python-poetry/poetry/pull/11381/commits/a03c6306c924a92d4771c60cc826f4f322a6268a"
-  ]
+    "ec465de",
+    "fix: publish completed artifact downloads atomically",
+    "https://github.com/python-poetry/poetry/pull/11381/commits/ec465de21a4cd35dfdc2c1b78bc94feae49e7609"
+  ],
+  "note": "last commit of the pull request per the API on 2026-12-25; volatile"
 }

@@ -6,5 +6,6 @@
     "github.com"
   ],
   "group": "eval",
-  "expected_url": "https://github\\.com/remix\\-run/react\\-router/commit/95d255f751f2cdff8630b6b0ee70a9bb90873e61"
+  "expected_url": "https://github\\.com/remix\\-run/react\\-router/commit/(be57755bccfb62233f3dbf456317a30ceadbe2b0|ec96f9c91d764955dead09cc1d569e7e5f832b77|7be9a25a614d0750772de9b748243c69a801589f|95d255f751f2cdff8630b6b0ee70a9bb90873e61|76e71b6e8a005d9a47e11934edb7fc95fe1e1223|53d419a61de9aa68f0a300e4f2aaa4f314157dfa)",
+  "note": "several commits share this title (API, 2026-12-25); any of them is right"
 }

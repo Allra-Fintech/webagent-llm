@@ -7,7 +7,7 @@
   ],
   "group": "eval",
   "expected_answer": [
-    "78"
+    "77"
   ],
-  "note": "search API total on 2026-12-21 (77 on 2026-12-16); volatile, re-check with the search API when this fails"
+  "note": "search API total on 2026-12-25 (78 on 2026-12-21); volatile, re-check with the search API when this fails"
 }

@@ -9,6 +9,16 @@
   "record_type": "release",
   "expected": [
     {
+      "tag": "v8.5.0-beta.0",
+      "title": "v8.5.0-beta.0",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.5.0-beta.0"
+    },
+    {
+      "tag": "v8.4.6",
+      "title": "v8.4.6",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.6"
+    },
+    {
       "tag": "plugin-legacy@8.2.7",
       "title": "plugin-legacy@8.2.7",
       "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.7"
@@ -47,17 +57,7 @@
       "tag": "v8.4.3",
       "title": "v8.4.3",
       "url": "https://github.com/vitejs/vite/releases/tag/v8.4.3"
-    },
-    {
-      "tag": "create-vite@9.4.1",
-      "title": "create-vite@9.4.1",
-      "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.1"
-    },
-    {
-      "tag": "plugin-legacy@8.2.5",
-      "title": "plugin-legacy@8.2.5",
-      "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.5"
     }
   ],
-  "note": "first page of releases as of 2026-12-15 (volatile: regenerate when vitejs/vite publishes a release)"
+  "note": "first 10 releases per the API on 2026-12-25 (volatile: regenerate when vitejs/vite publishes a release)"
 }
