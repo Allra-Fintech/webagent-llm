@@ -1,0 +1,21 @@
+{
+  "purpose": "archived filter of an organization's repository list",
+  "instruction": "check Archived repositories",
+  "start_url": "https://github.com/orgs/excalidraw/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected": [
+    {
+      "description": "An Electron wrapper for Excalidraw (Deprecated)",
+      "name": "excalidraw-desktop",
+      "url": "https://github.com/excalidraw/excalidraw-desktop"
+    },
+    {
+      "description": "Deprecated: Embeddable Excalidraw component",
+      "name": "excalidraw-embed",
+      "url": "https://github.com/excalidraw/excalidraw-embed"
+    }
+  ]
+}

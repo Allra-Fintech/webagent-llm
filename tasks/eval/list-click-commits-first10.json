@@ -9,54 +9,54 @@
   "record_type": "commit",
   "expected": [
     {
-      "url": "https://github.com/pallets/click/commit/433aba86a63681012bf7173a8881d3aca0ecc9e8",
-      "sha": "433aba86a63681012bf7173a8881d3aca0ecc9e8",
-      "title": "Uncap `flit_core` version requirement (#3936)"
+      "url": "https://github.com/pallets/click/commit/fb0a8e1a6283e5267478120a6cc0a01909fff3b0",
+      "sha": "fb0a8e1a6283e5267478120a6cc0a01909fff3b0",
+      "title": "Organize tests 1 (#3942)"
     },
     {
-      "url": "https://github.com/pallets/click/commit/f3028a5341d6c0a3d555498756f7f2cad88759f1",
-      "sha": "f3028a5341d6c0a3d555498756f7f2cad88759f1",
-      "title": "Raise `flit_core` upper bound to `<5`"
+      "url": "https://github.com/pallets/click/commit/ae6876bb21e849fbe5e49e22ef138178be34ee5c",
+      "sha": "ae6876bb21e849fbe5e49e22ef138178be34ee5c",
+      "title": "Fix typos in organization."
     },
     {
-      "url": "https://github.com/pallets/click/commit/656c391b60c93f2cb052967f7e9c66a8d678900d",
-      "sha": "656c391b60c93f2cb052967f7e9c66a8d678900d",
-      "title": "Remove deprecations 9.0 (#3929)"
+      "url": "https://github.com/pallets/click/commit/332e105a006a10dfc38d378d939656b62f6e6da4",
+      "sha": "332e105a006a10dfc38d378d939656b62f6e6da4",
+      "title": "Move test organization to the top."
     },
     {
-      "url": "https://github.com/pallets/click/commit/e283178caea06b0cd36c3b57a6f5387c07d43ad3",
-      "sha": "e283178caea06b0cd36c3b57a6f5387c07d43ad3",
-      "title": "Add pr to changelog."
+      "url": "https://github.com/pallets/click/commit/330a86c56b6180578ddae346da82b2c667636d52",
+      "sha": "330a86c56b6180578ddae346da82b2c667636d52",
+      "title": "Move some test out of unit that use a runner."
     },
     {
-      "url": "https://github.com/pallets/click/commit/b55b5e23b195bd63c63610333f8fe16fa5b71791",
-      "sha": "b55b5e23b195bd63c63610333f8fe16fa5b71791",
-      "title": "Remove more deprecated functionality"
+      "url": "https://github.com/pallets/click/commit/68e40edd812db674fb13f08569e51ffb715b8c5a",
+      "sha": "68e40edd812db674fb13f08569e51ffb715b8c5a",
+      "title": "Remove runner argument from tests that don't use it."
     },
     {
-      "url": "https://github.com/pallets/click/commit/4b302e62fd7b8bb3904209876d4ad3938172c87e",
-      "sha": "4b302e62fd7b8bb3904209876d4ad3938172c87e",
-      "title": "Remove BaseCommand, MultiCommand, get_binary_stream, get_text_stream."
+      "url": "https://github.com/pallets/click/commit/e87c8f0b024f93327600293f1c157232a782efa1",
+      "sha": "e87c8f0b024f93327600293f1c157232a782efa1",
+      "title": "Split a large chunk of tests into unit tests following the organization."
     },
     {
-      "url": "https://github.com/pallets/click/commit/4f776f287abe8ccccad8085ecfd8e1dbf33466f0",
-      "sha": "4f776f287abe8ccccad8085ecfd8e1dbf33466f0",
-      "title": "Parser rewrite 2 (#3924)"
+      "url": "https://github.com/pallets/click/commit/c896dfdb724edf6b361b89150ba123b1b03d0b3e",
+      "sha": "c896dfdb724edf6b361b89150ba123b1b03d0b3e",
+      "title": "Split out more tests into unit tests and other."
     },
     {
-      "url": "https://github.com/pallets/click/commit/7a81527cb44fad28614e214b9c1089a6b0757659",
-      "sha": "7a81527cb44fad28614e214b9c1089a6b0757659",
-      "title": "Apply patches, add tests, fix typos to get branch to mergeable state"
+      "url": "https://github.com/pallets/click/commit/5c84318a074b4eb2bc0182c376ae817eef84a0a3",
+      "sha": "5c84318a074b4eb2bc0182c376ae817eef84a0a3",
+      "title": "Fix inconsistencies in unit test organization."
     },
     {
-      "url": "https://github.com/pallets/click/commit/1ef22c0d2d94b7d52c0d17a80f09ee2e0a85e8f4",
-      "sha": "1ef22c0d2d94b7d52c0d17a80f09ee2e0a85e8f4",
-      "title": "Move methods to invocation order."
+      "url": "https://github.com/pallets/click/commit/48f045aa6841e7778733382b0dd32ec4331e10e5",
+      "sha": "48f045aa6841e7778733382b0dd32ec4331e10e5",
+      "title": "Move _compat and split_arg_string into unit module."
     },
     {
-      "url": "https://github.com/pallets/click/commit/0ba0f958969076b1c7bff3dc7a3bbb27007d3762",
-      "sha": "0ba0f958969076b1c7bff3dc7a3bbb27007d3762",
-      "title": "Factor into _scan_tokens."
+      "url": "https://github.com/pallets/click/commit/176827e98bb59a2ceb193c606ebbf758fbc7f699",
+      "sha": "176827e98bb59a2ceb193c606ebbf758fbc7f699",
+      "title": "Move unit tests into unit folder. Document organization and naming convention."
     }
   ],
   "note": "two commits of 2026-12-24 (API) ahead of the 2026-12-10 page order; volatile: regenerate when pallets/click gets new commits"

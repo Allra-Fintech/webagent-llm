@@ -1,0 +1,61 @@
+{
+  "purpose": "archived filter of an organization's repository list",
+  "instruction": "List the archived repositories of remix-run.",
+  "start_url": "https://github.com/remix-run",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected": [
+    {
+      "description": "Starter project for using Remix with Express",
+      "name": "starter-express",
+      "url": "https://github.com/remix-run/starter-express"
+    },
+    {
+      "description": "Remix Starter for Architect (AWS CloudFormation with arc.codes)",
+      "name": "starter-architect",
+      "url": "https://github.com/remix-run/starter-architect"
+    },
+    {
+      "description": "Remix Starter for Vercel",
+      "name": "starter-vercel",
+      "url": "https://github.com/remix-run/starter-vercel"
+    },
+    {
+      "description": "Remix URL shortener",
+      "name": "rmx.as",
+      "url": "https://github.com/remix-run/rmx.as"
+    },
+    {
+      "description": null,
+      "name": "remix-jokes",
+      "url": "https://github.com/remix-run/remix-jokes"
+    },
+    {
+      "description": "The Remix Stack for deploying to Fly with PostgreSQL, authentication, testing, linting, formatting, etc.",
+      "name": "blues-stack",
+      "url": "https://github.com/remix-run/blues-stack"
+    },
+    {
+      "description": "The Remix Stack for deploying to AWS with DynamoDB, authentication, testing, linting, formatting, etc.",
+      "name": "grunge-stack",
+      "url": "https://github.com/remix-run/grunge-stack"
+    },
+    {
+      "description": "The Remix Stack for deploying to Fly with SQLite, authentication, testing, linting, formatting, etc.",
+      "name": "indie-stack",
+      "url": "https://github.com/remix-run/indie-stack"
+    },
+    {
+      "description": "Agent Skills for working with React Router",
+      "name": "agent-skills",
+      "url": "https://github.com/remix-run/agent-skills"
+    },
+    {
+      "description": "Remix 3 Guides",
+      "name": "remix-guides-docs",
+      "url": "https://github.com/remix-run/remix-guides-docs"
+    }
+  ]
+}

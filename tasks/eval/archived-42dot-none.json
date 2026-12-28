@@ -1,0 +1,10 @@
+{
+  "purpose": "archived filter of an organization's repository list",
+  "instruction": "list the archived repositories",
+  "start_url": "https://github.com/orgs/42dot/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected": []
+}

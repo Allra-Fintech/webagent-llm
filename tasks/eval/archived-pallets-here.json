@@ -1,0 +1,36 @@
+{
+  "purpose": "archived filter of an organization's repository list",
+  "instruction": "Which repositories here are archived? Extract them.",
+  "start_url": "https://github.com/orgs/pallets/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected": [
+    {
+      "description": "Sphinx themes for Pallets projects",
+      "name": "flask-sphinx-themes",
+      "url": "https://github.com/pallets/flask-sphinx-themes"
+    },
+    {
+      "description": "The Flask website, built with Flask!",
+      "name": "flask-website",
+      "url": "https://github.com/pallets/flask-website"
+    },
+    {
+      "description": "A tool to build the Flask documentation in different versions.",
+      "name": "flask-docs",
+      "url": "https://github.com/pallets/flask-docs"
+    },
+    {
+      "description": "A script for migrating extension import syntax.",
+      "name": "flask-ext-migrate",
+      "url": "https://github.com/pallets/flask-ext-migrate"
+    },
+    {
+      "description": "Archive of the Pallets website from 2016-2024",
+      "name": "website-2016",
+      "url": "https://github.com/pallets/website-2016"
+    }
+  ]
+}

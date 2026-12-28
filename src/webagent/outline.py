@@ -12,7 +12,7 @@ from functools import lru_cache
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
-VERSION = 9  # bump whenever rendering changes what the model sees
+VERSION = 10  # bump whenever rendering changes what the model sees
 INTERACTIVE = {"link", "button", "textbox", "searchbox", "combobox", "checkbox", "radio",
                "switch", "tab", "menuitem", "option", "spinbutton", "slider"}
 FILLABLE = {"textbox", "searchbox", "combobox", "spinbutton"}
@@ -270,24 +270,38 @@ def _contains(node, target):
     return node is target or any(_contains(child, target) for child in node["children"])
 
 
+def _outer_menus(node, scope, hidden):
+    """Outermost named ``navigation`` landmarks outside ``scope`` and the page footer, in page order."""
+    if node is scope or node["role"] == "contentinfo":
+        return []
+    if node["role"] == "navigation" and node["name"]:
+        return [] if node["name"] in hidden else [node]
+    return [menu for child in node["children"] for menu in _outer_menus(child, scope, hidden)]
+
+
 def pinned_lines(snapshot, url, rules):
-    """Landmarks outside the ``main`` scope that every window shows on top (``pinned``: [role, name] pairs),
-    e.g. GitHub's repository tabs (Code, Issues, Pull requests, Actions…): they sit in the page header, so
-    the model never saw an Actions tab and answered "Actions status" from /settings."""
-    if not rules.get("pinned"):
+    """Landmarks outside the ``main`` scope that every window shows on top.
+
+    On a site with ``hidden_menus`` that is every navigation menu except the ones named there. Listing the
+    menus to show instead kept missing some: GitHub's repository tabs (the model answered "Actions status"
+    from /settings), then the filters of an organization's repository list (it made up ``?type=archived``).
+    ``pinned`` adds landmarks of other roles as [role, name] pairs."""
+    if "hidden_menus" not in rules and not rules.get("pinned"):
         return []
     tree = parse(snapshot["aria"] if isinstance(snapshot, dict) else snapshot)
     scope = rules.get("scope") and _find(tree, rules["scope"])
-    out = []
-    for role, name in rules["pinned"]:
+    nodes = _outer_menus(tree, scope, rules["hidden_menus"]) if scope and "hidden_menus" in rules else []
+    for role, name in rules.get("pinned", []):
         node = _find_named(tree, role, name)
-        if not node or (scope and _contains(scope, node)):
-            continue
+        if node and not (scope and _contains(scope, node)):
+            nodes.append(node)
+    out = []
+    for node in nodes:
         entries = []
         _lines(node, rules, url, entries, in_nav=True)  # a pinned list is a menu, not numbered records
         lines = [line for _, line in _merge(entries)]
         if lines:
-            out += [f"# {name} {role}"] + lines
+            out += [f"# {node['name']} {node['role']}"] + lines
     return out
 
 

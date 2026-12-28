@@ -310,6 +310,32 @@ class PinnedTests(unittest.TestCase):
                                 '[e21] link "o/r2" https://github.com/o/r2', '[e31] link "o/r3" https://github.com/o/r3',
                                 "# Dashboard"])
 
+    def test_repository_list_filters_are_pinned(self):
+        aria = """- navigation "Repository views" [ref=e1]:
+  - link "Archived" [ref=e2]:
+    - /url: "?q=archived:true"
+- main [ref=e3]:
+  - heading "Repositories list" [ref=e4]"""
+        text = render({"url": "https://github.com/orgs/o/repositories", "aria": aria})["text"].splitlines()
+        self.assertEqual(text, ["# Repository views navigation",
+                                '[e2] link "Archived" https://github.com/orgs/o/repositories?q=archived:true',
+                                "# Repositories list"])
+
+    def test_every_menu_but_the_hidden_ones(self):
+        aria = "".join(f"""- navigation "{name}" [ref=e{n}]:
+  - link "{name} link" [ref=e{n}1]:
+    - /url: /{n}
+""" for n, name in enumerate(["Global", "Breadcrumbs", "Organization", "Something new"], 1)) + """- main [ref=e8]:
+  - heading "People" [ref=e9]
+- contentinfo [ref=e10]:
+  - navigation "Company" [ref=e11]:
+    - link "About" [ref=e12]:
+      - /url: /about"""
+        text = render({"url": "https://github.com/orgs/o/people", "aria": aria})["text"].splitlines()
+        self.assertEqual(text, ["# Organization navigation", '[e31] link "Organization link" https://github.com/3',
+                                "# Something new navigation",
+                                '[e41] link "Something new link" https://github.com/4', "# People"])
+
     def test_not_pinned_twice_or_off_site(self):
         inside = self.ARIA.replace("- banner [ref=e1]:\n  - navigation", "- main [ref=e1]:\n  - navigation")
         self.assertEqual(render({"url": "https://github.com/o/r", "aria": inside})["text"].count('"Actions"'), 1)

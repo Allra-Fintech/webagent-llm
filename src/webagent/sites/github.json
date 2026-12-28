@@ -12,16 +12,13 @@
   ],
   "pinned": [
     [
-      "navigation",
-      "Repository"
-    ],
-    [
-      "navigation",
-      "Site navigation"
-    ],
-    [
       "list",
       "Top repositories"
     ]
+  ],
+  "hidden_menus": [
+    "Global",
+    "Breadcrumbs",
+    "Footer"
   ]
 }

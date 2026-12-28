@@ -1,0 +1,16 @@
+{
+  "purpose": "archived filter of an organization's repository list",
+  "instruction": "list the archived repos of the python-poetry org",
+  "start_url": "https://github.com/python-poetry/poetry",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected": [
+    {
+      "description": "A semantic versioning library for Python",
+      "name": "semver",
+      "url": "https://github.com/python-poetry/semver"
+    }
+  ]
+}
