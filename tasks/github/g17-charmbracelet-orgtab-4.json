@@ -1,0 +1,9 @@
+{
+  "instruction": "open the org's main page",
+  "start_url": "https://github.com/orgs/charmbracelet/packages",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/charmbracelet/?(\\?.*)?"
+}

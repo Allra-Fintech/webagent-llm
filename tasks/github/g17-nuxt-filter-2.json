@@ -1,0 +1,15 @@
+{
+  "instruction": "List the forked repositories of nuxt.",
+  "start_url": "https://github.com/nuxt/ui/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected": [
+    {
+      "name": "ecosystem-ci",
+      "url": "https://github.com/nuxt/ecosystem-ci",
+      "description": "Nuxt Ecosystem CI"
+    }
+  ]
+}

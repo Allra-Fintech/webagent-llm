@@ -1,0 +1,12 @@
+{
+  "instruction": "what does the last commit do",
+  "start_url": "https://github.com/fastapi/typer/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_commit": {
+    "repo": "fastapi/typer",
+    "sha": "371946b2e2de36f765b4ba0d55191ede39b95be0"
+  }
+}

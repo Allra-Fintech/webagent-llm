@@ -1,0 +1,9 @@
+{
+  "instruction": "Extract every template repository of the drizzle-team organization.",
+  "start_url": "https://github.com/drizzle-team/brocli",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected": []
+}

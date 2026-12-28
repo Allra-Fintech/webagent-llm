@@ -1,0 +1,15 @@
+{
+  "instruction": "List the archived repositories of psf.",
+  "start_url": "https://github.com/psf/black/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected": [
+    {
+      "name": "community-code-of-conduct",
+      "url": "https://github.com/psf/community-code-of-conduct",
+      "description": "The Python Software Foundation Community Code of Conduct"
+    }
+  ]
+}

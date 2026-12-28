@@ -1,0 +1,12 @@
+{
+  "instruction": "what changed in the last commit?",
+  "start_url": "https://github.com/mui/material-ui/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_commit": {
+    "repo": "mui/material-ui",
+    "sha": "7643d5baceb9cc25daa964a55ac8ffdf1d48ade0"
+  }
+}

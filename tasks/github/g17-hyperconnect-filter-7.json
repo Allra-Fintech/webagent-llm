@@ -1,0 +1,9 @@
+{
+  "instruction": "show me hyperconnect's template repositories",
+  "start_url": "https://github.com/hyperconnect/LADE",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected": []
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the logfire repository and open its releases.",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/pydantic/logfire/releases/?"
+}

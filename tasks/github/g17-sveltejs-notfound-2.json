@@ -1,0 +1,9 @@
+{
+  "instruction": "open issue 84693266 in sveltejs/svelte",
+  "start_url": "https://github.com/sveltejs/svelte",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_not_found": true
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the releases of make-real-starter",
+  "start_url": "https://github.com/orgs/trpc/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_url": "https://github\\.com/tldraw/make\\-real\\-starter/releases/?"
+}

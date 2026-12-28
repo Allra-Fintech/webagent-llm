@@ -1,0 +1,9 @@
+{
+  "instruction": "who are the members here?",
+  "start_url": "https://github.com/orgs/trpc/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_url": "https://github\\.com/orgs/trpc/people/?(\\?.*)?"
+}

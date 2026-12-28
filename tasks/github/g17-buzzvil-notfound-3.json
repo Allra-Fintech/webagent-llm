@@ -1,0 +1,9 @@
+{
+  "instruction": "open the v97.3.0 release of Buzzvil/recovergoroutine",
+  "start_url": "https://github.com/Buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_not_found": true
+}

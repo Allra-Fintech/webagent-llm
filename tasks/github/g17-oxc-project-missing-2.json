@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the false positives on renamed bindings issue",
+  "start_url": "https://github.com/oxc-project/tsgolint/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/oxc\\-project/tsgolint/issues/1583"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the releases of oxc-resolver",
+  "start_url": "https://github.com/orgs/psf/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_url": "https://github\\.com/oxc\\-project/oxc\\-resolver/releases/?"
+}

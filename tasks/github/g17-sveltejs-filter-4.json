@@ -1,0 +1,175 @@
+{
+  "instruction": "which repos here are archived?",
+  "start_url": "https://github.com/orgs/sveltejs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected": [
+    {
+      "name": "v2.svelte.dev",
+      "url": "https://github.com/sveltejs/v2.svelte.dev",
+      "description": "The Svelte v2 website"
+    },
+    {
+      "name": "svelte-cli",
+      "url": "https://github.com/sveltejs/svelte-cli",
+      "description": "Command line interface for Svelte"
+    },
+    {
+      "name": "integrations",
+      "url": "https://github.com/sveltejs/integrations",
+      "description": "Ways to incorporate Svelte into your stack"
+    },
+    {
+      "name": "svelte-custom-elements",
+      "url": "https://github.com/sveltejs/svelte-custom-elements",
+      "description": "Turn Svelte components into web components"
+    },
+    {
+      "name": "svelte-hackernews",
+      "url": "https://github.com/sveltejs/svelte-hackernews",
+      "description": "WIP Hacker News clone written in Svelte"
+    },
+    {
+      "name": "isomorphic-ui-benchmarks",
+      "url": "https://github.com/sveltejs/isomorphic-ui-benchmarks",
+      "description": "Client/server benchmarks for various UI libraries"
+    },
+    {
+      "name": "svelte-bench",
+      "url": "https://github.com/sveltejs/svelte-bench",
+      "description": "Benchmarks for Svelte"
+    },
+    {
+      "name": "svelte-transitions-fade",
+      "url": "https://github.com/sveltejs/svelte-transitions-fade",
+      "description": "Fade transition plugin for Svelte"
+    },
+    {
+      "name": "svelte-transitions",
+      "url": "https://github.com/sveltejs/svelte-transitions",
+      "description": "Officially supported transition plugins for Svelte"
+    },
+    {
+      "name": "svelte-transitions-fly",
+      "url": "https://github.com/sveltejs/svelte-transitions-fly",
+      "description": "Fly transition plugin for Svelte"
+    },
+    {
+      "name": "svelte-transitions-slide",
+      "url": "https://github.com/sveltejs/svelte-transitions-slide",
+      "description": "Slide transition plugin for Svelte"
+    },
+    {
+      "name": "svelte-extras",
+      "url": "https://github.com/sveltejs/svelte-extras",
+      "description": "Extra methods for Svelte components"
+    },
+    {
+      "name": "js-framework-benchmark",
+      "url": "https://github.com/sveltejs/js-framework-benchmark",
+      "description": "A comparison of the perfomance of a few popular javascript frameworks"
+    },
+    {
+      "name": "hacker-news-pwas",
+      "url": "https://github.com/sveltejs/hacker-news-pwas",
+      "description": "HNPWA - Hacker News readers as Progressive Web Apps 📱"
+    },
+    {
+      "name": "template",
+      "url": "https://github.com/sveltejs/template",
+      "description": "Template for building basic applications with Svelte"
+    },
+    {
+      "name": "template-store",
+      "url": "https://github.com/sveltejs/template-store",
+      "description": "Demonstrating the use of svelte/store"
+    },
+    {
+      "name": "sapper",
+      "url": "https://github.com/sveltejs/sapper",
+      "description": "The next small thing in web development, powered by Svelte"
+    },
+    {
+      "name": "hn.svelte.technology",
+      "url": "https://github.com/sveltejs/hn.svelte.technology",
+      "description": "Hacker News, built with Sapper"
+    },
+    {
+      "name": "sapper-template",
+      "url": "https://github.com/sveltejs/sapper-template",
+      "description": "Starter template for Sapper apps"
+    },
+    {
+      "name": "sapper-legacy.svelte.dev",
+      "url": "https://github.com/sveltejs/sapper-legacy.svelte.dev",
+      "description": "Old docs site for Sapper"
+    },
+    {
+      "name": "sveltegram",
+      "url": "https://github.com/sveltejs/sveltegram",
+      "description": "Sapper/Svelte remix of nextgram"
+    },
+    {
+      "name": "component-template",
+      "url": "https://github.com/sveltejs/component-template",
+      "description": "A base for building shareable Svelte components"
+    },
+    {
+      "name": "svelte-transitions-draw",
+      "url": "https://github.com/sveltejs/svelte-transitions-draw",
+      "description": "Draw transition plugin for Svelte"
+    },
+    {
+      "name": "sapper-studio",
+      "url": "https://github.com/sveltejs/sapper-studio",
+      "description": "An electron app for building Sapper projects"
+    },
+    {
+      "name": "svelte-repl",
+      "url": "https://github.com/sveltejs/svelte-repl",
+      "description": "The <Repl> component used on the Svelte website"
+    },
+    {
+      "name": "redirects",
+      "url": "https://github.com/sveltejs/redirects",
+      "description": "Redirect old Svelte websites to their shiny new equivalents"
+    },
+    {
+      "name": "site-kit",
+      "url": "https://github.com/sveltejs/site-kit",
+      "description": null
+    },
+    {
+      "name": "gl",
+      "url": "https://github.com/sveltejs/gl",
+      "description": "A (very experimental) project to bring WebGL to Svelte"
+    },
+    {
+      "name": "hn.svelte.dev",
+      "url": "https://github.com/sveltejs/hn.svelte.dev",
+      "description": "Hacker News clone built with Svelte and Sapper"
+    },
+    {
+      "name": "sapper-template-rollup",
+      "url": "https://github.com/sveltejs/sapper-template-rollup",
+      "description": "Starter Rollup template for Sapper apps"
+    },
+    {
+      "name": "sapper-template-webpack",
+      "url": "https://github.com/sveltejs/sapper-template-webpack",
+      "description": "Starter webpack template for Sapper apps"
+    },
+    {
+      "name": "community-legacy",
+      "url": "https://github.com/sveltejs/community-legacy",
+      "description": " Svelte community meetups, packages, resources, recipes, showcase websites, and more"
+    },
+    {
+      "name": "learn.svelte.dev",
+      "url": "https://github.com/sveltejs/learn.svelte.dev",
+      "description": "A soup-to-nuts interactive tutorial on how to build apps with Svelte"
+    }
+  ]
+}

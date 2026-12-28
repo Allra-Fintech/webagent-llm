@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain the most recent commit.",
+  "start_url": "https://github.com/toss/es-hangul/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_commit": {
+    "repo": "toss/es-hangul",
+    "sha": "0ecc91ee2e3f130824d726595ad246c859f88656"
+  }
+}

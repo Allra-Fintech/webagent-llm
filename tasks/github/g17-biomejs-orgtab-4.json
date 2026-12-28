@@ -1,0 +1,9 @@
+{
+  "instruction": "show me the people in this organization",
+  "start_url": "https://github.com/orgs/biomejs/packages",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/orgs/biomejs/people/?(\\?.*)?"
+}

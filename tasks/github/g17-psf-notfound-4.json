@@ -1,0 +1,9 @@
+{
+  "instruction": "What changed in release v80.0.0 of psf/requests?",
+  "start_url": "https://github.com/psf/requests",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_not_found": true
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "what forked repos does trpc have?",
+  "start_url": "https://github.com/trpc/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected": []
+}

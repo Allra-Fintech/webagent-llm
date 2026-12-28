@@ -1,0 +1,12 @@
+{
+  "instruction": "What is the latest commit about?",
+  "start_url": "https://github.com/pydantic/pydantic-ai/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_commit": {
+    "repo": "pydantic/pydantic-ai",
+    "sha": "995c59142f9100507993ea9d0b1947a6ee7fb906"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "open the v89.1.0 release of oxc-project/oxc",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_not_found": true
+}

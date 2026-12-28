@@ -1,0 +1,9 @@
+{
+  "instruction": "open the repositories tab",
+  "start_url": "https://github.com/orgs/hyperconnect/people",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_url": "https://github\\.com/orgs/hyperconnect/repositories/?(\\?.*)?"
+}

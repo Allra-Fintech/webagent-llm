@@ -1,0 +1,9 @@
+{
+  "instruction": "what's this page",
+  "start_url": "https://github.com/woowabros/nestjs-library-config-companion",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_not_found": true
+}

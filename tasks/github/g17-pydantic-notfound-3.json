@@ -1,0 +1,9 @@
+{
+  "instruction": "Who opened issue 59877735 of pydantic/pydantic?",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_not_found": true
+}

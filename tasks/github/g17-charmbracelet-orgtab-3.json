@@ -1,0 +1,9 @@
+{
+  "instruction": "show me the people in this organization",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/orgs/charmbracelet/people/?(\\?.*)?"
+}

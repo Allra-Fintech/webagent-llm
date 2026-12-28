@@ -1,0 +1,9 @@
+{
+  "instruction": "Who opened issue 58457137 of nuxt/nuxt?",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_not_found": true
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "open the people page of the encode org",
+  "start_url": "https://github.com/encode/orgs/encode/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/orgs/encode/people/?"
+}

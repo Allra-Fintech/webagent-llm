@@ -1,0 +1,9 @@
+{
+  "instruction": "show only the archived repos",
+  "start_url": "https://github.com/orgs/biomejs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected": []
+}

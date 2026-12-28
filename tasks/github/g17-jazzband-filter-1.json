@@ -1,0 +1,9 @@
+{
+  "instruction": "show the template repos",
+  "start_url": "https://github.com/orgs/jazzband/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected": []
+}

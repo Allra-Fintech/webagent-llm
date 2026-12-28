@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the packages tab",
+  "start_url": "https://github.com/orgs/kakao/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github\\.com/orgs/kakao/packages/?(\\?.*)?"
+}

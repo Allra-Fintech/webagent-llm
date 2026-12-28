@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the issues of the tldraw-office repository.",
+  "start_url": "https://github.com/orgs/pydantic/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_url": "https://github\\.com/tldraw/tldraw\\-office/issues/?"
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "What is the latest commit about?",
+  "start_url": "https://github.com/sveltejs/svelte-preprocess/pull/689/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "1be3c4a",
+    "guard",
+    "https://github.com/sveltejs/svelte-preprocess/pull/689/commits/1be3c4a5612fcaf56eecc5f75bdbc81260ee5e16"
+  ]
+}

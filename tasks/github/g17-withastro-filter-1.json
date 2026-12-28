@@ -1,0 +1,15 @@
+{
+  "instruction": "list the templates",
+  "start_url": "https://github.com/orgs/withastro/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected": [
+    {
+      "name": "github-pages",
+      "url": "https://github.com/withastro/github-pages",
+      "description": "Automatically deploy an Astro site to GitHub Pages"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "What does pull request 39138711 of hyperconnect/TC-ResNet change?",
+  "start_url": "https://github.com/hyperconnect",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_not_found": true
+}

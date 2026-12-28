@@ -1,0 +1,9 @@
+{
+  "instruction": "any template repositories?",
+  "start_url": "https://github.com/orgs/drizzle-team/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected": []
+}

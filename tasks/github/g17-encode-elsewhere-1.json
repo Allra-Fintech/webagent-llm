@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the node-server repository.",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/honojs/node\\-server/?"
+}

@@ -1,0 +1,60 @@
+{
+  "instruction": "List the forked repositories of sveltejs.",
+  "start_url": "https://github.com/org/sveltejs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected": [
+    {
+      "name": "custom-elements-everywhere",
+      "url": "https://github.com/sveltejs/custom-elements-everywhere",
+      "description": "Custom Element + Framework Interoperability Tests."
+    },
+    {
+      "name": "eslint-config",
+      "url": "https://github.com/sveltejs/eslint-config",
+      "description": "An ESLint config for Svelte"
+    },
+    {
+      "name": "svelte-ecosystem-ci",
+      "url": "https://github.com/sveltejs/svelte-ecosystem-ci",
+      "description": "Svelte Ecosystem CI"
+    },
+    {
+      "name": "svelte-json-tree",
+      "url": "https://github.com/sveltejs/svelte-json-tree",
+      "description": "JSON tree component for Svelte"
+    },
+    {
+      "name": "tree-sitter-svelte",
+      "url": "https://github.com/sveltejs/tree-sitter-svelte",
+      "description": "Svelte grammar for tree-sitter"
+    },
+    {
+      "name": "svelte-agent-sandbox",
+      "url": "https://github.com/sveltejs/svelte-agent-sandbox",
+      "description": "web development for the rest of us"
+    },
+    {
+      "name": "kit-agent-sandbox",
+      "url": "https://github.com/sveltejs/kit-agent-sandbox",
+      "description": "web development, streamlined"
+    },
+    {
+      "name": "aria-query",
+      "url": "https://github.com/sveltejs/aria-query",
+      "description": "Programmatic access to the ARIA specification"
+    },
+    {
+      "name": "axobject-query",
+      "url": "https://github.com/sveltejs/axobject-query",
+      "description": "Programmatic access to information about the AXObject Model"
+    },
+    {
+      "name": "oss-scanner",
+      "url": "https://github.com/sveltejs/oss-scanner",
+      "description": null
+    }
+  ]
+}

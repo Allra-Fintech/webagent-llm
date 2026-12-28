@@ -1,0 +1,9 @@
+{
+  "instruction": "open the repositories tab",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/orgs/nuxt/repositories/?(\\?.*)?"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "what's this page",
+  "start_url": "https://github.com/kakao/recoteam-launcher",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_not_found": true
+}

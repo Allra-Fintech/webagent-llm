@@ -1,0 +1,9 @@
+{
+  "instruction": "find biome-vscode and open its issues",
+  "start_url": "https://github.com/Buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_url": "https://github\\.com/biomejs/biome\\-vscode/issues/?"
+}

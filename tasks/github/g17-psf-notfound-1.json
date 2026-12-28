@@ -1,0 +1,9 @@
+{
+  "instruction": "Who opened issue 45037178 of psf/requests?",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_not_found": true
+}

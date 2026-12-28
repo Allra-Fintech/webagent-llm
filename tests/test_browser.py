@@ -50,15 +50,16 @@ class BrowserTests(unittest.TestCase):
         from webagent.agent import run
         from webagent.browser import Browser
         from webagent.evaluation import score_records
-        record = {"name": "example", "url": self.url.replace("index.html", "example"), "description": None, "evidence": "example public repository"}
+        record = {"name": "example", "url": self.url.replace("index.html", "acme/example"), "description": "example public repository"}
 
         class Policy:
             def predict(self, messages):
                 content = messages[-1]["content"]
-                if "Collected records (0)" not in content:
+                if "Collected records: 0" not in content:
                     return {"type": "finish", "status": "complete"}
                 if "example public repository" in content:
-                    return {"type": "extract", "records": [record]}
+                    ref = re.search(r'\[(\w+)\] link "example"', content).group(1)
+                    return {"type": "extract", "records": [{"ref": ref, "description": "example public repository"}]}
                 return {"type": "click", "target_id": re.search(r'\[(\w+)\] link "Repositories"', content).group(1)}
 
         with Browser(["127.0.0.1"]) as browser:

@@ -1,0 +1,9 @@
+{
+  "instruction": "Summarize the current page.",
+  "start_url": "https://github.com/Buzzvil/buzzvil-python-styleguide-launcher",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_not_found": true
+}

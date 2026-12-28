@@ -1,0 +1,9 @@
+{
+  "instruction": "What does pull request 17946585 of oven-sh/bun change?",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_not_found": true
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "open the bubbletea repo",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_url": "https://github\\.com/charmbracelet/bubbletea/?"
+}

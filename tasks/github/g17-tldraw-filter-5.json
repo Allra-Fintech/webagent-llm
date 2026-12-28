@@ -1,0 +1,135 @@
+{
+  "instruction": "what source repos does tldraw have?",
+  "start_url": "https://github.com/tldraw/tldraw-office",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected": [
+    {
+      "name": "tldraw",
+      "url": "https://github.com/tldraw/tldraw",
+      "description": "Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK."
+    },
+    {
+      "name": "signia",
+      "url": "https://github.com/tldraw/signia",
+      "description": "Reactive signals that scale, by tldraw."
+    },
+    {
+      "name": "obsidian-plugin",
+      "url": "https://github.com/tldraw/obsidian-plugin",
+      "description": "A plugin to integrate tldraw into Obsidian."
+    },
+    {
+      "name": "make-real-starter",
+      "url": "https://github.com/tldraw/make-real-starter",
+      "description": "Make it real"
+    },
+    {
+      "name": "vite-template",
+      "url": "https://github.com/tldraw/vite-template",
+      "description": "A minimal tldraw template with Vite, React, and TypeScript."
+    },
+    {
+      "name": ".github",
+      "url": "https://github.com/tldraw/.github",
+      "description": null
+    },
+    {
+      "name": "nextjs-template",
+      "url": "https://github.com/tldraw/nextjs-template",
+      "description": "A template for how you can use tldraw in a NextJs application using the app router"
+    },
+    {
+      "name": "tldraw-sync-cloudflare",
+      "url": "https://github.com/tldraw/tldraw-sync-cloudflare",
+      "description": "Bring multiplayer mode to your tldraw canvas app. Self-hosted and powered by tldraw sync and Cloudflare Durable Objects."
+    },
+    {
+      "name": "cloudflare-workers-unfurl",
+      "url": "https://github.com/tldraw/cloudflare-workers-unfurl",
+      "description": "Unfurl URLs on Cloudflare Workers using the built-in HTMLRewriter API."
+    },
+    {
+      "name": "tldraw-office",
+      "url": "https://github.com/tldraw/tldraw-office",
+      "description": "A desktop app for using tldraw with local files."
+    },
+    {
+      "name": "vue-template",
+      "url": "https://github.com/tldraw/vue-template",
+      "description": "A template for a Vue app using tldraw"
+    },
+    {
+      "name": "agent-template",
+      "url": "https://github.com/tldraw/agent-template",
+      "description": "Enable AI agents to interpret and interact with canvas drawings and elements."
+    },
+    {
+      "name": "branching-chat-template",
+      "url": "https://github.com/tldraw/branching-chat-template",
+      "description": "Create interactive chat trees using visual branching conversation interface with AI integration."
+    },
+    {
+      "name": "chat-template",
+      "url": "https://github.com/tldraw/chat-template",
+      "description": "Use tldraw to add sketches and annotated images as visual context in an LLM chat interface."
+    },
+    {
+      "name": "workflow-template",
+      "url": "https://github.com/tldraw/workflow-template",
+      "description": "Build visual tools where users drag and connect nodes, think automation builders with a canvas interface."
+    },
+    {
+      "name": "shader-starter-kit",
+      "url": "https://github.com/tldraw/shader-starter-kit",
+      "description": "Use interactive WebGL shaders as backgrounds on a tldraw canvas"
+    },
+    {
+      "name": "tldraw-sync-cloud",
+      "url": "https://github.com/tldraw/tldraw-sync-cloud",
+      "description": null
+    },
+    {
+      "name": "tldraw-react-conference",
+      "url": "https://github.com/tldraw/tldraw-react-conference",
+      "description": "A take-home for tldraw."
+    },
+    {
+      "name": "ocif",
+      "url": "https://github.com/tldraw/ocif",
+      "description": "Implementation of the OCIF spec from the OCWG: https://canvasprotocol.org/"
+    },
+    {
+      "name": "image-pipeline-template",
+      "url": "https://github.com/tldraw/image-pipeline-template",
+      "description": "Image pipeline starter kit for tldraw"
+    },
+    {
+      "name": "tldraw-office-nightly",
+      "url": "https://github.com/tldraw/tldraw-office-nightly",
+      "description": "A desktop app for using tldraw with local files. Nightly!"
+    },
+    {
+      "name": "tldraw-conference-backend",
+      "url": "https://github.com/tldraw/tldraw-conference-backend",
+      "description": null
+    },
+    {
+      "name": "tldraw-pattern-maker",
+      "url": "https://github.com/tldraw/tldraw-pattern-maker",
+      "description": "A take-home for tldraw."
+    },
+    {
+      "name": "customer-announcement",
+      "url": "https://github.com/tldraw/customer-announcement",
+      "description": null
+    },
+    {
+      "name": "tldraw-mcp-directory",
+      "url": "https://github.com/tldraw/tldraw-mcp-directory",
+      "description": "Plugin manifests, skills and install docs for the tldraw MCP server across Claude, ChatGPT/Codex, Cursor, Antigravity, Copilot, Kiro and the MCP Registry"
+    }
+  ]
+}

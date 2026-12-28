@@ -1,0 +1,270 @@
+{
+  "instruction": "show me pydantic's source repositories",
+  "start_url": "https://github.com/pydantic/monty",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected": [
+    {
+      "name": "pydantic",
+      "url": "https://github.com/pydantic/pydantic",
+      "description": "Data validation using Python type hints"
+    },
+    {
+      "name": "aioaws",
+      "url": "https://github.com/pydantic/aioaws",
+      "description": "Asyncio compatible SDK for aws services."
+    },
+    {
+      "name": "speedate",
+      "url": "https://github.com/pydantic/speedate",
+      "description": "Fast and simple datetime, date, time and duration parsing for rust."
+    },
+    {
+      "name": "hooky",
+      "url": "https://github.com/pydantic/hooky",
+      "description": "Productivity tools for popular open source repos, used by pydantic"
+    },
+    {
+      "name": "pydantic-settings",
+      "url": "https://github.com/pydantic/pydantic-settings",
+      "description": "Settings management using pydantic"
+    },
+    {
+      "name": "jiter",
+      "url": "https://github.com/pydantic/jiter",
+      "description": "Fast iterable JSON parser for python and rust"
+    },
+    {
+      "name": "pydantic-extra-types",
+      "url": "https://github.com/pydantic/pydantic-extra-types",
+      "description": "Extra Pydantic types."
+    },
+    {
+      "name": "pytest-examples",
+      "url": "https://github.com/pydantic/pytest-examples",
+      "description": "Pytest plugin for testing examples in docstrings and markdown files."
+    },
+    {
+      "name": "monty",
+      "url": "https://github.com/pydantic/monty",
+      "description": "A secure Python sandbox, written in Rust, for code written by AI."
+    },
+    {
+      "name": "brand",
+      "url": "https://github.com/pydantic/brand",
+      "description": "logo and brand guides"
+    },
+    {
+      "name": "site-feedback",
+      "url": "https://github.com/pydantic/site-feedback",
+      "description": "Use to record feedback on docs.pydantic.dev"
+    },
+    {
+      "name": ".github",
+      "url": "https://github.com/pydantic/.github",
+      "description": null
+    },
+    {
+      "name": "logfire-rust",
+      "url": "https://github.com/pydantic/logfire-rust",
+      "description": null
+    },
+    {
+      "name": "logfire",
+      "url": "https://github.com/pydantic/logfire",
+      "description": "AI observability platform for production LLM and agent systems."
+    },
+    {
+      "name": "talks",
+      "url": "https://github.com/pydantic/talks",
+      "description": "Talks about Pydantic, PydanticAI and Logfire"
+    },
+    {
+      "name": "pydantic-ai",
+      "url": "https://github.com/pydantic/pydantic-ai",
+      "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end."
+    },
+    {
+      "name": "ollama-action",
+      "url": "https://github.com/pydantic/ollama-action",
+      "description": null
+    },
+    {
+      "name": "typing-inspection",
+      "url": "https://github.com/pydantic/typing-inspection",
+      "description": "Runtime typing introspection tools"
+    },
+    {
+      "name": "logfire-mcp",
+      "url": "https://github.com/pydantic/logfire-mcp",
+      "description": "The Logfire MCP Server is here! :tada:"
+    },
+    {
+      "name": "logfire-helm-chart",
+      "url": "https://github.com/pydantic/logfire-helm-chart",
+      "description": "Helm Chart for running Logfire 🪵️‍🔥"
+    },
+    {
+      "name": "logfire-js",
+      "url": "https://github.com/pydantic/logfire-js",
+      "description": "JavaScript and TypeScript SDK for Logfire"
+    },
+    {
+      "name": "mcpdb",
+      "url": "https://github.com/pydantic/mcpdb",
+      "description": "MCP server to store / search data"
+    },
+    {
+      "name": "strict-no-cover",
+      "url": "https://github.com/pydantic/strict-no-cover",
+      "description": "Error on unnecessary `pragma: no cover` comments."
+    },
+    {
+      "name": "connect4",
+      "url": "https://github.com/pydantic/connect4",
+      "description": "Demo of what PydanticAI and Logfire can do!"
+    },
+    {
+      "name": "logfire-lsp",
+      "url": "https://github.com/pydantic/logfire-lsp",
+      "description": "A Language Server Protocol implementation for Pydantic Logfire"
+    },
+    {
+      "name": "logfire-vscode",
+      "url": "https://github.com/pydantic/logfire-vscode",
+      "description": "A Visual Studio Code extension for Pydantic Logfire"
+    },
+    {
+      "name": "genai-prices",
+      "url": "https://github.com/pydantic/genai-prices",
+      "description": "Calculate prices for calling LLM inference APIs."
+    },
+    {
+      "name": "pydantic-stack-demo",
+      "url": "https://github.com/pydantic/pydantic-stack-demo",
+      "description": "Demos of the Pydantic Stack"
+    },
+    {
+      "name": "demo-endpoints",
+      "url": "https://github.com/pydantic/demo-endpoints",
+      "description": "cloudflare worker with some endpoints useful for demos"
+    },
+    {
+      "name": "pydantic-docs",
+      "url": "https://github.com/pydantic/pydantic-docs",
+      "description": "Common infrastructure to build documentation for the Pydantic projects"
+    },
+    {
+      "name": "ai-chat-ui",
+      "url": "https://github.com/pydantic/ai-chat-ui",
+      "description": "Web UI for Pydantic AI agents, built over the Vercel AI protocol"
+    },
+    {
+      "name": "pydantic-ai-temporal-example",
+      "url": "https://github.com/pydantic/pydantic-ai-temporal-example",
+      "description": null
+    },
+    {
+      "name": "terraform-provider-logfire",
+      "url": "https://github.com/pydantic/terraform-provider-logfire",
+      "description": "Logfire Terraform Provider"
+    },
+    {
+      "name": "pydantic-who",
+      "url": "https://github.com/pydantic/pydantic-who",
+      "description": null
+    },
+    {
+      "name": "pulumi-logfire",
+      "url": "https://github.com/pydantic/pulumi-logfire",
+      "description": "Logfire Pulumi provider"
+    },
+    {
+      "name": "claude-code-logfire-plugin",
+      "url": "https://github.com/pydantic/claude-code-logfire-plugin",
+      "description": "Claude Code plugin that sends OpenTelemetry traces to Logfire."
+    },
+    {
+      "name": "logfire-claude-plugin",
+      "url": "https://github.com/pydantic/logfire-claude-plugin",
+      "description": null
+    },
+    {
+      "name": "braindump",
+      "url": "https://github.com/pydantic/braindump",
+      "description": "Extract coding rules from PR review comments and generate AGENTS.md files for any GitHub repository."
+    },
+    {
+      "name": "pydantic-handlebars",
+      "url": "https://github.com/pydantic/pydantic-handlebars",
+      "description": null
+    },
+    {
+      "name": "skills",
+      "url": "https://github.com/pydantic/skills",
+      "description": null
+    },
+    {
+      "name": "logfire-vercel-ai-demo",
+      "url": "https://github.com/pydantic/logfire-vercel-ai-demo",
+      "description": "Minimal Next.js chat app with Vercel AI SDK, instrumented with OpenTelemetry and sending traces to Pydantic Logfire"
+    },
+    {
+      "name": "provider-upjet-logfire",
+      "url": "https://github.com/pydantic/provider-upjet-logfire",
+      "description": "Crossplane Upjet provider for Logfire"
+    },
+    {
+      "name": "pydantic-media-kit",
+      "url": "https://github.com/pydantic/pydantic-media-kit",
+      "description": null
+    },
+    {
+      "name": "httpx2",
+      "url": "https://github.com/pydantic/httpx2",
+      "description": "A next generation HTTP client for Python. 🦋"
+    },
+    {
+      "name": "logfire-auth-action",
+      "url": "https://github.com/pydantic/logfire-auth-action",
+      "description": "Authenticate GitHub Actions to Logfire via OIDC token exchange (RFC 8693) — short-lived workload tokens, no stored secrets."
+    },
+    {
+      "name": "homebrew-tap",
+      "url": "https://github.com/pydantic/homebrew-tap",
+      "description": "Homebrew tap for Pydantic tools."
+    },
+    {
+      "name": "thrust",
+      "url": "https://github.com/pydantic/thrust",
+      "description": null
+    },
+    {
+      "name": "opamp-clients",
+      "url": "https://github.com/pydantic/opamp-clients",
+      "description": "OpAMP clients for Python, Go, Node.js, Java and .NET on one shared core"
+    },
+    {
+      "name": "hackathons",
+      "url": "https://github.com/pydantic/hackathons",
+      "description": "Pydantic hackathon projects and demos"
+    },
+    {
+      "name": "sandbox-benchmarks",
+      "url": "https://github.com/pydantic/sandbox-benchmarks",
+      "description": "Benchmarks of how fast sandbox providers start a session, run code and call functions on the host"
+    },
+    {
+      "name": "pax-action",
+      "url": "https://github.com/pydantic/pax-action",
+      "description": "Run Pax, the Pydantic AI coding agent, or your own Pydantic AI agent in GitHub Actions"
+    },
+    {
+      "name": "rustdoc-markdown",
+      "url": "https://github.com/pydantic/rustdoc-markdown",
+      "description": "Generate a markdown API reference for Rust crates from rustdoc JSON"
+    }
+  ]
+}

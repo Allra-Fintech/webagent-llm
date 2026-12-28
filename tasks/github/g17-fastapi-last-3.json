@@ -1,0 +1,13 @@
+{
+  "instruction": "Tell me about the last commit.",
+  "start_url": "https://github.com/fastapi/asyncer/pull/691/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_answer": [
+    "bba74bc",
+    "Fix ty check for dynamically inherited task group methods",
+    "https://github.com/fastapi/asyncer/pull/691/commits/bba74bc91e9bbf19fc7079caf25bc083643ad5ba"
+  ]
+}

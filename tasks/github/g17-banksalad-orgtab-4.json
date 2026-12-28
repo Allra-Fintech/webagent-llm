@@ -1,0 +1,9 @@
+{
+  "instruction": "Overview tab of this organization",
+  "start_url": "https://github.com/orgs/banksalad/people",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_url": "https://github\\.com/banksalad/?(\\?.*)?"
+}

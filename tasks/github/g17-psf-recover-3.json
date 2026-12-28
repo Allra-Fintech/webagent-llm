@@ -1,0 +1,9 @@
+{
+  "instruction": "open the issues of psf/requests",
+  "start_url": "https://github.com/psf/requests/issue",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_url": "https://github\\.com/psf/requests/issues"
+}

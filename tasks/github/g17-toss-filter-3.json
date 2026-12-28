@@ -1,0 +1,15 @@
+{
+  "instruction": "any template repositories?",
+  "start_url": "https://github.com/orgs/toss/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected": [
+    {
+      "name": "yarn-standard-workspace",
+      "url": "https://github.com/toss/yarn-standard-workspace",
+      "description": null
+    }
+  ]
+}

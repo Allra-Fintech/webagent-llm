@@ -1,0 +1,13 @@
+{
+  "instruction": "what does the last commit do",
+  "start_url": "https://github.com/encode/mkdocs/pull/65/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_answer": [
+    "d6207d6",
+    "Test 'mkdocs build'",
+    "https://github.com/encode/mkdocs/pull/65/commits/d6207d69f3c83e1a090fe1edf0b2d1bb57404cfb"
+  ]
+}

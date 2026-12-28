@@ -1,0 +1,9 @@
+{
+  "instruction": "List the archived repositories of honojs.",
+  "start_url": "https://github.com/org/honojs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected": []
+}

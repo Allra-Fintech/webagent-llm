@@ -1,0 +1,9 @@
+{
+  "instruction": "What does pull request 7947079 of oxc-project/oxc change?",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_not_found": true
+}

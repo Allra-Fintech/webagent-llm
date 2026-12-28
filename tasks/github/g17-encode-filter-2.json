@@ -1,0 +1,9 @@
+{
+  "instruction": "list the templates",
+  "start_url": "https://github.com/orgs/encode/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected": []
+}

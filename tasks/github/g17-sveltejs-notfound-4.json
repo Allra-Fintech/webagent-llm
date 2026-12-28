@@ -1,0 +1,9 @@
+{
+  "instruction": "What does pull request 84693266 of sveltejs/svelte change?",
+  "start_url": "https://github.com/sveltejs/svelte",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_not_found": true
+}

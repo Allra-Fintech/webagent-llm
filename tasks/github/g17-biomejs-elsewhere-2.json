@@ -1,0 +1,9 @@
+{
+  "instruction": "find buffalo and open its issues",
+  "start_url": "https://github.com/orgs/biomejs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/kakao/buffalo/issues/?"
+}

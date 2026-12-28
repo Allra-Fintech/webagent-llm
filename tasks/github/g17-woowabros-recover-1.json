@@ -1,0 +1,9 @@
+{
+  "instruction": "show me the people of woowabros",
+  "start_url": "https://github.com/org/woowabros/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_url": "https://github\\.com/orgs/woowabros/people/?"
+}

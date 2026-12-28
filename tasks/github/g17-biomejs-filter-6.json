@@ -1,0 +1,110 @@
+{
+  "instruction": "show only sources, no forks",
+  "start_url": "https://github.com/orgs/biomejs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected": [
+    {
+      "name": ".github",
+      "url": "https://github.com/biomejs/.github",
+      "description": null
+    },
+    {
+      "name": "resources",
+      "url": "https://github.com/biomejs/resources",
+      "description": "Static resources of the organization"
+    },
+    {
+      "name": "biome",
+      "url": "https://github.com/biomejs/biome",
+      "description": "A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP."
+    },
+    {
+      "name": "setup-biome",
+      "url": "https://github.com/biomejs/setup-biome",
+      "description": "Setup the Biome CLI in GitHub Actions"
+    },
+    {
+      "name": "biome-vscode",
+      "url": "https://github.com/biomejs/biome-vscode",
+      "description": "Biome extension for VS Code"
+    },
+    {
+      "name": "discord-utils-bot",
+      "url": "https://github.com/biomejs/discord-utils-bot",
+      "description": "Util bot for the Biome Discord server"
+    },
+    {
+      "name": "gritql-stdlib",
+      "url": "https://github.com/biomejs/gritql-stdlib",
+      "description": "The GritQL standard library provides common patterns for refactoring and upgrading code."
+    },
+    {
+      "name": "pre-commit",
+      "url": "https://github.com/biomejs/pre-commit",
+      "description": "Biome's pre-commit hooks. "
+    },
+    {
+      "name": "biome-intellij",
+      "url": "https://github.com/biomejs/biome-intellij",
+      "description": "Biome plugin for IntelliJ"
+    },
+    {
+      "name": "tree-sitter-gritql",
+      "url": "https://github.com/biomejs/tree-sitter-gritql",
+      "description": "The official grammar for GritQL, implemented as a tree sitter parser"
+    },
+    {
+      "name": "gritql",
+      "url": "https://github.com/biomejs/gritql",
+      "description": "GritQL is a query language for searching, linting, and modifying code."
+    },
+    {
+      "name": "version-utils",
+      "url": "https://github.com/biomejs/version-utils",
+      "description": "Internal version utilities"
+    },
+    {
+      "name": "biome-zed",
+      "url": "https://github.com/biomejs/biome-zed",
+      "description": "Biome extension for Zed"
+    },
+    {
+      "name": "website",
+      "url": "https://github.com/biomejs/website",
+      "description": "Biome's website"
+    },
+    {
+      "name": "ecosystem-ci",
+      "url": "https://github.com/biomejs/ecosystem-ci",
+      "description": null
+    },
+    {
+      "name": "create-biome-reproduction",
+      "url": "https://github.com/biomejs/create-biome-reproduction",
+      "description": "CLI for generating minimal reproduction repositories for Biome issues"
+    },
+    {
+      "name": "docker",
+      "url": "https://github.com/biomejs/docker",
+      "description": "Official Docker images for Biome"
+    },
+    {
+      "name": "benchmark",
+      "url": "https://github.com/biomejs/benchmark",
+      "description": "Benchmark suite"
+    },
+    {
+      "name": "cookie-review",
+      "url": "https://github.com/biomejs/cookie-review",
+      "description": "Automated code view using Cookie!"
+    },
+    {
+      "name": "benchmark-fixtures",
+      "url": "https://github.com/biomejs/benchmark-fixtures",
+      "description": "Deterministic generated fixtures for Biome performance benchmarks"
+    }
+  ]
+}

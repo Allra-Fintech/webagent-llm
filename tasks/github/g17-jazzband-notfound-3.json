@@ -1,0 +1,9 @@
+{
+  "instruction": "what's this page",
+  "start_url": "https://github.com/jazzband/django-tinymce-playbook",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_not_found": true
+}

@@ -1,0 +1,185 @@
+{
+  "instruction": "list the source repositories",
+  "start_url": "https://github.com/orgs/nuxt/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected": [
+    {
+      "name": "nuxt",
+      "url": "https://github.com/nuxt/nuxt",
+      "description": "The full-stack Vue framework."
+    },
+    {
+      "name": "awesome",
+      "url": "https://github.com/nuxt/awesome",
+      "description": "A curated list of awesome things related to Nuxt.js"
+    },
+    {
+      "name": "hackernews",
+      "url": "https://github.com/nuxt/hackernews",
+      "description": "HackerNews clone built with Nuxt."
+    },
+    {
+      "name": "renovate-config-nuxt",
+      "url": "https://github.com/nuxt/renovate-config-nuxt",
+      "description": "Renovate presets used by nuxt core repositories."
+    },
+    {
+      "name": "eslint",
+      "url": "https://github.com/nuxt/eslint",
+      "description": "Collection of ESLint-related packages for Nuxt"
+    },
+    {
+      "name": "nuxt-redirects",
+      "url": "https://github.com/nuxt/nuxt-redirects",
+      "description": "Nuxt.js redirects app for Netlify"
+    },
+    {
+      "name": "rfcs",
+      "url": "https://github.com/nuxt/rfcs",
+      "description": "RFCs for changes to Nuxt.js"
+    },
+    {
+      "name": "test-utils",
+      "url": "https://github.com/nuxt/test-utils",
+      "description": "🧪 Test utilities for Nuxt"
+    },
+    {
+      "name": "content",
+      "url": "https://github.com/nuxt/content",
+      "description": "The file-based CMS for your Nuxt application, powered by Markdown and Vue components."
+    },
+    {
+      "name": "telemetry",
+      "url": "https://github.com/nuxt/telemetry",
+      "description": "Nuxt Telemetry"
+    },
+    {
+      "name": "modules",
+      "url": "https://github.com/nuxt/modules",
+      "description": "Discover the Nuxt modules to add any CMS, Database, UI, Auth and integrations into your Vue application."
+    },
+    {
+      "name": "image",
+      "url": "https://github.com/nuxt/image",
+      "description": "Plug-and-play image optimization for Nuxt applications."
+    },
+    {
+      "name": "starter",
+      "url": "https://github.com/nuxt/starter",
+      "description": "Create a new Nuxt project, module, layer or start from a theme with our collection of starters."
+    },
+    {
+      "name": "translations",
+      "url": "https://github.com/nuxt/translations",
+      "description": "Translations of the Nuxt documentation, maintained with diglot."
+    },
+    {
+      "name": "devtools",
+      "url": "https://github.com/nuxt/devtools",
+      "description": "Unleash Nuxt Developer Experience"
+    },
+    {
+      "name": "ui",
+      "url": "https://github.com/nuxt/ui",
+      "description": "The Intuitive Vue UI Library powered by Reka UI & Tailwind CSS."
+    },
+    {
+      "name": "module-builder",
+      "url": "https://github.com/nuxt/module-builder",
+      "description": "Complete solution to build and ship Nuxt modules."
+    },
+    {
+      "name": "nuxt.com",
+      "url": "https://github.com/nuxt/nuxt.com",
+      "description": "The Nuxt website, made with Nuxt."
+    },
+    {
+      "name": "bridge",
+      "url": "https://github.com/nuxt/bridge",
+      "description": "🌉 Experience Nuxt 3 features on existing Nuxt 2 projects"
+    },
+    {
+      "name": "movies",
+      "url": "https://github.com/nuxt/movies",
+      "description": "🍿 A TMDB client built with Nuxt"
+    },
+    {
+      "name": "scripts",
+      "url": "https://github.com/nuxt/scripts",
+      "description": "Third-Party Scripts Meets Nuxt Developer Experience."
+    },
+    {
+      "name": "nuxt.new",
+      "url": "https://github.com/nuxt/nuxt.new",
+      "description": "Create a new Nuxt project from your address bar."
+    },
+    {
+      "name": "icon",
+      "url": "https://github.com/nuxt/icon",
+      "description": "The <Icon> component, supporting Iconify, Emojis and custom components."
+    },
+    {
+      "name": "examples",
+      "url": "https://github.com/nuxt/examples",
+      "description": "Deployed Nuxt examples"
+    },
+    {
+      "name": ".github",
+      "url": "https://github.com/nuxt/.github",
+      "description": " Default community health files for nuxt repositories"
+    },
+    {
+      "name": "governance",
+      "url": "https://github.com/nuxt/governance",
+      "description": "Nuxt Project Governance"
+    },
+    {
+      "name": "cli",
+      "url": "https://github.com/nuxt/cli",
+      "description": "Nuxt CLI"
+    },
+    {
+      "name": "nuxters",
+      "url": "https://github.com/nuxt/nuxters",
+      "description": "Meet the people behind Nuxt and its modules."
+    },
+    {
+      "name": "hints",
+      "url": "https://github.com/nuxt/hints",
+      "description": "Nuxt module that shows hints for aspects of your application such as Performance, A11Y, Security, and more!"
+    },
+    {
+      "name": "a11y",
+      "url": "https://github.com/nuxt/a11y",
+      "description": "Nuxt module to provide accessibility hinting and utilities."
+    },
+    {
+      "name": "learn.nuxt.com",
+      "url": "https://github.com/nuxt/learn.nuxt.com",
+      "description": "[Work in Progress] An interactive tutorial and playground for Nuxt"
+    },
+    {
+      "name": "fonts",
+      "url": "https://github.com/nuxt/fonts",
+      "description": "Plug-and-play web font optimization and configuration for Nuxt apps."
+    },
+    {
+      "name": "example-layers-monorepo",
+      "url": "https://github.com/nuxt/example-layers-monorepo",
+      "description": "Example monorepo with Nuxt layers"
+    },
+    {
+      "name": "nuxt-evals",
+      "url": "https://github.com/nuxt/nuxt-evals",
+      "description": "Evals for Nuxt to test AI model competency at Nuxt."
+    },
+    {
+      "name": "play.nuxt.com",
+      "url": "https://github.com/nuxt/play.nuxt.com",
+      "description": "Share small Nuxt demos and bug reproductions with a link."
+    }
+  ]
+}

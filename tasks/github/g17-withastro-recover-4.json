@@ -1,0 +1,9 @@
+{
+  "instruction": "go to withastro/astro's issues",
+  "start_url": "https://github.com/withastro/astro/issue",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/withastro/astro/issues"
+}

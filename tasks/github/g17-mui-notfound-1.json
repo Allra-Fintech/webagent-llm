@@ -1,0 +1,9 @@
+{
+  "instruction": "Tell me about this page.",
+  "start_url": "https://github.com/mui/material-ui-docs-toolbox",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_not_found": true
+}

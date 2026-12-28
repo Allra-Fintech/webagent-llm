@@ -1,0 +1,12 @@
+{
+  "instruction": "what was the newest commit?",
+  "start_url": "https://github.com/toss/es-toolkit/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_commit": {
+    "repo": "toss/es-toolkit",
+    "sha": "85126126d716d1e1a5d9e12cfc4846aed72e099f"
+  }
+}

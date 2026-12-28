@@ -1,0 +1,30 @@
+{
+  "instruction": "Extract all forks.",
+  "start_url": "https://github.com/orgs/psf/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected": [
+    {
+      "name": "matterbridge-configuration",
+      "url": "https://github.com/psf/matterbridge-configuration",
+      "description": "PSF Hosted configuration for matterbridge instance"
+    },
+    {
+      "name": "httpbin",
+      "url": "https://github.com/psf/httpbin",
+      "description": "HTTP Request & Response Service, written in Python + Flask."
+    },
+    {
+      "name": "plausible-analytics",
+      "url": "https://github.com/psf/plausible-analytics",
+      "description": "Analytics for the Python Software Foundation. Powered by Plausible."
+    },
+    {
+      "name": "docker-mailman",
+      "url": "https://github.com/psf/docker-mailman",
+      "description": "Dockerfiles for the Mailman suite."
+    }
+  ]
+}

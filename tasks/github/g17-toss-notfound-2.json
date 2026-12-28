@@ -1,0 +1,9 @@
+{
+  "instruction": "open the v77.1.0 release of toss/es-toolkit",
+  "start_url": "https://github.com/toss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_not_found": true
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the setup-bun repository.",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/oven\\-sh/setup\\-bun/?"
+}

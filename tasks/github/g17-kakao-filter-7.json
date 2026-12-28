@@ -1,0 +1,9 @@
+{
+  "instruction": "check forks",
+  "start_url": "https://github.com/orgs/kakao/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected": []
+}

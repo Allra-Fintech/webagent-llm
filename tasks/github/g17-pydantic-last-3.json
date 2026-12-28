@@ -1,0 +1,12 @@
+{
+  "instruction": "what does the last commit do",
+  "start_url": "https://github.com/pydantic/monty/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_commit": {
+    "repo": "pydantic/monty",
+    "sha": "14ddf4b87f69c66ca4f23cbbeb382c47719949af"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "what's last commit about?",
+  "start_url": "https://github.com/withastro/prettier-plugin-astro/pull/508/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_answer": [
+    "0329f6e",
+    "fix: only skip JSX whitespace line breaks when finding the prettier-ignore target",
+    "https://github.com/withastro/prettier-plugin-astro/pull/508/commits/0329f6e6d3f81939234106df9fb8ed928e93a48a"
+  ]
+}

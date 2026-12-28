@@ -1,0 +1,85 @@
+{
+  "instruction": "show only sources, no forks",
+  "start_url": "https://github.com/orgs/woowabros/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected": [
+    {
+      "name": "tomcat-jdbc-pool-sql-caller-info-comment",
+      "url": "https://github.com/woowabros/tomcat-jdbc-pool-sql-caller-info-comment",
+      "description": "Tomcat JDBC Pool 용 SQL 맨 앞에 호출자 관련 정보(서비스명, IP)를 추가해주는 JdbcInterceptor"
+    },
+    {
+      "name": "multi-key-spring-cache-example",
+      "url": "https://github.com/woowabros/multi-key-spring-cache-example",
+      "description": "Spring Cache Abstraction에서 다중 key 처리 예제 - woowabros blog"
+    },
+    {
+      "name": "OrderRelaySampleCode",
+      "url": "https://github.com/woowabros/OrderRelaySampleCode",
+      "description": "PC배달대행 샘플소스"
+    },
+    {
+      "name": "Hanna",
+      "url": "https://github.com/woowabros/Hanna",
+      "description": "Baemin Font - Hanna (Public Repo.)"
+    },
+    {
+      "name": "Jua",
+      "url": "https://github.com/woowabros/Jua",
+      "description": "Baemin Font - Jua (Public Repo.)"
+    },
+    {
+      "name": "Dohyeon",
+      "url": "https://github.com/woowabros/Dohyeon",
+      "description": "Baemin Font - Dohyeon (Public Repo.)"
+    },
+    {
+      "name": "Yeonsung",
+      "url": "https://github.com/woowabros/Yeonsung",
+      "description": "Baemin Font - Yeonsung (Public Repo.)"
+    },
+    {
+      "name": "KirangHaerang",
+      "url": "https://github.com/woowabros/KirangHaerang",
+      "description": "Baemin Font - KirangHaerang (Public Repo.)"
+    },
+    {
+      "name": "Euljiro",
+      "url": "https://github.com/woowabros/Euljiro",
+      "description": "Baemin Font - Euljiro (Public Repo.)"
+    },
+    {
+      "name": "Euljiro10YearsLater",
+      "url": "https://github.com/woowabros/Euljiro10YearsLater",
+      "description": null
+    },
+    {
+      "name": "nestjs-library-crud",
+      "url": "https://github.com/woowabros/nestjs-library-crud",
+      "description": "Automatically generate CRUD Rest API based on NestJS and TypeOrm"
+    },
+    {
+      "name": "nestjs-library-config",
+      "url": "https://github.com/woowabros/nestjs-library-config",
+      "description": "A NestJS module for managing environment variables easily and securely."
+    },
+    {
+      "name": "Baemin-Hanna-11-years-old",
+      "url": "https://github.com/woowabros/Baemin-Hanna-11-years-old",
+      "description": "배달의민족 한나는열한살체"
+    },
+    {
+      "name": "critical-script",
+      "url": "https://github.com/woowabros/critical-script",
+      "description": "Vite plugin to inline TypeScript modules as critical HTML scripts that run before the main JS bundle - for API prefetch, asset preload, webview bridge, LCP optimization"
+    },
+    {
+      "name": "ramo-harness",
+      "url": "https://github.com/woowabros/ramo-harness",
+      "description": "데이터 사이언스 작업을 위한 Claude Code 하네스"
+    }
+  ]
+}

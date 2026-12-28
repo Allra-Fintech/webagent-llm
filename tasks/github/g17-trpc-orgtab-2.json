@@ -1,0 +1,9 @@
+{
+  "instruction": "open the org's main page",
+  "start_url": "https://github.com/orgs/trpc/packages",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_url": "https://github\\.com/trpc/?(\\?.*)?"
+}

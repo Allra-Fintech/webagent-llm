@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the packages tab",
+  "start_url": "https://github.com/orgs/nuxt/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/orgs/nuxt/packages/?(\\?.*)?"
+}

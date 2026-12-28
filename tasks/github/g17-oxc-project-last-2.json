@@ -1,0 +1,13 @@
+{
+  "instruction": "what was the newest commit?",
+  "start_url": "https://github.com/oxc-project/tsgolint/pull/1642/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_answer": [
+    "ca1180f",
+    "fix(prefer-optional-chain): skip unsafe typeof rewrites",
+    "https://github.com/oxc-project/tsgolint/pull/1642/commits/ca1180f02dbcb5c15eba0ed8d9d91ed3c53db5aa"
+  ]
+}

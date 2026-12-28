@@ -1,0 +1,13 @@
+{
+  "instruction": "what does the last commit do",
+  "start_url": "https://github.com/banksalad/styleguide/pull/44/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_answer": [
+    "7c7d178",
+    "Remove 'Do'",
+    "https://github.com/banksalad/styleguide/pull/44/commits/7c7d17884cec29d608211765f490c59cbdf68268"
+  ]
+}

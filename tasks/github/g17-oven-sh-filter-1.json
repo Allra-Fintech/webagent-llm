@@ -1,0 +1,15 @@
+{
+  "instruction": "Extract every template repository of the oven-sh organization.",
+  "start_url": "https://github.com/oven-sh/awesome-bun",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected": [
+    {
+      "name": "security-scanner-template",
+      "url": "https://github.com/oven-sh/security-scanner-template",
+      "description": "Template for authoring Bun install security scanners"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "instruction": "show only the archived repos",
+  "start_url": "https://github.com/orgs/oxc-project/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected": [
+    {
+      "name": "javascript-parser-in-rust",
+      "url": "https://github.com/oxc-project/javascript-parser-in-rust",
+      "description": "Tutorial on writing a JavaScript Parser in Rust"
+    },
+    {
+      "name": "aria-query",
+      "url": "https://github.com/oxc-project/aria-query",
+      "description": "Rust port of https://github.com/A11yance/aria-query"
+    },
+    {
+      "name": "oxc-jest",
+      "url": "https://github.com/oxc-project/oxc-jest",
+      "description": "A Jest transformer for transpiling JavaScript and TypeScript with Oxc"
+    },
+    {
+      "name": "oxc-miette",
+      "url": "https://github.com/oxc-project/oxc-miette",
+      "description": "Forked version of miette"
+    },
+    {
+      "name": "oxc-perf-wins",
+      "url": "https://github.com/oxc-project/oxc-perf-wins",
+      "description": null
+    },
+    {
+      "name": "forked-react-compiler",
+      "url": "https://github.com/oxc-project/forked-react-compiler",
+      "description": null
+    }
+  ]
+}

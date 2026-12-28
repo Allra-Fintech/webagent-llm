@@ -1,0 +1,35 @@
+{
+  "instruction": "check Archived repositories",
+  "start_url": "https://github.com/orgs/withastro/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected": [
+    {
+      "name": "compiler",
+      "url": "https://github.com/withastro/compiler",
+      "description": "The Astro compiler. Written in Go. Distributed as WASM."
+    },
+    {
+      "name": "language-tools",
+      "url": "https://github.com/withastro/language-tools",
+      "description": "Language tools for Astro"
+    },
+    {
+      "name": "houston.astro.build",
+      "url": "https://github.com/withastro/houston.astro.build",
+      "description": "Experimental AI assistant trained on the Astro docs"
+    },
+    {
+      "name": "netlify-adapter",
+      "url": "https://github.com/withastro/netlify-adapter",
+      "description": "The Netlify adapter for Astro"
+    },
+    {
+      "name": "adapters",
+      "url": "https://github.com/withastro/adapters",
+      "description": "Home for Astro's core maintained adapters"
+    }
+  ]
+}

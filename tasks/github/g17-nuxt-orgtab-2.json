@@ -1,0 +1,9 @@
+{
+  "instruction": "go back to the organization overview",
+  "start_url": "https://github.com/orgs/nuxt/packages",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/nuxt/?(\\?.*)?"
+}

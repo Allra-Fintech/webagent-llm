@@ -1,0 +1,9 @@
+{
+  "instruction": "go to pydantic/pydantic's issues",
+  "start_url": "https://github.com/pydantic/pydantic/issue",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_url": "https://github\\.com/pydantic/pydantic/issues"
+}

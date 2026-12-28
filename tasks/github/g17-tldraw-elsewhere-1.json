@@ -1,0 +1,9 @@
+{
+  "instruction": "open the oxc-resolver repo",
+  "start_url": "https://github.com/orgs/tldraw/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/oxc\\-project/oxc\\-resolver/?"
+}

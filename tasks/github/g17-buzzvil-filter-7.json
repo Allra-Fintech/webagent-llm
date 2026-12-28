@@ -1,0 +1,60 @@
+{
+  "instruction": "list up the source repos in the Buzzvil org",
+  "start_url": "https://github.com/Buzzvil/buzz-sdk-samples/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected": [
+    {
+      "name": "Specs",
+      "url": "https://github.com/Buzzvil/Specs",
+      "description": "Buzzvil CocoaPods specs repository"
+    },
+    {
+      "name": "buzz-sdk-samples",
+      "url": "https://github.com/Buzzvil/buzz-sdk-samples",
+      "description": "Sample apps for publisher"
+    },
+    {
+      "name": "buzzvil-python-styleguide",
+      "url": "https://github.com/Buzzvil/buzzvil-python-styleguide",
+      "description": "Sharable configuration for Python"
+    },
+    {
+      "name": "recovergoroutine",
+      "url": "https://github.com/Buzzvil/recovergoroutine",
+      "description": null
+    },
+    {
+      "name": "buzzvil-ios-sdk",
+      "url": "https://github.com/Buzzvil/buzzvil-ios-sdk",
+      "description": null
+    },
+    {
+      "name": "bibirab-campaign-report-260511",
+      "url": "https://github.com/Buzzvil/bibirab-campaign-report-260511",
+      "description": "비비랍 캠페인 효과분석 리포트 (260504-260510)"
+    },
+    {
+      "name": "RxSwift",
+      "url": "https://github.com/Buzzvil/RxSwift",
+      "description": "Reactive Programming in Swift (Buzzvil fork)"
+    },
+    {
+      "name": "buzz-max-d-ios-sdk",
+      "url": "https://github.com/Buzzvil/buzz-max-d-ios-sdk",
+      "description": "Buzzvil MaxD wrapper SDK (BuzzMaxD) Swift Package distribution"
+    },
+    {
+      "name": "buzz-max-n-ios-sdk",
+      "url": "https://github.com/Buzzvil/buzz-max-n-ios-sdk",
+      "description": "Buzz Max N SDK Swift Package distribution"
+    },
+    {
+      "name": "buzz-max-n-adapter-ios-sdk",
+      "url": "https://github.com/Buzzvil/buzz-max-n-adapter-ios-sdk",
+      "description": "Buzz Max N Adapter SDK Swift Package distribution"
+    }
+  ]
+}

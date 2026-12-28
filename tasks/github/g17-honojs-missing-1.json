@@ -1,0 +1,9 @@
+{
+  "instruction": "open the issue \"regex param silently drops subsequently\"",
+  "start_url": "https://github.com/honojs/hono/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/honojs/hono/issues/5701"
+}

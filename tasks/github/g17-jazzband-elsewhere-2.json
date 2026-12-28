@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the issues of the content repository.",
+  "start_url": "https://github.com/orgs/jazzband/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/nuxt/content/issues/?"
+}

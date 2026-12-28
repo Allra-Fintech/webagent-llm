@@ -1,0 +1,9 @@
+{
+  "instruction": "What is the latest release of nuxt/nuxt-workbench?",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_not_found": true
+}

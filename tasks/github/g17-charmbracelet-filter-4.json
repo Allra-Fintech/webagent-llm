@@ -1,0 +1,60 @@
+{
+  "instruction": "what forked repos does charmbracelet have?",
+  "start_url": "https://github.com/charmbracelet/glow",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected": [
+    {
+      "name": "ssh",
+      "url": "https://github.com/charmbracelet/ssh",
+      "description": "Easy SSH servers in Golang"
+    },
+    {
+      "name": "console",
+      "url": "https://github.com/charmbracelet/console",
+      "description": "console package for Go"
+    },
+    {
+      "name": "winget-pkgs",
+      "url": "https://github.com/charmbracelet/winget-pkgs",
+      "description": "The Microsoft community Windows Package Manager manifest repository"
+    },
+    {
+      "name": "markscribe",
+      "url": "https://github.com/charmbracelet/markscribe",
+      "description": "Your personal markdown scribe with template-engine and Git(Hub) & RSS powers 📜"
+    },
+    {
+      "name": "readme-scribe",
+      "url": "https://github.com/charmbracelet/readme-scribe",
+      "description": "A GitHub Action that automatically generates & updates markdown content (like your README.md)"
+    },
+    {
+      "name": "sh",
+      "url": "https://github.com/charmbracelet/sh",
+      "description": "A shell parser, formatter, and interpreter with bash support; includes shfmt"
+    },
+    {
+      "name": "go-genai",
+      "url": "https://github.com/charmbracelet/go-genai",
+      "description": "Google Gen AI Go SDK provides an interface for developers to integrate Google's generative models into their Go applications."
+    },
+    {
+      "name": "anthropic-sdk-go",
+      "url": "https://github.com/charmbracelet/anthropic-sdk-go",
+      "description": "Access to Anthropic's safety-first language model APIs via Go"
+    },
+    {
+      "name": "openai-go",
+      "url": "https://github.com/charmbracelet/openai-go",
+      "description": "The official Go library for the OpenAI API"
+    },
+    {
+      "name": "sqlc",
+      "url": "https://github.com/charmbracelet/sqlc",
+      "description": "Generate type-safe code from SQL"
+    }
+  ]
+}

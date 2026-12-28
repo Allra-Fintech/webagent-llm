@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the organization's projects",
+  "start_url": "https://github.com/orgs/jazzband/people",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/orgs/jazzband/projects/?(\\?.*)?"
+}

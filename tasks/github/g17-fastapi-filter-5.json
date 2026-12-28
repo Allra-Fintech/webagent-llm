@@ -1,0 +1,15 @@
+{
+  "instruction": "List the template repositories of fastapi.",
+  "start_url": "https://github.com/fastapi/full-stack-fastapi-template",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected": [
+    {
+      "name": "full-stack-fastapi-template",
+      "url": "https://github.com/fastapi/full-stack-fastapi-template",
+      "description": "Full-stack web application template with FastAPI, React, SQLModel, PostgreSQL, Vite, Tailwind CSS, shadcn/ui, FastAPI Cloud, and Docker Compose."
+    }
+  ]
+}

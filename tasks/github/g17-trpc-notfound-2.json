@@ -1,0 +1,9 @@
+{
+  "instruction": "open trpc/examples-kitchen-sink-launcher",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_not_found": true
+}

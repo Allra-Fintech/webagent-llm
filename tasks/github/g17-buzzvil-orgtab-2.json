@@ -1,0 +1,9 @@
+{
+  "instruction": "open the projects tab",
+  "start_url": "https://github.com/orgs/Buzzvil/packages",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_url": "https://github\\.com/orgs/Buzzvil/projects/?(\\?.*)?"
+}

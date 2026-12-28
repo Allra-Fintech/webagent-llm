@@ -1,0 +1,9 @@
+{
+  "instruction": "find django-rest-framework and open its issues",
+  "start_url": "https://github.com/orgs/mui/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_url": "https://github\\.com/encode/django\\-rest\\-framework/issues/?"
+}

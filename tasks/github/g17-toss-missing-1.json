@@ -1,0 +1,9 @@
+{
+  "instruction": "open the issue \"array.groupBy potentially results in incorrect return type\"",
+  "start_url": "https://github.com/toss/es-toolkit/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_url": "https://github\\.com/toss/es\\-toolkit/issues/829"
+}

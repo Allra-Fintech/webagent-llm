@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the issue \"pull request from my fork\".",
+  "start_url": "https://github.com/psf/requests/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_url": "https://github\\.com/psf/requests/issues/7664"
+}

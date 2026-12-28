@@ -1,0 +1,9 @@
+{
+  "instruction": "list up the forked repos in the fastapi org",
+  "start_url": "https://github.com/fastapi/full-stack-fastapi-template",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected": []
+}

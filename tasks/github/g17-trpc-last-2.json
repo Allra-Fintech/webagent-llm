@@ -1,0 +1,12 @@
+{
+  "instruction": "what's last commit about?",
+  "start_url": "https://github.com/trpc/trpc/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_commit": {
+    "repo": "trpc/trpc",
+    "sha": "31f6bb68c80cbb301e30aca005009c4acb59b5e6"
+  }
+}

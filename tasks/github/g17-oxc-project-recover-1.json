@@ -1,0 +1,40 @@
+{
+  "instruction": "show me oxc-project's forked repositories",
+  "start_url": "https://github.com/org/oxc-project/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected": [
+    {
+      "name": "unicode-id-start",
+      "url": "https://github.com/oxc-project/unicode-id-start",
+      "description": "Determine whether characters have the ID_Start or ID_Continue properties"
+    },
+    {
+      "name": "schemars",
+      "url": "https://github.com/oxc-project/schemars",
+      "description": "Fork of schemars before v1"
+    },
+    {
+      "name": "release-plz-action",
+      "url": "https://github.com/oxc-project/release-plz-action",
+      "description": "GitHub action for https://github.com/MarcoIeni/release-plz"
+    },
+    {
+      "name": "prettier-plugin-tailwindcss",
+      "url": "https://github.com/oxc-project/prettier-plugin-tailwindcss",
+      "description": "A Prettier plugin for Tailwind CSS that automatically sorts classes based on our recommended class order."
+    },
+    {
+      "name": "factory",
+      "url": "https://github.com/oxc-project/factory",
+      "description": "A software factory"
+    },
+    {
+      "name": "triagebot-action",
+      "url": "https://github.com/oxc-project/triagebot-action",
+      "description": "A GitHub Action for issue triage"
+    }
+  ]
+}

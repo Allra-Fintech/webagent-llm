@@ -1,0 +1,25 @@
+{
+  "instruction": "show me drizzle-team's archived repositories",
+  "start_url": "https://github.com/drizzle-team/orgs/drizzle-team/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected": [
+    {
+      "name": "drizzle-kit-mirror",
+      "url": "https://github.com/drizzle-team/drizzle-kit-mirror",
+      "description": "Docs and issues repository for drizzle-kit"
+    },
+    {
+      "name": "drizzle-northwind-benchmarks",
+      "url": "https://github.com/drizzle-team/drizzle-northwind-benchmarks",
+      "description": null
+    },
+    {
+      "name": "minipg",
+      "url": "https://github.com/drizzle-team/minipg",
+      "description": null
+    }
+  ]
+}

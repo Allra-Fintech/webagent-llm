@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain the most recent commit.",
+  "start_url": "https://github.com/sveltejs/svelte/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_commit": {
+    "repo": "sveltejs/svelte",
+    "sha": "3e8a773097f65885f6d8a9e7e006b4ac0663529c"
+  }
+}

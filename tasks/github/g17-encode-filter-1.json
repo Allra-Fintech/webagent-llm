@@ -1,0 +1,55 @@
+{
+  "instruction": "show me encode's archived repositories",
+  "start_url": "https://github.com/encode/httpx/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected": [
+    {
+      "name": "apistar",
+      "url": "https://github.com/encode/apistar",
+      "description": "The Web API toolkit. 🛠"
+    },
+    {
+      "name": "typesystem",
+      "url": "https://github.com/encode/typesystem",
+      "description": "Data validation, serialization, deserialization & form rendering. 🔢"
+    },
+    {
+      "name": "sentry-asgi",
+      "url": "https://github.com/encode/sentry-asgi",
+      "description": "Sentry integration for ASGI frameworks."
+    },
+    {
+      "name": "databases",
+      "url": "https://github.com/encode/databases",
+      "description": "Async database support for Python. 🗄"
+    },
+    {
+      "name": "orm",
+      "url": "https://github.com/encode/orm",
+      "description": "An async ORM. 🗃"
+    },
+    {
+      "name": "requests-async",
+      "url": "https://github.com/encode/requests-async",
+      "description": "async-await support for `requests`. ✨ 🍰 ✨"
+    },
+    {
+      "name": "broadcaster",
+      "url": "https://github.com/encode/broadcaster",
+      "description": "Broadcast channels for async web apps. 📢"
+    },
+    {
+      "name": "savannah",
+      "url": "https://github.com/encode/savannah",
+      "description": "Database Migrations (WIP) 🦓"
+    },
+    {
+      "name": "dashboard",
+      "url": "https://github.com/encode/dashboard",
+      "description": "An admin interface for ASGI Web frameworks."
+    }
+  ]
+}

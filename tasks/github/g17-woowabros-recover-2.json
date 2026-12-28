@@ -1,0 +1,25 @@
+{
+  "instruction": "Extract every forked repository of the woowabros organization.",
+  "start_url": "https://github.com/woowabros/orgs/woowabros/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected": [
+    {
+      "name": "spring-data-jpa-sample",
+      "url": "https://github.com/woowabros/spring-data-jpa-sample",
+      "description": "spring data jpa 를 잘 사용하기 위한 샘플코드"
+    },
+    {
+      "name": "mysql_user_level_lock_demo",
+      "url": "https://github.com/woowabros/mysql_user_level_lock_demo",
+      "description": null
+    },
+    {
+      "name": "feign-apply-experience-sample",
+      "url": "https://github.com/woowabros/feign-apply-experience-sample",
+      "description": null
+    }
+  ]
+}

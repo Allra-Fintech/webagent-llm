@@ -1,0 +1,15 @@
+{
+  "instruction": "Extract every template repository of the oxc-project organization.",
+  "start_url": "https://github.com/oxc-project/oxc/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected": [
+    {
+      "name": "template",
+      "url": "https://github.com/oxc-project/template",
+      "description": null
+    }
+  ]
+}

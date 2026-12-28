@@ -1,0 +1,9 @@
+{
+  "instruction": "what's current page about?",
+  "start_url": "https://github.com/withastro/flue-launcher",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_not_found": true
+}

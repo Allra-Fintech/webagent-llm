@@ -1,0 +1,30 @@
+{
+  "instruction": "list up the archived repos in the banksalad org",
+  "start_url": "https://github.com/org/banksalad/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected": [
+    {
+      "name": "python",
+      "url": "https://github.com/banksalad/python",
+      "description": "🍪 🐍 Use this template if you love Python"
+    },
+    {
+      "name": "cookiecutter-sanic",
+      "url": "https://github.com/banksalad/cookiecutter-sanic",
+      "description": "🍪💨 Use this template if you gotta go fast"
+    },
+    {
+      "name": "figma-component-list-generator",
+      "url": "https://github.com/banksalad/figma-component-list-generator",
+      "description": "Figma 페이지 안에 있는 모든 컴퍼넌트의 목록을 출력하는 플러그인 입니다"
+    },
+    {
+      "name": "helm-bazel-rules",
+      "url": "https://github.com/banksalad/helm-bazel-rules",
+      "description": null
+    }
+  ]
+}

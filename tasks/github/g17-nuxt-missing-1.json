@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the issue about nuxt.config.js outputs config object with missing properties.",
+  "start_url": "https://github.com/nuxt/bridge/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/nuxt/bridge/issues/689"
+}

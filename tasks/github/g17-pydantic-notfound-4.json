@@ -1,0 +1,9 @@
+{
+  "instruction": "open the v87.7.0 release of pydantic/pydantic",
+  "start_url": "https://github.com/pydantic/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_not_found": true
+}

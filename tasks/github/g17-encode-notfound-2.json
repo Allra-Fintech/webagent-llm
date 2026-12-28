@@ -1,0 +1,9 @@
+{
+  "instruction": "Tell me about this page.",
+  "start_url": "https://github.com/encode/httpx-workbench",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_not_found": true
+}

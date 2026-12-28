@@ -1,0 +1,12 @@
+{
+  "instruction": "What is the latest commit about?",
+  "start_url": "https://github.com/biomejs/biome-zed/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_commit": {
+    "repo": "biomejs/biome-zed",
+    "sha": "2a77cb41b87dc7d8fc4bad150b93dc974c0b89c4"
+  }
+}

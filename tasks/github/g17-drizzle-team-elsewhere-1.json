@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the examples-next-prisma-starter repository.",
+  "start_url": "https://github.com/drizzle-team",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_url": "https://github\\.com/trpc/examples\\-next\\-prisma\\-starter/?"
+}

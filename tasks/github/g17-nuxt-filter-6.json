@@ -1,0 +1,20 @@
+{
+  "instruction": "Extract every template repository of the nuxt organization.",
+  "start_url": "https://github.com/nuxt/nuxt/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected": [
+    {
+      "name": "hackernews",
+      "url": "https://github.com/nuxt/hackernews",
+      "description": "HackerNews clone built with Nuxt."
+    },
+    {
+      "name": "movies",
+      "url": "https://github.com/nuxt/movies",
+      "description": "🍿 A TMDB client built with Nuxt"
+    }
+  ]
+}

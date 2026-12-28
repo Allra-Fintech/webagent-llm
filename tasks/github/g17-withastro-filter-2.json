@@ -1,0 +1,250 @@
+{
+  "instruction": "list the source repositories",
+  "start_url": "https://github.com/orgs/withastro/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected": [
+    {
+      "name": "astro",
+      "url": "https://github.com/withastro/astro",
+      "description": "The web framework for content-driven websites."
+    },
+    {
+      "name": "docs",
+      "url": "https://github.com/withastro/docs",
+      "description": "Astro documentation"
+    },
+    {
+      "name": "prettier-plugin-astro",
+      "url": "https://github.com/withastro/prettier-plugin-astro",
+      "description": "Prettier plugin for Astro"
+    },
+    {
+      "name": "astro-repl",
+      "url": "https://github.com/withastro/astro-repl",
+      "description": null
+    },
+    {
+      "name": "astro.new",
+      "url": "https://github.com/withastro/astro.new",
+      "description": null
+    },
+    {
+      "name": "roadmap",
+      "url": "https://github.com/withastro/roadmap",
+      "description": "Ideas, suggestions, and formal RFC proposals for the Astro project."
+    },
+    {
+      "name": "withastro.github.io",
+      "url": "https://github.com/withastro/withastro.github.io",
+      "description": null
+    },
+    {
+      "name": "astro.build",
+      "url": "https://github.com/withastro/astro.build",
+      "description": null
+    },
+    {
+      "name": "astro-playground",
+      "url": "https://github.com/withastro/astro-playground",
+      "description": "The source code of the Astro playground"
+    },
+    {
+      "name": ".github",
+      "url": "https://github.com/withastro/.github",
+      "description": "Community health files for the @withastro organization"
+    },
+    {
+      "name": "action",
+      "url": "https://github.com/withastro/action",
+      "description": "A GitHub Action that deploys your Astro project to GitHub Pages"
+    },
+    {
+      "name": "github-pages",
+      "url": "https://github.com/withastro/github-pages",
+      "description": "Automatically deploy an Astro site to GitHub Pages"
+    },
+    {
+      "name": "cli-kit",
+      "url": "https://github.com/withastro/cli-kit",
+      "description": null
+    },
+    {
+      "name": "site-kit",
+      "url": "https://github.com/withastro/site-kit",
+      "description": "Styles, components, and tooling config for use in *.astro.build websites"
+    },
+    {
+      "name": "blog-tutorial-demo",
+      "url": "https://github.com/withastro/blog-tutorial-demo",
+      "description": null
+    },
+    {
+      "name": "houston-vscode",
+      "url": "https://github.com/withastro/houston-vscode",
+      "description": "Visual Studio Code theme featuring cool blues, minty greens, and soft purples"
+    },
+    {
+      "name": "houston-discord",
+      "url": "https://github.com/withastro/houston-discord",
+      "description": null
+    },
+    {
+      "name": "starlight",
+      "url": "https://github.com/withastro/starlight",
+      "description": "🌟 Build beautiful, accessible, high-performance documentation websites with Astro"
+    },
+    {
+      "name": "automation",
+      "url": "https://github.com/withastro/automation",
+      "description": "Centralized repo for GitHub actions for the `withastro` org"
+    },
+    {
+      "name": "view-transitions-demo",
+      "url": "https://github.com/withastro/view-transitions-demo",
+      "description": null
+    },
+    {
+      "name": "wormhole",
+      "url": "https://github.com/withastro/wormhole",
+      "description": null
+    },
+    {
+      "name": "contribute.docs.astro.build",
+      "url": "https://github.com/withastro/contribute.docs.astro.build",
+      "description": "An entire Starlight site for the Astro Docs contributor guides."
+    },
+    {
+      "name": "studio-templates",
+      "url": "https://github.com/withastro/studio-templates",
+      "description": null
+    },
+    {
+      "name": "astro-issues",
+      "url": "https://github.com/withastro/astro-issues",
+      "description": "Issue stats for the withastro org"
+    },
+    {
+      "name": "action-studio",
+      "url": "https://github.com/withastro/action-studio",
+      "description": null
+    },
+    {
+      "name": "astro-ecosystem-ci",
+      "url": "https://github.com/withastro/astro-ecosystem-ci",
+      "description": "Astro Ecosystem CI"
+    },
+    {
+      "name": "skew-protection-test",
+      "url": "https://github.com/withastro/skew-protection-test",
+      "description": null
+    },
+    {
+      "name": "support-docs",
+      "url": "https://github.com/withastro/support-docs",
+      "description": "A Starlight site for the Astro Support contributor guides."
+    },
+    {
+      "name": "server-islands",
+      "url": "https://github.com/withastro/server-islands",
+      "description": "Server islands demo"
+    },
+    {
+      "name": "server-islands-api",
+      "url": "https://github.com/withastro/server-islands-api",
+      "description": "server-islands.com API"
+    },
+    {
+      "name": "starlight-gh-pages-test",
+      "url": "https://github.com/withastro/starlight-gh-pages-test",
+      "description": "[TEST] — testing deploying Starlight to GitHub pages"
+    },
+    {
+      "name": "storefront",
+      "url": "https://github.com/withastro/storefront",
+      "description": "Astro for ecommerce 💰"
+    },
+    {
+      "name": "preview.astro.new",
+      "url": "https://github.com/withastro/preview.astro.new",
+      "description": "Build and preview Astro’s official starter templates"
+    },
+    {
+      "name": "docs-mcp",
+      "url": "https://github.com/withastro/docs-mcp",
+      "description": "Astro Docs MCP Server"
+    },
+    {
+      "name": "marlo",
+      "url": "https://github.com/withastro/marlo",
+      "description": "Intelligent email for busy people."
+    },
+    {
+      "name": "astro-netlify-skew-protection",
+      "url": "https://github.com/withastro/astro-netlify-skew-protection",
+      "description": "Skew protection test"
+    },
+    {
+      "name": "nightly-bot",
+      "url": "https://github.com/withastro/nightly-bot",
+      "description": "Small tool for monitoring GitHub and posting notifications to Discord"
+    },
+    {
+      "name": "isastroenvironmentready",
+      "url": "https://github.com/withastro/isastroenvironmentready",
+      "description": " Environment API implementation progress"
+    },
+    {
+      "name": "flue",
+      "url": "https://github.com/withastro/flue",
+      "description": "The sandbox agent framework."
+    },
+    {
+      "name": "compiler-rs",
+      "url": "https://github.com/withastro/compiler-rs",
+      "description": "The Astro compiler"
+    },
+    {
+      "name": "skills",
+      "url": "https://github.com/withastro/skills",
+      "description": null
+    },
+    {
+      "name": "astro-maintainer-skills",
+      "url": "https://github.com/withastro/astro-maintainer-skills",
+      "description": "Various skills for Astro maintainers when developing and maintaining Astro"
+    },
+    {
+      "name": "workers-builds-log-action",
+      "url": "https://github.com/withastro/workers-builds-log-action",
+      "description": "Stream Workers Builds logs, GH Action"
+    },
+    {
+      "name": "recall",
+      "url": "https://github.com/withastro/recall",
+      "description": "Bring session memory to your codebase"
+    },
+    {
+      "name": "triagebot-action",
+      "url": "https://github.com/withastro/triagebot-action",
+      "description": "A GitHub Action for issue triage"
+    },
+    {
+      "name": "astro-test",
+      "url": "https://github.com/withastro/astro-test",
+      "description": null
+    },
+    {
+      "name": "factory",
+      "url": "https://github.com/withastro/factory",
+      "description": "A software factory"
+    },
+    {
+      "name": "community-support",
+      "url": "https://github.com/withastro/community-support",
+      "description": "Ask all your questions here"
+    }
+  ]
+}

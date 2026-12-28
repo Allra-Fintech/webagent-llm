@@ -1,0 +1,185 @@
+{
+  "instruction": "check the Sources filter and extract the repositories",
+  "start_url": "https://github.com/orgs/jazzband/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected": [
+    {
+      "name": "django-authority",
+      "url": "https://github.com/jazzband/django-authority",
+      "description": "A Django app that provides generic per-object-permissions for Django's auth app and helpers to create custom permission checks."
+    },
+    {
+      "name": "django-newsletter",
+      "url": "https://github.com/jazzband/django-newsletter",
+      "description": "An email newsletter application for the Django web application framework, including an extended admin interface, web (un)subscription, dynamic e-mail templates, an archive and HTML email support."
+    },
+    {
+      "name": "django-categories",
+      "url": "https://github.com/jazzband/django-categories",
+      "description": "This app attempts to provide a generic category system that multiple apps could use. It uses MPTT for the tree storage and provides a custom admin for better visualization (copied and modified from feinCMS)."
+    },
+    {
+      "name": "django-tinymce",
+      "url": "https://github.com/jazzband/django-tinymce",
+      "description": "TinyMCE integration for Django"
+    },
+    {
+      "name": "django-payments",
+      "url": "https://github.com/jazzband/django-payments",
+      "description": "Universal payment handling for Django."
+    },
+    {
+      "name": "django-floppyforms",
+      "url": "https://github.com/jazzband/django-floppyforms",
+      "description": "Full control of form rendering in the templates."
+    },
+    {
+      "name": "django-analytical",
+      "url": "https://github.com/jazzband/django-analytical",
+      "description": "Analytics services for Django projects"
+    },
+    {
+      "name": "tablib",
+      "url": "https://github.com/jazzband/tablib",
+      "description": "Python Module for Tabular Datasets in XLS, CSV, JSON, YAML, &c."
+    },
+    {
+      "name": "geojson",
+      "url": "https://github.com/jazzband/geojson",
+      "description": "Python bindings and utilities for GeoJSON"
+    },
+    {
+      "name": "django-admin-sortable",
+      "url": "https://github.com/jazzband/django-admin-sortable",
+      "description": "Generic drag-and-drop ordering for objects and tabular inlines in Django Admin"
+    },
+    {
+      "name": "django-queued-storage",
+      "url": "https://github.com/jazzband/django-queued-storage",
+      "description": "Provides a proxy for Django storage backends that allows you to upload files locally and eventually serve them remotely"
+    },
+    {
+      "name": "django-redis",
+      "url": "https://github.com/jazzband/django-redis",
+      "description": "Full featured redis cache backend for Django."
+    },
+    {
+      "name": "django-configurations",
+      "url": "https://github.com/jazzband/django-configurations",
+      "description": "A helper for organizing Django project settings by relying on well established programming patterns."
+    },
+    {
+      "name": "django-voting",
+      "url": "https://github.com/jazzband/django-voting",
+      "description": "A generic voting application for Django"
+    },
+    {
+      "name": "django-downloadview",
+      "url": "https://github.com/jazzband/django-downloadview",
+      "description": "Serve files with Django."
+    },
+    {
+      "name": "django-two-factor-auth",
+      "url": "https://github.com/jazzband/django-two-factor-auth",
+      "description": "Complete Two-Factor Authentication for Django providing the easiest integration into most Django projects."
+    },
+    {
+      "name": "django-admin2",
+      "url": "https://github.com/jazzband/django-admin2",
+      "description": "Extendable, adaptable rewrite of django.contrib.admin"
+    },
+    {
+      "name": "django-flatblocks",
+      "url": "https://github.com/jazzband/django-flatblocks",
+      "description": "django-chunks + headerfield + variable chunknames + \"inclusion tag\" == django-flatblocks"
+    },
+    {
+      "name": "django-user-sessions",
+      "url": "https://github.com/jazzband/django-user-sessions",
+      "description": "Extend Django sessions with a foreign key back to the user, allowing enumerating all user's sessions."
+    },
+    {
+      "name": "django-superform",
+      "url": "https://github.com/jazzband/django-superform",
+      "description": "Add forms and formsets to other forms like they were fields."
+    },
+    {
+      "name": "pathlib2",
+      "url": "https://github.com/jazzband/pathlib2",
+      "description": "Backport of pathlib aiming to support the full stdlib Python API."
+    },
+    {
+      "name": "django-invitations",
+      "url": "https://github.com/jazzband/django-invitations",
+      "description": "Generic invitations app for Django"
+    },
+    {
+      "name": "django-ddp",
+      "url": "https://github.com/jazzband/django-ddp",
+      "description": "Django/PostgreSQL implementation of the Meteor server."
+    },
+    {
+      "name": "help",
+      "url": "https://github.com/jazzband/help",
+      "description": "Use this repo to get help from the roadies"
+    },
+    {
+      "name": "website",
+      "url": "https://github.com/jazzband/website",
+      "description": "Code for the Jazzband website"
+    },
+    {
+      "name": "contextlib2",
+      "url": "https://github.com/jazzband/contextlib2",
+      "description": "contextlib2 is a backport of the standard library's contextlib module to earlier Python versions."
+    },
+    {
+      "name": "imaplib2",
+      "url": "https://github.com/jazzband/imaplib2",
+      "description": "Fork of Piers Lauder's imaplib2 library for Python."
+    },
+    {
+      "name": "django-celery-monitor",
+      "url": "https://github.com/jazzband/django-celery-monitor",
+      "description": "Celery Monitoring for Django"
+    },
+    {
+      "name": "djangorestframework-simplejwt",
+      "url": "https://github.com/jazzband/djangorestframework-simplejwt",
+      "description": "A JSON Web Token authentication plugin for the Django REST Framework."
+    },
+    {
+      "name": "docopt-ng",
+      "url": "https://github.com/jazzband/docopt-ng",
+      "description": "Humane command line arguments parser. Now with maintenance, typehints, and complete test coverage."
+    },
+    {
+      "name": "django-postgres-utils",
+      "url": "https://github.com/jazzband/django-postgres-utils",
+      "description": "Django app providing additional lookups and functions for PostgreSQL"
+    },
+    {
+      "name": ".github",
+      "url": "https://github.com/jazzband/.github",
+      "description": "Community health and config files for Jazzband"
+    },
+    {
+      "name": "admin",
+      "url": "https://github.com/jazzband/admin",
+      "description": "Some admin files for Jazzband"
+    },
+    {
+      "name": "django-fernet-encrypted-fields",
+      "url": "https://github.com/jazzband/django-fernet-encrypted-fields",
+      "description": null
+    },
+    {
+      "name": "actions",
+      "url": "https://github.com/jazzband/actions",
+      "description": "Various GitHub actions for Jazzband projects"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "what was the newest commit?",
+  "start_url": "https://github.com/kakao/khaiii/pull/79/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "e58009a",
+    "Add documentation about using khaiii on docker",
+    "https://github.com/kakao/khaiii/pull/79/commits/e58009a7a87388f1e2a51497b45b43f1a0b205cd"
+  ]
+}

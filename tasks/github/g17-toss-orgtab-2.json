@@ -1,0 +1,9 @@
+{
+  "instruction": "Overview tab of this organization",
+  "start_url": "https://github.com/orgs/toss/packages",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_url": "https://github\\.com/toss/?(\\?.*)?"
+}

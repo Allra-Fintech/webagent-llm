@@ -1,0 +1,9 @@
+{
+  "instruction": "open the people page of the mui org",
+  "start_url": "https://github.com/mui/orgs/mui/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_url": "https://github\\.com/orgs/mui/people/?"
+}

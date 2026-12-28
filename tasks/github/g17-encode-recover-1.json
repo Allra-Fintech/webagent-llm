@@ -1,0 +1,9 @@
+{
+  "instruction": "go to encode/django-rest-framework's issues",
+  "start_url": "https://github.com/encode/django-rest-framework/issue",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/encode/django\\-rest\\-framework/issues"
+}

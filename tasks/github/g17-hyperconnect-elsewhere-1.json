@@ -1,0 +1,9 @@
+{
+  "instruction": "find httpx2 and open its issues",
+  "start_url": "https://github.com/orgs/hyperconnect/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_url": "https://github\\.com/pydantic/httpx2/issues/?"
+}

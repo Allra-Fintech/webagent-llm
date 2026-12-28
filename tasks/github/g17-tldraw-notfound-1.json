@@ -1,0 +1,9 @@
+{
+  "instruction": "open issue 82401414 in tldraw/tldraw",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_not_found": true
+}

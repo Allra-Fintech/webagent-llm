@@ -1,0 +1,9 @@
+{
+  "instruction": "What does pull request 25338409 of encode/django-rest-framework change?",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_not_found": true
+}

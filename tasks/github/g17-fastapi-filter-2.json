@@ -1,0 +1,9 @@
+{
+  "instruction": "which repos here are archived?",
+  "start_url": "https://github.com/orgs/fastapi/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected": []
+}

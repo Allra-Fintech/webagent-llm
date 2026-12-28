@@ -1,0 +1,220 @@
+{
+  "instruction": "check the Sources filter and extract the repositories",
+  "start_url": "https://github.com/orgs/drizzle-team/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected": [
+    {
+      "name": "drizzle-orm",
+      "url": "https://github.com/drizzle-team/drizzle-orm",
+      "description": "ORM"
+    },
+    {
+      "name": "pathtrami-planetscale",
+      "url": "https://github.com/drizzle-team/pathtrami-planetscale",
+      "description": null
+    },
+    {
+      "name": "drizzle-orm-backup2",
+      "url": "https://github.com/drizzle-team/drizzle-orm-backup2",
+      "description": null
+    },
+    {
+      "name": "hanji",
+      "url": "https://github.com/drizzle-team/hanji",
+      "description": "Designless command line user interface builder for nodejs+typescript"
+    },
+    {
+      "name": "drizzle-northwind-traders",
+      "url": "https://github.com/drizzle-team/drizzle-northwind-traders",
+      "description": null
+    },
+    {
+      "name": "drizzle-flyio-litefs",
+      "url": "https://github.com/drizzle-team/drizzle-flyio-litefs",
+      "description": "Drizzle ORM Fly.io LiteFS example"
+    },
+    {
+      "name": "drizzle-bun",
+      "url": "https://github.com/drizzle-team/drizzle-bun",
+      "description": "Drizzle ORM + bun:sqlite showcase"
+    },
+    {
+      "name": "drizzle-orm-d1-example",
+      "url": "https://github.com/drizzle-team/drizzle-orm-d1-example",
+      "description": "Drizzle ORM D1 SQLite sample project"
+    },
+    {
+      "name": "neon-cf-example",
+      "url": "https://github.com/drizzle-team/neon-cf-example",
+      "description": null
+    },
+    {
+      "name": "drizzle-bun-litefs",
+      "url": "https://github.com/drizzle-team/drizzle-bun-litefs",
+      "description": "Drizzle ORM Bun + Fly.io LiteFS example"
+    },
+    {
+      "name": "sst-drizzle-example",
+      "url": "https://github.com/drizzle-team/sst-drizzle-example",
+      "description": "Example project for sst+drizzle usage"
+    },
+    {
+      "name": "drizzle-northwind-benchmarks-pg",
+      "url": "https://github.com/drizzle-team/drizzle-northwind-benchmarks-pg",
+      "description": "Postgres benchmarks between Drizzle ORM and other popular ORM libraries"
+    },
+    {
+      "name": "drizzle-sqljs",
+      "url": "https://github.com/drizzle-team/drizzle-sqljs",
+      "description": null
+    },
+    {
+      "name": "drizzle-trpc-zod",
+      "url": "https://github.com/drizzle-team/drizzle-trpc-zod",
+      "description": null
+    },
+    {
+      "name": "drizzle-orm-docs",
+      "url": "https://github.com/drizzle-team/drizzle-orm-docs",
+      "description": "Drizzle ORM documentation website"
+    },
+    {
+      "name": "drizzle-kysely",
+      "url": "https://github.com/drizzle-team/drizzle-kysely",
+      "description": null
+    },
+    {
+      "name": "drizzle-knex",
+      "url": "https://github.com/drizzle-team/drizzle-knex",
+      "description": null
+    },
+    {
+      "name": "drizzle-single-db-monorepo-example",
+      "url": "https://github.com/drizzle-team/drizzle-single-db-monorepo-example",
+      "description": null
+    },
+    {
+      "name": "nodepg-postgresjs",
+      "url": "https://github.com/drizzle-team/nodepg-postgresjs",
+      "description": null
+    },
+    {
+      "name": "drizzle-drops",
+      "url": "https://github.com/drizzle-team/drizzle-drops",
+      "description": null
+    },
+    {
+      "name": "drizzle-benchmarks",
+      "url": "https://github.com/drizzle-team/drizzle-benchmarks",
+      "description": null
+    },
+    {
+      "name": "tento",
+      "url": "https://github.com/drizzle-team/tento",
+      "description": "Shopify data framework  for NodeJS, TypeScript and JavaScript"
+    },
+    {
+      "name": "tento-website",
+      "url": "https://github.com/drizzle-team/tento-website",
+      "description": null
+    },
+    {
+      "name": "difff",
+      "url": "https://github.com/drizzle-team/difff",
+      "description": "difff.app - compare, convert and format json online"
+    },
+    {
+      "name": "drizzle-graphql",
+      "url": "https://github.com/drizzle-team/drizzle-graphql",
+      "description": "Automatically generate GraphQL schema or customizable schema config fields from Drizzle ORM schema"
+    },
+    {
+      "name": "drizzle-examples",
+      "url": "https://github.com/drizzle-team/drizzle-examples",
+      "description": null
+    },
+    {
+      "name": "drizzle-prisma-generator",
+      "url": "https://github.com/drizzle-team/drizzle-prisma-generator",
+      "description": "Generate Drizzle schema from Prisma schema"
+    },
+    {
+      "name": "drizzle-studio-expo",
+      "url": "https://github.com/drizzle-team/drizzle-studio-expo",
+      "description": "Drizzle Studio Expo"
+    },
+    {
+      "name": "brocli",
+      "url": "https://github.com/drizzle-team/brocli",
+      "description": "Modern type-safe way of building CLIs"
+    },
+    {
+      "name": "drizzle-studio-npm",
+      "url": "https://github.com/drizzle-team/drizzle-studio-npm",
+      "description": "Drizzle Studio package for business 🚀"
+    },
+    {
+      "name": "3310snake",
+      "url": "https://github.com/drizzle-team/3310snake",
+      "description": null
+    },
+    {
+      "name": "stonksjs",
+      "url": "https://github.com/drizzle-team/stonksjs",
+      "description": null
+    },
+    {
+      "name": "waddler",
+      "url": "https://github.com/drizzle-team/waddler",
+      "description": "Modern SQL client "
+    },
+    {
+      "name": "waddler-website",
+      "url": "https://github.com/drizzle-team/waddler-website",
+      "description": null
+    },
+    {
+      "name": "bunsql-repro",
+      "url": "https://github.com/drizzle-team/bunsql-repro",
+      "description": null
+    },
+    {
+      "name": "onedollarstats-script",
+      "url": "https://github.com/drizzle-team/onedollarstats-script",
+      "description": null
+    },
+    {
+      "name": "drizzle-singlestore",
+      "url": "https://github.com/drizzle-team/drizzle-singlestore",
+      "description": null
+    },
+    {
+      "name": "fastabase",
+      "url": "https://github.com/drizzle-team/fastabase",
+      "description": "A solution to self-host Supabase on AWS and use PlanetScale Postgres as the database provider."
+    },
+    {
+      "name": "gateway-website",
+      "url": "https://github.com/drizzle-team/gateway-website",
+      "description": null
+    },
+    {
+      "name": "onedollarstats-package",
+      "url": "https://github.com/drizzle-team/onedollarstats-package",
+      "description": null
+    },
+    {
+      "name": "drizzle-pulse",
+      "url": "https://github.com/drizzle-team/drizzle-pulse",
+      "description": "Type-safe realtime SDK for Drizzle — server runtime, HTTP client, React hook, and embedded client"
+    },
+    {
+      "name": "drizzle-decisions",
+      "url": "https://github.com/drizzle-team/drizzle-decisions",
+      "description": "Architecture decision records of drizzle-orm"
+    }
+  ]
+}

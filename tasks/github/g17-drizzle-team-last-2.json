@@ -1,0 +1,12 @@
+{
+  "instruction": "what's last commit about?",
+  "start_url": "https://github.com/drizzle-team/drizzle-orm-d1-example/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_commit": {
+    "repo": "drizzle-team/drizzle-orm-d1-example",
+    "sha": "4d681cbe0055e7448776105fa7c108582910c7fc"
+  }
+}

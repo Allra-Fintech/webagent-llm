@@ -1,0 +1,13 @@
+{
+  "instruction": "What is the latest commit about?",
+  "start_url": "https://github.com/toss/es-hangul/pull/420/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_answer": [
+    "ab3e151",
+    "chore: getChoseong 수정에 패치 릴리스 기록 추가",
+    "https://github.com/toss/es-hangul/pull/420/commits/ab3e151fdaad8f81d5dd64d563671cde50e11edb"
+  ]
+}

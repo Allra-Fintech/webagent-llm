@@ -1,0 +1,13 @@
+{
+  "instruction": "what does the last commit do",
+  "start_url": "https://github.com/charmbracelet/glow/pull/1127/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_answer": [
+    "eec208f",
+    "test(utils): cover hyperlink terminal detection",
+    "https://github.com/charmbracelet/glow/pull/1127/commits/eec208f29c85e082487cbe8262119e6b2d2796bc"
+  ]
+}

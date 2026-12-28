@@ -1,0 +1,9 @@
+{
+  "instruction": "open biomejs/biome-workbench",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_not_found": true
+}

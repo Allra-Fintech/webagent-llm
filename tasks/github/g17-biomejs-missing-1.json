@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the Retrieve / check the direct ancestor of a binding issue",
+  "start_url": "https://github.com/biomejs/gritql/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/biomejs/gritql/issues/355"
+}

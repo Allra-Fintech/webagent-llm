@@ -1,0 +1,9 @@
+{
+  "instruction": "show me kakao's forked repositories",
+  "start_url": "https://github.com/org/kakao/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected": []
+}

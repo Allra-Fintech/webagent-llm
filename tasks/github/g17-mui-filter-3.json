@@ -1,0 +1,20 @@
+{
+  "instruction": "Extract all forks.",
+  "start_url": "https://github.com/orgs/mui/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected": [
+    {
+      "name": "mui-fork-argos-1",
+      "url": "https://github.com/mui/mui-fork-argos-1",
+      "description": "Argos is a visual testing solution that fits in your workflow to avoid visual regression. Takes screenshots on each commit and be notified if something changes."
+    },
+    {
+      "name": "mui-fork-argos-2",
+      "url": "https://github.com/mui/mui-fork-argos-2",
+      "description": " Argos detects unintended visual changes in your UI, helping teams maintain high product quality as they ship faster."
+    }
+  ]
+}

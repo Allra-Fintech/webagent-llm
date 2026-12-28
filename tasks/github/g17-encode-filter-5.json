@@ -1,0 +1,45 @@
+{
+  "instruction": "check the Sources filter and extract the repositories",
+  "start_url": "https://github.com/orgs/encode/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected": [
+    {
+      "name": "django-rest-framework",
+      "url": "https://github.com/encode/django-rest-framework",
+      "description": "Web APIs for Django. 🎸"
+    },
+    {
+      "name": "rest-framework-tutorial",
+      "url": "https://github.com/encode/rest-framework-tutorial",
+      "description": "The Django REST framework tutorial. 🎓"
+    },
+    {
+      "name": "django-vanilla-views",
+      "url": "https://github.com/encode/django-vanilla-views",
+      "description": "Beautifully simple class-based views."
+    },
+    {
+      "name": "httpx",
+      "url": "https://github.com/encode/httpx",
+      "description": "A next generation HTTP client for Python. 🦋"
+    },
+    {
+      "name": "httpcore",
+      "url": "https://github.com/encode/httpcore",
+      "description": "A minimal HTTP client. ⚙️"
+    },
+    {
+      "name": "mkdocs",
+      "url": "https://github.com/encode/mkdocs",
+      "description": null
+    },
+    {
+      "name": "hip",
+      "url": "https://github.com/encode/hip",
+      "description": null
+    }
+  ]
+}

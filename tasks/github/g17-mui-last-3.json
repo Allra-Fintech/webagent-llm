@@ -1,0 +1,12 @@
+{
+  "instruction": "What is the latest commit about?",
+  "start_url": "https://github.com/mui/mui-x/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_commit": {
+    "repo": "mui/mui-x",
+    "sha": "184958b1f31601bfdac843928af93778167531cf"
+  }
+}

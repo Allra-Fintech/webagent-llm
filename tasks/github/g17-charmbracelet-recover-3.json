@@ -1,0 +1,9 @@
+{
+  "instruction": "open the people page of the charmbracelet org",
+  "start_url": "https://github.com/org/charmbracelet/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/orgs/charmbracelet/people/?"
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "what was the newest commit?",
+  "start_url": "https://github.com/fastapi/asyncer/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_commit": {
+    "repo": "fastapi/asyncer",
+    "sha": "3d5644fad68d49ca8ff0285eb71a6cd7b03c23c7"
+  }
+}

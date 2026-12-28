@@ -1,0 +1,70 @@
+{
+  "instruction": "which repositories here are forks?",
+  "start_url": "https://github.com/orgs/hyperconnect/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected": [
+    {
+      "name": "stilts",
+      "url": "https://github.com/hyperconnect/stilts",
+      "description": "Stomp Integration Layer and Transaction Server"
+    },
+    {
+      "name": "jetty-session-redis",
+      "url": "https://github.com/hyperconnect/jetty-session-redis",
+      "description": "Jetty session clustering with Redis"
+    },
+    {
+      "name": "twoway-view",
+      "url": "https://github.com/hyperconnect/twoway-view",
+      "description": "RecyclerView made simple"
+    },
+    {
+      "name": "AFJSONRPCClient",
+      "url": "https://github.com/hyperconnect/AFJSONRPCClient",
+      "description": "Client for interacting with JSON-RPC APIs"
+    },
+    {
+      "name": "UIDevice-Hardware",
+      "url": "https://github.com/hyperconnect/UIDevice-Hardware",
+      "description": "Add functionality to UIDevice to distinguish between platforms like iPod touch 1G and 2G and iPhone"
+    },
+    {
+      "name": "facebook-ios-sdk",
+      "url": "https://github.com/hyperconnect/facebook-ios-sdk",
+      "description": "Used to integrate iOS apps with Facebook Platform."
+    },
+    {
+      "name": "appirater",
+      "url": "https://github.com/hyperconnect/appirater",
+      "description": "A utility that reminds your iPhone app's users to review the app."
+    },
+    {
+      "name": "stompjms-DEPRECATED",
+      "url": "https://github.com/hyperconnect/stompjms-DEPRECATED",
+      "description": "The JMS interface to STOMP"
+    },
+    {
+      "name": "YYWebImage",
+      "url": "https://github.com/hyperconnect/YYWebImage",
+      "description": "Asynchronous image loading framework."
+    },
+    {
+      "name": "analytics_viewer",
+      "url": "https://github.com/hyperconnect/analytics_viewer",
+      "description": "Tool for Android GA log view"
+    },
+    {
+      "name": "incubator-superset",
+      "url": "https://github.com/hyperconnect/incubator-superset",
+      "description": "Apache Superset (incubating) is a modern, enterprise-ready business intelligence web application"
+    },
+    {
+      "name": "Pulse",
+      "url": "https://github.com/hyperconnect/Pulse",
+      "description": "Network logger for Apple platforms"
+    }
+  ]
+}

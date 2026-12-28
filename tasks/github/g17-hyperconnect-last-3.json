@@ -1,0 +1,12 @@
+{
+  "instruction": "What is the latest commit about?",
+  "start_url": "https://github.com/hyperconnect/HypeUI/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_commit": {
+    "repo": "hyperconnect/HypeUI",
+    "sha": "49709c8c4c0a0cb029d75cab45f7043e6ad71d10"
+  }
+}

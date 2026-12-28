@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the awesome repository.",
+  "start_url": "https://github.com/orgs/pydantic/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_url": "https://github\\.com/nuxt/awesome/?"
+}

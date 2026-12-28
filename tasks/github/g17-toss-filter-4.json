@@ -1,0 +1,55 @@
+{
+  "instruction": "which repositories here are forks?",
+  "start_url": "https://github.com/orgs/toss/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected": [
+    {
+      "name": "swiper",
+      "url": "https://github.com/toss/swiper",
+      "description": "Most modern mobile touch slider with hardware accelerated transitions"
+    },
+    {
+      "name": "pm2",
+      "url": "https://github.com/toss/pm2",
+      "description": "Node.js Production Process Manager with a built-in Load Balancer."
+    },
+    {
+      "name": "tuist",
+      "url": "https://github.com/toss/tuist",
+      "description": "🚀 Create, maintain, and interact with Xcode projects at scale"
+    },
+    {
+      "name": "kubectl-flame",
+      "url": "https://github.com/toss/kubectl-flame",
+      "description": "Kubectl plugin for effortless profiling on kubernetes"
+    },
+    {
+      "name": "react-native-location",
+      "url": "https://github.com/toss/react-native-location",
+      "description": "React Native plug-in that provides GPS location information"
+    },
+    {
+      "name": "github-actions-exporter",
+      "url": "https://github.com/toss/github-actions-exporter",
+      "description": "github-actions-exporter for prometheus"
+    },
+    {
+      "name": "stylex-swc-plugin",
+      "url": "https://github.com/toss/stylex-swc-plugin",
+      "description": "Community NAPI-RS/SWC plugin for StyleX."
+    },
+    {
+      "name": "unity.2d.pixelart-lighting",
+      "url": "https://github.com/toss/unity.2d.pixelart-lighting",
+      "description": "Unity 2D Basic Lighting Example"
+    },
+    {
+      "name": "react-simplikit-mobile",
+      "url": "https://github.com/toss/react-simplikit-mobile",
+      "description": "A lightweight yet powerful library that provides various useful tools in React environments."
+    }
+  ]
+}

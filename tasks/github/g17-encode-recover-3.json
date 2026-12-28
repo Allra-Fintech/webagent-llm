@@ -1,0 +1,9 @@
+{
+  "instruction": "Extract every forked repository of the encode organization.",
+  "start_url": "https://github.com/encode/orgs/encode/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected": []
+}

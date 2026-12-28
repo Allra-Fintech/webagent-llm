@@ -1,0 +1,20 @@
+{
+  "instruction": "list the templates",
+  "start_url": "https://github.com/orgs/nuxt/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected": [
+    {
+      "name": "hackernews",
+      "url": "https://github.com/nuxt/hackernews",
+      "description": "HackerNews clone built with Nuxt."
+    },
+    {
+      "name": "movies",
+      "url": "https://github.com/nuxt/movies",
+      "description": "🍿 A TMDB client built with Nuxt"
+    }
+  ]
+}

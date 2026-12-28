@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the releases of awesome-bun",
+  "start_url": "https://github.com/orgs/toss/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_url": "https://github\\.com/oven\\-sh/awesome\\-bun/releases/?"
+}

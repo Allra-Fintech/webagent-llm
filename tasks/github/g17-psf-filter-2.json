@@ -1,0 +1,9 @@
+{
+  "instruction": "show me psf's template repositories",
+  "start_url": "https://github.com/psf/requests/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected": []
+}

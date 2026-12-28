@@ -1,0 +1,9 @@
+{
+  "instruction": "What is this page about?",
+  "start_url": "https://github.com/honojs/examples-workbench",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_not_found": true
+}

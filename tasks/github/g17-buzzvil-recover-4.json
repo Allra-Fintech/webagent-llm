@@ -1,0 +1,9 @@
+{
+  "instruction": "open the issues of Buzzvil/recovergoroutine",
+  "start_url": "https://github.com/Buzzvil/recovergoroutine/issue",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_url": "https://github\\.com/Buzzvil/recovergoroutine/issues"
+}

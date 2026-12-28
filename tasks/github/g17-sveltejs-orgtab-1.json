@@ -1,0 +1,9 @@
+{
+  "instruction": "show me the org's packages",
+  "start_url": "https://github.com/orgs/sveltejs/people",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/orgs/sveltejs/packages/?(\\?.*)?"
+}

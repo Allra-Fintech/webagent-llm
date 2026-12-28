@@ -1,0 +1,9 @@
+{
+  "instruction": "check woowabros/nestjs-library-config-companion and tell me what it is",
+  "start_url": "https://github.com/woowabros/critical-script",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_not_found": true
+}

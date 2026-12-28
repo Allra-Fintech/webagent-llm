@@ -1,0 +1,9 @@
+{
+  "instruction": "open fastapi/sqlmodel-workbench",
+  "start_url": "https://github.com/fastapi/sqlmodel",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_not_found": true
+}

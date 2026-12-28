@@ -1,0 +1,9 @@
+{
+  "instruction": "list archived repositories",
+  "start_url": "https://github.com/orgs/hyperconnect/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected": []
+}

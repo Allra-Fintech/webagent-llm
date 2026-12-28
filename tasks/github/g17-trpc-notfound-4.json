@@ -1,0 +1,9 @@
+{
+  "instruction": "what's current page about?",
+  "start_url": "https://github.com/trpc/examples-kitchen-sink-launcher",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_not_found": true
+}

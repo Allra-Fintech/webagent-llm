@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the pydantic-ai repository.",
+  "start_url": "https://github.com/orgs/charmbracelet/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/pydantic/pydantic\\-ai/?"
+}

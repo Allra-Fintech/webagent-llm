@@ -1,0 +1,9 @@
+{
+  "instruction": "open the org's main page",
+  "start_url": "https://github.com/orgs/withastro/packages",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/withastro/?(\\?.*)?"
+}

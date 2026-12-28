@@ -1,0 +1,9 @@
+{
+  "instruction": "what archived repos does fastapi have?",
+  "start_url": "https://github.com/fastapi/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected": []
+}

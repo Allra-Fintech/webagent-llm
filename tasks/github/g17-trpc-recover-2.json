@@ -1,0 +1,9 @@
+{
+  "instruction": "open the issues of trpc/trpc",
+  "start_url": "https://github.com/trpc/trpc/issue",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_url": "https://github\\.com/trpc/trpc/issues"
+}

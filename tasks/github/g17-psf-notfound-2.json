@@ -1,0 +1,9 @@
+{
+  "instruction": "What is this page about?",
+  "start_url": "https://github.com/psf/requests-workbench",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_not_found": true
+}

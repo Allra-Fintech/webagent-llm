@@ -1,0 +1,13 @@
+{
+  "instruction": "Explain the most recent commit.",
+  "start_url": "https://github.com/oven-sh/bun-ecosystem-ci/pull/14/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_answer": [
+    "921a8b1",
+    "fix test keys",
+    "https://github.com/oven-sh/bun-ecosystem-ci/pull/14/commits/921a8b1bf264254e410d536ddb8cb480b4e271f0"
+  ]
+}

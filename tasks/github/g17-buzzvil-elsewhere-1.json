@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the bubbles repository and open its releases.",
+  "start_url": "https://github.com/Buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_url": "https://github\\.com/charmbracelet/bubbles/releases/?"
+}

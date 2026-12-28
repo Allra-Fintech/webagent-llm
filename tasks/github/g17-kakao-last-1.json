@@ -1,0 +1,12 @@
+{
+  "instruction": "what's last commit about?",
+  "start_url": "https://github.com/kakao/khaiii/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_commit": {
+    "repo": "kakao/khaiii",
+    "sha": "3d0c8944374163b1107fd6690ccf3a408430a02d"
+  }
+}

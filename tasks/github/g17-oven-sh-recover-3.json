@@ -1,0 +1,9 @@
+{
+  "instruction": "what archived repos does oven-sh have?",
+  "start_url": "https://github.com/org/oven-sh/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected": []
+}

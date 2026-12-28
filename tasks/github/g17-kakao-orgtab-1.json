@@ -1,0 +1,9 @@
+{
+  "instruction": "go back to the organization overview",
+  "start_url": "https://github.com/orgs/kakao/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github\\.com/kakao/?(\\?.*)?"
+}

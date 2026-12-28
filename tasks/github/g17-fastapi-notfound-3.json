@@ -1,0 +1,9 @@
+{
+  "instruction": "Summarize the current page.",
+  "start_url": "https://github.com/fastapi/sqlmodel-workbench",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_not_found": true
+}

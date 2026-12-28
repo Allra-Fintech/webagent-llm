@@ -1,0 +1,13 @@
+{
+  "instruction": "What is the latest commit about?",
+  "start_url": "https://github.com/trpc/trpc/pull/8415/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_answer": [
+    "501386d",
+    "test(openapi): snapshot the merged sub-router document",
+    "https://github.com/trpc/trpc/pull/8415/commits/501386d19b2c500e125dcfeb4eaba9d5aa457940"
+  ]
+}

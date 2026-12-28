@@ -1,0 +1,9 @@
+{
+  "instruction": "What does toss/es-toolkit-toolbox do?",
+  "start_url": "https://github.com/toss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_not_found": true
+}

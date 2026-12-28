@@ -1,0 +1,9 @@
+{
+  "instruction": "show the org projects",
+  "start_url": "https://github.com/orgs/withastro/people",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/orgs/withastro/projects/?(\\?.*)?"
+}

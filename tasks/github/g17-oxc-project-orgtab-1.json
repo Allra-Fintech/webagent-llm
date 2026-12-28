@@ -1,0 +1,9 @@
+{
+  "instruction": "show me the org's packages",
+  "start_url": "https://github.com/orgs/oxc-project/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/orgs/oxc\\-project/packages/?(\\?.*)?"
+}

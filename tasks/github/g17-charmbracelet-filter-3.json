@@ -1,0 +1,245 @@
+{
+  "instruction": "show only sources, no forks",
+  "start_url": "https://github.com/orgs/charmbracelet/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected": [
+    {
+      "name": "glow",
+      "url": "https://github.com/charmbracelet/glow",
+      "description": "Render markdown on the CLI, with pizzazz! 💅🏻"
+    },
+    {
+      "name": "glamour",
+      "url": "https://github.com/charmbracelet/glamour",
+      "description": "Stylesheet-based markdown rendering for your CLI apps 💇🏻‍♀️"
+    },
+    {
+      "name": "wish",
+      "url": "https://github.com/charmbracelet/wish",
+      "description": "Make SSH apps, just like that! 💫"
+    },
+    {
+      "name": "homebrew-tap",
+      "url": "https://github.com/charmbracelet/homebrew-tap",
+      "description": "Our homebrew tap 🍺"
+    },
+    {
+      "name": "bubbletea",
+      "url": "https://github.com/charmbracelet/bubbletea",
+      "description": "A powerful little TUI framework 🏗"
+    },
+    {
+      "name": "bubbles",
+      "url": "https://github.com/charmbracelet/bubbles",
+      "description": "TUI components for Bubble Tea 🫧"
+    },
+    {
+      "name": "lipgloss",
+      "url": "https://github.com/charmbracelet/lipgloss",
+      "description": "Style definitions for nice terminal layouts 👄"
+    },
+    {
+      "name": "skate",
+      "url": "https://github.com/charmbracelet/skate",
+      "description": "A personal key value store 🛼"
+    },
+    {
+      "name": "harmonica",
+      "url": "https://github.com/charmbracelet/harmonica",
+      "description": "A simple, physics-based animation library 🎼"
+    },
+    {
+      "name": "keygen",
+      "url": "https://github.com/charmbracelet/keygen",
+      "description": "An SSH key pair generator 🗝️"
+    },
+    {
+      "name": "soft-serve-action",
+      "url": "https://github.com/charmbracelet/soft-serve-action",
+      "description": "Synchronize GitHub repositories to your Soft Serve instance 🍦"
+    },
+    {
+      "name": "confettysh",
+      "url": "https://github.com/charmbracelet/confettysh",
+      "description": "confetti over ssh"
+    },
+    {
+      "name": "promwish",
+      "url": "https://github.com/charmbracelet/promwish",
+      "description": "Prometheus middleware for Wish"
+    },
+    {
+      "name": "wishlist",
+      "url": "https://github.com/charmbracelet/wishlist",
+      "description": "The SSH directory ✨"
+    },
+    {
+      "name": "meta",
+      "url": "https://github.com/charmbracelet/meta",
+      "description": "Charm's meta configuration files 🫥"
+    },
+    {
+      "name": "melt",
+      "url": "https://github.com/charmbracelet/melt",
+      "description": "Backup and restore Ed25519 SSH keys with seed words 🫠"
+    },
+    {
+      "name": "runway",
+      "url": "https://github.com/charmbracelet/runway",
+      "description": "Open source 3D models from Charm 🧸"
+    },
+    {
+      "name": "gum",
+      "url": "https://github.com/charmbracelet/gum",
+      "description": "A tool for glamorous shell scripts 🎀"
+    },
+    {
+      "name": "bubbletea-app-template",
+      "url": "https://github.com/charmbracelet/bubbletea-app-template",
+      "description": "A template repository to create Bubble Tea apps."
+    },
+    {
+      "name": "vhs",
+      "url": "https://github.com/charmbracelet/vhs",
+      "description": "Your CLI home video recorder 📼"
+    },
+    {
+      "name": ".github",
+      "url": "https://github.com/charmbracelet/.github",
+      "description": "Default community health files "
+    },
+    {
+      "name": "tree-sitter-vhs",
+      "url": "https://github.com/charmbracelet/tree-sitter-vhs",
+      "description": "Syntax highlighting for VHS with tree-sitter 🌳"
+    },
+    {
+      "name": "vhs-action",
+      "url": "https://github.com/charmbracelet/vhs-action",
+      "description": "Keep your GIFs up to date with VHS + GitHub actions 📽️"
+    },
+    {
+      "name": "scoop-bucket",
+      "url": "https://github.com/charmbracelet/scoop-bucket",
+      "description": "Charmbracelet Scoop Bucket"
+    },
+    {
+      "name": "log",
+      "url": "https://github.com/charmbracelet/log",
+      "description": "A minimal, colorful Go logging library 🪵"
+    },
+    {
+      "name": "git-lfs-transfer",
+      "url": "https://github.com/charmbracelet/git-lfs-transfer",
+      "description": "Server-side implementation of the Git LFS pure-SSH protocol"
+    },
+    {
+      "name": "wizard-tutorial",
+      "url": "https://github.com/charmbracelet/wizard-tutorial",
+      "description": "A basic wizard made with Bubble Tea and Lip Gloss. Follow along with the tutorial video for this project:"
+    },
+    {
+      "name": "x",
+      "url": "https://github.com/charmbracelet/x",
+      "description": "Charm experimental packages"
+    },
+    {
+      "name": "hotdiva2000",
+      "url": "https://github.com/charmbracelet/hotdiva2000",
+      "description": "A human-readable random string generator 👑"
+    },
+    {
+      "name": "pop",
+      "url": "https://github.com/charmbracelet/pop",
+      "description": "Send emails from your terminal 📬"
+    },
+    {
+      "name": "nur",
+      "url": "https://github.com/charmbracelet/nur",
+      "description": "charm's nix user repo"
+    },
+    {
+      "name": "huh",
+      "url": "https://github.com/charmbracelet/huh",
+      "description": "Build terminal forms and prompts 🤷🏻‍♀️"
+    },
+    {
+      "name": "freeze",
+      "url": "https://github.com/charmbracelet/freeze",
+      "description": "Generate images of code and terminal output 📸"
+    },
+    {
+      "name": "colorprofile",
+      "url": "https://github.com/charmbracelet/colorprofile",
+      "description": "Magical terminal color handling 🪄"
+    },
+    {
+      "name": "sequin",
+      "url": "https://github.com/charmbracelet/sequin",
+      "description": "Human-readable ANSI sequences 🪩"
+    },
+    {
+      "name": "fang",
+      "url": "https://github.com/charmbracelet/fang",
+      "description": "The CLI starter kit"
+    },
+    {
+      "name": "ultraviolet",
+      "url": "https://github.com/charmbracelet/ultraviolet",
+      "description": "Mystical terminal user interface primitives 🌈"
+    },
+    {
+      "name": "crush",
+      "url": "https://github.com/charmbracelet/crush",
+      "description": "Glamourous agentic coding for all 💘"
+    },
+    {
+      "name": "catwalk",
+      "url": "https://github.com/charmbracelet/catwalk",
+      "description": "🐈 A collection of LLM inference providers and models "
+    },
+    {
+      "name": "fantasy",
+      "url": "https://github.com/charmbracelet/fantasy",
+      "description": "Build AI agents with Go. Multiple providers, multiple models, one API. 🧙"
+    },
+    {
+      "name": "xunicode",
+      "url": "https://github.com/charmbracelet/xunicode",
+      "description": "Experimental Unicode algorithm packages "
+    },
+    {
+      "name": "pi-hyper-provider",
+      "url": "https://github.com/charmbracelet/pi-hyper-provider",
+      "description": "Extension for Pi that integrates Charm's Hyper inference provider"
+    },
+    {
+      "name": "tone",
+      "url": "https://github.com/charmbracelet/tone",
+      "description": "The Charm™ Color System 🎨"
+    },
+    {
+      "name": "hyper-vscode",
+      "url": "https://github.com/charmbracelet/hyper-vscode",
+      "description": "using hyper in vscode!"
+    },
+    {
+      "name": "a2tea",
+      "url": "https://github.com/charmbracelet/a2tea",
+      "description": "A2UI-over-MCP terminal rendering library — the a2tea bridge for TUI chat hosts. Read-only mirror of https://gitea.stump.rocks/stump.wtf/a2tea"
+    },
+    {
+      "name": "turtle",
+      "url": "https://github.com/charmbracelet/turtle",
+      "description": "🐢 The Charm™ Shell Toolkit"
+    },
+    {
+      "name": "cvt",
+      "url": "https://github.com/charmbracelet/cvt",
+      "description": "A virtual terminal emulator for Go ⚡️"
+    }
+  ]
+}

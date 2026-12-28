@@ -1,0 +1,13 @@
+{
+  "instruction": "Tell me about the last commit.",
+  "start_url": "https://github.com/psf/requests/pull/7671/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_answer": [
+    "3aa6f32",
+    "Run linter",
+    "https://github.com/psf/requests/pull/7671/commits/3aa6f321c0c7d8639aa02b14d3f2707cd31716a1"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "open the organization's packages",
+  "start_url": "https://github.com/orgs/woowabros/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_url": "https://github\\.com/orgs/woowabros/packages/?(\\?.*)?"
+}

@@ -1,0 +1,25 @@
+{
+  "instruction": "show the template repos",
+  "start_url": "https://github.com/orgs/sveltejs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected": [
+    {
+      "name": "template-webpack",
+      "url": "https://github.com/sveltejs/template-webpack",
+      "description": "Template for building basic Svelte applications with webpack"
+    },
+    {
+      "name": "kit-template-default",
+      "url": "https://github.com/sveltejs/kit-template-default",
+      "description": "The default SvelteKit template, generated with create-svelte"
+    },
+    {
+      "name": "kit-template-railway",
+      "url": "https://github.com/sveltejs/kit-template-railway",
+      "description": "A SvelteKit Railway starter template, generated with sv"
+    }
+  ]
+}

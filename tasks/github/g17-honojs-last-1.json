@@ -1,0 +1,13 @@
+{
+  "instruction": "what changed in the last commit?",
+  "start_url": "https://github.com/honojs/hono/pull/5824/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_answer": [
+    "c0fb13f",
+    "chore(deps): upgrade vitest to 5.1.2 and format the migration guide",
+    "https://github.com/honojs/hono/pull/5824/commits/c0fb13fec6926661eb0400ca140bd930985bc5a1"
+  ]
+}

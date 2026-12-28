@@ -1,0 +1,9 @@
+{
+  "instruction": "open issue 65820528 in trpc/trpc",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_not_found": true
+}

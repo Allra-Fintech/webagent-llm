@@ -1,0 +1,30 @@
+{
+  "instruction": "Extract the archived repositories.",
+  "start_url": "https://github.com/orgs/mui/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected": [
+    {
+      "name": "material-ui-pickers",
+      "url": "https://github.com/mui/material-ui-pickers",
+      "description": "Date & Time pickers for Material UI (support from v1 to v4)"
+    },
+    {
+      "name": "hackathon-figma-plugin",
+      "url": "https://github.com/mui/hackathon-figma-plugin",
+      "description": null
+    },
+    {
+      "name": "toolpad",
+      "url": "https://github.com/mui/toolpad",
+      "description": "⚠️ 𝐍𝐨𝐭 𝐚𝐜𝐭𝐢𝐯𝐞𝐥𝐲 𝐦𝐚𝐢𝐧𝐭𝐚𝐢𝐧𝐞𝐝 Toolpad: Full stack components and low-code builder for dashboards and internal apps."
+    },
+    {
+      "name": "workshop-joy-datagrid",
+      "url": "https://github.com/mui/workshop-joy-datagrid",
+      "description": null
+    }
+  ]
+}

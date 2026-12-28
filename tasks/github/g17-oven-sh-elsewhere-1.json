@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the crush repository and open its releases.",
+  "start_url": "https://github.com/orgs/oven-sh/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_url": "https://github\\.com/charmbracelet/crush/releases/?"
+}

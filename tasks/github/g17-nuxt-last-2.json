@@ -1,0 +1,13 @@
+{
+  "instruction": "what does the last commit do",
+  "start_url": "https://github.com/nuxt/bridge/pull/1944/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_answer": [
+    "4f0da7d",
+    "fix: generate types after modules are installed and keep user statsFilename",
+    "https://github.com/nuxt/bridge/pull/1944/commits/4f0da7d5a237c85b12331f48c30fb3bfa7b302ae"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "what was the newest commit?",
+  "start_url": "https://github.com/psf/black/pull/6005/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_answer": [
+    "9f15196",
+    "Add CHANGES.md entry for #6005",
+    "https://github.com/psf/black/pull/6005/commits/9f15196d3e5ba6e210808059ce805c8905891941"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "go to jazzband/tablib's issues",
+  "start_url": "https://github.com/jazzband/tablib/issue",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/jazzband/tablib/issues"
+}

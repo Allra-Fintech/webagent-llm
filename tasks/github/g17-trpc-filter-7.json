@@ -1,0 +1,45 @@
+{
+  "instruction": "show me trpc's archived repositories",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected": [
+    {
+      "name": "zart",
+      "url": "https://github.com/trpc/zart",
+      "description": "🤯  zART-stack — Zero-API, React [Native], & TypeScript"
+    },
+    {
+      "name": "v10-playground",
+      "url": "https://github.com/trpc/v10-playground",
+      "description": "tRPC v10 procedure play"
+    },
+    {
+      "name": "trpc-openapi",
+      "url": "https://github.com/trpc/trpc-openapi",
+      "description": "OpenAPI support for tRPC 🧩"
+    },
+    {
+      "name": "examples-v10-next-prisma-starter-sqlite",
+      "url": "https://github.com/trpc/examples-v10-next-prisma-starter-sqlite",
+      "description": null
+    },
+    {
+      "name": "next-13",
+      "url": "https://github.com/trpc/next-13",
+      "description": "experimental playground for tRPC + next.js 13"
+    },
+    {
+      "name": "use-client-stream-hydration",
+      "url": "https://github.com/trpc/use-client-stream-hydration",
+      "description": "Streamed hydration with \"use client\"-components"
+    },
+    {
+      "name": "tupleson",
+      "url": "https://github.com/trpc/tupleson",
+      "description": "🧑‍💻 Your hackable JSON serializer/deserializer"
+    }
+  ]
+}

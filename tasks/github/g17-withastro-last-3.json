@@ -1,0 +1,13 @@
+{
+  "instruction": "Explain the most recent commit.",
+  "start_url": "https://github.com/withastro/prettier-plugin-astro/pull/501/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_answer": [
+    "be083c4",
+    "Add changeset",
+    "https://github.com/withastro/prettier-plugin-astro/pull/501/commits/be083c413417ce87caa916e6f7d5e50d31d03bc5"
+  ]
+}

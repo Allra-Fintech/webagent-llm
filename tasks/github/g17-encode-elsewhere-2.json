@@ -1,0 +1,9 @@
+{
+  "instruction": "find content and open its issues",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/nuxt/content/issues/?"
+}

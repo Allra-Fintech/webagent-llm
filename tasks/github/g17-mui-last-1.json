@@ -1,0 +1,13 @@
+{
+  "instruction": "what changed in the last commit?",
+  "start_url": "https://github.com/mui/mui-x/pull/24688/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_answer": [
+    "b4cfabd",
+    "[scheduler-premium] Restore the INTERVAL and COUNT error messages",
+    "https://github.com/mui/mui-x/pull/24688/commits/b4cfabd401e635dc952bc1e5263f5d1caaaeaef2"
+  ]
+}

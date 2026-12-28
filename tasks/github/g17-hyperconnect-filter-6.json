@@ -1,0 +1,115 @@
+{
+  "instruction": "Extract every source repository of the hyperconnect organization.",
+  "start_url": "https://github.com/hyperconnect/TC-ResNet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected": [
+    {
+      "name": "junit",
+      "url": "https://github.com/hyperconnect/junit",
+      "description": null
+    },
+    {
+      "name": "junit-jar",
+      "url": "https://github.com/hyperconnect/junit-jar",
+      "description": null
+    },
+    {
+      "name": "snucse_cid_spark",
+      "url": "https://github.com/hyperconnect/snucse_cid_spark",
+      "description": "SNUCSE Creative Integrated Design Spark Project"
+    },
+    {
+      "name": "hyperconnect.github.io",
+      "url": "https://github.com/hyperconnect/hyperconnect.github.io",
+      "description": "하이퍼커넥트 기술블로그입니다"
+    },
+    {
+      "name": "MMNet",
+      "url": "https://github.com/hyperconnect/MMNet",
+      "description": "Code for Towards Real-Time Automatic Portrait Matting on Mobile Devices"
+    },
+    {
+      "name": "TC-ResNet",
+      "url": "https://github.com/hyperconnect/TC-ResNet",
+      "description": "Code for Temporal Convolution for Real-time Keyword Spotting on Mobile Devices"
+    },
+    {
+      "name": "pypipeline-tutorial",
+      "url": "https://github.com/hyperconnect/pypipeline-tutorial",
+      "description": null
+    },
+    {
+      "name": "jsconf-korea-2019",
+      "url": "https://github.com/hyperconnect/jsconf-korea-2019",
+      "description": null
+    },
+    {
+      "name": "MarioNETte",
+      "url": "https://github.com/hyperconnect/MarioNETte",
+      "description": "MarioNETte: Few-shot Face Reenactment Preserving Identity of Unseen Targets"
+    },
+    {
+      "name": "Mariote",
+      "url": "https://github.com/hyperconnect/Mariote",
+      "description": null
+    },
+    {
+      "name": "zero-width-space.github.io",
+      "url": "https://github.com/hyperconnect/zero-width-space.github.io",
+      "description": null
+    },
+    {
+      "name": "Attentron",
+      "url": "https://github.com/hyperconnect/Attentron",
+      "description": "Attentron: Few-shot Text-to-Speech Exploiting Attention-based Variable Length Embedding"
+    },
+    {
+      "name": "LADE",
+      "url": "https://github.com/hyperconnect/LADE",
+      "description": "This repository contains code for the paper \"Disentangling Label Distribution for Long-tailed Visual Recognition\", published at CVPR' 2021"
+    },
+    {
+      "name": "g2r",
+      "url": "https://github.com/hyperconnect/g2r",
+      "description": "Codebase for the EMNLP 2021 Paper \"Distilling the Knowledge of Large-scale Generative Models into Retrieval Models for Efficient Open-domain Conversation\"."
+    },
+    {
+      "name": "pseudo-dialog-prompting",
+      "url": "https://github.com/hyperconnect/pseudo-dialog-prompting",
+      "description": "This repository contains code for the paper \"Meet Your Favorite Character: Open-domain Chatbot Mimicking Fictional Characters with only a Few Utterances\", published at NAACL' 2022"
+    },
+    {
+      "name": "FasTEN",
+      "url": "https://github.com/hyperconnect/FasTEN",
+      "description": null
+    },
+    {
+      "name": "sem-ent",
+      "url": "https://github.com/hyperconnect/sem-ent",
+      "description": "An official codebase for the paper, \"Measuring and Improving Semantic Diversity of Dialogue Generation\", EMNLP 2022 Findings"
+    },
+    {
+      "name": "HypeUI",
+      "url": "https://github.com/hyperconnect/HypeUI",
+      "description": "🌺 HypeUI is a implementation of Apple's SwiftUI DSL style based on UIKit"
+    },
+    {
+      "name": "LMGeocoder",
+      "url": "https://github.com/hyperconnect/LMGeocoder",
+      "description": null
+    },
+    {
+      "name": "ZipZap",
+      "url": "https://github.com/hyperconnect/ZipZap",
+      "description": null
+    },
+    {
+      "name": "TiDAL",
+      "url": "https://github.com/hyperconnect/TiDAL",
+      "description": null
+    }
+  ]
+}

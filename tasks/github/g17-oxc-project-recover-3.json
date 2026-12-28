@@ -1,0 +1,9 @@
+{
+  "instruction": "go to oxc-project/oxc's issues",
+  "start_url": "https://github.com/oxc-project/oxc/issue",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/oxc\\-project/oxc/issues"
+}

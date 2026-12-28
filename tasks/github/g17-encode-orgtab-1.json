@@ -1,0 +1,9 @@
+{
+  "instruction": "back to the repo list of this org",
+  "start_url": "https://github.com/orgs/encode/packages",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/orgs/encode/repositories/?(\\?.*)?"
+}

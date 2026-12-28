@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the releases of storefront",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/withastro/storefront/releases/?"
+}

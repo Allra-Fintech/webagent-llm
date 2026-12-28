@@ -1,0 +1,9 @@
+{
+  "instruction": "list up the forked repos in the biomejs org",
+  "start_url": "https://github.com/org/biomejs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected": []
+}

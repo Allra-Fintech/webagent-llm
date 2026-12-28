@@ -1,0 +1,9 @@
+{
+  "instruction": "find asyncer and open its issues",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/fastapi/asyncer/issues/?"
+}

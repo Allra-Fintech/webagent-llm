@@ -1,0 +1,9 @@
+{
+  "instruction": "open the people page of the sveltejs org",
+  "start_url": "https://github.com/sveltejs/orgs/sveltejs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/orgs/sveltejs/people/?"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "show me the org's packages",
+  "start_url": "https://github.com/orgs/pydantic/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_url": "https://github\\.com/orgs/pydantic/packages/?(\\?.*)?"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "list the open issues of oxc-project/oxc-workbench",
+  "start_url": "https://github.com/oxc-project/tsrs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_not_found": true
+}

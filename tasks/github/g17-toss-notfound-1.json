@@ -1,0 +1,9 @@
+{
+  "instruction": "What does pull request 74418972 of toss/es-toolkit change?",
+  "start_url": "https://github.com/toss/es-toolkit",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_not_found": true
+}

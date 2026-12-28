@@ -1,0 +1,9 @@
+{
+  "instruction": "open PR 38675204 of woowabros/critical-script",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_not_found": true
+}

@@ -1,0 +1,30 @@
+{
+  "instruction": "list up the archived repos in the toss org",
+  "start_url": "https://github.com/toss/es-toolkit/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected": [
+    {
+      "name": "cache",
+      "url": "https://github.com/toss/cache",
+      "description": "Cache library for Kotlin/JVM"
+    },
+    {
+      "name": "slash",
+      "url": "https://github.com/toss/slash",
+      "description": "A collection of TypeScript/JavaScript packages to build high-quality web services."
+    },
+    {
+      "name": "packlint",
+      "url": "https://github.com/toss/packlint",
+      "description": "Lint Package.json in large JavaScript Monorepos"
+    },
+    {
+      "name": "apps-in-toss-ax",
+      "url": "https://github.com/toss/apps-in-toss-ax",
+      "description": "An AI-powered MCP/CLI toolkit for AppsInToss mini-app development, designed to assist the entire workflow from documentation and code examples to project scaffolding, building, and deployment"
+    }
+  ]
+}

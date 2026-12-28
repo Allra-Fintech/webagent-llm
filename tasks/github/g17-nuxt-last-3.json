@@ -1,0 +1,13 @@
+{
+  "instruction": "what's last commit about?",
+  "start_url": "https://github.com/nuxt/awesome/pull/594/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_answer": [
+    "93b1825",
+    "Restore original README content",
+    "https://github.com/nuxt/awesome/pull/594/commits/93b18250bc12c8b83aa66674747ca40942d7d3c8"
+  ]
+}

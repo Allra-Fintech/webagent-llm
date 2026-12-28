@@ -1,0 +1,13 @@
+{
+  "instruction": "Explain the most recent commit.",
+  "start_url": "https://github.com/biomejs/biome-zed/pull/220/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_answer": [
+    "2c4b216",
+    "docs: update supported languages",
+    "https://github.com/biomejs/biome-zed/pull/220/commits/2c4b2162321e7898864fd6c6d7597017bcea08a1"
+  ]
+}

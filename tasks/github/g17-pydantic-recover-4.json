@@ -1,0 +1,180 @@
+{
+  "instruction": "what forked repos does pydantic have?",
+  "start_url": "https://github.com/pydantic/orgs/pydantic/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected": [
+    {
+      "name": "pydantic-feedstock",
+      "url": "https://github.com/pydantic/pydantic-feedstock",
+      "description": "A conda-smithy repository for pydantic."
+    },
+    {
+      "name": "pydantic-core-feedstock",
+      "url": "https://github.com/pydantic/pydantic-core-feedstock",
+      "description": "A conda-smithy repository for pydantic-core."
+    },
+    {
+      "name": "odmantic",
+      "url": "https://github.com/pydantic/odmantic",
+      "description": "Sync and Async ODM (Object Document Mapper) for MongoDB based on python type hints"
+    },
+    {
+      "name": "datafusion",
+      "url": "https://github.com/pydantic/datafusion",
+      "description": "Apache DataFusion SQL Query Engine"
+    },
+    {
+      "name": "arrow-rs",
+      "url": "https://github.com/pydantic/arrow-rs",
+      "description": "Official Rust implementation of Apache Arrow"
+    },
+    {
+      "name": "datafusion-functions-json",
+      "url": "https://github.com/pydantic/datafusion-functions-json",
+      "description": "JSON support for DataFusion (unofficial)"
+    },
+    {
+      "name": "liquid-cache",
+      "url": "https://github.com/pydantic/liquid-cache",
+      "description": "10x lower latency for cloud-native DataFusion"
+    },
+    {
+      "name": "datafusion-site",
+      "url": "https://github.com/pydantic/datafusion-site",
+      "description": "Apache DataFusion Web Site"
+    },
+    {
+      "name": "arrow-rs-object-store",
+      "url": "https://github.com/pydantic/arrow-rs-object-store",
+      "description": "Rust object_store crate"
+    },
+    {
+      "name": "datafusion-table-providers",
+      "url": "https://github.com/pydantic/datafusion-table-providers",
+      "description": "DataFusion TableProviders for reading data from other systems"
+    },
+    {
+      "name": "datafusion-federation",
+      "url": "https://github.com/pydantic/datafusion-federation",
+      "description": "Allow DataFusion to resolve queries across remote query engines while pushing down as much compute as possible down."
+    },
+    {
+      "name": "duckdb-rs",
+      "url": "https://github.com/pydantic/duckdb-rs",
+      "description": " Ergonomic bindings to duckdb for Rust "
+    },
+    {
+      "name": "datafusion-distributed",
+      "url": "https://github.com/pydantic/datafusion-distributed",
+      "description": "Repo for donation of distributed DataFusion prototype - repo name will change"
+    },
+    {
+      "name": "vortex",
+      "url": "https://github.com/pydantic/vortex",
+      "description": "An extensible, state of the art columnar file format. Formerly at @spiraldb, now an Incubation Stage project at LFAI&Data, part of the Linux Foundation."
+    },
+    {
+      "name": "tracing-opentelemetry",
+      "url": "https://github.com/pydantic/tracing-opentelemetry",
+      "description": null
+    },
+    {
+      "name": "reqwest-middleware",
+      "url": "https://github.com/pydantic/reqwest-middleware",
+      "description": "Wrapper around reqwest to allow for client middleware chains."
+    },
+    {
+      "name": "tracing-opentelemetry-instrumentation-sdk",
+      "url": "https://github.com/pydantic/tracing-opentelemetry-instrumentation-sdk",
+      "description": "Middlewares and tools to integrate axum + tracing + opentelemetry"
+    },
+    {
+      "name": "rust-jemalloc-pprof",
+      "url": "https://github.com/pydantic/rust-jemalloc-pprof",
+      "description": "Convert jemalloc heap profiles to pprof to understand memory usage, fix memory leaks, and fix OOM Kills."
+    },
+    {
+      "name": "opentelemetry-rust",
+      "url": "https://github.com/pydantic/opentelemetry-rust",
+      "description": "The Rust OpenTelemetry implementation"
+    },
+    {
+      "name": "datafusion-sqlparser-rs",
+      "url": "https://github.com/pydantic/datafusion-sqlparser-rs",
+      "description": "Extensible SQL Lexer and Parser for Rust"
+    },
+    {
+      "name": "opentelemetry-python",
+      "url": "https://github.com/pydantic/opentelemetry-python",
+      "description": "OpenTelemetry Python API and SDK "
+    },
+    {
+      "name": "datafusion-variant",
+      "url": "https://github.com/pydantic/datafusion-variant",
+      "description": "user-defined functions for Variant handling in Datafusion"
+    },
+    {
+      "name": "sqlx",
+      "url": "https://github.com/pydantic/sqlx",
+      "description": "🧰 The Rust SQL Toolkit. An async, pure Rust SQL crate featuring compile-time checked queries without a DSL. Supports PostgreSQL, MySQL, and SQLite."
+    },
+    {
+      "name": "perses",
+      "url": "https://github.com/pydantic/perses",
+      "description": "The CNCF sandbox for observability visualisation. Already supports Prometheus, Tempo, Loki and Pyroscope - more data sources to come!"
+    },
+    {
+      "name": "perses-shared",
+      "url": "https://github.com/pydantic/perses-shared",
+      "description": "Monorepo for the Perses UI shared packages"
+    },
+    {
+      "name": "gh-aw",
+      "url": "https://github.com/pydantic/gh-aw",
+      "description": "GitHub Agentic Workflows"
+    },
+    {
+      "name": "rust-postgres",
+      "url": "https://github.com/pydantic/rust-postgres",
+      "description": "Native PostgreSQL driver for the Rust programming language"
+    },
+    {
+      "name": "axum-test",
+      "url": "https://github.com/pydantic/axum-test",
+      "description": "Easy E2E testing for Axum"
+    },
+    {
+      "name": "tantivy",
+      "url": "https://github.com/pydantic/tantivy",
+      "description": "Tantivy is a full-text search engine library inspired by Apache Lucene and written in Rust"
+    },
+    {
+      "name": "grpc-rust",
+      "url": "https://github.com/pydantic/grpc-rust",
+      "description": "A native gRPC client & server implementation with async/await support."
+    },
+    {
+      "name": "terraform-provider-github",
+      "url": "https://github.com/pydantic/terraform-provider-github",
+      "description": "Fork of integrations/terraform-provider-github with unreleased fixes. Used by github-iac."
+    },
+    {
+      "name": "pulumi-github",
+      "url": "https://github.com/pydantic/pulumi-github",
+      "description": "Fork of pulumi/pulumi-github built against pydantic/terraform-provider-github. Used by github-iac."
+    },
+    {
+      "name": "symbolic",
+      "url": "https://github.com/pydantic/symbolic",
+      "description": "Stack trace symbolication library written in Rust"
+    },
+    {
+      "name": "dex",
+      "url": "https://github.com/pydantic/dex",
+      "description": "OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable connectors"
+    }
+  ]
+}

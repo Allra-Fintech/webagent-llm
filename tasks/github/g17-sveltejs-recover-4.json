@@ -1,0 +1,9 @@
+{
+  "instruction": "go to sveltejs/svelte's issues",
+  "start_url": "https://github.com/sveltejs/svelte/issue",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/svelte/issues"
+}

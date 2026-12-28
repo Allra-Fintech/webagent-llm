@@ -1,0 +1,9 @@
+{
+  "instruction": "Overview tab of this organization",
+  "start_url": "https://github.com/orgs/mui/people",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_url": "https://github\\.com/mui/?(\\?.*)?"
+}

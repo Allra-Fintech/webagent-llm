@@ -1,0 +1,9 @@
+{
+  "instruction": "Who opened issue 17497614 of Buzzvil/recovergoroutine?",
+  "start_url": "https://github.com/Buzzvil/recovergoroutine",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_not_found": true
+}

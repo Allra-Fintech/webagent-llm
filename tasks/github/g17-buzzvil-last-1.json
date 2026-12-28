@@ -1,0 +1,12 @@
+{
+  "instruction": "Explain the most recent commit.",
+  "start_url": "https://github.com/Buzzvil/buzzvil-python-styleguide/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_commit": {
+    "repo": "Buzzvil/buzzvil-python-styleguide",
+    "sha": "9a452f26973f6b2ef1af0f2bb3cc3168d367fe8b"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "what does the last commit do",
+  "start_url": "https://github.com/sveltejs/svelte-preprocess/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_commit": {
+    "repo": "sveltejs/svelte-preprocess",
+    "sha": "e5a4f1402b664ef9d2e1df015dfc4c268645379f"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "instruction": "list up the archived repos in the pydantic org",
+  "start_url": "https://github.com/pydantic/monty",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected": [
+    {
+      "name": "pydantic-core",
+      "url": "https://github.com/pydantic/pydantic-core",
+      "description": "Core validation logic for pydantic written in rust"
+    },
+    {
+      "name": "bump-pydantic",
+      "url": "https://github.com/pydantic/bump-pydantic",
+      "description": "Convert Pydantic from V1 to V2 ♻"
+    },
+    {
+      "name": "FastUI",
+      "url": "https://github.com/pydantic/FastUI",
+      "description": "Build better UIs faster."
+    },
+    {
+      "name": "logfire-demo",
+      "url": "https://github.com/pydantic/logfire-demo",
+      "description": null
+    },
+    {
+      "name": "datafusion-query-cache",
+      "url": "https://github.com/pydantic/datafusion-query-cache",
+      "description": "Cache the intermediate results of queries on timeseries data in DataFusion."
+    },
+    {
+      "name": "logfire-logs-proxy",
+      "url": "https://github.com/pydantic/logfire-logs-proxy",
+      "description": null
+    },
+    {
+      "name": "pydantic.run",
+      "url": "https://github.com/pydantic/pydantic.run",
+      "description": "Python browser sandbox."
+    },
+    {
+      "name": "files.pydantic.run",
+      "url": "https://github.com/pydantic/files.pydantic.run",
+      "description": "public pydantic files"
+    },
+    {
+      "name": "otel-cf-workers",
+      "url": "https://github.com/pydantic/otel-cf-workers",
+      "description": "Archived: moved to pydantic/logfire-js packages/otel-cf-workers"
+    },
+    {
+      "name": "nextjs-client-side-instrumentation",
+      "url": "https://github.com/pydantic/nextjs-client-side-instrumentation",
+      "description": null
+    },
+    {
+      "name": "pydantic-ai-gateway",
+      "url": "https://github.com/pydantic/pydantic-ai-gateway",
+      "description": null
+    },
+    {
+      "name": "mcp-run-python",
+      "url": "https://github.com/pydantic/mcp-run-python",
+      "description": "MCP server to run Python code in a sandbox."
+    },
+    {
+      "name": "pydantic-ai-harness",
+      "url": "https://github.com/pydantic/pydantic-ai-harness",
+      "description": "Batteries for your Pydantic AI agent."
+    },
+    {
+      "name": "pydantic-ai-action",
+      "url": "https://github.com/pydantic/pydantic-ai-action",
+      "description": "Run a Pydantic AI agent in GitHub Actions"
+    }
+  ]
+}

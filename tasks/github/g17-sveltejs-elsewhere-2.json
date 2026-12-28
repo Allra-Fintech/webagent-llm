@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the releases of lipgloss",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/charmbracelet/lipgloss/releases/?"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "open the repositories tab",
+  "start_url": "https://github.com/orgs/oxc-project/people",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/orgs/oxc\\-project/repositories/?(\\?.*)?"
+}

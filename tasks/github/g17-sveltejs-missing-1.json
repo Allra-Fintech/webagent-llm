@@ -1,0 +1,9 @@
+{
+  "instruction": "open the issue \"created with Pug/Svelte\"",
+  "start_url": "https://github.com/sveltejs/svelte-preprocess/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/svelte\\-preprocess/issues/207"
+}

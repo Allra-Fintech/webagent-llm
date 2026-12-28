@@ -1,0 +1,250 @@
+{
+  "instruction": "List the source repositories of kakao.",
+  "start_url": "https://github.com/kakao/n2/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected": [
+    {
+      "name": "web2app",
+      "url": "https://github.com/kakao/web2app",
+      "description": "tiny javascript library to launch a mobile app. from a webpage"
+    },
+    {
+      "name": "hbase-region-inspector",
+      "url": "https://github.com/kakao/hbase-region-inspector",
+      "description": "A visual dashboard of HBase region statistics"
+    },
+    {
+      "name": "hbase-tools",
+      "url": "https://github.com/kakao/hbase-tools",
+      "description": "Collection of command-line tools for HBase"
+    },
+    {
+      "name": "awesome-tech-newletters",
+      "url": "https://github.com/kakao/awesome-tech-newletters",
+      "description": "기술 뉴스레터 모음"
+    },
+    {
+      "name": "kfield",
+      "url": "https://github.com/kakao/kfield",
+      "description": "kakao's corner stone of openstack cloud devops"
+    },
+    {
+      "name": "cmux",
+      "url": "https://github.com/kakao/cmux",
+      "description": "A set of commands for managing CDH clusters using Cloudera Manager REST API."
+    },
+    {
+      "name": "hbase-packet-inspector",
+      "url": "https://github.com/kakao/hbase-packet-inspector",
+      "description": "Analyzes network traffic of HBase RegionServers"
+    },
+    {
+      "name": "n2",
+      "url": "https://github.com/kakao/n2",
+      "description": "TOROS N2 - lightweight approximate Nearest Neighbor library which runs fast even with large datasets"
+    },
+    {
+      "name": "khaiii",
+      "url": "https://github.com/kakao/khaiii",
+      "description": "Kakao Hangul Analyzer III"
+    },
+    {
+      "name": "duct-lacinia",
+      "url": "https://github.com/kakao/duct-lacinia",
+      "description": null
+    },
+    {
+      "name": "kakao_flutter_sdk",
+      "url": "https://github.com/kakao/kakao_flutter_sdk",
+      "description": "Flutter SDK for Kakao Open API"
+    },
+    {
+      "name": "buffalo",
+      "url": "https://github.com/kakao/buffalo",
+      "description": "TOROS Buffalo: A fast and scalable production-ready open source project for recommender systems"
+    },
+    {
+      "name": "network-node-manager",
+      "url": "https://github.com/kakao/network-node-manager",
+      "description": "network-node-manager is a kubernetes controller that controls the network configuration of a node to resolve network issues of kubernetes."
+    },
+    {
+      "name": "sample-app-for-android",
+      "url": "https://github.com/kakao/sample-app-for-android",
+      "description": "olive platform sample project를 위한 android app"
+    },
+    {
+      "name": "kakao-ios-sdk",
+      "url": "https://github.com/kakao/kakao-ios-sdk",
+      "description": null
+    },
+    {
+      "name": "kakao-ios-sdk-rx",
+      "url": "https://github.com/kakao/kakao-ios-sdk-rx",
+      "description": null
+    },
+    {
+      "name": "kakao-partner-ios-sdk",
+      "url": "https://github.com/kakao/kakao-partner-ios-sdk",
+      "description": null
+    },
+    {
+      "name": "kakao-partner-ios-sdk-rx",
+      "url": "https://github.com/kakao/kakao-partner-ios-sdk-rx",
+      "description": null
+    },
+    {
+      "name": "kafka-connect-web",
+      "url": "https://github.com/kakao/kafka-connect-web",
+      "description": "Web tool for operating kafka connect https://hub.docker.com/r/officialkakao/kafka-connect-web"
+    },
+    {
+      "name": "recoteam",
+      "url": "https://github.com/kakao/recoteam",
+      "description": "카카오 추천팀 공개 리포지토리입니다."
+    },
+    {
+      "name": "olive-cli",
+      "url": "https://github.com/kakao/olive-cli",
+      "description": null
+    },
+    {
+      "name": "olive-ui",
+      "url": "https://github.com/kakao/olive-ui",
+      "description": "Angular UI Component based on OLIVE Platform."
+    },
+    {
+      "name": "kakao-recoteam-recsys-2022-challenge",
+      "url": "https://github.com/kakao/kakao-recoteam-recsys-2022-challenge",
+      "description": "Solution of Kakao Recoteam to Recsys Challenge 2022"
+    },
+    {
+      "name": "varlog",
+      "url": "https://github.com/kakao/varlog",
+      "description": "Scalable distributed log storage for strong consistency, total order, and high availability"
+    },
+    {
+      "name": "detek",
+      "url": "https://github.com/kakao/detek",
+      "description": "Extensible problem-detecting CLI tool for reliable Kubernetes cluster operations and rapid problem detections."
+    },
+    {
+      "name": "kafka-sink-connector",
+      "url": "https://github.com/kakao/kafka-sink-connector",
+      "description": " Kafka Connect connector that reads JSON data from Apache Kafka and send JSON record to Another Kafka topic."
+    },
+    {
+      "name": "python-ssdb",
+      "url": "https://github.com/kakao/python-ssdb",
+      "description": "SSDB Python Client"
+    },
+    {
+      "name": "TC",
+      "url": "https://github.com/kakao/TC",
+      "description": null
+    },
+    {
+      "name": "kakao.github.io",
+      "url": "https://github.com/kakao/kakao.github.io",
+      "description": null
+    },
+    {
+      "name": "mobserver",
+      "url": "https://github.com/kakao/mobserver",
+      "description": null
+    },
+    {
+      "name": "singlestore_exporter",
+      "url": "https://github.com/kakao/singlestore_exporter",
+      "description": "singlestore_exporter collects metrics from SingleStore cluster"
+    },
+    {
+      "name": "greenplum_exporter",
+      "url": "https://github.com/kakao/greenplum_exporter",
+      "description": null
+    },
+    {
+      "name": "kakao-partnership-ios-sdk",
+      "url": "https://github.com/kakao/kakao-partnership-ios-sdk",
+      "description": null
+    },
+    {
+      "name": "FunctionChat-Bench",
+      "url": "https://github.com/kakao/FunctionChat-Bench",
+      "description": null
+    },
+    {
+      "name": "llmog",
+      "url": "https://github.com/kakao/llmog",
+      "description": null
+    },
+    {
+      "name": "kakao-font",
+      "url": "https://github.com/kakao/kakao-font",
+      "description": null
+    },
+    {
+      "name": "kanana",
+      "url": "https://github.com/kakao/kanana",
+      "description": "Kanana: Compute-efficient Bilingual Language Models"
+    },
+    {
+      "name": "kubectl-cilium",
+      "url": "https://github.com/kakao/kubectl-cilium",
+      "description": "A kubectl plugin to monitor Cilium BPF map pressure and detect eviction risks."
+    },
+    {
+      "name": "olive-action",
+      "url": "https://github.com/kakao/olive-action",
+      "description": "OLIVE CLI Github Action + CLI build Environment Dockefile"
+    },
+    {
+      "name": "diatool-dpo",
+      "url": "https://github.com/kakao/diatool-dpo",
+      "description": null
+    },
+    {
+      "name": "OrchestrationBench",
+      "url": "https://github.com/kakao/OrchestrationBench",
+      "description": null
+    },
+    {
+      "name": "ai-native-showcase",
+      "url": "https://github.com/kakao/ai-native-showcase",
+      "description": "이 사례집은 카카오의 AI 네이티브 전환 여정에서 얻은 경험과 통찰을 담고 있습니다. / This showcase features experiences and insights from Kakao’s AI-native transformation journey."
+    },
+    {
+      "name": "agentic-coding-principles-practices",
+      "url": "https://github.com/kakao/agentic-coding-principles-practices",
+      "description": null
+    },
+    {
+      "name": "actionbase",
+      "url": "https://github.com/kakao/actionbase",
+      "description": "One database for user-user (follows), user-item (likes), and item-item (related items) interactions — precomputed at write time, served as simple lookups"
+    },
+    {
+      "name": "kanana-2",
+      "url": "https://github.com/kakao/kanana-2",
+      "description": null
+    },
+    {
+      "name": "lmspt",
+      "url": "https://github.com/kakao/lmspt",
+      "description": "LM-Aligned Semantic Distillation for Speech Tokenization"
+    },
+    {
+      "name": "KATok",
+      "url": "https://github.com/kakao/KATok",
+      "description": "Keep-or-Drop Adaptive Tokenizer for Compact Video Representation"
+    },
+    {
+      "name": "prevue",
+      "url": "https://github.com/kakao/prevue",
+      "description": "Your agent finally sees the Compose UI it builds. Jetpack Compose and Compose Multiplatform Previews in your browser, redrawn a second after every save — no Android Studio, no build."
+    }
+  ]
+}

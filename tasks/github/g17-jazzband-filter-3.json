@@ -1,0 +1,35 @@
+{
+  "instruction": "list archived repositories",
+  "start_url": "https://github.com/orgs/jazzband/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected": [
+    {
+      "name": "django-mongonaut",
+      "url": "https://github.com/jazzband/django-mongonaut",
+      "description": "Built from scratch to replicate some of the Django admin functionality and add some more, to serve as an introspective interface for Django and Mongo. "
+    },
+    {
+      "name": "django-permission",
+      "url": "https://github.com/jazzband/django-permission",
+      "description": "[Not maintained] An enhanced permission system which support object permission in Django"
+    },
+    {
+      "name": "django-discover-jenkins",
+      "url": "https://github.com/jazzband/django-discover-jenkins",
+      "description": "A streamlined fork of django-jenkins designed to work with the default test command and the discover runner"
+    },
+    {
+      "name": "django-defender",
+      "url": "https://github.com/jazzband/django-defender",
+      "description": "A simple super fast django reusable app that blocks people from brute forcing login attempts"
+    },
+    {
+      "name": "django-summernote",
+      "url": "https://github.com/jazzband/django-summernote",
+      "description": "Simply integrate Summernote editor with Django project. "
+    }
+  ]
+}

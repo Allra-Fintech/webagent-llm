@@ -1,0 +1,85 @@
+{
+  "instruction": "what source repos does trpc have?",
+  "start_url": "https://github.com/trpc/examples-next-prisma-starter",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected": [
+    {
+      "name": "trpc",
+      "url": "https://github.com/trpc/trpc",
+      "description": "🧙‍♀️  Move Fast and Break Nothing. End-to-end typesafe APIs made easy. "
+    },
+    {
+      "name": "examples-next-prisma-starter",
+      "url": "https://github.com/trpc/examples-next-prisma-starter",
+      "description": "🚀 tRPC starter repo with E2E-testing"
+    },
+    {
+      "name": "examples-next-prisma-websockets-starter",
+      "url": "https://github.com/trpc/examples-next-prisma-websockets-starter",
+      "description": "🏓 tRPC Next.js WebSocket Starter"
+    },
+    {
+      "name": "examples-next-prisma-todomvc",
+      "url": "https://github.com/trpc/examples-next-prisma-todomvc",
+      "description": "mirror of https://github.com/trpc/trpc/tree/main/examples/next-prisma-todomvc"
+    },
+    {
+      "name": "github-webhook-filter-bot",
+      "url": "https://github.com/trpc/github-webhook-filter-bot",
+      "description": "🤖 Filters `[bot]`s out of webhooks"
+    },
+    {
+      "name": "examples-kitchen-sink",
+      "url": "https://github.com/trpc/examples-kitchen-sink",
+      "description": "🎛️ tRPC Kitchen Sink"
+    },
+    {
+      "name": "examples-minimal",
+      "url": "https://github.com/trpc/examples-minimal",
+      "description": null
+    },
+    {
+      "name": "examples-next-minimal-starter",
+      "url": "https://github.com/trpc/examples-next-minimal-starter",
+      "description": null
+    },
+    {
+      "name": "assets",
+      "url": "https://github.com/trpc/assets",
+      "description": "assets for trpc.io that are too large to be part of main repo"
+    },
+    {
+      "name": "examples-next-big-router",
+      "url": "https://github.com/trpc/examples-next-big-router",
+      "description": null
+    },
+    {
+      "name": "examples-minimal-react",
+      "url": "https://github.com/trpc/examples-minimal-react",
+      "description": null
+    },
+    {
+      "name": "examples-next-app-dir",
+      "url": "https://github.com/trpc/examples-next-app-dir",
+      "description": null
+    },
+    {
+      "name": "examples-next-formdata",
+      "url": "https://github.com/trpc/examples-next-formdata",
+      "description": null
+    },
+    {
+      "name": "examples-tanstack-start-sse-chat",
+      "url": "https://github.com/trpc/examples-tanstack-start-sse-chat",
+      "description": "⚡️ tRPC with Server-Sent Events"
+    },
+    {
+      "name": "examples-npm-monorepo",
+      "url": "https://github.com/trpc/examples-npm-monorepo",
+      "description": "Example of a tRPC monorepo using npm workspaces"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "instruction": "which repositories here are forks?",
+  "start_url": "https://github.com/orgs/drizzle-team/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected": [
+    {
+      "name": "sql-single-vs-multiple-queries",
+      "url": "https://github.com/drizzle-team/sql-single-vs-multiple-queries",
+      "description": null
+    },
+    {
+      "name": "react-data-grid",
+      "url": "https://github.com/drizzle-team/react-data-grid",
+      "description": null
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "instruction": "List the source repositories of oven-sh.",
+  "start_url": "https://github.com/oven-sh/homebrew-bun",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected": [
+    {
+      "name": "bun",
+      "url": "https://github.com/oven-sh/bun",
+      "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one"
+    },
+    {
+      "name": "bun-releases-for-updater",
+      "url": "https://github.com/oven-sh/bun-releases-for-updater",
+      "description": null
+    },
+    {
+      "name": "bun-dependencies",
+      "url": "https://github.com/oven-sh/bun-dependencies",
+      "description": "A separate repository for bun's dependencies to simplify contributing to Bun."
+    },
+    {
+      "name": "awesome-bun",
+      "url": "https://github.com/oven-sh/awesome-bun",
+      "description": "⚡️ A curated list of awesome things related to Bun"
+    },
+    {
+      "name": "setup-bun",
+      "url": "https://github.com/oven-sh/setup-bun",
+      "description": "Set up your GitHub Actions workflow with a specific version of Bun"
+    },
+    {
+      "name": "docker",
+      "url": "https://github.com/oven-sh/docker",
+      "description": "Docker images for bun"
+    },
+    {
+      "name": "misc-test-builds",
+      "url": "https://github.com/oven-sh/misc-test-builds",
+      "description": null
+    },
+    {
+      "name": "homebrew-bun",
+      "url": "https://github.com/oven-sh/homebrew-bun",
+      "description": "Official Homebrew tap for Bun"
+    },
+    {
+      "name": "zig-npm",
+      "url": "https://github.com/oven-sh/zig-npm",
+      "description": "Publish zig to npm"
+    },
+    {
+      "name": "bun.report",
+      "url": "https://github.com/oven-sh/bun.report",
+      "description": null
+    },
+    {
+      "name": "bun-ecosystem-ci",
+      "url": "https://github.com/oven-sh/bun-ecosystem-ci",
+      "description": "Ecosystem Tests for Bun"
+    },
+    {
+      "name": "bun-development-docker-image",
+      "url": "https://github.com/oven-sh/bun-development-docker-image",
+      "description": null
+    },
+    {
+      "name": "isolated-install-benchmark",
+      "url": "https://github.com/oven-sh/isolated-install-benchmark",
+      "description": null
+    },
+    {
+      "name": "next.js-install-benchmark",
+      "url": "https://github.com/oven-sh/next.js-install-benchmark",
+      "description": null
+    },
+    {
+      "name": "security-scanner-template",
+      "url": "https://github.com/oven-sh/security-scanner-template",
+      "description": "Template for authoring Bun install security scanners"
+    },
+    {
+      "name": "markos-toolbox",
+      "url": "https://github.com/oven-sh/markos-toolbox",
+      "description": "Bun-shaped toolbox."
+    },
+    {
+      "name": "style-guide",
+      "url": "https://github.com/oven-sh/style-guide",
+      "description": "Bun Zig style guide (IN PROGRESS)"
+    },
+    {
+      "name": "bun-pypi",
+      "url": "https://github.com/oven-sh/bun-pypi",
+      "description": "Bun distribution for PyPI"
+    }
+  ]
+}

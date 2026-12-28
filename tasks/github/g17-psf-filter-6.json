@@ -1,0 +1,205 @@
+{
+  "instruction": "list up the source repos in the psf org",
+  "start_url": "https://github.com/psf/pyperf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected": [
+    {
+      "name": "requests",
+      "url": "https://github.com/psf/requests",
+      "description": "A simple, yet elegant, HTTP library."
+    },
+    {
+      "name": "cachecontrol",
+      "url": "https://github.com/psf/cachecontrol",
+      "description": "The httplib2 caching algorithms packaged up for use with requests."
+    },
+    {
+      "name": "pyperf",
+      "url": "https://github.com/psf/pyperf",
+      "description": "Toolkit to run Python benchmarks"
+    },
+    {
+      "name": "elections",
+      "url": "https://github.com/psf/elections",
+      "description": "Tools and documentation around running a PSF election"
+    },
+    {
+      "name": "bylaws",
+      "url": "https://github.com/psf/bylaws",
+      "description": "PSF Bylaws in markdown format"
+    },
+    {
+      "name": "requests-html",
+      "url": "https://github.com/psf/requests-html",
+      "description": "Pythonic HTML Parsing for Humans™"
+    },
+    {
+      "name": "black",
+      "url": "https://github.com/psf/black",
+      "description": "The uncompromising Python code formatter"
+    },
+    {
+      "name": "pypistats.org",
+      "url": "https://github.com/psf/pypistats.org",
+      "description": "PyPI downloads analytics dashboard"
+    },
+    {
+      "name": "request-for",
+      "url": "https://github.com/psf/request-for",
+      "description": "Canonical location of Python Software Foundation Request for Information/Proposal documents."
+    },
+    {
+      "name": ".github",
+      "url": "https://github.com/psf/.github",
+      "description": "Organization-wide GitHub settings"
+    },
+    {
+      "name": "psf-tuf-runbook",
+      "url": "https://github.com/psf/psf-tuf-runbook",
+      "description": "A runbook for the PSF, for TUF key setup and initial signing operations to bootstrap signing for PyPI."
+    },
+    {
+      "name": "fundable-packaging-improvements",
+      "url": "https://github.com/psf/fundable-packaging-improvements",
+      "description": "Packaging improvements that could be funded"
+    },
+    {
+      "name": "project-funding-wg",
+      "url": "https://github.com/psf/project-funding-wg",
+      "description": null
+    },
+    {
+      "name": "bpo-roundup",
+      "url": "https://github.com/psf/bpo-roundup",
+      "description": null
+    },
+    {
+      "name": "bpo-tracker-roundup",
+      "url": "https://github.com/psf/bpo-tracker-roundup",
+      "description": null
+    },
+    {
+      "name": "bpo-tracker-jython",
+      "url": "https://github.com/psf/bpo-tracker-jython",
+      "description": null
+    },
+    {
+      "name": "bpo-tracker-cpython",
+      "url": "https://github.com/psf/bpo-tracker-cpython",
+      "description": null
+    },
+    {
+      "name": "bpo-rietveld",
+      "url": "https://github.com/psf/bpo-rietveld",
+      "description": null
+    },
+    {
+      "name": "bpo-django-gae2django",
+      "url": "https://github.com/psf/bpo-django-gae2django",
+      "description": null
+    },
+    {
+      "name": "packaging-wg",
+      "url": "https://github.com/psf/packaging-wg",
+      "description": null
+    },
+    {
+      "name": "python-in-edu",
+      "url": "https://github.com/psf/python-in-edu",
+      "description": "website for educational python resources"
+    },
+    {
+      "name": "gh-migration",
+      "url": "https://github.com/psf/gh-migration",
+      "description": "This repo is used to manage the migration from bugs.python.org to GitHub."
+    },
+    {
+      "name": "diversity-and-inclusion-wg",
+      "url": "https://github.com/psf/diversity-and-inclusion-wg",
+      "description": "The Diversity and Inclusion Working Group is a volunteer workgroup of the Python Software Foundation. The workgroup's purpose is to further the PSF’s mission to ‘support and facilitate the growth of a diverse and international community of Python programmers.’ We also aim to provide guidance to the PSF Board of Directors in line with this mandate."
+    },
+    {
+      "name": "webassembly",
+      "url": "https://github.com/psf/webassembly",
+      "description": "A repo to track the progress of Python on WebAssembly (WASM)"
+    },
+    {
+      "name": "policies",
+      "url": "https://github.com/psf/policies",
+      "description": null
+    },
+    {
+      "name": "fides-deploy",
+      "url": "https://github.com/psf/fides-deploy",
+      "description": "PSFs Deployment of Fides"
+    },
+    {
+      "name": "black-pre-commit-mirror",
+      "url": "https://github.com/psf/black-pre-commit-mirror",
+      "description": null
+    },
+    {
+      "name": "advisory-database",
+      "url": "https://github.com/psf/advisory-database",
+      "description": "This is a repository of vulnerability advisories for projects in scope for the Python Software Foundation CVE Numbering Authority (CNA)"
+    },
+    {
+      "name": "the-invisibles",
+      "url": "https://github.com/psf/the-invisibles",
+      "description": "Pypodcats website"
+    },
+    {
+      "name": "user-success-wg",
+      "url": "https://github.com/psf/user-success-wg",
+      "description": "Repository for the User Success working group at the Python Software Foundation"
+    },
+    {
+      "name": "sboms-for-python-packages",
+      "url": "https://github.com/psf/sboms-for-python-packages",
+      "description": "Software Bill-of-Materials documents for Python packages"
+    },
+    {
+      "name": "education-wg",
+      "url": "https://github.com/psf/education-wg",
+      "description": null
+    },
+    {
+      "name": "clabot",
+      "url": "https://github.com/psf/clabot",
+      "description": "Python Software Foundation Contributor License Agreement Management Bot"
+    },
+    {
+      "name": "infra",
+      "url": "https://github.com/psf/infra",
+      "description": "Infrastructure as Code for the PSF"
+    },
+    {
+      "name": "organizer-toolkit",
+      "url": "https://github.com/psf/organizer-toolkit",
+      "description": "An open-source kit for starting or improving your Python software community, conference, meetup, event etc.."
+    },
+    {
+      "name": "blog",
+      "url": "https://github.com/psf/blog",
+      "description": "WIP Migration for PSF Blog from Blogger"
+    },
+    {
+      "name": "wiki",
+      "url": "https://github.com/psf/wiki",
+      "description": "The Python Wiki"
+    },
+    {
+      "name": "strategy",
+      "url": "https://github.com/psf/strategy",
+      "description": "PSF Strategy"
+    },
+    {
+      "name": "fundraiser-public",
+      "url": "https://github.com/psf/fundraiser-public",
+      "description": "File your public issues with the PSF End of Year Fundraises Banner and Popups here"
+    }
+  ]
+}

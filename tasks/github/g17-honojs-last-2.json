@@ -1,0 +1,12 @@
+{
+  "instruction": "what's last commit about?",
+  "start_url": "https://github.com/honojs/hono/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_commit": {
+    "repo": "honojs/hono",
+    "sha": "e5918fd32b515eae9fdc6660b2213e301ff51aaf"
+  }
+}

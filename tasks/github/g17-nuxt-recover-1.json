@@ -1,0 +1,9 @@
+{
+  "instruction": "go to nuxt/nuxt's issues",
+  "start_url": "https://github.com/nuxt/nuxt/issue",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/nuxt/nuxt/issues"
+}

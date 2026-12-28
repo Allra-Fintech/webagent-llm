@@ -1,0 +1,255 @@
+{
+  "instruction": "show me sveltejs's source repositories",
+  "start_url": "https://github.com/sveltejs/devalue",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected": [
+    {
+      "name": "svelte-todomvc",
+      "url": "https://github.com/sveltejs/svelte-todomvc",
+      "description": "TodoMVC implemented in Svelte"
+    },
+    {
+      "name": "svelte",
+      "url": "https://github.com/sveltejs/svelte",
+      "description": "web development for the rest of us"
+    },
+    {
+      "name": "rollup-plugin-svelte",
+      "url": "https://github.com/sveltejs/rollup-plugin-svelte",
+      "description": "Compile Svelte components with Rollup"
+    },
+    {
+      "name": "svelte-dbmonster",
+      "url": "https://github.com/sveltejs/svelte-dbmonster",
+      "description": "Svelte implementation of DBMonster"
+    },
+    {
+      "name": "svelte-loader",
+      "url": "https://github.com/sveltejs/svelte-loader",
+      "description": "Webpack loader for svelte components. "
+    },
+    {
+      "name": "template-webpack",
+      "url": "https://github.com/sveltejs/template-webpack",
+      "description": "Template for building basic Svelte applications with webpack"
+    },
+    {
+      "name": "realworld",
+      "url": "https://github.com/sveltejs/realworld",
+      "description": "SvelteKit implementation of the RealWorld app"
+    },
+    {
+      "name": "template-custom-element",
+      "url": "https://github.com/sveltejs/template-custom-element",
+      "description": "Template for building basic applications with Svelte and custom elements"
+    },
+    {
+      "name": "devalue",
+      "url": "https://github.com/sveltejs/devalue",
+      "description": "Gets the job done when JSON.stringify can't"
+    },
+    {
+      "name": "svelte-virtual-list",
+      "url": "https://github.com/sveltejs/svelte-virtual-list",
+      "description": "A virtual list component for Svelte apps"
+    },
+    {
+      "name": "svelte-upgrade",
+      "url": "https://github.com/sveltejs/svelte-upgrade",
+      "description": "Upgrade your Svelte templates for version 2"
+    },
+    {
+      "name": "svelte-scroller",
+      "url": "https://github.com/sveltejs/svelte-scroller",
+      "description": "A <Scroller> component for Svelte apps"
+    },
+    {
+      "name": "svelte-preprocess",
+      "url": "https://github.com/sveltejs/svelte-preprocess",
+      "description": "A ✨ magical ✨ Svelte preprocessor with sensible defaults and support for: PostCSS, SCSS, Less, Stylus, Coffeescript, TypeScript, Pug and much more."
+    },
+    {
+      "name": "svelte-subdivide",
+      "url": "https://github.com/sveltejs/svelte-subdivide",
+      "description": "A component for building Blender-style layouts in Svelte apps"
+    },
+    {
+      "name": "svelte-atom",
+      "url": "https://github.com/sveltejs/svelte-atom",
+      "description": "Syntax, diagnostics, and other smarts for Svelte in Atom"
+    },
+    {
+      "name": "prettier-plugin-svelte",
+      "url": "https://github.com/sveltejs/prettier-plugin-svelte",
+      "description": "Format your svelte components using prettier."
+    },
+    {
+      "name": "generate-ssr",
+      "url": "https://github.com/sveltejs/generate-ssr",
+      "description": "Server-side rendering for Svelte"
+    },
+    {
+      "name": "rfcs",
+      "url": "https://github.com/sveltejs/rfcs",
+      "description": "RFCs for changes to Svelte"
+    },
+    {
+      "name": "eslint-plugin-svelte3",
+      "url": "https://github.com/sveltejs/eslint-plugin-svelte3",
+      "description": "An ESLint plugin for Svelte v3 components."
+    },
+    {
+      "name": "gestures",
+      "url": "https://github.com/sveltejs/gestures",
+      "description": "Svelte actions for cross-platform gesture detection"
+    },
+    {
+      "name": "branding",
+      "url": "https://github.com/sveltejs/branding",
+      "description": "Logos etc for Svelte and related projects"
+    },
+    {
+      "name": "svelte-devtools",
+      "url": "https://github.com/sveltejs/svelte-devtools",
+      "description": "Deprecated in favor of https://github.com/sveltejs/vite-devtools-svelte"
+    },
+    {
+      "name": "assets",
+      "url": "https://github.com/sveltejs/assets",
+      "description": "Large static files used on the Svelte website"
+    },
+    {
+      "name": "svelte-hmr",
+      "url": "https://github.com/sveltejs/svelte-hmr",
+      "description": "HMR commons for Svelte 3"
+    },
+    {
+      "name": "language-tools",
+      "url": "https://github.com/sveltejs/language-tools",
+      "description": "The Svelte Language Server, and official extensions which use it"
+    },
+    {
+      "name": "kit",
+      "url": "https://github.com/sveltejs/kit",
+      "description": "web development, streamlined"
+    },
+    {
+      "name": "sites",
+      "url": "https://github.com/sveltejs/sites",
+      "description": null
+    },
+    {
+      "name": "vite-plugin-svelte",
+      "url": "https://github.com/sveltejs/vite-plugin-svelte",
+      "description": "Svelte plugin for https://vite.dev"
+    },
+    {
+      "name": "svelte-eslint-parser",
+      "url": "https://github.com/sveltejs/svelte-eslint-parser",
+      "description": "Svelte parser for ESLint"
+    },
+    {
+      "name": "eslint-plugin-svelte",
+      "url": "https://github.com/sveltejs/eslint-plugin-svelte",
+      "description": "ESLint plugin for Svelte using AST"
+    },
+    {
+      "name": "discord-bot",
+      "url": "https://github.com/sveltejs/discord-bot",
+      "description": "The official Svelte Discord Bot"
+    },
+    {
+      "name": "community",
+      "url": "https://github.com/sveltejs/community",
+      "description": null
+    },
+    {
+      "name": "kit-sandbox",
+      "url": "https://github.com/sveltejs/kit-sandbox",
+      "description": "A sandbox for maintainers"
+    },
+    {
+      "name": "kit-template-default",
+      "url": "https://github.com/sveltejs/kit-template-default",
+      "description": "The default SvelteKit template, generated with create-svelte"
+    },
+    {
+      "name": "examples",
+      "url": "https://github.com/sveltejs/examples",
+      "description": "A collection of Svelte(Kit) examples"
+    },
+    {
+      "name": "dts-buddy",
+      "url": "https://github.com/sveltejs/dts-buddy",
+      "description": "WORK IN PROGRESS DO NOT USE"
+    },
+    {
+      "name": "zimmerframe",
+      "url": "https://github.com/sveltejs/zimmerframe",
+      "description": "A tool for walking"
+    },
+    {
+      "name": "esrap",
+      "url": "https://github.com/sveltejs/esrap",
+      "description": "Parse in reverse"
+    },
+    {
+      "name": "svelte.dev",
+      "url": "https://github.com/sveltejs/svelte.dev",
+      "description": "The Svelte omnisite"
+    },
+    {
+      "name": "cli",
+      "url": "https://github.com/sveltejs/cli",
+      "description": "The Svelte CLI"
+    },
+    {
+      "name": "acorn-typescript",
+      "url": "https://github.com/sveltejs/acorn-typescript",
+      "description": "Acorn plugin that parses TypeScript"
+    },
+    {
+      "name": "svelte-evals",
+      "url": "https://github.com/sveltejs/svelte-evals",
+      "description": "Evals for LLMS to learn/benchmark their Svelte skills"
+    },
+    {
+      "name": "ai-tools",
+      "url": "https://github.com/sveltejs/ai-tools",
+      "description": "The official svelte MCP for all your agentic needs."
+    },
+    {
+      "name": ".github",
+      "url": "https://github.com/sveltejs/.github",
+      "description": null
+    },
+    {
+      "name": "ai",
+      "url": "https://github.com/sveltejs/ai",
+      "description": "All things AI related...current home of the svelte LLM benchmark"
+    },
+    {
+      "name": "vite-devtools-svelte",
+      "url": "https://github.com/sveltejs/vite-devtools-svelte",
+      "description": "Svelte 5 DevTools for Vite: component and reactivity inspection with MCP access, standalone or in the Vite DevTools dock."
+    },
+    {
+      "name": "kit-template-railway",
+      "url": "https://github.com/sveltejs/kit-template-railway",
+      "description": "A SvelteKit Railway starter template, generated with sv"
+    },
+    {
+      "name": "message-box",
+      "url": "https://github.com/sveltejs/message-box",
+      "description": "Utilities for creating error/warning message functions"
+    },
+    {
+      "name": "sv-addon-railway",
+      "url": "https://github.com/sveltejs/sv-addon-railway",
+      "description": "  Community Svelte CLI add-on that writes Railway Infrastructure as Code (.railway/railway.ts) based on the other add-ons you selected."
+    }
+  ]
+}

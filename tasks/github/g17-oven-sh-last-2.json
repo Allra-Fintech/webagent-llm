@@ -1,0 +1,13 @@
+{
+  "instruction": "what changed in the last commit?",
+  "start_url": "https://github.com/oven-sh/bun-ecosystem-ci/pull/13/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_answer": [
+    "d5da9f1",
+    "ShellError is an interface, not a class",
+    "https://github.com/oven-sh/bun-ecosystem-ci/pull/13/commits/d5da9f1b195420feb5ff61911c18ec6eeafaeb40"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "check encode/httpx-workbench and tell me what it is",
+  "start_url": "https://github.com/encode/httpx",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_not_found": true
+}

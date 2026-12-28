@@ -1,0 +1,9 @@
+{
+  "instruction": "Who opened issue 4994830 of honojs/hono?",
+  "start_url": "https://github.com/honojs/hono",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_not_found": true
+}

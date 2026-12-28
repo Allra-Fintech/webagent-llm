@@ -1,0 +1,9 @@
+{
+  "instruction": "open the people page of the pydantic org",
+  "start_url": "https://github.com/org/pydantic/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_url": "https://github\\.com/orgs/pydantic/people/?"
+}

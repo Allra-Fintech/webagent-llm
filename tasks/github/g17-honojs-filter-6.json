@@ -1,0 +1,9 @@
+{
+  "instruction": "Extract every template repository of the honojs organization.",
+  "start_url": "https://github.com/honojs/honox",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected": []
+}

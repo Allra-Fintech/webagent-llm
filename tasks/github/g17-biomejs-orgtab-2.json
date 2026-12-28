@@ -1,0 +1,9 @@
+{
+  "instruction": "open the repositories tab",
+  "start_url": "https://github.com/orgs/biomejs/packages",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/orgs/biomejs/repositories/?(\\?.*)?"
+}

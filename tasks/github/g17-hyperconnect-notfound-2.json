@@ -1,0 +1,9 @@
+{
+  "instruction": "What does hyperconnect/LADE-playbook do?",
+  "start_url": "https://github.com/hyperconnect/TC-ResNet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_not_found": true
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "What changed in release v77.4.0 of woowabros/critical-script?",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_not_found": true
+}

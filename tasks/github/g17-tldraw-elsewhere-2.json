@@ -1,0 +1,9 @@
+{
+  "instruction": "open the content repo",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/nuxt/content/?"
+}

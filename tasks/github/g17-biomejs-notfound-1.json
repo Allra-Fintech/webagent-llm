@@ -1,0 +1,9 @@
+{
+  "instruction": "open the v75.6.0 release of biomejs/biome",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_not_found": true
+}

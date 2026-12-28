@@ -1,0 +1,20 @@
+{
+  "instruction": "what archived repos does tldraw have?",
+  "start_url": "https://github.com/org/tldraw/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected": [
+    {
+      "name": "tldraw-v1",
+      "url": "https://github.com/tldraw/tldraw-v1",
+      "description": "A tiny little drawing app. This is the original 2021-2022 version, released under MIT."
+    },
+    {
+      "name": "make-real",
+      "url": "https://github.com/tldraw/make-real",
+      "description": "Draw a ui and make it real"
+    }
+  ]
+}

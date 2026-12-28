@@ -1,0 +1,9 @@
+{
+  "instruction": "open the rest-framework-tutorial repo",
+  "start_url": "https://github.com/orgs/fastapi/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_url": "https://github\\.com/encode/rest\\-framework\\-tutorial/?"
+}

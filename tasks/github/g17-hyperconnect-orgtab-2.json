@@ -1,0 +1,9 @@
+{
+  "instruction": "go back to the organization overview",
+  "start_url": "https://github.com/orgs/hyperconnect/packages",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_url": "https://github\\.com/hyperconnect/?(\\?.*)?"
+}

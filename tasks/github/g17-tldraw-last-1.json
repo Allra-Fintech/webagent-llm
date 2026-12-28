@@ -1,0 +1,13 @@
+{
+  "instruction": "what changed in the last commit?",
+  "start_url": "https://github.com/tldraw/signia/pull/90/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_answer": [
+    "5739db5",
+    "fix: handle CI=false truthy string edge case",
+    "https://github.com/tldraw/signia/pull/90/commits/5739db5bf5e0df028ddbfb573d27e604931a9f03"
+  ]
+}

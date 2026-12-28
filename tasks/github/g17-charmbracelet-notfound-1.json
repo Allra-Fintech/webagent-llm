@@ -1,0 +1,9 @@
+{
+  "instruction": "What does pull request 26074757 of charmbracelet/bubbletea change?",
+  "start_url": "https://github.com/charmbracelet/bubbletea",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_not_found": true
+}

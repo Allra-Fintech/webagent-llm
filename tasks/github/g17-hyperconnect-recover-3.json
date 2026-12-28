@@ -1,0 +1,9 @@
+{
+  "instruction": "show me the people of hyperconnect",
+  "start_url": "https://github.com/org/hyperconnect/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_url": "https://github\\.com/orgs/hyperconnect/people/?"
+}

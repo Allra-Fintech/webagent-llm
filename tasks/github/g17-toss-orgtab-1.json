@@ -1,0 +1,9 @@
+{
+  "instruction": "show me the org's packages",
+  "start_url": "https://github.com/orgs/toss/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_url": "https://github\\.com/orgs/toss/packages/?(\\?.*)?"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "open the people page of the trpc org",
+  "start_url": "https://github.com/org/trpc/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_url": "https://github\\.com/orgs/trpc/people/?"
+}

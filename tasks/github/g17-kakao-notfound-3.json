@@ -1,0 +1,9 @@
+{
+  "instruction": "What does pull request 10220692 of kakao/khaiii change?",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_not_found": true
+}

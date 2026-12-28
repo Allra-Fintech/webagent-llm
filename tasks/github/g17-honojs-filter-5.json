@@ -1,0 +1,90 @@
+{
+  "instruction": "list the source repositories",
+  "start_url": "https://github.com/orgs/honojs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected": [
+    {
+      "name": "hono",
+      "url": "https://github.com/honojs/hono",
+      "description": "Web framework built on Web Standards"
+    },
+    {
+      "name": "examples",
+      "url": "https://github.com/honojs/examples",
+      "description": "Examples using Hono."
+    },
+    {
+      "name": "website",
+      "url": "https://github.com/honojs/website",
+      "description": "Repository for hono.dev"
+    },
+    {
+      "name": "node-server",
+      "url": "https://github.com/honojs/node-server",
+      "description": "Node.js Server for Hono"
+    },
+    {
+      "name": "middleware",
+      "url": "https://github.com/honojs/middleware",
+      "description": "monorepo for Hono third-party middleware/helpers/wrappers"
+    },
+    {
+      "name": "create-hono",
+      "url": "https://github.com/honojs/create-hono",
+      "description": "CLI for creating a Hono app"
+    },
+    {
+      "name": "starter",
+      "url": "https://github.com/honojs/starter",
+      "description": "Hono starter templates"
+    },
+    {
+      "name": ".github",
+      "url": "https://github.com/honojs/.github",
+      "description": null
+    },
+    {
+      "name": "vite-plugins",
+      "url": "https://github.com/honojs/vite-plugins",
+      "description": "Vite Plugins for Hono"
+    },
+    {
+      "name": "honox",
+      "url": "https://github.com/honojs/honox",
+      "description": "HonoX - Hono based meta framework"
+    },
+    {
+      "name": "honox-website",
+      "url": "https://github.com/honojs/honox-website",
+      "description": "WIP"
+    },
+    {
+      "name": "cli",
+      "url": "https://github.com/honojs/cli",
+      "description": "Command-line tool for Hono, made for AI coding agents"
+    },
+    {
+      "name": "vscode",
+      "url": "https://github.com/honojs/vscode",
+      "description": "VSCode extension for Hono development"
+    },
+    {
+      "name": "honoconf",
+      "url": "https://github.com/honojs/honoconf",
+      "description": "How to Hold a Hono Conference"
+    },
+    {
+      "name": "agent-dx",
+      "url": "https://github.com/honojs/agent-dx",
+      "description": "Measure and improve the developer experience of coding agents using Hono"
+    },
+    {
+      "name": "skills",
+      "url": "https://github.com/honojs/skills",
+      "description": "Official agent skills for Hono"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "back to the repo list of this org",
+  "start_url": "https://github.com/orgs/toss/people",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_url": "https://github\\.com/orgs/toss/repositories/?(\\?.*)?"
+}

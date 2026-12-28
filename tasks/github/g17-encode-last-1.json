@@ -1,0 +1,12 @@
+{
+  "instruction": "what's last commit about?",
+  "start_url": "https://github.com/encode/mkdocs/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_commit": {
+    "repo": "encode/mkdocs",
+    "sha": "c03ca093c77111cd141cf169b9cee81090e78459"
+  }
+}

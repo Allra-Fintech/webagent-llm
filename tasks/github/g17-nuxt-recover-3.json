@@ -1,0 +1,165 @@
+{
+  "instruction": "Extract every archived repository of the nuxt organization.",
+  "start_url": "https://github.com/org/nuxt/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected": [
+    {
+      "name": "vue-meta",
+      "url": "https://github.com/nuxt/vue-meta",
+      "description": "Manage HTML metadata in Vue.js components with SSR support"
+    },
+    {
+      "name": "website-v2",
+      "url": "https://github.com/nuxt/website-v2",
+      "description": "Nuxt 2 Documentation Website"
+    },
+    {
+      "name": "docs",
+      "url": "https://github.com/nuxt/docs",
+      "description": "Old Documentation of Nuxt.js 💚 - not in use anymore"
+    },
+    {
+      "name": "todomvc",
+      "url": "https://github.com/nuxt/todomvc",
+      "description": "Nuxt.js TodoMVC Example"
+    },
+    {
+      "name": "example-auth0",
+      "url": "https://github.com/nuxt/example-auth0",
+      "description": "A simple example that shows how to use Nuxt.js with Auth0."
+    },
+    {
+      "name": "benchmarks",
+      "url": "https://github.com/nuxt/benchmarks",
+      "description": "💨  Nuxt.js SSR performance Benchmarks"
+    },
+    {
+      "name": "cli-draft",
+      "url": "https://github.com/nuxt/cli-draft",
+      "description": "WIP: CLI for Nuxt.js projects"
+    },
+    {
+      "name": "hacker-news-pwas",
+      "url": "https://github.com/nuxt/hacker-news-pwas",
+      "description": "HNPWA - Hacker News readers as Progressive Web Apps 📱"
+    },
+    {
+      "name": "create-nuxt-app",
+      "url": "https://github.com/nuxt/create-nuxt-app",
+      "description": "Create Nuxt.js App in seconds."
+    },
+    {
+      "name": "youch",
+      "url": "https://github.com/nuxt/youch",
+      "description": "Pretty error reporting for Node.js :rocket: (Modified for Nuxt.js & SSR Bundles)"
+    },
+    {
+      "name": "css-loader",
+      "url": "https://github.com/nuxt/css-loader",
+      "description": "css loader module for webpack"
+    },
+    {
+      "name": "friendly-errors-webpack-plugin",
+      "url": "https://github.com/nuxt/friendly-errors-webpack-plugin",
+      "description": "Recognizes certain classes of webpack errors and cleans, aggregates and prioritizes them to provide a better Developer Experience."
+    },
+    {
+      "name": "vue-devtools",
+      "url": "https://github.com/nuxt/vue-devtools",
+      "description": "⚙️ Browser devtools extension for debugging Vue.js applications."
+    },
+    {
+      "name": "babel-preset-app",
+      "url": "https://github.com/nuxt/babel-preset-app",
+      "description": "PSA: this repo has been moved into nuxt.js/nuxt --> https://github.com/nuxt/nuxt.js/tree/dev/packages/babel-preset-app"
+    },
+    {
+      "name": "codesandbox-nuxt",
+      "url": "https://github.com/nuxt/codesandbox-nuxt",
+      "description": "Starter template for CodeSandBox.io"
+    },
+    {
+      "name": "press",
+      "url": "https://github.com/nuxt/press",
+      "description": "[Deprecated] Minimalist Markdown Publishing for Nuxt.js"
+    },
+    {
+      "name": "eslint-plugin-nuxt",
+      "url": "https://github.com/nuxt/eslint-plugin-nuxt",
+      "description": "ESLint plugin for Nuxt.js [WIP]"
+    },
+    {
+      "name": "actions-yarn",
+      "url": "https://github.com/nuxt/actions-yarn",
+      "description": "Github Actions for yarn"
+    },
+    {
+      "name": "nuxt-services-experimental",
+      "url": "https://github.com/nuxt/nuxt-services-experimental",
+      "description": "[WIP] Around realtime services for Nuxt 3"
+    },
+    {
+      "name": "vercel-builder",
+      "url": "https://github.com/nuxt/vercel-builder",
+      "description": "Vercel Builder for Nuxt"
+    },
+    {
+      "name": "loading-screen",
+      "url": "https://github.com/nuxt/loading-screen",
+      "description": "Loading Screen Module for Nuxt.js"
+    },
+    {
+      "name": "http",
+      "url": "https://github.com/nuxt/http",
+      "description": "Universal HTTP Module for Nuxt.js"
+    },
+    {
+      "name": "typescript",
+      "url": "https://github.com/nuxt/typescript",
+      "description": "TypeScript Support for Nuxt 2"
+    },
+    {
+      "name": "blueprints",
+      "url": "https://github.com/nuxt/blueprints",
+      "description": "Module for Nuxt.js to create distributable micro-apps"
+    },
+    {
+      "name": "components",
+      "url": "https://github.com/nuxt/components",
+      "description": "Scan and auto import components for Nuxt.js 2.13+"
+    },
+    {
+      "name": "nitro-demo",
+      "url": "https://github.com/nuxt/nitro-demo",
+      "description": "nuxt nitro preview"
+    },
+    {
+      "name": "ui-templates",
+      "url": "https://github.com/nuxt/ui-templates",
+      "description": "🎨 Unified Assets and Templates for Nuxt"
+    },
+    {
+      "name": "vite",
+      "url": "https://github.com/nuxt/vite",
+      "description": "⚡  Vite Experience with Nuxt 2"
+    },
+    {
+      "name": "postcss8",
+      "url": "https://github.com/nuxt/postcss8",
+      "description": "Opt-in to postcss 8 in Nuxt 2 apps."
+    },
+    {
+      "name": "framework",
+      "url": "https://github.com/nuxt/framework",
+      "description": "Old repo of Nuxt 3 framework, now on nuxt/nuxt"
+    },
+    {
+      "name": "nuxt3-stubs",
+      "url": "https://github.com/nuxt/nuxt3-stubs",
+      "description": null
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "instruction": "list the forked repositories",
+  "start_url": "https://github.com/orgs/oven-sh/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected": [
+    {
+      "name": "zig",
+      "url": "https://github.com/oven-sh/zig",
+      "description": null
+    },
+    {
+      "name": "WebKit",
+      "url": "https://github.com/oven-sh/WebKit",
+      "description": "WebKit with patches"
+    },
+    {
+      "name": "mimalloc",
+      "url": "https://github.com/oven-sh/mimalloc",
+      "description": "mimalloc is a compact general purpose allocator with excellent performance."
+    },
+    {
+      "name": "tinycc",
+      "url": "https://github.com/oven-sh/tinycc",
+      "description": "Unofficial mirror of mob development branch"
+    },
+    {
+      "name": "boringssl",
+      "url": "https://github.com/oven-sh/boringssl",
+      "description": "BoringSSL + Electron's patches"
+    },
+    {
+      "name": "zig-clap",
+      "url": "https://github.com/oven-sh/zig-clap",
+      "description": "Simple command line argument parsing library"
+    },
+    {
+      "name": "picohttpparser",
+      "url": "https://github.com/oven-sh/picohttpparser",
+      "description": "tiny HTTP parser written in C (used in HTTP::Parser::XS et al.)"
+    },
+    {
+      "name": "nsjail",
+      "url": "https://github.com/oven-sh/nsjail",
+      "description": "A lightweight process isolation tool that utilizes Linux namespaces, cgroups, rlimits and seccomp-bpf syscall filters, leveraging the Kafel BPF language for enhanced security."
+    },
+    {
+      "name": "tfjs",
+      "url": "https://github.com/oven-sh/tfjs",
+      "description": "A WebGL accelerated JavaScript library for training and deploying ML models."
+    },
+    {
+      "name": "DefinitelyTyped",
+      "url": "https://github.com/oven-sh/DefinitelyTyped",
+      "description": "Fork to send automated `@types/bun` release PRs"
+    },
+    {
+      "name": "fuzzilli",
+      "url": "https://github.com/oven-sh/fuzzilli",
+      "description": "A JavaScript Engine Fuzzer"
+    },
+    {
+      "name": "libuv",
+      "url": "https://github.com/oven-sh/libuv",
+      "description": "Cross-platform asynchronous I/O"
+    },
+    {
+      "name": "hawk",
+      "url": "https://github.com/oven-sh/hawk",
+      "description": "A workspace-aware Cargo lint for unnecessary public Rust APIs."
+    },
+    {
+      "name": "lol-html",
+      "url": "https://github.com/oven-sh/lol-html",
+      "description": "Low output latency streaming HTML parser/rewriter with CSS selector-based API"
+    },
+    {
+      "name": "rust",
+      "url": "https://github.com/oven-sh/rust",
+      "description": "Rust built and tuned for compiling Bun"
+    },
+    {
+      "name": "llvm-project",
+      "url": "https://github.com/oven-sh/llvm-project",
+      "description": "Rust-specific fork of LLVM."
+    },
+    {
+      "name": "icu",
+      "url": "https://github.com/oven-sh/icu",
+      "description": "ICU built for Bun"
+    },
+    {
+      "name": "ninja",
+      "url": "https://github.com/oven-sh/ninja",
+      "description": "Ninja with Bun build patches"
+    }
+  ]
+}

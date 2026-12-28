@@ -1,0 +1,9 @@
+{
+  "instruction": "go to biomejs/biome's issues",
+  "start_url": "https://github.com/biomejs/biome/issue",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/biomejs/biome/issues"
+}

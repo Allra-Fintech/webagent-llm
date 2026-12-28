@@ -1,0 +1,9 @@
+{
+  "instruction": "list the open issues of kakao/recoteam-launcher",
+  "start_url": "https://github.com/orgs/kakao/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_not_found": true
+}

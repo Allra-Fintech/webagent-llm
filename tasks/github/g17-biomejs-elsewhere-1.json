@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the sqlmodel repository and open its releases.",
+  "start_url": "https://github.com/orgs/biomejs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/fastapi/sqlmodel/releases/?"
+}

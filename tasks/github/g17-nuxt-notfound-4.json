@@ -1,0 +1,9 @@
+{
+  "instruction": "what's this page",
+  "start_url": "https://github.com/nuxt/nuxt-workbench",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_not_found": true
+}

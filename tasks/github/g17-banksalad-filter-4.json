@@ -1,0 +1,70 @@
+{
+  "instruction": "show only sources, no forks",
+  "start_url": "https://github.com/orgs/banksalad/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected": [
+    {
+      "name": "styleguide",
+      "url": "https://github.com/banksalad/styleguide",
+      "description": "Official code style guide of Banksalad"
+    },
+    {
+      "name": "scala.g8",
+      "url": "https://github.com/banksalad/scala.g8",
+      "description": ":zap: Giter8 template for Scala project based on Banksalad Scala practices"
+    },
+    {
+      "name": "docker-scala",
+      "url": "https://github.com/banksalad/docker-scala",
+      "description": "Minimal Scala Docker images"
+    },
+    {
+      "name": "docker-sbt",
+      "url": "https://github.com/banksalad/docker-sbt",
+      "description": "Minimal SBT Docker image (built on Alpine)"
+    },
+    {
+      "name": "rrn",
+      "url": "https://github.com/banksalad/rrn",
+      "description": "A Python library for dealing with 주민등록번호"
+    },
+    {
+      "name": "K-Format",
+      "url": "https://github.com/banksalad/K-Format",
+      "description": "🇰🇷 Python library for Korean style fixed length format definition(전문 통신)"
+    },
+    {
+      "name": "awesome-banksalad",
+      "url": "https://github.com/banksalad/awesome-banksalad",
+      "description": ":sunglasses: A curated list of awesome Banksalad style"
+    },
+    {
+      "name": "docker-nginx",
+      "url": "https://github.com/banksalad/docker-nginx",
+      "description": "Banksalad official Nginx wrapper Docker image repository"
+    },
+    {
+      "name": "docker-python",
+      "url": "https://github.com/banksalad/docker-python",
+      "description": "🐳🐍 Docker Image packaging for Python on CentOS"
+    },
+    {
+      "name": "AXSnapshot",
+      "url": "https://github.com/banksalad/AXSnapshot",
+      "description": "Text Formatted Snapshot for Accessibility Experience Testing"
+    },
+    {
+      "name": ".github",
+      "url": "https://github.com/banksalad/.github",
+      "description": "Banksalad ❤️ Tech"
+    },
+    {
+      "name": "mono-web-reproduce-issue",
+      "url": "https://github.com/banksalad/mono-web-reproduce-issue",
+      "description": "Public web monorepo for reproducing and documenting issues to support open-source project troubleshooting and collaboration."
+    }
+  ]
+}

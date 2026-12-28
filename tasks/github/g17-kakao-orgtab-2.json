@@ -1,0 +1,9 @@
+{
+  "instruction": "show the org projects",
+  "start_url": "https://github.com/orgs/kakao/packages",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github\\.com/orgs/kakao/projects/?(\\?.*)?"
+}

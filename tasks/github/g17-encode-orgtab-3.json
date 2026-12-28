@@ -1,0 +1,9 @@
+{
+  "instruction": "Overview tab of this organization",
+  "start_url": "https://github.com/orgs/encode/people",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/encode/?(\\?.*)?"
+}

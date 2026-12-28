@@ -1,0 +1,9 @@
+{
+  "instruction": "Overview tab of this organization",
+  "start_url": "https://github.com/orgs/sveltejs/packages",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/?(\\?.*)?"
+}

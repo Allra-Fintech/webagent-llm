@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the organization's projects",
+  "start_url": "https://github.com/orgs/tldraw/packages",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/orgs/tldraw/projects/?(\\?.*)?"
+}

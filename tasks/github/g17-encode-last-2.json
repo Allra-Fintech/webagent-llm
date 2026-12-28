@@ -1,0 +1,12 @@
+{
+  "instruction": "what changed in the last commit?",
+  "start_url": "https://github.com/encode/rest-framework-tutorial/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_commit": {
+    "repo": "encode/rest-framework-tutorial",
+    "sha": "71c53d2dd0054a8f721d210486f117b4d02ec1ef"
+  }
+}

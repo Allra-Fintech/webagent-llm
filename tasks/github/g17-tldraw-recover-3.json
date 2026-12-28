@@ -1,0 +1,9 @@
+{
+  "instruction": "show me the people of tldraw",
+  "start_url": "https://github.com/tldraw/orgs/tldraw/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/orgs/tldraw/people/?"
+}

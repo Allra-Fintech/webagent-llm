@@ -1,0 +1,9 @@
+{
+  "instruction": "describe the current page",
+  "start_url": "https://github.com/oxc-project/oxc-workbench",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_not_found": true
+}

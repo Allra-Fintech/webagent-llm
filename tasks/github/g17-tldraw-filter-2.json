@@ -1,0 +1,65 @@
+{
+  "instruction": "list the templates",
+  "start_url": "https://github.com/orgs/tldraw/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected": [
+    {
+      "name": "make-real-starter",
+      "url": "https://github.com/tldraw/make-real-starter",
+      "description": "Make it real"
+    },
+    {
+      "name": "vite-template",
+      "url": "https://github.com/tldraw/vite-template",
+      "description": "A minimal tldraw template with Vite, React, and TypeScript."
+    },
+    {
+      "name": "nextjs-template",
+      "url": "https://github.com/tldraw/nextjs-template",
+      "description": "A template for how you can use tldraw in a NextJs application using the app router"
+    },
+    {
+      "name": "tldraw-sync-cloudflare",
+      "url": "https://github.com/tldraw/tldraw-sync-cloudflare",
+      "description": "Bring multiplayer mode to your tldraw canvas app. Self-hosted and powered by tldraw sync and Cloudflare Durable Objects."
+    },
+    {
+      "name": "vue-template",
+      "url": "https://github.com/tldraw/vue-template",
+      "description": "A template for a Vue app using tldraw"
+    },
+    {
+      "name": "agent-template",
+      "url": "https://github.com/tldraw/agent-template",
+      "description": "Enable AI agents to interpret and interact with canvas drawings and elements."
+    },
+    {
+      "name": "branching-chat-template",
+      "url": "https://github.com/tldraw/branching-chat-template",
+      "description": "Create interactive chat trees using visual branching conversation interface with AI integration."
+    },
+    {
+      "name": "chat-template",
+      "url": "https://github.com/tldraw/chat-template",
+      "description": "Use tldraw to add sketches and annotated images as visual context in an LLM chat interface."
+    },
+    {
+      "name": "workflow-template",
+      "url": "https://github.com/tldraw/workflow-template",
+      "description": "Build visual tools where users drag and connect nodes, think automation builders with a canvas interface."
+    },
+    {
+      "name": "shader-starter-kit",
+      "url": "https://github.com/tldraw/shader-starter-kit",
+      "description": "Use interactive WebGL shaders as backgrounds on a tldraw canvas"
+    },
+    {
+      "name": "tldraw-react-conference",
+      "url": "https://github.com/tldraw/tldraw-react-conference",
+      "description": "A take-home for tldraw."
+    }
+  ]
+}

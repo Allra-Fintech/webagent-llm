@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the requests repository.",
+  "start_url": "https://github.com/orgs/honojs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/psf/requests/?"
+}

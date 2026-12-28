@@ -1,0 +1,310 @@
+{
+  "instruction": "show only sources, no forks",
+  "start_url": "https://github.com/orgs/oxc-project/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected": [
+    {
+      "name": "unicode-id",
+      "url": "https://github.com/oxc-project/unicode-id",
+      "description": "Clone of unicode-xid but for ID_Start or ID_Continue properties."
+    },
+    {
+      "name": "estree-conformance",
+      "url": "https://github.com/oxc-project/estree-conformance",
+      "description": null
+    },
+    {
+      "name": "oxc",
+      "url": "https://github.com/oxc-project/oxc",
+      "description": "⚓ A collection of high-performance JavaScript tools."
+    },
+    {
+      "name": "oxc-assets",
+      "url": "https://github.com/oxc-project/oxc-assets",
+      "description": "Logos and banners for Oxc"
+    },
+    {
+      "name": "bench-javascript-parser-written-in-rust",
+      "url": "https://github.com/oxc-project/bench-javascript-parser-written-in-rust",
+      "description": "oxc's parser is 3x faster than swc, 5x faster than Biome"
+    },
+    {
+      "name": "bench-linter",
+      "url": "https://github.com/oxc-project/bench-linter",
+      "description": "Oxlint is 50 - 100 times faster than ESLint"
+    },
+    {
+      "name": "fuzz-oxc",
+      "url": "https://github.com/oxc-project/fuzz-oxc",
+      "description": null
+    },
+    {
+      "name": ".github",
+      "url": "https://github.com/oxc-project/.github",
+      "description": null
+    },
+    {
+      "name": "website",
+      "url": "https://github.com/oxc-project/website",
+      "description": "Repo for oxc.rs"
+    },
+    {
+      "name": "bench-resolver",
+      "url": "https://github.com/oxc-project/bench-resolver",
+      "description": null
+    },
+    {
+      "name": "oxc-resolver",
+      "url": "https://github.com/oxc-project/oxc-resolver",
+      "description": "Rust version of webpack/enhanced-resolve"
+    },
+    {
+      "name": "mirrors-oxlint",
+      "url": "https://github.com/oxc-project/mirrors-oxlint",
+      "description": null
+    },
+    {
+      "name": "eslint-plugin-oxlint",
+      "url": "https://github.com/oxc-project/eslint-plugin-oxlint",
+      "description": "Turn off all rules already supported by oxlint"
+    },
+    {
+      "name": "oxc-intellij-plugin",
+      "url": "https://github.com/oxc-project/oxc-intellij-plugin",
+      "description": null
+    },
+    {
+      "name": "json-strip-comments",
+      "url": "https://github.com/oxc-project/json-strip-comments",
+      "description": "Rust crate for stripping JSON comments and trailing commas"
+    },
+    {
+      "name": "benchmark-files",
+      "url": "https://github.com/oxc-project/benchmark-files",
+      "description": null
+    },
+    {
+      "name": "cargo-release-oxc",
+      "url": "https://github.com/oxc-project/cargo-release-oxc",
+      "description": "Release management for the oxc project"
+    },
+    {
+      "name": "oxc-ecosystem-ci",
+      "url": "https://github.com/oxc-project/oxc-ecosystem-ci",
+      "description": "Oxlint Ecosystem CI"
+    },
+    {
+      "name": "playground",
+      "url": "https://github.com/oxc-project/playground",
+      "description": "Oxc Playground"
+    },
+    {
+      "name": "backlog",
+      "url": "https://github.com/oxc-project/backlog",
+      "description": "backlog for collborators only"
+    },
+    {
+      "name": "coc-oxc",
+      "url": "https://github.com/oxc-project/coc-oxc",
+      "description": "Oxc extension for coc.nvim"
+    },
+    {
+      "name": "oxc-browserslist",
+      "url": "https://github.com/oxc-project/oxc-browserslist",
+      "description": "Rust port of browserslist"
+    },
+    {
+      "name": "setup-rust",
+      "url": "https://github.com/oxc-project/setup-rust",
+      "description": null
+    },
+    {
+      "name": "monitor-oxc",
+      "url": "https://github.com/oxc-project/monitor-oxc",
+      "description": "E2E testing and monitoring for oxc"
+    },
+    {
+      "name": "bench-javascript-transformer-written-in-rust",
+      "url": "https://github.com/oxc-project/bench-javascript-transformer-written-in-rust",
+      "description": null
+    },
+    {
+      "name": "bench-transformer",
+      "url": "https://github.com/oxc-project/bench-transformer",
+      "description": "Bench transformer and isolated declarations"
+    },
+    {
+      "name": "oxc-node",
+      "url": "https://github.com/oxc-project/oxc-node",
+      "description": "Run TypeScript directly in Node.js, powered by Oxc."
+    },
+    {
+      "name": "fast-glob",
+      "url": "https://github.com/oxc-project/fast-glob",
+      "description": "A high-performance glob matching crate for Rust."
+    },
+    {
+      "name": "oxlint-action",
+      "url": "https://github.com/oxc-project/oxlint-action",
+      "description": "Github Actions task to run Oxlint"
+    },
+    {
+      "name": "oxc-zed",
+      "url": "https://github.com/oxc-project/oxc-zed",
+      "description": "Oxc extension for Zed"
+    },
+    {
+      "name": "oxc-index-vec",
+      "url": "https://github.com/oxc-project/oxc-index-vec",
+      "description": "Forked version of index_vec"
+    },
+    {
+      "name": "oxc-walker",
+      "url": "https://github.com/oxc-project/oxc-walker",
+      "description": "A wrapper around `estree-walker` that accepts an `oxc` AST and alternatively uses `oxc-parser` to parse code."
+    },
+    {
+      "name": "oxc-sourcemap",
+      "url": "https://github.com/oxc-project/oxc-sourcemap",
+      "description": "Forked version of rust-sourcemap"
+    },
+    {
+      "name": "template",
+      "url": "https://github.com/oxc-project/template",
+      "description": null
+    },
+    {
+      "name": "oxlint-migrate",
+      "url": "https://github.com/oxc-project/oxlint-migrate",
+      "description": "Generates a .oxlintrc.json from an existing ESLint flat config."
+    },
+    {
+      "name": "javascript-globals",
+      "url": "https://github.com/oxc-project/javascript-globals",
+      "description": "Rust fork of https://www.npmjs.com/package/globals"
+    },
+    {
+      "name": "setup-node",
+      "url": "https://github.com/oxc-project/setup-node",
+      "description": null
+    },
+    {
+      "name": "tsgolint",
+      "url": "https://github.com/oxc-project/tsgolint",
+      "description": "Type aware linting for oxlint"
+    },
+    {
+      "name": "release-plz",
+      "url": "https://github.com/oxc-project/release-plz",
+      "description": "Unified release-plz action for oxc projects."
+    },
+    {
+      "name": "bench-formatter",
+      "url": "https://github.com/oxc-project/bench-formatter",
+      "description": null
+    },
+    {
+      "name": "sort-package-json",
+      "url": "https://github.com/oxc-project/sort-package-json",
+      "description": null
+    },
+    {
+      "name": "editorconfig-parser",
+      "url": "https://github.com/oxc-project/editorconfig-parser",
+      "description": null
+    },
+    {
+      "name": "oxc-toml",
+      "url": "https://github.com/oxc-project/oxc-toml",
+      "description": "Taplo forked for Oxfmt"
+    },
+    {
+      "name": "nodejs-built-in-modules",
+      "url": "https://github.com/oxc-project/nodejs-built-in-modules",
+      "description": "https://nodejs.org/api/modules.html#built-in-modules"
+    },
+    {
+      "name": "oxc-vscode",
+      "url": "https://github.com/oxc-project/oxc-vscode",
+      "description": "Oxc VS Code Extension"
+    },
+    {
+      "name": "mirrors-oxfmt",
+      "url": "https://github.com/oxc-project/mirrors-oxfmt",
+      "description": null
+    },
+    {
+      "name": "oxc-webpack-loader",
+      "url": "https://github.com/oxc-project/oxc-webpack-loader",
+      "description": null
+    },
+    {
+      "name": "oxc-webpack-plugin",
+      "url": "https://github.com/oxc-project/oxc-webpack-plugin",
+      "description": null
+    },
+    {
+      "name": "oxfmt-action",
+      "url": "https://github.com/oxc-project/oxfmt-action",
+      "description": null
+    },
+    {
+      "name": "security-action",
+      "url": "https://github.com/oxc-project/security-action",
+      "description": null
+    },
+    {
+      "name": "oxc-graphql-parser",
+      "url": "https://github.com/oxc-project/oxc-graphql-parser",
+      "description": null
+    },
+    {
+      "name": "oxc-css-parser",
+      "url": "https://github.com/oxc-project/oxc-css-parser",
+      "description": null
+    },
+    {
+      "name": "oxc-yaml-parser",
+      "url": "https://github.com/oxc-project/oxc-yaml-parser",
+      "description": null
+    },
+    {
+      "name": "sponsors",
+      "url": "https://github.com/oxc-project/sponsors",
+      "description": null
+    },
+    {
+      "name": "bench-javascript-parser",
+      "url": "https://github.com/oxc-project/bench-javascript-parser",
+      "description": null
+    },
+    {
+      "name": "oxc-markdown-parser",
+      "url": "https://github.com/oxc-project/oxc-markdown-parser",
+      "description": null
+    },
+    {
+      "name": "tsrs",
+      "url": "https://github.com/oxc-project/tsrs",
+      "description": "Rust port of the TypeScript 7 type checker"
+    },
+    {
+      "name": "oxc-htmlish-parser",
+      "url": "https://github.com/oxc-project/oxc-htmlish-parser",
+      "description": null
+    },
+    {
+      "name": "oxc-factory",
+      "url": "https://github.com/oxc-project/oxc-factory",
+      "description": "Software Factory"
+    },
+    {
+      "name": "seabed",
+      "url": "https://github.com/oxc-project/seabed",
+      "description": null
+    }
+  ]
+}

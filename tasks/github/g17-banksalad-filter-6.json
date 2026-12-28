@@ -1,0 +1,9 @@
+{
+  "instruction": "show me banksalad's template repositories",
+  "start_url": "https://github.com/banksalad/styleguide",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected": []
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the brocli repository.",
+  "start_url": "https://github.com/orgs/hyperconnect/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_url": "https://github\\.com/drizzle\\-team/brocli/?"
+}

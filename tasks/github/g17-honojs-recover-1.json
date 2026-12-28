@@ -1,0 +1,9 @@
+{
+  "instruction": "open the issues of honojs/hono",
+  "start_url": "https://github.com/honojs/hono/issue",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/honojs/hono/issues"
+}

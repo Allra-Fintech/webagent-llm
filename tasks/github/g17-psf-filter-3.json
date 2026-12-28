@@ -1,0 +1,15 @@
+{
+  "instruction": "check Archived repositories",
+  "start_url": "https://github.com/orgs/psf/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected": [
+    {
+      "name": "community-code-of-conduct",
+      "url": "https://github.com/psf/community-code-of-conduct",
+      "description": "The Python Software Foundation Community Code of Conduct"
+    }
+  ]
+}

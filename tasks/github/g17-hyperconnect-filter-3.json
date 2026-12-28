@@ -1,0 +1,9 @@
+{
+  "instruction": "Extract every archived repository of the hyperconnect organization.",
+  "start_url": "https://github.com/hyperconnect/MMNet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected": []
+}

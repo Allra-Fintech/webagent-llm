@@ -1,0 +1,30 @@
+{
+  "instruction": "List the archived repositories of charmbracelet.",
+  "start_url": "https://github.com/charmbracelet/orgs/charmbracelet/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected": [
+    {
+      "name": "charm",
+      "url": "https://github.com/charmbracelet/charm",
+      "description": "The Charm Tool and Library 🌟"
+    },
+    {
+      "name": "soft-serve",
+      "url": "https://github.com/charmbracelet/soft-serve",
+      "description": "The mighty, self-hostable Git server for the command line🍦"
+    },
+    {
+      "name": "inspo",
+      "url": "https://github.com/charmbracelet/inspo",
+      "description": "Share and explore projects you can build with Charm libraries"
+    },
+    {
+      "name": "mods",
+      "url": "https://github.com/charmbracelet/mods",
+      "description": "AI on the command line"
+    }
+  ]
+}

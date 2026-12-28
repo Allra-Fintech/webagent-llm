@@ -1,0 +1,9 @@
+{
+  "instruction": "Summarize the current page.",
+  "start_url": "https://github.com/hyperconnect/LADE-playbook",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_not_found": true
+}

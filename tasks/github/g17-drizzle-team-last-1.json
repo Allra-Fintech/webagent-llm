@@ -1,0 +1,13 @@
+{
+  "instruction": "what does the last commit do",
+  "start_url": "https://github.com/drizzle-team/drizzle-orm/pull/6865/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_answer": [
+    "3fd2191",
+    "fix test",
+    "https://github.com/drizzle-team/drizzle-orm/pull/6865/commits/3fd21918f3f1419314a813cffd27b2f5712e674a"
+  ]
+}

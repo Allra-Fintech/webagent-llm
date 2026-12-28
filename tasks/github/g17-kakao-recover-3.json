@@ -1,0 +1,9 @@
+{
+  "instruction": "show me the people of kakao",
+  "start_url": "https://github.com/kakao/orgs/kakao/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github\\.com/orgs/kakao/people/?"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "check Buzzvil/buzzvil-python-styleguide-launcher and tell me what it is",
+  "start_url": "https://github.com/Buzzvil/buzz-sdk-samples",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_not_found": true
+}

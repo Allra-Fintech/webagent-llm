@@ -1,0 +1,40 @@
+{
+  "instruction": "show only forks",
+  "start_url": "https://github.com/orgs/tldraw/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected": [
+    {
+      "name": "tldraw-old",
+      "url": "https://github.com/tldraw/tldraw-old",
+      "description": "A tiny little drawing app."
+    },
+    {
+      "name": "draw-fast",
+      "url": "https://github.com/tldraw/draw-fast",
+      "description": null
+    },
+    {
+      "name": "shantell-sans",
+      "url": "https://github.com/tldraw/shantell-sans",
+      "description": "Shantell Sans, from Shantell Martin, is a marker-style font built for creative expression, typographic play, and animation."
+    },
+    {
+      "name": "blitz",
+      "url": "https://github.com/tldraw/blitz",
+      "description": "A radically modular HTML/CSS rendering engine"
+    },
+    {
+      "name": "parley",
+      "url": "https://github.com/tldraw/parley",
+      "description": "Rich text layout library"
+    },
+    {
+      "name": "resvg",
+      "url": "https://github.com/tldraw/resvg",
+      "description": "An SVG rendering library."
+    }
+  ]
+}

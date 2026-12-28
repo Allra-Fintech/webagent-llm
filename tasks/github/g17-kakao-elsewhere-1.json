@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the pigment-css repository and open its releases.",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github\\.com/mui/pigment\\-css/releases/?"
+}

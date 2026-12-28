@@ -1,0 +1,9 @@
+{
+  "instruction": "open the people page of the psf org",
+  "start_url": "https://github.com/psf/orgs/psf/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_url": "https://github\\.com/orgs/psf/people/?"
+}

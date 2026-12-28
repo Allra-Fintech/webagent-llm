@@ -1,0 +1,80 @@
+{
+  "instruction": "List the source repositories of mui.",
+  "start_url": "https://github.com/mui/material-ui/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected": [
+    {
+      "name": "material-ui",
+      "url": "https://github.com/mui/material-ui",
+      "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever."
+    },
+    {
+      "name": "material-ui-docs",
+      "url": "https://github.com/mui/material-ui-docs",
+      "description": "⚠️ Please don't submit PRs here as they will be closed. To edit the docs or source code, please use the main repository: http://github.com/mui/material-ui."
+    },
+    {
+      "name": "mui-public",
+      "url": "https://github.com/mui/mui-public",
+      "description": "The public mono-repository of MUI (as an organization), see mui/mui-private for the opposite."
+    },
+    {
+      "name": "mui-x",
+      "url": "https://github.com/mui/mui-x",
+      "description": "MUI X: Build complex and data-rich applications using a growing list of advanced React components, like the Data Grid, Date and Time Pickers, Charts, and more!"
+    },
+    {
+      "name": "tech-challenge-react",
+      "url": "https://github.com/mui/tech-challenge-react",
+      "description": "This challenge is part of the hiring process for some of the Software Engineer positions at MUI."
+    },
+    {
+      "name": "mui-design-kits",
+      "url": "https://github.com/mui/mui-design-kits",
+      "description": "The public feature and bug tracker for the MUI Design kits and Connect Figma plugin."
+    },
+    {
+      "name": "tech-challenge-full-stack",
+      "url": "https://github.com/mui/tech-challenge-full-stack",
+      "description": "This challenge is part of the hiring process for some of the Software Engineer positions at MUI."
+    },
+    {
+      "name": ".github",
+      "url": "https://github.com/mui/.github",
+      "description": null
+    },
+    {
+      "name": "tech-challenge-design-engineer",
+      "url": "https://github.com/mui/tech-challenge-design-engineer",
+      "description": "This challenge is part of the hiring process for some positions at MUI."
+    },
+    {
+      "name": "pigment-css",
+      "url": "https://github.com/mui/pigment-css",
+      "description": "⚠️ 𝐀𝐥𝐩𝐡𝐚 𝐩𝐡𝐚𝐬𝐞, currently, on hold. Pigment CSS is a zero-runtime CSS-in-JS library that extracts the colocated styles to their own CSS files at build time."
+    },
+    {
+      "name": "base-ui",
+      "url": "https://github.com/mui/base-ui",
+      "description": "Unstyled UI components for building accessible web apps and design systems. From the creators of Radix, Floating UI, and Material UI."
+    },
+    {
+      "name": "tech-challenge-pigment-css",
+      "url": "https://github.com/mui/tech-challenge-pigment-css",
+      "description": null
+    },
+    {
+      "name": "tech-challenges",
+      "url": "https://github.com/mui/tech-challenges",
+      "description": null
+    },
+    {
+      "name": "tech-challenge-design-engineer-base-ui",
+      "url": "https://github.com/mui/tech-challenge-design-engineer-base-ui",
+      "description": null
+    }
+  ]
+}

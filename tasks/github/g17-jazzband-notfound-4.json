@@ -1,0 +1,9 @@
+{
+  "instruction": "open PR 32095274 of jazzband/tablib",
+  "start_url": "https://github.com/jazzband/tablib",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_not_found": true
+}

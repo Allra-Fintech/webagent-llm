@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the org's people page",
+  "start_url": "https://github.com/orgs/nuxt/packages",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/orgs/nuxt/people/?(\\?.*)?"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "What is the latest release of jazzband/django-tinymce-playbook?",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_not_found": true
+}

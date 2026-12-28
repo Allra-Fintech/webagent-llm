@@ -1,0 +1,9 @@
+{
+  "instruction": "list up the forked repos in the honojs org",
+  "start_url": "https://github.com/honojs/orgs/honojs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected": []
+}

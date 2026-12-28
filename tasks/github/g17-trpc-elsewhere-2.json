@@ -1,0 +1,9 @@
+{
+  "instruction": "find brocli and open its issues",
+  "start_url": "https://github.com/orgs/trpc/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_url": "https://github\\.com/drizzle\\-team/brocli/issues/?"
+}

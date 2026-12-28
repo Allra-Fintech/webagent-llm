@@ -1,0 +1,9 @@
+{
+  "instruction": "What is the latest release of psf/requests-workbench?",
+  "start_url": "https://github.com/psf/requests-html",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_not_found": true
+}

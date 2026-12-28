@@ -1,0 +1,25 @@
+{
+  "instruction": "which repositories here are forks?",
+  "start_url": "https://github.com/orgs/Buzzvil/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected": [
+    {
+      "name": "redash-mcp",
+      "url": "https://github.com/Buzzvil/redash-mcp",
+      "description": null
+    },
+    {
+      "name": "mcp-grafana",
+      "url": "https://github.com/Buzzvil/mcp-grafana",
+      "description": "MCP server for Grafana"
+    },
+    {
+      "name": "authentik",
+      "url": "https://github.com/Buzzvil/authentik",
+      "description": "The authentication glue you need."
+    }
+  ]
+}

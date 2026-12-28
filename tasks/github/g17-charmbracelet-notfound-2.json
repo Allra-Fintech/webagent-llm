@@ -1,0 +1,9 @@
+{
+  "instruction": "open charmbracelet/glow-launcher",
+  "start_url": "https://github.com/charmbracelet/bubbletea/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_not_found": true
+}

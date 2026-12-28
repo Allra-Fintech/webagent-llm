@@ -1,0 +1,9 @@
+{
+  "instruction": "what's current page about?",
+  "start_url": "https://github.com/toss/es-toolkit-toolbox",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_not_found": true
+}

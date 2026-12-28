@@ -1,0 +1,9 @@
+{
+  "instruction": "open the django-two-factor-auth repo",
+  "start_url": "https://github.com/orgs/kakao/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github\\.com/jazzband/django\\-two\\-factor\\-auth/?"
+}

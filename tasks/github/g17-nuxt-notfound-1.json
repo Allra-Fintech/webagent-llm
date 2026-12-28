@@ -1,0 +1,9 @@
+{
+  "instruction": "What does pull request 58457137 of nuxt/nuxt change?",
+  "start_url": "https://github.com/nuxt/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_not_found": true
+}

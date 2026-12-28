@@ -1,0 +1,9 @@
+{
+  "instruction": "show me the people of toss",
+  "start_url": "https://github.com/toss/orgs/toss/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_url": "https://github\\.com/orgs/toss/people/?"
+}

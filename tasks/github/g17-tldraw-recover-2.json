@@ -1,0 +1,9 @@
+{
+  "instruction": "go to tldraw/tldraw's issues",
+  "start_url": "https://github.com/tldraw/tldraw/issue",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/tldraw/tldraw/issues"
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "what does the last commit do",
+  "start_url": "https://github.com/trpc/trpc/pull/8414/commits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_answer": [
+    "4eb26c3",
+    "test(openapi): isolate the known empty tuple client type failure",
+    "https://github.com/trpc/trpc/pull/8414/commits/4eb26c3d42e9408b6ef095e6933720c8c0ba597d"
+  ]
+}

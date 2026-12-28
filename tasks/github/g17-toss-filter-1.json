@@ -1,0 +1,195 @@
+{
+  "instruction": "show me toss's source repositories",
+  "start_url": "https://github.com/toss/es-hangul",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected": [
+    {
+      "name": "h6s",
+      "url": "https://github.com/toss/h6s",
+      "description": "Serve headless component development kit for React production apps"
+    },
+    {
+      "name": "yarn-plugin-workspace-since",
+      "url": "https://github.com/toss/yarn-plugin-workspace-since",
+      "description": "모노레포를 위한 yarn berry plugin"
+    },
+    {
+      "name": "toss-cert-cps",
+      "url": "https://github.com/toss/toss-cert-cps",
+      "description": "토스인증 인증업무준칙"
+    },
+    {
+      "name": "toss-ui",
+      "url": "https://github.com/toss/toss-ui",
+      "description": null
+    },
+    {
+      "name": "tossface",
+      "url": "https://github.com/toss/tossface",
+      "description": "토스의 이모지 폰트, 토스페이스"
+    },
+    {
+      "name": "toss-cert-java-sdk",
+      "url": "https://github.com/toss/toss-cert-java-sdk",
+      "description": null
+    },
+    {
+      "name": "toss-cert-examples",
+      "url": "https://github.com/toss/toss-cert-examples",
+      "description": null
+    },
+    {
+      "name": "es-git",
+      "url": "https://github.com/toss/es-git",
+      "description": "A modern Git library built for Node.js with blazing-fast installation and rock-solid stability, powered by N-API."
+    },
+    {
+      "name": "suspensive",
+      "url": "https://github.com/toss/suspensive",
+      "description": "All-in-one for React Suspense — ErrorBoundary with shouldCatch, clientOnly to skip SSR for a boundary, Delay, and more"
+    },
+    {
+      "name": "nestjs-aop",
+      "url": "https://github.com/toss/nestjs-aop",
+      "description": "A way to gracefully apply AOP to nestjs"
+    },
+    {
+      "name": "yarn-standard-workspace",
+      "url": "https://github.com/toss/yarn-standard-workspace",
+      "description": null
+    },
+    {
+      "name": "toss-sdk-ios",
+      "url": "https://github.com/toss/toss-sdk-ios",
+      "description": null
+    },
+    {
+      "name": "toss-login-android-sdk",
+      "url": "https://github.com/toss/toss-login-android-sdk",
+      "description": "토스 로그인 Android SDK 를 위한 모노레포입니다."
+    },
+    {
+      "name": "es-hangul",
+      "url": "https://github.com/toss/es-hangul",
+      "description": "A modern JavaScript library for handling Hangul characters."
+    },
+    {
+      "name": "es-toolkit",
+      "url": "https://github.com/toss/es-toolkit",
+      "description": "A modern JavaScript utility library that's 2-3 times faster and up to 97% smaller, a major upgrade to lodash."
+    },
+    {
+      "name": "overlay-kit",
+      "url": "https://github.com/toss/overlay-kit",
+      "description": "A library for handling overlays more easily in React."
+    },
+    {
+      "name": "use-funnel",
+      "url": "https://github.com/toss/use-funnel",
+      "description": "A powerful and safe step-by-step state management library at React"
+    },
+    {
+      "name": "react-simplikit",
+      "url": "https://github.com/toss/react-simplikit",
+      "description": "A lightweight yet powerful library that provides various useful tools in React environments."
+    },
+    {
+      "name": "frontend-fundamentals",
+      "url": "https://github.com/toss/frontend-fundamentals",
+      "description": "Essential principles for frontend development"
+    },
+    {
+      "name": "yarn-plugin-catalogs",
+      "url": "https://github.com/toss/yarn-plugin-catalogs",
+      "description": "A Yarn plugin that enables \"Catalogs\" - a workspace feature for defining dependency version ranges as reusable constants across your project."
+    },
+    {
+      "name": "technical-writing",
+      "url": "https://github.com/toss/technical-writing",
+      "description": "개발자를 위한 글쓰기 기본기"
+    },
+    {
+      "name": "granite",
+      "url": "https://github.com/toss/granite",
+      "description": "Enterprise-grade React Native framework for microservice apps. Brownfield friendly, 200KB bundles, AWS-ready infrastructure."
+    },
+    {
+      "name": "es-toolkit-codemod",
+      "url": "https://github.com/toss/es-toolkit-codemod",
+      "description": "A codemod to transform lodash imports to es-toolkit/compat imports"
+    },
+    {
+      "name": "docflow",
+      "url": "https://github.com/toss/docflow",
+      "description": "A TypeScript-first documentation generator from JSDoc comments"
+    },
+    {
+      "name": "slash-site",
+      "url": "https://github.com/toss/slash-site",
+      "description": "slash is a showcase platform that introduces and highlights Toss's open source projects"
+    },
+    {
+      "name": "apps-in-toss-unity-sdk",
+      "url": "https://github.com/toss/apps-in-toss-unity-sdk",
+      "description": "Unity 프로젝트를 Apps in Toss 미니앱으로 변환하고 배포하는 Unity SDK"
+    },
+    {
+      "name": "apps-in-toss-cocos-examples",
+      "url": "https://github.com/toss/apps-in-toss-cocos-examples",
+      "description": "앱인토스 Cocos Creator 예제"
+    },
+    {
+      "name": "homebrew-tap",
+      "url": "https://github.com/toss/homebrew-tap",
+      "description": null
+    },
+    {
+      "name": "scoop-bucket",
+      "url": "https://github.com/toss/scoop-bucket",
+      "description": null
+    },
+    {
+      "name": "apps-in-toss-skills",
+      "url": "https://github.com/toss/apps-in-toss-skills",
+      "description": null
+    },
+    {
+      "name": "fixture-kit",
+      "url": "https://github.com/toss/fixture-kit",
+      "description": "A kit for managing file-system fixtures for testing."
+    },
+    {
+      "name": "pull-up",
+      "url": "https://github.com/toss/pull-up",
+      "description": "A tool to aggregate distributed files in monorepo"
+    },
+    {
+      "name": "create-ait-app",
+      "url": "https://github.com/toss/create-ait-app",
+      "description": null
+    },
+    {
+      "name": "apps-in-toss-examples",
+      "url": "https://github.com/toss/apps-in-toss-examples",
+      "description": "Example mini apps built with Apps in Toss"
+    },
+    {
+      "name": "apps-in-toss-harness",
+      "url": "https://github.com/toss/apps-in-toss-harness",
+      "description": "AI agent harness for Apps in Toss mini-app development — agent plugin, skills, and dev packages (pnpm monorepo)"
+    },
+    {
+      "name": "necto",
+      "url": "https://github.com/toss/necto",
+      "description": "An mobile debugging platform where anything you need becomes a plugin"
+    },
+    {
+      "name": "securities-a11y-skill",
+      "url": "https://github.com/toss/securities-a11y-skill",
+      "description": "증권 앱 접근성 점검 스킬"
+    }
+  ]
+}

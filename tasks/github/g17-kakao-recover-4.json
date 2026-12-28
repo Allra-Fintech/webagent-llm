@@ -1,0 +1,140 @@
+{
+  "instruction": "Extract every archived repository of the kakao organization.",
+  "start_url": "https://github.com/org/kakao/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected": [
+    {
+      "name": "DaumEditor",
+      "url": "https://github.com/kakao/DaumEditor",
+      "description": "[DEPRECATED] Open Source Online WYSIWYG HTML Editor"
+    },
+    {
+      "name": "MRTE-Player",
+      "url": "https://github.com/kakao/MRTE-Player",
+      "description": "MRTE(MySQL Realtime Traffic Emulator) Player"
+    },
+    {
+      "name": "MRTE-Collector",
+      "url": "https://github.com/kakao/MRTE-Collector",
+      "description": "MRTE(MySQL Realtime Traffic Emulator) Collector"
+    },
+    {
+      "name": "credit-card-sms-parser",
+      "url": "https://github.com/kakao/credit-card-sms-parser",
+      "description": "[DEPRECATED] 신용카드 결제 문자 메시지를 파싱하여 응용 가능한 데이터 구조로 담아줍니다."
+    },
+    {
+      "name": "s2graph",
+      "url": "https://github.com/kakao/s2graph",
+      "description": "This code base is retained for historical interest only, please visit Apache Incubator Repo for latest one "
+    },
+    {
+      "name": "legal-notice",
+      "url": "https://github.com/kakao/legal-notice",
+      "description": "[DEPRECATED]본 저장소는 더이상 업데이트되지 않습니다. Pull Request 및 Issue를 보내셔도 반영되지 않습니다."
+    },
+    {
+      "name": "MongoQueryLogger",
+      "url": "https://github.com/kakao/MongoQueryLogger",
+      "description": "MongoDB Query Logger by Pattern"
+    },
+    {
+      "name": "java_thread_dump_analyzer",
+      "url": "https://github.com/kakao/java_thread_dump_analyzer",
+      "description": "Java Thread Dump Analyzer"
+    },
+    {
+      "name": "adt",
+      "url": "https://github.com/kakao/adt",
+      "description": "Almighty Data Transmitter"
+    },
+    {
+      "name": "s2graph-admin",
+      "url": "https://github.com/kakao/s2graph-admin",
+      "description": "Web-based Admin Tool for Apache S2Graph"
+    },
+    {
+      "name": "pycon2016apac-gawibawibo",
+      "url": "https://github.com/kakao/pycon2016apac-gawibawibo",
+      "description": "파이콘 2016 APAC - 가위바위보 게임 진행 서버 & 참가자 소스"
+    },
+    {
+      "name": "cite",
+      "url": "https://github.com/kakao/cite",
+      "description": "Cite: Kubernetes CI/CD"
+    },
+    {
+      "name": "cite-build",
+      "url": "https://github.com/kakao/cite-build",
+      "description": "cite buildbot"
+    },
+    {
+      "name": "docs-cite",
+      "url": "https://github.com/kakao/docs-cite",
+      "description": "cite documentation"
+    },
+    {
+      "name": "mango",
+      "url": "https://github.com/kakao/mango",
+      "description": "Core utility library & data connectors designed for simpler usage in Scala"
+    },
+    {
+      "name": "cuesheet",
+      "url": "https://github.com/kakao/cuesheet",
+      "description": "A framework for writing Spark 2.x applications in a pretty way"
+    },
+    {
+      "name": "MRTE2",
+      "url": "https://github.com/kakao/MRTE2",
+      "description": "MySQL Real Traffic Emulator (v2)"
+    },
+    {
+      "name": "d2hub",
+      "url": "https://github.com/kakao/d2hub",
+      "description": null
+    },
+    {
+      "name": "docker-builder",
+      "url": "https://github.com/kakao/docker-builder",
+      "description": null
+    },
+    {
+      "name": "docker_auth",
+      "url": "https://github.com/kakao/docker_auth",
+      "description": null
+    },
+    {
+      "name": "d2hub-playbook",
+      "url": "https://github.com/kakao/d2hub-playbook",
+      "description": null
+    },
+    {
+      "name": "d2hub-deploy-registryv2",
+      "url": "https://github.com/kakao/d2hub-deploy-registryv2",
+      "description": null
+    },
+    {
+      "name": "d2hub-registry",
+      "url": "https://github.com/kakao/d2hub-registry",
+      "description": null
+    },
+    {
+      "name": "elasticsearch-shard-suggester",
+      "url": "https://github.com/kakao/elasticsearch-shard-suggester",
+      "description": null
+    },
+    {
+      "name": "duct-lacinia-template",
+      "url": "https://github.com/kakao/duct-lacinia-template",
+      "description": null
+    },
+    {
+      "name": "DAFT",
+      "url": "https://github.com/kakao/DAFT",
+      "description": "Code for the NeurIPS 2019 paper: \"Learning Dynamics of Attention: Human Prior for Interpretable Machine Reasoning\""
+    }
+  ]
+}

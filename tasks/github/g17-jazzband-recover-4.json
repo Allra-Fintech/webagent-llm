@@ -1,0 +1,15 @@
+{
+  "instruction": "List the forked repositories of jazzband.",
+  "start_url": "https://github.com/jazzband/orgs/jazzband/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected": [
+    {
+      "name": "django-tagging",
+      "url": "https://github.com/jazzband/django-tagging",
+      "description": "A generic tagging application for Django projects"
+    }
+  ]
+}

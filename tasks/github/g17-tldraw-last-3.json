@@ -1,0 +1,12 @@
+{
+  "instruction": "what changed in the last commit?",
+  "start_url": "https://github.com/tldraw/signia/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_commit": {
+    "repo": "tldraw/signia",
+    "sha": "b55c1ec1349dc0bcd61520b59ac1f15b6f02bfd6"
+  }
+}

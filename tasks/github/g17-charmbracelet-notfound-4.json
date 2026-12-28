@@ -1,0 +1,9 @@
+{
+  "instruction": "What is this page about?",
+  "start_url": "https://github.com/charmbracelet/glow-launcher",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_not_found": true
+}

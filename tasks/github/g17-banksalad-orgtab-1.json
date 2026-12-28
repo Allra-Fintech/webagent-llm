@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the organization's repositories",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_url": "https://github\\.com/orgs/banksalad/repositories/?(\\?.*)?"
+}

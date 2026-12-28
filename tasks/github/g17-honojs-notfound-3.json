@@ -1,0 +1,9 @@
+{
+  "instruction": "check honojs/examples-workbench and tell me what it is",
+  "start_url": "https://github.com/honojs/examples",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_not_found": true
+}

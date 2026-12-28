@@ -1,0 +1,9 @@
+{
+  "instruction": "open issue 10220692 in kakao/khaiii",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_not_found": true
+}

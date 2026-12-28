@@ -1,0 +1,9 @@
+{
+  "instruction": "show the org projects",
+  "start_url": "https://github.com/orgs/honojs/packages",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/orgs/honojs/projects/?(\\?.*)?"
+}

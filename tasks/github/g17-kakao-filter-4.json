@@ -1,0 +1,9 @@
+{
+  "instruction": "what template repos does kakao have?",
+  "start_url": "https://github.com/kakao/khaiii",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected": []
+}

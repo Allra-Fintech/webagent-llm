@@ -1,0 +1,20 @@
+{
+  "instruction": "which repos here are archived?",
+  "start_url": "https://github.com/orgs/Buzzvil/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected": [
+    {
+      "name": "buzzscreen-sdk-publisher",
+      "url": "https://github.com/Buzzvil/buzzscreen-sdk-publisher",
+      "description": "[Deprecated],[Moved into buzz-sdk-samples]"
+    },
+    {
+      "name": "buzzad-web-integration",
+      "url": "https://github.com/Buzzvil/buzzad-web-integration",
+      "description": "buzzad CPA web integration guide"
+    }
+  ]
+}

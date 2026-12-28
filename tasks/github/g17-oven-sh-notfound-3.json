@@ -1,0 +1,9 @@
+{
+  "instruction": "open the v79.2.0 release of oven-sh/bun",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_not_found": true
+}

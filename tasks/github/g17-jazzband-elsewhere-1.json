@@ -1,0 +1,9 @@
+{
+  "instruction": "Find the brocli repository.",
+  "start_url": "https://github.com/orgs/jazzband/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/drizzle\\-team/brocli/?"
+}

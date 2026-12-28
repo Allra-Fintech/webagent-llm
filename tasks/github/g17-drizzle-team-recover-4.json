@@ -1,0 +1,9 @@
+{
+  "instruction": "open the people page of the drizzle-team org",
+  "start_url": "https://github.com/drizzle-team/orgs/drizzle-team/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_url": "https://github\\.com/orgs/drizzle\\-team/people/?"
+}
