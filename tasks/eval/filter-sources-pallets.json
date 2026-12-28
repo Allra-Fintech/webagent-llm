@@ -1,0 +1,66 @@
+{
+  "purpose": "filter menu of an organization's repository list",
+  "instruction": "list the source repositories, no forks and no archived ones",
+  "start_url": "https://github.com/orgs/pallets/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected": [
+    {
+      "name": "flask",
+      "url": "https://github.com/pallets/flask",
+      "description": "The Python micro framework for building web applications."
+    },
+    {
+      "name": "markupsafe",
+      "url": "https://github.com/pallets/markupsafe",
+      "description": "Safely add untrusted strings to HTML/XML markup."
+    },
+    {
+      "name": "jinja",
+      "url": "https://github.com/pallets/jinja",
+      "description": "A very fast and expressive template engine."
+    },
+    {
+      "name": "werkzeug",
+      "url": "https://github.com/pallets/werkzeug",
+      "description": "The comprehensive WSGI web application library."
+    },
+    {
+      "name": "itsdangerous",
+      "url": "https://github.com/pallets/itsdangerous",
+      "description": "Safely pass trusted data to untrusted environments and back."
+    },
+    {
+      "name": "click",
+      "url": "https://github.com/pallets/click",
+      "description": "Python composable command line interface toolkit"
+    },
+    {
+      "name": "pallets-sphinx-themes",
+      "url": "https://github.com/pallets/pallets-sphinx-themes",
+      "description": "Sphinx themes for Pallets and related projects."
+    },
+    {
+      "name": "quart",
+      "url": "https://github.com/pallets/quart",
+      "description": "An async Python micro framework for building web applications. "
+    },
+    {
+      "name": ".github",
+      "url": "https://github.com/pallets/.github",
+      "description": "Default community health files for Pallets"
+    },
+    {
+      "name": "website",
+      "url": "https://github.com/pallets/website",
+      "description": "Code and content for the Pallets website"
+    },
+    {
+      "name": "actions",
+      "url": "https://github.com/pallets/actions",
+      "description": "Shared actions for the pallets repositories"
+    }
+  ]
+}

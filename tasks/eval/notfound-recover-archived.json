@@ -1,0 +1,51 @@
+{
+  "purpose": "404 page",
+  "instruction": "list up the archived repos in the vitejs org",
+  "start_url": "https://github.com/vitejs/orgs/vitejs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected": [
+    {
+      "description": "The WIP version of Vite powered by Rolldown",
+      "name": "rolldown-vite",
+      "url": "https://github.com/vitejs/rolldown-vite"
+    },
+    {
+      "description": "Create a Vite-powered app in seconds!",
+      "name": "create-vite-app",
+      "url": "https://github.com/vitejs/create-vite-app"
+    },
+    {
+      "description": "React Fast Refresh plugin for Vite",
+      "name": "vite-plugin-react-refresh",
+      "url": "https://github.com/vitejs/vite-plugin-react-refresh"
+    },
+    {
+      "description": "A vite framework for building react app. Especially suitable for document site and demos/playgrounds of react components.",
+      "name": "vite-plugin-react-pages",
+      "url": "https://github.com/vitejs/vite-plugin-react-pages"
+    },
+    {
+      "description": "Speed up your Vite dev server with SWC",
+      "name": "vite-plugin-react-swc",
+      "url": "https://github.com/vitejs/vite-plugin-react-swc"
+    },
+    {
+      "description": "Vite plugin for Vue 2.7",
+      "name": "vite-plugin-vue2",
+      "url": "https://github.com/vitejs/vite-plugin-vue2"
+    },
+    {
+      "description": "Vite plugin for Vue 2.7 JSX support",
+      "name": "vite-plugin-vue2-jsx",
+      "url": "https://github.com/vitejs/vite-plugin-vue2-jsx"
+    },
+    {
+      "description": "Automation of RFCs creation for vitejs/rfcs",
+      "name": "rfcs-bot",
+      "url": "https://github.com/vitejs/rfcs-bot"
+    }
+  ]
+}

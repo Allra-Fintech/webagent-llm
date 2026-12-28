@@ -20,5 +20,6 @@
     "Global",
     "Breadcrumbs",
     "Footer"
-  ]
+  ],
+  "not_found_img": "^404 .*not the web page you are looking for"
 }

@@ -1,0 +1,31 @@
+{
+  "purpose": "filter menu of an organization's repository list",
+  "instruction": "list the forks",
+  "start_url": "https://github.com/orgs/remix-run/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected": [
+    {
+      "name": "web-std-io",
+      "url": "https://github.com/remix-run/web-std-io",
+      "description": "Web standard IO APIs implemented for nodejs"
+    },
+    {
+      "name": "changesets",
+      "url": "https://github.com/remix-run/changesets",
+      "description": "🦋       A way to manage your versioning and changelogs with a focus on monorepos"
+    },
+    {
+      "name": "react",
+      "url": "https://github.com/remix-run/react",
+      "description": "The library for web and native user interfaces."
+    },
+    {
+      "name": "ui",
+      "url": "https://github.com/remix-run/ui",
+      "description": "A library of behaviors for agents to build and drive the next generation of user interfaces."
+    }
+  ]
+}

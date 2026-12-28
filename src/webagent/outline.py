@@ -12,7 +12,7 @@ from functools import lru_cache
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
-VERSION = 10  # bump whenever rendering changes what the model sees
+VERSION = 11  # bump whenever rendering changes what the model sees
 INTERACTIVE = {"link", "button", "textbox", "searchbox", "combobox", "checkbox", "radio",
                "switch", "tab", "menuitem", "option", "spinbutton", "slider"}
 FILLABLE = {"textbox", "searchbox", "combobox", "spinbutton"}
@@ -270,6 +270,23 @@ def _contains(node, target):
     return node is target or any(_contains(child, target) for child in node["children"])
 
 
+def _error_image(node, pattern):
+    if node["role"] == "img" and re.search(pattern, node["name"]):
+        return True
+    return any(_error_image(child, pattern) for child in node["children"])
+
+
+def not_found_lines(snapshot, url, rules):
+    """"# Page not found (404)" when the page says so only in a picture (``not_found_img``: regex on its name).
+    Images are dropped, so GitHub's 404 page was just a search box and the model answered from it ("no archived
+    repositories") as if it were the page it asked for."""
+    if not rules.get("not_found_img"):
+        return []
+    tree = parse(snapshot["aria"] if isinstance(snapshot, dict) else snapshot)
+    scope = rules.get("scope") and _find(tree, rules["scope"])
+    return ["# Page not found (404)"] if _error_image(scope or tree, rules["not_found_img"]) else []
+
+
 def _outer_menus(node, scope, hidden):
     """Outermost named ``navigation`` landmarks outside ``scope`` and the page footer, in page order."""
     if node is scope or node["role"] == "contentinfo":
@@ -322,7 +339,8 @@ def render(snapshot, window=0):
     window = max(0, min(window, len(chunks) - 1))
     above = sum(len(c) for c in chunks[:window])
     below = sum(len(c) for c in chunks[window+1:])
-    body = session_lines(snapshot, snapshot["url"], rules) + pinned_lines(snapshot, snapshot["url"], rules) + \
+    body = not_found_lines(snapshot, snapshot["url"], rules) + \
+           session_lines(snapshot, snapshot["url"], rules) + pinned_lines(snapshot, snapshot["url"], rules) + \
            ([f"… {above} lines above (scroll up)"] if above else []) + chunks[window] + \
            ([f"… {below} more lines below (scroll down)"] if below else [])
     return {"url": snapshot["url"], "text": "\n".join(body), "window": window, "windows": len(chunks)}

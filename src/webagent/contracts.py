@@ -12,7 +12,7 @@ ACTIONS = {
 }
 NOTE_MAX = 300  # characters in one note
 NOTES_MAX = 12  # notes in one episode
-OPTIONAL = {"finish": {"answer"}}  # an answer to a question, or (blocked) asking the user to sign in
+OPTIONAL = {"finish": {"answer"}}  # an answer to a question, (blocked) asking the user to sign in, or (failed) why, e.g. a 404 page
 
 
 def allowed_url(url, domains):
@@ -48,9 +48,8 @@ def validate_action(action, observation, domains, record_type=None):
         raise ValueError(f"note must be nonempty text of at most {NOTE_MAX} characters")
     if kind == "finish" and action["status"] not in ("complete", "blocked", "failed"):
         raise ValueError("Invalid terminal status")
-    if kind == "finish" and "answer" in action and not (
-            action["status"] in ("complete", "blocked") and isinstance(action["answer"], str) and action["answer"].strip()):
-        raise ValueError("answer must be nonempty text on a complete or blocked finish")
+    if kind == "finish" and "answer" in action and not (isinstance(action["answer"], str) and action["answer"].strip()):
+        raise ValueError("answer must be nonempty text")
     if kind == "extract":
         resolve_records(action, observation, domains, record_type)
     return action

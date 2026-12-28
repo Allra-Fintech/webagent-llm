@@ -1,0 +1,21 @@
+{
+  "purpose": "filter menu of an organization's repository list",
+  "instruction": "show me the forked repos in the excalidraw org",
+  "start_url": "https://github.com/excalidraw/excalidraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected": [
+    {
+      "name": "rough",
+      "url": "https://github.com/excalidraw/rough",
+      "description": "Create graphics with a hand-drawn, sketchy, appearance"
+    },
+    {
+      "name": "markdown-to-text",
+      "url": "https://github.com/excalidraw/markdown-to-text",
+      "description": "Parse the markdown and returns string"
+    }
+  ]
+}

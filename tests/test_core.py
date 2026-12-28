@@ -321,6 +321,15 @@ class PinnedTests(unittest.TestCase):
                                 '[e2] link "Archived" https://github.com/orgs/o/repositories?q=archived:true',
                                 "# Repositories list"])
 
+    def test_not_found_page_says_so(self):
+        aria = """- main [ref=e1]:
+  - img "%s" [ref=e2]
+  - button "Search" [ref=e3]"""
+        page = {"url": "https://github.com/o/none", "aria": aria % "404 “This is not the web page you are looking for”"}
+        self.assertEqual(render(page)["text"].splitlines(), ["# Page not found (404)", '[e3] button "Search"'])
+        page["aria"] = aria % "404 errors per day"
+        self.assertNotIn("not found", render(page)["text"])
+
     def test_every_menu_but_the_hidden_ones(self):
         aria = "".join(f"""- navigation "{name}" [ref=e{n}]:
   - link "{name} link" [ref=e{n}1]:
@@ -387,11 +396,10 @@ class SignInTests(unittest.TestCase):
         signed_in = self.ARIA.replace('"Sign in"', '"Your profile"')
         self.assertNotIn("Not signed in", render({"url": "https://github.com/o/r/pulls", "aria": signed_in})["text"])
 
-    def test_blocked_finish_may_ask_to_sign_in(self):
+    def test_blocked_or_failed_finish_may_say_why(self):
         obs = {"url": "https://github.com/", "text": ""}
         validate_action({"type": "finish", "status": "blocked", "answer": "Please sign in and ask again."}, obs, ["github.com"])
-        with self.assertRaises(ValueError):
-            validate_action({"type": "finish", "status": "failed", "answer": "x"}, obs, ["github.com"])
+        validate_action({"type": "finish", "status": "failed", "answer": "The page does not exist (404)."}, obs, ["github.com"])
 
     def test_signed_in_episodes_are_not_training_data(self):
         from webagent.data import validate_episode
@@ -737,9 +745,9 @@ class GenericActionTests(unittest.TestCase):
             with self.assertRaises(ValueError, msg=bad):
                 self.check(bad)
 
-    def test_finish_answer_only_on_complete(self):
+    def test_finish_answer_is_nonempty_text(self):
         self.check({"type": "finish", "status": "complete", "answer": "76 open issues"})
-        for bad in ({"type": "finish", "status": "failed", "answer": "x"},
+        for bad in ({"type": "finish", "status": "failed", "answer": ""},
                     {"type": "finish", "status": "complete", "answer": " "},
                     {"type": "finish", "status": "complete", "answer": None},
                     {"type": "finish", "status": "complete", "note": "x"}):

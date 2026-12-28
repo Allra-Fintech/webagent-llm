@@ -1,0 +1,10 @@
+{
+  "purpose": "filter menu of an organization's repository list",
+  "instruction": "check forks",
+  "start_url": "https://github.com/orgs/pallets/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected": []
+}

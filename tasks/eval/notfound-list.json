@@ -1,0 +1,10 @@
+{
+  "purpose": "404 page",
+  "instruction": "list the open issues of remix-run/remix-toolbox",
+  "start_url": "https://github.com/remix-run",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_not_found": true
+}

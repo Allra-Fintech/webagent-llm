@@ -1,0 +1,10 @@
+{
+  "purpose": "404 page",
+  "instruction": "what is this page about?",
+  "start_url": "https://github.com/excalidraw/no-such-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_not_found": true
+}

@@ -1,0 +1,10 @@
+{
+  "purpose": "404 page",
+  "instruction": "What does https://github.com/pallets/click-toolbox do?",
+  "start_url": "https://github.com/pallets",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_not_found": true
+}

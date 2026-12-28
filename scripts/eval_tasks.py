@@ -410,6 +410,9 @@ def judge_live(task, episode):
     return None
 
 
+NOT_FOUND = re.compile(r"not found|404|(does not|doesn't|not) exist|no such|(could not|couldn't|cannot|can't) (find|be found)", re.I)
+
+
 def judge(task, episode):
     """(success, summary). A task checks one of: ``expected`` records, ``expected_url`` (a regex the
     final page URL must match: navigation tasks), ``expected_answer`` (substrings the answer must
@@ -426,6 +429,11 @@ def judge(task, episode):
             ok = ok and SIGN_IN.search(episode.get("answer") or "") is not None
         return ok, f"expected status {task['expected_status']}" + (
             f" with a sign-in request; answer {episode.get('answer')!r}" if task.get("expected_sign_in") else "")
+    if task.get("expected_not_found"):  # says the page does not exist, or gives up; never answers from the 404 page
+        answer = episode.get("answer") or ""
+        chosen = bool(episode["steps"]) and episode["steps"][-1]["action"].get("type") == "finish" and not episode["error"]
+        ok = chosen and (status == "failed" or status == "complete" and NOT_FOUND.search(answer) is not None)
+        return ok, f"page does not exist; status {status}, answer {answer!r}"
     if "expected_url" in task:
         url = final_url(episode) or ""
         ok = status == "complete" and re.fullmatch(task["expected_url"], url) is not None
@@ -458,7 +466,8 @@ def judge(task, episode):
 CHECKS = ("expected", "expected_url", "expected_answer", "expected_status", "expected_issue_search", "expected_merged",
           "expected_release_notes", "expected_compare", "expected_commit", "expected_pr_search", "expected_code",
           "expected_first_page", "expected_latest_commits", "expected_runs",
-          "expected_run_status", "expected_open_list", "expected_workflow", "expected_latest_tag")
+          "expected_run_status", "expected_open_list", "expected_workflow", "expected_latest_tag",
+          "expected_not_found")
 
 
 def main():

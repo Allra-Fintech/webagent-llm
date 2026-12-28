@@ -1,0 +1,16 @@
+{
+  "purpose": "filter menu of an organization's repository list",
+  "instruction": "list the template repositories",
+  "start_url": "https://github.com/orgs/excalidraw/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected": [
+    {
+      "name": "excalidraw-blog",
+      "url": "https://github.com/excalidraw/excalidraw-blog",
+      "description": "Official blog of Excalidraw"
+    }
+  ]
+}

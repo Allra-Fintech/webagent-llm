@@ -1,0 +1,16 @@
+{
+  "purpose": "filter menu of an organization's repository list",
+  "instruction": "which repositories of 42dot are forks? extract them",
+  "start_url": "https://github.com/42dot",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected": [
+    {
+      "name": "EventSourcePollyFill",
+      "url": "https://github.com/42dot/EventSourcePollyFill",
+      "description": "a polyfill for http://www.w3.org/TR/eventsource/"
+    }
+  ]
+}
