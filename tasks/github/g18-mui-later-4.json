@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"SocialBoosting as a gold\".",
+  "start_url": "https://github.com/mui/material-ui-docs/commits/latest/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_url": "https://github\\.com/mui/material\\-ui\\-docs/commit/b1cc1414dd771ca51e422ae54f1023ffc5e3ac93"
+}

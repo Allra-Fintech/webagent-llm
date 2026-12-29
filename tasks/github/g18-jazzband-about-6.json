@@ -1,0 +1,12 @@
+{
+  "instruction": "check the django-authority repo and tell me what it is",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer": [
+    "A Django app that provides generic per-object-permissions for Django's auth app and helpers to create custom permission checks.",
+    "https://github.com/jazzband/django-authority"
+  ]
+}

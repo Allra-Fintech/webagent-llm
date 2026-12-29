@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"Keep cherry-picks of excluded\".",
+  "start_url": "https://github.com/mui/mui-public/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_url": "https://github\\.com/mui/mui\\-public/commit/ad0f40564df9720d2a6775072f6d37f332789dd4"
+}

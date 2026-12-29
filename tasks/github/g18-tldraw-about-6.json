@@ -1,0 +1,12 @@
+{
+  "instruction": "what does ocif do in this organization?",
+  "start_url": "https://github.com/orgs/tldraw/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_answer": [
+    "Implementation of the OCIF spec from the OCWG: https://canvasprotocol.org/",
+    "https://github.com/tldraw/ocif"
+  ]
+}

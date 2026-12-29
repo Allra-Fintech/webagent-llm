@@ -1,0 +1,13 @@
+{
+  "instruction": "what's in 0.0.9 of toss/toss-cert-java-sdk",
+  "start_url": "https://github.com/toss/toss-cert-java-sdk",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_answer": [
+    "0.0.9",
+    "https://github.com/toss/toss-cert-java-sdk/releases/tag/0.0.9",
+    "base64 encoding 결과에서 개행문자 제거"
+  ]
+}

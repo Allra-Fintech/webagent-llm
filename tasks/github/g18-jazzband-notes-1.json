@@ -1,0 +1,13 @@
+{
+  "instruction": "What changed in release 0.8.1 of jazzband/django-payments?",
+  "start_url": "https://github.com/jazzband/django-payments",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer": [
+    "0.8.1",
+    "https://github.com/jazzband/django-payments/releases/tag/0.8.1",
+    "We've added Coinbase support quite"
+  ]
+}

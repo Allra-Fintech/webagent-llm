@@ -1,0 +1,13 @@
+{
+  "instruction": "what's current issue?",
+  "start_url": "https://github.com/toss/suspensive/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_open_list": {
+    "repo": "toss/suspensive",
+    "kind": "issue",
+    "max": 3
+  }
+}

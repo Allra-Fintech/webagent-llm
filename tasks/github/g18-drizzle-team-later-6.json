@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about Link each batch API method separately.",
+  "start_url": "https://github.com/drizzle-team/drizzle-orm-docs/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_url": "https://github\\.com/drizzle\\-team/drizzle\\-orm\\-docs/commit/04811f2698f5e1e267e848ac0fc52e415cc344ba"
+}

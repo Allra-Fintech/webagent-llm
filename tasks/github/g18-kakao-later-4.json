@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about :memo: update docs & docstrings.",
+  "start_url": "https://github.com/kakao/n2/commits/dev/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github\\.com/kakao/n2/commit/3853e87ce98791075a4c4d5c4fa30d344c5e6eaa"
+}

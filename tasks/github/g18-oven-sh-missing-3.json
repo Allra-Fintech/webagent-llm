@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about simplify baseline version check, add native windows arm64 build.",
+  "start_url": "https://github.com/oven-sh/setup-bun/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_url": "https://github\\.com/oven\\-sh/setup\\-bun/pull/163"
+}

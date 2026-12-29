@@ -1,0 +1,12 @@
+{
+  "instruction": "What is pseudo-dialog-prompting for?",
+  "start_url": "https://github.com/orgs/hyperconnect/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_answer": [
+    "This repository contains code for the paper \"Meet Your Favorite Character: Open-domain Chatbot Mimicking Fictional Characters with only a Few Utterances\", published at NAACL' 2022",
+    "https://github.com/hyperconnect/pseudo-dialog-prompting"
+  ]
+}

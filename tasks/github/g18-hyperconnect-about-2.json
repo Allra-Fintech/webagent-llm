@@ -1,0 +1,12 @@
+{
+  "instruction": "what does Attentron do (it is in this org)?",
+  "start_url": "https://github.com/orgs/hyperconnect/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_answer": [
+    "Attentron: Few-shot Text-to-Speech Exploiting Attention-based Variable Length Embedding",
+    "https://github.com/hyperconnect/Attentron"
+  ]
+}

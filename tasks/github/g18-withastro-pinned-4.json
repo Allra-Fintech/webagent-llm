@@ -1,0 +1,13 @@
+{
+  "instruction": "what issues are open",
+  "start_url": "https://github.com/withastro/starlight/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_open_list": {
+    "repo": "withastro/starlight",
+    "kind": "issue",
+    "max": 3
+  }
+}

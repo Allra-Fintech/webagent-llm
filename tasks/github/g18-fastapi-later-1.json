@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"legacy label check\".",
+  "start_url": "https://github.com/fastapi/fastapi-vscode/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_url": "https://github\\.com/fastapi/fastapi\\-vscode/commit/72acd4525eb133bf88e784288efe1871bdc03d84"
+}

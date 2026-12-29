@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"apps to handle ReactHost\".",
+  "start_url": "https://github.com/toss/granite/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_url": "https://github\\.com/toss/granite/commit/e43e6f06a12b780e097e3c79975a4b4456835852"
+}

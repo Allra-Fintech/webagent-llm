@@ -1,0 +1,12 @@
+{
+  "instruction": "what does actionbase do (it is in this org)?",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "One database for user-user (follows), user-item (likes), and item-item (related items) interactions — precomputed at write time, served as simple lookups",
+    "https://github.com/kakao/actionbase"
+  ]
+}

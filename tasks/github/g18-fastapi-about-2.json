@@ -1,0 +1,12 @@
+{
+  "instruction": "what's fastapi-new about?",
+  "start_url": "https://github.com/orgs/fastapi/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_answer": [
+    "Create a new FastAPI project in one command",
+    "https://github.com/fastapi/fastapi-new"
+  ]
+}

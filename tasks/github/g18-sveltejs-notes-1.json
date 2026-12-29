@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the release notes of sveltejs/svelte-devtools 1.2.3.",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "1.2.3",
+    "https://github.com/sveltejs/svelte-devtools/releases/tag/1.2.3",
+    "Fixed a critical bug"
+  ]
+}

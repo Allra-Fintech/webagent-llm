@@ -1,0 +1,12 @@
+{
+  "instruction": "check the detek repo and tell me what it is",
+  "start_url": "https://github.com/orgs/kakao/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "Extensible problem-detecting CLI tool for reliable Kubernetes cluster operations and rapid problem detections.",
+    "https://github.com/kakao/detek"
+  ]
+}

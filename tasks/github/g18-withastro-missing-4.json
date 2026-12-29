@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about Fix code examples that give an error when copied.",
+  "start_url": "https://github.com/withastro/docs/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/withastro/docs/pull/15373"
+}

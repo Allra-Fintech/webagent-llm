@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"Road To Enterprise showcase\".",
+  "start_url": "https://github.com/nuxt/awesome/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/nuxt/awesome/commit/b6cef62f75f5de5c4410f857e73fe5ced49f0057"
+}

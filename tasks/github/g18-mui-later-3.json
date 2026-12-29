@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about Retry e2e-website tests.",
+  "start_url": "https://github.com/mui/material-ui-docs/commits/latest/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_url": "https://github\\.com/mui/material\\-ui\\-docs/commit/82186f0a8a708e862ec07ceca9c7c0559c1aeab7"
+}

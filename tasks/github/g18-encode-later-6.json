@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about EOFError for clean request disconnects.",
+  "start_url": "https://github.com/encode/hip/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/encode/hip/commit/e9cc1a58cc36ddbf2aff16e84379160cf47d2e91"
+}

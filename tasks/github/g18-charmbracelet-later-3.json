@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"changed view at once instead\"",
+  "start_url": "https://github.com/charmbracelet/bubbletea/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/charmbracelet/bubbletea/commit/a74cd2eaeb9c878bf90ec4d8ba147eb50980e08c"
+}

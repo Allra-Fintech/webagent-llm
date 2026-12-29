@@ -1,0 +1,13 @@
+{
+  "instruction": "What changed in release server-v1.27.0 of tldraw/tldraw-office?",
+  "start_url": "https://github.com/tldraw/tldraw-office",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_answer": [
+    "server-v1.27.0",
+    "https://github.com/tldraw/tldraw-office/releases/tag/server-v1.27.0",
+    "For tldraw office v1.27.0, from"
+  ]
+}

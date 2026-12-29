@@ -1,0 +1,12 @@
+{
+  "instruction": "what's cloudflare-workers-unfurl about (it is in this org)?",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_answer": [
+    "Unfurl URLs on Cloudflare Workers using the built-in HTMLRewriter API.",
+    "https://github.com/tldraw/cloudflare-workers-unfurl"
+  ]
+}

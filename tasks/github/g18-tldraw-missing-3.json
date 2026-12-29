@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"remove unused Reo analytics integration\".",
+  "start_url": "https://github.com/tldraw/tldraw/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/tldraw/tldraw/pull/11958"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the dead code and unused commit",
+  "start_url": "https://github.com/tldraw/obsidian-plugin/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/tldraw/obsidian\\-plugin/commit/3e15119064602251ce391d0a799218fbc9d32b30"
+}

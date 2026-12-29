@@ -1,0 +1,12 @@
+{
+  "instruction": "what does coc-oxc do?",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_answer": [
+    "Oxc extension for coc.nvim",
+    "https://github.com/oxc-project/coc-oxc"
+  ]
+}

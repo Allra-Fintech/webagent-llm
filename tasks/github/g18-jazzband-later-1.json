@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"Drop support for Django 5.0 (EOL)\".",
+  "start_url": "https://github.com/jazzband/django-redis/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/jazzband/django\\-redis/commit/e38f869098c2a490aa84917c19652c05f77dfe2e"
+}

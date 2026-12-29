@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"downgrade the dart minimum support version of sample app\".",
+  "start_url": "https://github.com/kakao/kakao_flutter_sdk/commits/develop/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github\\.com/kakao/kakao_flutter_sdk/commit/2c6a0ca74a5512ab742b965a5aba1c56d3c72b16"
+}

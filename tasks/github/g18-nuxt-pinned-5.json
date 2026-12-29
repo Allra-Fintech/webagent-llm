@@ -1,0 +1,13 @@
+{
+  "instruction": "any open issues?",
+  "start_url": "https://github.com/nuxt/test-utils",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_open_list": {
+    "repo": "nuxt/test-utils",
+    "kind": "issue",
+    "max": 3
+  }
+}

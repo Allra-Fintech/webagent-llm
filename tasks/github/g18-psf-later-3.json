@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the Merge pull request #286 from gregsadetsky/patch-1 commit",
+  "start_url": "https://github.com/psf/requests-html/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_url": "https://github\\.com/psf/requests\\-html/commit/09c8f34b85210c957fee2afcd0328f4be1a89c7c"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"remove unnecessary if statement\".",
+  "start_url": "https://github.com/jazzband/django-analytical/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/jazzband/django\\-analytical/pull/161"
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the release notes of pydantic/pytest-examples v0.0.6.",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_answer": [
+    "v0.0.6",
+    "https://github.com/pydantic/pytest-examples/releases/tag/v0.0.6",
+    "Full Changelog"
+  ]
+}

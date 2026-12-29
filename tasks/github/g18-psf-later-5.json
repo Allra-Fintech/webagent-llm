@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"Don't empty notebooks that contain\".",
+  "start_url": "https://github.com/psf/black/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_url": "https://github\\.com/psf/black/commit/fb2b5967c45fd0d91956b36da2084babdf22171a"
+}

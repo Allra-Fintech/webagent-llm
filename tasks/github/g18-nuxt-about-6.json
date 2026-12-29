@@ -1,0 +1,12 @@
+{
+  "instruction": "what's content about?",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_answer": [
+    "The file-based CMS for your Nuxt application, powered by Markdown and Vue components.",
+    "https://github.com/nuxt/content"
+  ]
+}

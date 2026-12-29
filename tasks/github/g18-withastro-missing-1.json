@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"Fix Product images being overlapped on Safari\".",
+  "start_url": "https://github.com/withastro/storefront/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/withastro/storefront/pull/1"
+}

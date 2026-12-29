@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"decoding temporal values\"",
+  "start_url": "https://github.com/drizzle-team/drizzle-orm/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_url": "https://github\\.com/drizzle\\-team/drizzle\\-orm/pull/6629"
+}

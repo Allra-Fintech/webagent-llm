@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the Sync @ 2022-06-24-09-13 commit",
+  "start_url": "https://github.com/hyperconnect/hyperconnect.github.io/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_url": "https://github\\.com/hyperconnect/hyperconnect\\.github\\.io/commit/c1fc1bdcdea5851115629b0274099d6a8289aaee"
+}

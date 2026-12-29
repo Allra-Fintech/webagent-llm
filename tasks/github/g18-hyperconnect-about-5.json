@@ -1,0 +1,12 @@
+{
+  "instruction": "what's sem-ent about in this organization?",
+  "start_url": "https://github.com/orgs/hyperconnect/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_answer": [
+    "An official codebase for the paper, \"Measuring and Improving Semantic Diversity of Dialogue Generation\", EMNLP 2022 Findings",
+    "https://github.com/hyperconnect/sem-ent"
+  ]
+}

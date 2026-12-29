@@ -1,0 +1,13 @@
+{
+  "instruction": "what issues are open",
+  "start_url": "https://github.com/nuxt/nuxt.com/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_open_list": {
+    "repo": "nuxt/nuxt.com",
+    "kind": "issue",
+    "max": 3
+  }
+}

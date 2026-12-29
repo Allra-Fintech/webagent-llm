@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about Add mutation testing recipes and an AGENTS.md.",
+  "start_url": "https://github.com/pydantic/jiter/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_url": "https://github\\.com/pydantic/jiter/pull/349"
+}

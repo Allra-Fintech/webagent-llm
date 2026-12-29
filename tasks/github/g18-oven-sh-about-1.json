@@ -1,0 +1,12 @@
+{
+  "instruction": "what's bun-dependencies about?",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_answer": [
+    "A separate repository for bun's dependencies to simplify contributing to Bun.",
+    "https://github.com/oven-sh/bun-dependencies"
+  ]
+}

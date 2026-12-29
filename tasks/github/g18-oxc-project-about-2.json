@@ -1,0 +1,12 @@
+{
+  "instruction": "check the website repo and tell me what it is",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_answer": [
+    "Repo for oxc.rs",
+    "https://github.com/oxc-project/website"
+  ]
+}

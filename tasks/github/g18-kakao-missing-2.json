@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"서버 요청 토큰으로 서버와 클라이언트 상호 인증\"",
+  "start_url": "https://github.com/kakao/prevue/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github\\.com/kakao/prevue/pull/600"
+}

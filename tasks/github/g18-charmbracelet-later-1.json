@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about jobs and settings.",
+  "start_url": "https://github.com/charmbracelet/gum/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/charmbracelet/gum/commit/a5391274324728bfe9a5a08bb52c958d43601780"
+}

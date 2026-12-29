@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about Move remaining utility.",
+  "start_url": "https://github.com/encode/httpx/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/encode/httpx/commit/41597adffa9d34171a63f7511fc0f702558dd08c"
+}

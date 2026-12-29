@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"importer leaks per\".",
+  "start_url": "https://github.com/oxc-project/oxc-node/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/oxc\\-project/oxc\\-node/commit/357c43ea8ccf63892ea8703b4a6cb4339f0af246"
+}

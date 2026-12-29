@@ -1,0 +1,13 @@
+{
+  "instruction": "what issues are open",
+  "start_url": "https://github.com/psf/pypistats.org",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_open_list": {
+    "repo": "psf/pypistats.org",
+    "kind": "issue",
+    "max": 3
+  }
+}

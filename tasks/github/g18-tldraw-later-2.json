@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the update from tldraw 4.0.1 commit",
+  "start_url": "https://github.com/tldraw/tldraw-sync-cloudflare/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/tldraw/tldraw\\-sync\\-cloudflare/commit/95832f3d5b7704e8e0d7d1eee7b66da179b53fde"
+}

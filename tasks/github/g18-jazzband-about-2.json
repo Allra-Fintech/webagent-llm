@@ -1,0 +1,12 @@
+{
+  "instruction": "what does django-ddp do in this organization?",
+  "start_url": "https://github.com/orgs/jazzband/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer": [
+    "Django/PostgreSQL implementation of the Meteor server.",
+    "https://github.com/jazzband/django-ddp"
+  ]
+}

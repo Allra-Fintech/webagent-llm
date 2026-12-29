@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the current issues?",
+  "start_url": "https://github.com/sveltejs/svelte-loader",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_open_list": {
+    "repo": "sveltejs/svelte-loader",
+    "kind": "issue",
+    "max": 3
+  }
+}

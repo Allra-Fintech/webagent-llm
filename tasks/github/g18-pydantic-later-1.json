@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about Scrub the Agent37 key header.",
+  "start_url": "https://github.com/pydantic/pydantic-ai/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_url": "https://github\\.com/pydantic/pydantic\\-ai/commit/5cff14a7403854bd0f13f8da8891952d2f7d354f"
+}

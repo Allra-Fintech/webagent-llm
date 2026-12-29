@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the release notes of charmbracelet/vhs-action v2.1.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_answer": [
+    "v2.1",
+    "https://github.com/charmbracelet/vhs-action/releases/tag/v2.1",
+    "This release tracks the latest"
+  ]
+}

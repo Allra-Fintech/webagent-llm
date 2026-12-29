@@ -1,0 +1,13 @@
+{
+  "instruction": "What changed in release server-v202612270304.b10f5cd of tldraw/tldraw-office-nightly?",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_answer": [
+    "server-v202612270304.b10f5cd",
+    "https://github.com/tldraw/tldraw-office-nightly/releases/tag/server-v202612270304.b10f5cd",
+    "Automated server build from commit"
+  ]
+}

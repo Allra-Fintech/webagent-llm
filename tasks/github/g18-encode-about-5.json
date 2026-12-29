@@ -1,0 +1,12 @@
+{
+  "instruction": "check the django-vanilla-views repo and tell me what it is",
+  "start_url": "https://github.com/orgs/encode/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_answer": [
+    "Beautifully simple class-based views.",
+    "https://github.com/encode/django-vanilla-views"
+  ]
+}

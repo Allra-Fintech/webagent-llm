@@ -1,0 +1,12 @@
+{
+  "instruction": "What is drizzle-prisma-generator for?",
+  "start_url": "https://github.com/orgs/drizzle-team/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_answer": [
+    "Generate Drizzle schema from Prisma schema",
+    "https://github.com/drizzle-team/drizzle-prisma-generator"
+  ]
+}

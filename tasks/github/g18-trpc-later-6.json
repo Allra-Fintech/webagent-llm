@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"json schema for procedure\"",
+  "start_url": "https://github.com/trpc/examples-next-formdata/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_url": "https://github\\.com/trpc/examples\\-next\\-formdata/commit/926ca6f875ba24368899773fa3ff3c020667d3b6"
+}

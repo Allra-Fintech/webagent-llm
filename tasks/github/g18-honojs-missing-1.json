@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the shifted from yarn to npm PR",
+  "start_url": "https://github.com/honojs/examples/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/honojs/examples/pull/221"
+}

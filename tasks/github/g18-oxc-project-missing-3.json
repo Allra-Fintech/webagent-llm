@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"update oxc-project/setup-node action to v1.4.1\"",
+  "start_url": "https://github.com/oxc-project/eslint-plugin-oxlint/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/oxc\\-project/eslint\\-plugin\\-oxlint/pull/778"
+}

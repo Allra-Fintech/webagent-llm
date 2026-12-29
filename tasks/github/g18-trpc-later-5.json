@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the fix example deployment commit",
+  "start_url": "https://github.com/trpc/examples-next-prisma-starter/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_url": "https://github\\.com/trpc/examples\\-next\\-prisma\\-starter/commit/211833aa917159631b7983346b43e5262552a62e"
+}

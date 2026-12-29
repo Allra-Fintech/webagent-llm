@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"days.ts의 테스트 coverage를 보강합니다\"",
+  "start_url": "https://github.com/toss/es-hangul/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_url": "https://github\\.com/toss/es\\-hangul/pull/294"
+}

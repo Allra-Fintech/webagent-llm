@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the current issues?",
+  "start_url": "https://github.com/nuxt/nuxt/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_open_list": {
+    "repo": "nuxt/nuxt",
+    "kind": "issue",
+    "max": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "what issues are open",
+  "start_url": "https://github.com/sveltejs/vite-plugin-svelte/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_open_list": {
+    "repo": "sveltejs/vite-plugin-svelte",
+    "kind": "issue",
+    "max": 3
+  }
+}

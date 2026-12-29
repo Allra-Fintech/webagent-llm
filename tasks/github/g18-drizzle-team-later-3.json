@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about Added command list to 'unknownCommand' theme event.",
+  "start_url": "https://github.com/drizzle-team/brocli/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_url": "https://github\\.com/drizzle\\-team/brocli/commit/6409acc8707445ccfbc3c3e55ce0e4f396369a1c"
+}

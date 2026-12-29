@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"reopening overlay after\"",
+  "start_url": "https://github.com/toss/overlay-kit/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_url": "https://github\\.com/toss/overlay\\-kit/commit/c3dfcf169663069955f871bfe4f61923af3a1fd3"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"add src/app.ts rationale and Fetchable type to Detailed Design\".",
+  "start_url": "https://github.com/withastro/roadmap/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/withastro/roadmap/commit/239213b02740d28f9edcb0e395d5b7f28918cdc1"
+}

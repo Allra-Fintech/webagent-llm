@@ -1,0 +1,12 @@
+{
+  "instruction": "what does docs do in this organization?",
+  "start_url": "https://github.com/orgs/withastro/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_answer": [
+    "Astro documentation",
+    "https://github.com/withastro/docs"
+  ]
+}

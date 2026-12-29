@@ -1,0 +1,12 @@
+{
+  "instruction": "what's astro-playground about?",
+  "start_url": "https://github.com/orgs/withastro/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_answer": [
+    "The source code of the Astro playground",
+    "https://github.com/withastro/astro-playground"
+  ]
+}

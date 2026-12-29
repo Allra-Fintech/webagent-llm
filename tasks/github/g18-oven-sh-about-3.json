@@ -1,0 +1,12 @@
+{
+  "instruction": "What is security-scanner-template for in this organization?",
+  "start_url": "https://github.com/orgs/oven-sh/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_answer": [
+    "Template for authoring Bun install security scanners",
+    "https://github.com/oven-sh/security-scanner-template"
+  ]
+}

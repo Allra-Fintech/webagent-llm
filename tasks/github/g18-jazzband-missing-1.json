@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about add media template callbacks to TinyMCE function parsing.",
+  "start_url": "https://github.com/jazzband/django-tinymce/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/jazzband/django\\-tinymce/pull/501"
+}

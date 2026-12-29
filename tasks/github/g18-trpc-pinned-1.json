@@ -1,0 +1,13 @@
+{
+  "instruction": "Are there open issues here?",
+  "start_url": "https://github.com/trpc/trpc/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_open_list": {
+    "repo": "trpc/trpc",
+    "kind": "issue",
+    "max": 3
+  }
+}

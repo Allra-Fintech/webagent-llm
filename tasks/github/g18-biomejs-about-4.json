@@ -1,0 +1,12 @@
+{
+  "instruction": "What is benchmark for in this organization?",
+  "start_url": "https://github.com/orgs/biomejs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_answer": [
+    "Benchmark suite",
+    "https://github.com/biomejs/benchmark"
+  ]
+}

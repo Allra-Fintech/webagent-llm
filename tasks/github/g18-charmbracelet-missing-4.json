@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"ask for markdown when fetching a URL\"",
+  "start_url": "https://github.com/charmbracelet/glow/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/charmbracelet/glow/pull/1061"
+}

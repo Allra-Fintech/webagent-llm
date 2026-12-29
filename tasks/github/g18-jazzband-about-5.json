@@ -1,0 +1,12 @@
+{
+  "instruction": "what's help about?",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer": [
+    "Use this repo to get help from the roadies",
+    "https://github.com/jazzband/help"
+  ]
+}

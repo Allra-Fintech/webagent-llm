@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"[react] Fix css extraction for transformed styled tagged-template call\"",
+  "start_url": "https://github.com/mui/pigment-css/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_url": "https://github\\.com/mui/pigment\\-css/pull/234"
+}

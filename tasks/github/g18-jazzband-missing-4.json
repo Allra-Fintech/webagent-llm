@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"detection continue after YAML constructor\"",
+  "start_url": "https://github.com/jazzband/tablib/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/jazzband/tablib/pull/711"
+}

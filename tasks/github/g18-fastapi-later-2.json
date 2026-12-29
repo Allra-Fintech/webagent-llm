@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"v3.7 in the docker-compose\"",
+  "start_url": "https://github.com/fastapi/full-stack-fastapi-template/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_url": "https://github\\.com/fastapi/full\\-stack\\-fastapi\\-template/commit/041807b94674e041efa5a50cceb205e9b4c96979"
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the latest release notes of banksalad/docker-nginx.",
+  "start_url": "https://github.com/banksalad/docker-nginx",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_answer": [
+    "1.17.4",
+    "https://github.com/banksalad/docker-nginx/releases/tag/1.17.4",
+    "Rainist Nginx wrapper Docker image"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"sources that follow a branch\"",
+  "start_url": "https://github.com/nuxt/content/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/nuxt/content/pull/3956"
+}

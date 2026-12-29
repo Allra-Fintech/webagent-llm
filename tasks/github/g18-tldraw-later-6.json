@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"update from tldraw 3.15.3\"",
+  "start_url": "https://github.com/tldraw/nextjs-template/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/tldraw/nextjs\\-template/commit/185327e0fc6402baa01c90ce60da479de48b68f4"
+}

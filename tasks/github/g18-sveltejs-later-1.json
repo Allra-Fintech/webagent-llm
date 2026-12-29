@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"emit valid JS for BigInt64Array\".",
+  "start_url": "https://github.com/sveltejs/devalue/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/devalue/commit/3770846f74a70046c2db665d4ba31b10d0eb494e"
+}

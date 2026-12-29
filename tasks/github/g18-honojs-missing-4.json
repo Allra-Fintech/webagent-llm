@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about add vite plugin keyword.",
+  "start_url": "https://github.com/honojs/vite-plugins/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/honojs/vite\\-plugins/pull/330"
+}

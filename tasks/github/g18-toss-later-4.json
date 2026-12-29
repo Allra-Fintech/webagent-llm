@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"unnecessary type casting\".",
+  "start_url": "https://github.com/toss/overlay-kit/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_url": "https://github\\.com/toss/overlay\\-kit/commit/17d51ed7f2adc889777ace8fc04c03e0448164d6"
+}

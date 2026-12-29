@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the unsuccessful try to rewrite tests structure commit",
+  "start_url": "https://github.com/drizzle-team/waddler/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_url": "https://github\\.com/drizzle\\-team/waddler/commit/00e7d6c2a679a4798c99f089b51d51f5a568d28a"
+}

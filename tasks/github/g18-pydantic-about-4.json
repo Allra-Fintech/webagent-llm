@@ -1,0 +1,12 @@
+{
+  "instruction": "what does mcpdb do?",
+  "start_url": "https://github.com/orgs/pydantic/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_answer": [
+    "MCP server to store / search data",
+    "https://github.com/pydantic/mcpdb"
+  ]
+}

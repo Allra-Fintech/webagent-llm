@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"pnpm to v11.27.1\".",
+  "start_url": "https://github.com/biomejs/biome-vscode/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/biomejs/biome\\-vscode/commit/e0884ff60d81314a310c4431b1c0e0a2bce5be05"
+}

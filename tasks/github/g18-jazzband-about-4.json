@@ -1,0 +1,12 @@
+{
+  "instruction": "what does django-downloadview do (it is in this org)?",
+  "start_url": "https://github.com/orgs/jazzband/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer": [
+    "Serve files with Django.",
+    "https://github.com/jazzband/django-downloadview"
+  ]
+}

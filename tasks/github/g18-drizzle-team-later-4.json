@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about Allow subqueries in select.",
+  "start_url": "https://github.com/drizzle-team/drizzle-orm/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_url": "https://github\\.com/drizzle\\-team/drizzle\\-orm/commit/01c8043b4eceb4df68e310e4c502d1171b56d9b8"
+}

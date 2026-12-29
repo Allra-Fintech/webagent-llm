@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"focus indicator for bar sparklines\".",
+  "start_url": "https://github.com/mui/mui-x/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_url": "https://github\\.com/mui/mui\\-x/commit/0a0ccafdff3bb351049f76aee3c14855d8a2147a"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"custom build command\"",
+  "start_url": "https://github.com/honojs/examples/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/honojs/examples/commit/2511bdd8d67a37281d141ee1e4e439b3137cf6a5"
+}

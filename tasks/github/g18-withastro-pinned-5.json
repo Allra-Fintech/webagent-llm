@@ -1,0 +1,13 @@
+{
+  "instruction": "show me the current issues",
+  "start_url": "https://github.com/withastro/starlight/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_open_list": {
+    "repo": "withastro/starlight",
+    "kind": "issue",
+    "max": 3
+  }
+}

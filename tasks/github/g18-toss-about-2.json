@@ -1,0 +1,12 @@
+{
+  "instruction": "what's fixture-kit about (it is in this org)?",
+  "start_url": "https://github.com/orgs/toss/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_answer": [
+    "A kit for managing file-system fixtures for testing.",
+    "https://github.com/toss/fixture-kit"
+  ]
+}

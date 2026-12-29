@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the List the batch API commit",
+  "start_url": "https://github.com/drizzle-team/drizzle-orm-docs/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_url": "https://github\\.com/drizzle\\-team/drizzle\\-orm\\-docs/commit/a04245bb8e63d3101dd4df23f2fab24e8af06f88"
+}

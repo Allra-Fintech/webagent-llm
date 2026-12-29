@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the Enhancements and New Features in HypeUI v0.4.0 PR",
+  "start_url": "https://github.com/hyperconnect/HypeUI/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_url": "https://github\\.com/hyperconnect/HypeUI/pull/6"
+}

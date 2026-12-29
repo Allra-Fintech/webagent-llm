@@ -1,0 +1,12 @@
+{
+  "instruction": "check the tento repo and tell me what it is",
+  "start_url": "https://github.com/drizzle-team",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_answer": [
+    "Shopify data framework for NodeJS, TypeScript and JavaScript",
+    "https://github.com/drizzle-team/tento"
+  ]
+}

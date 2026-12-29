@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"differs from the project root\"",
+  "start_url": "https://github.com/sveltejs/kit/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/kit/pull/18187"
+}

@@ -1,0 +1,13 @@
+{
+  "purpose": "g18 about",
+  "instruction": "what does Asta-Sans do?",
+  "start_url": "https://github.com/orgs/42dot/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_answer": [
+    "42dot Sans is the corporate typeface for 42dot, designed to encapsulate the brand’s core identity and philosophy.",
+    "https://github.com/42dot/Asta-Sans"
+  ]
+}

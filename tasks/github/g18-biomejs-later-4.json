@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"syntax highlighting rules for GritQL\"",
+  "start_url": "https://github.com/biomejs/biome-zed/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/biomejs/biome\\-zed/commit/1e84e10ca1d733217c4c553294d9e8bbfbf777ab"
+}

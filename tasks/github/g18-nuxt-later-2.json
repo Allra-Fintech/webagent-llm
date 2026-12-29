@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about notes in upgrade.",
+  "start_url": "https://github.com/nuxt/nuxt/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/nuxt/nuxt/commit/ad153c7836f786a473254fac63dcfe5e7fc3fce3"
+}

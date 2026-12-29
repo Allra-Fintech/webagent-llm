@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about get json schema.",
+  "start_url": "https://github.com/trpc/examples-next-prisma-todomvc/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_url": "https://github\\.com/trpc/examples\\-next\\-prisma\\-todomvc/commit/962b710eda43d4b3ec91ee4a895df599912dd4ca"
+}

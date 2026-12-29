@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"Merge branch 'release/v2.0.2' into dev\"",
+  "start_url": "https://github.com/kakao/buffalo/commits/dev/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github\\.com/kakao/buffalo/commit/e8dc16f2202bf7d7b07f84d33ecf52783a7ec5e4"
+}

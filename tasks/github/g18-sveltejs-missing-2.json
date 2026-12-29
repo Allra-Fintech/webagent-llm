@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about remove unused code.",
+  "start_url": "https://github.com/sveltejs/vite-plugin-svelte/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/vite\\-plugin\\-svelte/pull/1417"
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "show me the current issues",
+  "start_url": "https://github.com/jazzband/django-user-sessions/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_open_list": {
+    "repo": "jazzband/django-user-sessions",
+    "kind": "issue",
+    "max": 3
+  }
+}

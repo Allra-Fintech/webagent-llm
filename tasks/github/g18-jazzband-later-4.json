@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about repalce staticfiles with static.",
+  "start_url": "https://github.com/jazzband/django-admin2/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/jazzband/django\\-admin2/commit/69d0387b6daa381ae37465065aeb01d5813e6103"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the Bump setup-uv action commit",
+  "start_url": "https://github.com/fastapi/fastapi-new/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_url": "https://github\\.com/fastapi/fastapi\\-new/commit/d027085cd8a1ecb0ff2486a731f579e27511d0dd"
+}

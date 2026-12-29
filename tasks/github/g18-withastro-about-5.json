@@ -1,0 +1,12 @@
+{
+  "instruction": "check the starlight repo and tell me what it is",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_answer": [
+    "🌟 Build beautiful, accessible, high-performance documentation websites with Astro",
+    "https://github.com/withastro/starlight"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"Sync @ 2022-12-12-15-38\".",
+  "start_url": "https://github.com/hyperconnect/hyperconnect.github.io/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_url": "https://github\\.com/hyperconnect/hyperconnect\\.github\\.io/commit/9ea05bf064465577509b100af6465dd9852af3dc"
+}

@@ -1,0 +1,10 @@
+{
+  "purpose": "g18 later",
+  "instruction": "go to the Remove rapidfuzz dependency commit",
+  "start_url": "https://github.com/python-poetry/cleo/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/python\\-poetry/cleo/commit/9698136b2a2a4ef2e974c3736a4f42ef0a93e1b4"
+}

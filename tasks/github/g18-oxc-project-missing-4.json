@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"report overridden union literals in a stable order\".",
+  "start_url": "https://github.com/oxc-project/tsgolint/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/oxc\\-project/tsgolint/pull/1490"
+}

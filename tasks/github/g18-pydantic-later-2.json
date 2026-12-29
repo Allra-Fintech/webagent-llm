@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about question in the Pax web.",
+  "start_url": "https://github.com/pydantic/pydantic-ai/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_url": "https://github\\.com/pydantic/pydantic\\-ai/commit/b5424bc194798e6eda951b4264562b691b9b2099"
+}

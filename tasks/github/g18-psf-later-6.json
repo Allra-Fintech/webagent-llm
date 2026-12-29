@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"BSD support for track-memory\".",
+  "start_url": "https://github.com/psf/pyperf/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_url": "https://github\\.com/psf/pyperf/commit/d2cc8031ef2ab8e398ff01ffa545d07cf6adfdf1"
+}

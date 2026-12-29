@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"add param encoding for method render and arender\"",
+  "start_url": "https://github.com/psf/requests-html/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_url": "https://github\\.com/psf/requests\\-html/pull/377"
+}

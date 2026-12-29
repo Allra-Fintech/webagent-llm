@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"only query-builder WHERE clauses\".",
+  "start_url": "https://github.com/nuxt/content/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/nuxt/content/commit/9fae87e7fefffeb2183942e6f9dfc90c50a8204f"
+}

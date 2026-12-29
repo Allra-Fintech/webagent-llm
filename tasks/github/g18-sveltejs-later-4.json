@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about update dependency magic-string.",
+  "start_url": "https://github.com/sveltejs/vite-plugin-svelte/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/vite\\-plugin\\-svelte/commit/f92b24ad9cabacdde0f0d37ace921c23234c1d6b"
+}

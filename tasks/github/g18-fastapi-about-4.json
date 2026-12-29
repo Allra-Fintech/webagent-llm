@@ -1,0 +1,12 @@
+{
+  "instruction": "What is fastapi-cli for?",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_answer": [
+    "Run and manage FastAPI apps from the command line with FastAPI CLI. 🚀",
+    "https://github.com/fastapi/fastapi-cli"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the update gradle to v9.8.1 commit",
+  "start_url": "https://github.com/biomejs/biome-intellij/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/biomejs/biome\\-intellij/commit/5a1f47bf0e7ae4384955367ac28d1621ec01914f"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"update rust crates to v0.4.32\"",
+  "start_url": "https://github.com/oxc-project/oxc-zed/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/oxc\\-project/oxc\\-zed/pull/208"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about Initial E2E testing setup with WebdriverIO.",
+  "start_url": "https://github.com/tldraw/obsidian-plugin/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/tldraw/obsidian\\-plugin/pull/198"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about Adopt unversioned documentation snippets.",
+  "start_url": "https://github.com/fastapi/typer/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_url": "https://github\\.com/fastapi/typer/commit/4f530467089dd1cc9785a9c60a87493ccee04436"
+}

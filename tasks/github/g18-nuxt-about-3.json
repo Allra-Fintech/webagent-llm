@@ -1,0 +1,12 @@
+{
+  "instruction": "check the hackernews repo and tell me what it is",
+  "start_url": "https://github.com/orgs/nuxt/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_answer": [
+    "HackerNews clone built with Nuxt.",
+    "https://github.com/nuxt/hackernews"
+  ]
+}

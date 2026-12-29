@@ -1,0 +1,12 @@
+{
+  "instruction": "what's diversity-and-inclusion-wg about?",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_answer": [
+    "The Diversity and Inclusion Working Group is a volunteer workgroup of the Python Software Foundation. The workgroup's purpose is to further the PSF’s mission to ‘support and facilitate the growth of a diverse and international community of Python programmers.’ We also aim to provide guidance to the PSF Board of Directors in line with this mandate.",
+    "https://github.com/psf/diversity-and-inclusion-wg"
+  ]
+}

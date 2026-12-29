@@ -1,0 +1,12 @@
+{
+  "instruction": "what's translations about?",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_answer": [
+    "Translations of the Nuxt documentation, maintained with diglot.",
+    "https://github.com/nuxt/translations"
+  ]
+}

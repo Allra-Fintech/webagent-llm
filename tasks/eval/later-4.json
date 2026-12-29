@@ -1,0 +1,10 @@
+{
+  "purpose": "g18 later",
+  "instruction": "Open the commit about actions/setup-python in the github-actions.",
+  "start_url": "https://github.com/pallets/pallets-sphinx-themes/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/pallets/pallets\\-sphinx\\-themes/commit/24ceea50aed3b3c2e73dfa2b75b6373ceeabf13f"
+}

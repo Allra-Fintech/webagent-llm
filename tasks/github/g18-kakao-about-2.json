@@ -1,0 +1,12 @@
+{
+  "instruction": "what does web2app do in this organization?",
+  "start_url": "https://github.com/orgs/kakao/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "tiny javascript library to launch a mobile app. from a webpage",
+    "https://github.com/kakao/web2app"
+  ]
+}

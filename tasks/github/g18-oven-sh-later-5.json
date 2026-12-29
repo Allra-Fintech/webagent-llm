@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the values fast to read commit",
+  "start_url": "https://github.com/oven-sh/bun/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_url": "https://github\\.com/oven\\-sh/bun/commit/a0cd9c285f890db68d3ad1be28ce16f19d643632"
+}

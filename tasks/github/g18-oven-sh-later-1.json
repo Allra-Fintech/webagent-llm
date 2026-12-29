@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"updated docs reference\"",
+  "start_url": "https://github.com/oven-sh/awesome-bun/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_url": "https://github\\.com/oven\\-sh/awesome\\-bun/commit/6029d90202b6d1ed53df37b69658a604ff6b8ea1"
+}

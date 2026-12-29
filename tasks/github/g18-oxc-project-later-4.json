@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about oxc-project/setup-node action to v1.4.1.",
+  "start_url": "https://github.com/oxc-project/eslint-plugin-oxlint/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/oxc\\-project/eslint\\-plugin\\-oxlint/commit/f168cdb79819e2da07de9b329cb463997ed04469"
+}

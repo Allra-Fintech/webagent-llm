@@ -1,0 +1,12 @@
+{
+  "instruction": "what does oxc-resolver do (it is in this org)?",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_answer": [
+    "Rust version of webpack/enhanced-resolve",
+    "https://github.com/oxc-project/oxc-resolver"
+  ]
+}

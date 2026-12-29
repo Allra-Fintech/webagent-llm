@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"unwelcome pr from bot\".",
+  "start_url": "https://github.com/nuxt/image/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/nuxt/image/pull/2361"
+}

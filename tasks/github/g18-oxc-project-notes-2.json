@@ -1,0 +1,13 @@
+{
+  "instruction": "What changed in release inscount-v0.3.0 of oxc-project/seabed?",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_answer": [
+    "inscount-v0.3.0",
+    "https://github.com/oxc-project/seabed/releases/tag/inscount-v0.3.0",
+    "Prebuilt Seabed instruction counter for"
+  ]
+}

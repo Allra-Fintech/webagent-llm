@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"screenshot with prompt\"",
+  "start_url": "https://github.com/tldraw/make-real-starter/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/tldraw/make\\-real\\-starter/pull/12"
+}

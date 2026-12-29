@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the release notes of pydantic/pydantic-ai clai2-bleeding.",
+  "start_url": "https://github.com/pydantic/pydantic-ai",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_answer": [
+    "clai2-bleeding",
+    "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
+    "Sdists rebuilt from"
+  ]
+}

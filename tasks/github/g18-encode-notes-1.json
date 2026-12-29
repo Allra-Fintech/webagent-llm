@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the release notes of encode/hip 0.3.",
+  "start_url": "https://github.com/encode/hip",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_answer": [
+    "0.3",
+    "https://github.com/encode/hip/releases/tag/0.3",
+    "Gzip response decompression."
+  ]
+}

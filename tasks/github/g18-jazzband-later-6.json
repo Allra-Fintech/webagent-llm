@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about Correct outdated hiredis parser documentation.",
+  "start_url": "https://github.com/jazzband/django-redis/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/jazzband/django\\-redis/commit/2c0dad6d6123b76a5949ca2220fae67dbdcd538b"
+}

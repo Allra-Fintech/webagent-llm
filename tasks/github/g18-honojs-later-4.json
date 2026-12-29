@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"earlier in the same\".",
+  "start_url": "https://github.com/honojs/middleware/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/honojs/middleware/commit/61716950d565e150b1c17cc23966792c82972f23"
+}

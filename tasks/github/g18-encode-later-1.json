@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"Config file not yet used\".",
+  "start_url": "https://github.com/encode/mkdocs/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/encode/mkdocs/commit/0c85efae53214af55b59d0033635d3b3e8cf16c5"
+}

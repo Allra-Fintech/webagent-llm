@@ -1,0 +1,13 @@
+{
+  "instruction": "What changed in release svelte-core-bestpractices-v2026.10.26-045238 of sveltejs/ai-tools?",
+  "start_url": "https://github.com/sveltejs/ai-tools",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "svelte-core-bestpractices-v2026.10.26-045238",
+    "https://github.com/sveltejs/ai-tools/releases/tag/svelte-core-bestpractices-v2026.10.26-045238",
+    "Automated release of the svelte-core-bestpractices"
+  ]
+}

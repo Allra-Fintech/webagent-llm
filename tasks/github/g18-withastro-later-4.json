@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about Node.js to v26.15.0.",
+  "start_url": "https://github.com/withastro/starlight/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/withastro/starlight/commit/17138e9d70b9b23c5d1b8b05657a9d89c2b2cc22"
+}

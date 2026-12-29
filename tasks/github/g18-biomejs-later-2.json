@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"built-ins as predicate\".",
+  "start_url": "https://github.com/biomejs/gritql/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/biomejs/gritql/commit/a1b312bdefed4982f7a96304b88577762f7edcf1"
+}

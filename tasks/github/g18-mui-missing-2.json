@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"code inside diffs\".",
+  "start_url": "https://github.com/mui/mui-public/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_url": "https://github\\.com/mui/mui\\-public/pull/2248"
+}

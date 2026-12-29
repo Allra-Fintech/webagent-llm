@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the Downgrade misleading cache deserialization warning commit",
+  "start_url": "https://github.com/psf/cachecontrol/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_url": "https://github\\.com/psf/cachecontrol/commit/2d4710cb2bd622cc96b47a593dea9c9afe96fbe0"
+}

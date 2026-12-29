@@ -1,0 +1,12 @@
+{
+  "instruction": "what's biome-zed about (it is in this org)?",
+  "start_url": "https://github.com/orgs/biomejs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_answer": [
+    "Biome extension for Zed",
+    "https://github.com/biomejs/biome-zed"
+  ]
+}

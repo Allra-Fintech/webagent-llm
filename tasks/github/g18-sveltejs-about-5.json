@@ -1,0 +1,12 @@
+{
+  "instruction": "What is branding for?",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "Logos etc for Svelte and related projects",
+    "https://github.com/sveltejs/branding"
+  ]
+}

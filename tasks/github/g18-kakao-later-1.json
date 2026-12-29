@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"backward-compat test for HASH label\".",
+  "start_url": "https://github.com/kakao/actionbase/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github\\.com/kakao/actionbase/commit/f3ff6f349a16307aac418cf75d519cdf0a190b86"
+}

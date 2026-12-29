@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the allow more spaces commit",
+  "start_url": "https://github.com/oven-sh/setup-bun/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_url": "https://github\\.com/oven\\-sh/setup\\-bun/commit/1e54087d4fbb32511d4f1a0a7fc56c9ae57f032a"
+}

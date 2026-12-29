@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the release notes of sveltejs/ai-tools svelte-core-bestpractices-v2026.10.14-074604.",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "svelte-core-bestpractices-v2026.10.14-074604",
+    "https://github.com/sveltejs/ai-tools/releases/tag/svelte-core-bestpractices-v2026.10.14-074604",
+    "Automated release of the svelte-core-bestpractices"
+  ]
+}

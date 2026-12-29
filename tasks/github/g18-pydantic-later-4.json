@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about Give Clairic Flash its own.",
+  "start_url": "https://github.com/pydantic/genai-prices/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_url": "https://github\\.com/pydantic/genai\\-prices/commit/1f837bcd5a6b5f72ce709ec2846922c7007e96a1"
+}

@@ -1,0 +1,13 @@
+{
+  "purpose": "g18 about",
+  "instruction": "what does poetry-plugin-export do?",
+  "start_url": "https://github.com/python-poetry",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_answer": [
+    "Poetry plugin to export the dependencies to various formats",
+    "https://github.com/python-poetry/poetry-plugin-export"
+  ]
+}

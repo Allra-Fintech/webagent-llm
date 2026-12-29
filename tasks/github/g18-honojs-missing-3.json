@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the show the Location of a redirect and save headers PR",
+  "start_url": "https://github.com/honojs/cli/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/honojs/cli/pull/173"
+}

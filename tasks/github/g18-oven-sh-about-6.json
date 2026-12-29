@@ -1,0 +1,12 @@
+{
+  "instruction": "What is docker for?",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_answer": [
+    "Docker images for bun",
+    "https://github.com/oven-sh/docker"
+  ]
+}

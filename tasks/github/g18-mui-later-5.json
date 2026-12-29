@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about Fix Firefox and WebKit.",
+  "start_url": "https://github.com/mui/base-ui/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_url": "https://github\\.com/mui/base\\-ui/commit/948edf630dc5fb556310efdce90ad112045bc0e4"
+}

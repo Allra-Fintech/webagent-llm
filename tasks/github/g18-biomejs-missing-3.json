@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"Rework the docs sections and content\"",
+  "start_url": "https://github.com/biomejs/website/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/biomejs/website/pull/4816"
+}

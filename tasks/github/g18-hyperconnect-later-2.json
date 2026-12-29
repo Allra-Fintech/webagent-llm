@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"AppCode project files not to sync\".",
+  "start_url": "https://github.com/hyperconnect/HypeUI/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_url": "https://github\\.com/hyperconnect/HypeUI/commit/0187c56c126c393340921f7f5ae815b0123a6848"
+}

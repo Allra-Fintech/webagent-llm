@@ -1,0 +1,12 @@
+{
+  "instruction": "what's drizzle-pulse about in this organization?",
+  "start_url": "https://github.com/orgs/drizzle-team/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_answer": [
+    "Type-safe realtime SDK for Drizzle — server runtime, HTTP client, React hook, and embedded client",
+    "https://github.com/drizzle-team/drizzle-pulse"
+  ]
+}

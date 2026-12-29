@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"Prepare 1.18.0 for release\".",
+  "start_url": "https://github.com/jazzband/django-two-factor-auth/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/jazzband/django\\-two\\-factor\\-auth/commit/6828d0bb2ee8f5e30d2c63b552ae895b3fe313b0"
+}

@@ -1,0 +1,14 @@
+{
+  "purpose": "g18 notes",
+  "instruction": "What changed in release plugin-vue@6.1.1 of vitejs/vite-plugin-vue?",
+  "start_url": "https://github.com/vitejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_answer": [
+    "plugin-vue@6.1.1",
+    "https://github.com/vitejs/vite-plugin-vue/releases/tag/plugin-vue@6.1.1",
+    "Please refer to"
+  ]
+}

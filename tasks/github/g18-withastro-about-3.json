@@ -1,0 +1,12 @@
+{
+  "instruction": "What is action for?",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_answer": [
+    "A GitHub Action that deploys your Astro project to GitHub Pages",
+    "https://github.com/withastro/action"
+  ]
+}

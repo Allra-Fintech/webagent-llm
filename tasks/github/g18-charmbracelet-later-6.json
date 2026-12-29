@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"remove double rendering in placeholder\"",
+  "start_url": "https://github.com/charmbracelet/bubbles/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/charmbracelet/bubbles/commit/eea953c25802fcf5367c2529546b787970efb130"
+}

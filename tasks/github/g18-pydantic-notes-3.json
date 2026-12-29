@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the latest release notes of pydantic/logfire-lsp.",
+  "start_url": "https://github.com/pydantic/logfire-lsp",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_answer": [
+    "v0.0.4",
+    "https://github.com/pydantic/logfire-lsp/releases/tag/v0.0.4",
+    "Full Changelog"
+  ]
+}

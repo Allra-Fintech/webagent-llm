@@ -1,0 +1,13 @@
+{
+  "instruction": "what issues are open",
+  "start_url": "https://github.com/withastro/houston-discord/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_open_list": {
+    "repo": "withastro/houston-discord",
+    "kind": "issue",
+    "max": 3
+  }
+}

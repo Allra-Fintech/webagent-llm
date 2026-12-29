@@ -1,0 +1,12 @@
+{
+  "instruction": "what's drizzle-studio-npm about?",
+  "start_url": "https://github.com/orgs/drizzle-team/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_answer": [
+    "Drizzle Studio package for business 🚀",
+    "https://github.com/drizzle-team/drizzle-studio-npm"
+  ]
+}

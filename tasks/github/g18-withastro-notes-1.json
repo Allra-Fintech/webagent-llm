@@ -1,0 +1,13 @@
+{
+  "instruction": "what's in v1.0.0 of withastro/automation",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_answer": [
+    "v1.0.0",
+    "https://github.com/withastro/automation/releases/tag/v1.0.0",
+    "This is the first release"
+  ]
+}

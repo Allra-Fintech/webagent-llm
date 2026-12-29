@@ -1,0 +1,13 @@
+{
+  "instruction": "Are there open issues here?",
+  "start_url": "https://github.com/oxc-project/tsgolint/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_open_list": {
+    "repo": "oxc-project/tsgolint",
+    "kind": "issue",
+    "max": 3
+  }
+}

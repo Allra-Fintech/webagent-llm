@@ -1,0 +1,13 @@
+{
+  "instruction": "Are there open issues here?",
+  "start_url": "https://github.com/tldraw/obsidian-plugin/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_open_list": {
+    "repo": "tldraw/obsidian-plugin",
+    "kind": "issue",
+    "max": 3
+  }
+}

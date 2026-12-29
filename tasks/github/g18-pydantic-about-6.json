@@ -1,0 +1,12 @@
+{
+  "instruction": "check the logfire-js repo and tell me what it is",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_answer": [
+    "JavaScript and TypeScript SDK for Logfire",
+    "https://github.com/pydantic/logfire-js"
+  ]
+}

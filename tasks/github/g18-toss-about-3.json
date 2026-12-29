@@ -1,0 +1,12 @@
+{
+  "instruction": "what does yarn-plugin-catalogs do?",
+  "start_url": "https://github.com/orgs/toss/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_answer": [
+    "A Yarn plugin that enables \"Catalogs\" - a workspace feature for defining dependency version ranges as reusable constants across your project.",
+    "https://github.com/toss/yarn-plugin-catalogs"
+  ]
+}

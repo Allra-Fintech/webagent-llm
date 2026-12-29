@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"Buffer does not exist\"",
+  "start_url": "https://github.com/sveltejs/realworld/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/realworld/commit/e35cef936e66de3cc6b7043e0ae3506e5d49448e"
+}

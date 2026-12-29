@@ -1,0 +1,13 @@
+{
+  "instruction": "show me the current issues",
+  "start_url": "https://github.com/honojs/honox",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_open_list": {
+    "repo": "honojs/honox",
+    "kind": "issue",
+    "max": 3
+  }
+}

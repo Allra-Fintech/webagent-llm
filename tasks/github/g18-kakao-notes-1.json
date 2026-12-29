@@ -1,0 +1,13 @@
+{
+  "instruction": "What changed in release v1.1.0 of kakao/FunctionChat-Bench?",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "v1.1.0",
+    "https://github.com/kakao/FunctionChat-Bench/releases/tag/v1.1.0",
+    "fix typos"
+  ]
+}

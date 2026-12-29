@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"bump @nestjs/platform-express from 10.3.9 to 10.3.10\"",
+  "start_url": "https://github.com/woowabros/nestjs-library-config/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_url": "https://github\\.com/woowabros/nestjs\\-library\\-config/pull/400"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the support for op-sqlite PR",
+  "start_url": "https://github.com/drizzle-team/drizzle-studio-expo/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_url": "https://github\\.com/drizzle\\-team/drizzle\\-studio\\-expo/pull/21"
+}

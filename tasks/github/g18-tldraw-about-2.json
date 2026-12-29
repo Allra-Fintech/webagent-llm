@@ -1,0 +1,12 @@
+{
+  "instruction": "What is tldraw-office for (it is in this org)?",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_answer": [
+    "A desktop app for using tldraw with local files.",
+    "https://github.com/tldraw/tldraw-office"
+  ]
+}

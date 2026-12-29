@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"align language server estree types\"",
+  "start_url": "https://github.com/sveltejs/language-tools/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/language\\-tools/commit/5ff5c07de2cbf730459ec2e0b654f766baa949bc"
+}

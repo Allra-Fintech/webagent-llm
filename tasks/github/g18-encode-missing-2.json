@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"Remove coding headers\"",
+  "start_url": "https://github.com/encode/django-vanilla-views/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/encode/django\\-vanilla\\-views/pull/110"
+}

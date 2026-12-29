@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"Get ready for release\"",
+  "start_url": "https://github.com/banksalad/K-Format/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_url": "https://github\\.com/banksalad/K\\-Format/commit/fbd7e8af950569d38814621a17c880b98dba45f7"
+}

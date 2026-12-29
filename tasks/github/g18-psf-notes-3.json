@@ -1,0 +1,13 @@
+{
+  "instruction": "what's new in the latest psf/psf-tuf-runbook release",
+  "start_url": "https://github.com/psf",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_answer": [
+    "runbook-9-11-20-v1",
+    "https://github.com/psf/psf-tuf-runbook/releases/tag/runbook-9-11-20-v1",
+    "This release contains a version"
+  ]
+}

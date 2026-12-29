@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the Raise coverage check commit",
+  "start_url": "https://github.com/encode/hip/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/encode/hip/commit/b05b9f3b09b9b4788bfee6386fc407802d885989"
+}

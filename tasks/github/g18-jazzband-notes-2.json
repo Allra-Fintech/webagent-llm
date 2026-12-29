@@ -1,0 +1,13 @@
+{
+  "instruction": "what's in 22.8.6 of jazzband/website",
+  "start_url": "https://github.com/jazzband/website",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer": [
+    "22.8.6",
+    "https://github.com/jazzband/website/releases/tag/22.8.6",
+    "Full Changelog"
+  ]
+}

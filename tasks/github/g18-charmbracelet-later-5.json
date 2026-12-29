@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the @skatkov has signed the CLA commit",
+  "start_url": "https://github.com/charmbracelet/crush/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/charmbracelet/crush/commit/1ee87b63538538a5b5a8a6b4e37fa249b302038f"
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "what does tldraw-mcp-directory do?",
+  "start_url": "https://github.com/orgs/tldraw/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_answer": [
+    "Plugin manifests, skills and install docs for the tldraw MCP server across Claude, ChatGPT/Codex, Cursor, Antigravity, Copilot, Kiro and the MCP Registry",
+    "https://github.com/tldraw/tldraw-mcp-directory"
+  ]
+}

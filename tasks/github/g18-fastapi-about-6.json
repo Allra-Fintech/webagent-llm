@@ -1,0 +1,12 @@
+{
+  "instruction": "check the annotated-doc repo and tell me what it is",
+  "start_url": "https://github.com/fastapi",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_answer": [
+    "Document parameters, class attributes, return types, and variables inline, with Annotated.",
+    "https://github.com/fastapi/annotated-doc"
+  ]
+}

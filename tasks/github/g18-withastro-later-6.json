@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the Update homepage logo commit",
+  "start_url": "https://github.com/withastro/starlight/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/withastro/starlight/commit/36d2f081b89747570f5c5078c424df5a1cca3474"
+}

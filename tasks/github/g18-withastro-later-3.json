@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"dynamic template models and warn\"",
+  "start_url": "https://github.com/withastro/flue/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/withastro/flue/commit/28e1afecab682b5142af0d8e324d2335c50510db"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the bump mysql2 from 3.10.3 to 3.15.1 PR",
+  "start_url": "https://github.com/woowabros/nestjs-library-crud/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_url": "https://github\\.com/woowabros/nestjs\\-library\\-crud/pull/735"
+}

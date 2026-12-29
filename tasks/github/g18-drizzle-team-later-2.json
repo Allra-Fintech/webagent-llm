@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the handling of dates commit",
+  "start_url": "https://github.com/drizzle-team/waddler/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_url": "https://github\\.com/drizzle\\-team/waddler/commit/4cffcb9b7d21322b41310e715fab8a6d42d64386"
+}

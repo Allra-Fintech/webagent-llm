@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the islands from islandDir PR",
+  "start_url": "https://github.com/honojs/honox/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/honojs/honox/pull/395"
+}

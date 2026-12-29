@@ -1,0 +1,12 @@
+{
+  "instruction": "What is realworld for (it is in this org)?",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "SvelteKit implementation of the RealWorld app",
+    "https://github.com/sveltejs/realworld"
+  ]
+}

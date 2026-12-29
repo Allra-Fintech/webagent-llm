@@ -1,0 +1,12 @@
+{
+  "instruction": "check the logfire-auth-action repo and tell me what it is",
+  "start_url": "https://github.com/orgs/pydantic/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_answer": [
+    "Authenticate GitHub Actions to Logfire via OIDC token exchange (RFC 8693) — short-lived workload tokens, no stored secrets.",
+    "https://github.com/pydantic/logfire-auth-action"
+  ]
+}

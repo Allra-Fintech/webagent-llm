@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the release notes of charmbracelet/a2tea v0.1.0.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_answer": [
+    "v0.1.0",
+    "https://github.com/charmbracelet/a2tea/releases/tag/v0.1.0",
+    "Initial tagged release of a2tea,"
+  ]
+}

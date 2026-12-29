@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"resolve options when creating server\".",
+  "start_url": "https://github.com/honojs/vite-plugins/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/honojs/vite\\-plugins/commit/9bc8f280de0922aa461e715d3751294425313c80"
+}

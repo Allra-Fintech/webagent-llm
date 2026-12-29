@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about popups with Floating UI's DOM.",
+  "start_url": "https://github.com/mui/base-ui/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_url": "https://github\\.com/mui/base\\-ui/commit/7b95723263003c4980e716a565ad6e462ac133af"
+}

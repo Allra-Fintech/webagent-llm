@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"false for NaN and Infinity\".",
+  "start_url": "https://github.com/toss/es-toolkit/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_url": "https://github\\.com/toss/es\\-toolkit/commit/22ca90747a6616d053aa34c2c8dd0ee8ed6e1128"
+}

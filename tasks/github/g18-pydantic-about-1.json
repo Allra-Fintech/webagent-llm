@@ -1,0 +1,12 @@
+{
+  "instruction": "what's braindump about (it is in this org)?",
+  "start_url": "https://github.com/orgs/pydantic/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_answer": [
+    "Extract coding rules from PR review comments and generate AGENTS.md files for any GitHub repository.",
+    "https://github.com/pydantic/braindump"
+  ]
+}

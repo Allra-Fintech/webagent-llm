@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the fix phrasing in _read_pyproject_toml docstring PR",
+  "start_url": "https://github.com/fastapi/fastapi-cli/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_url": "https://github\\.com/fastapi/fastapi\\-cli/pull/494"
+}

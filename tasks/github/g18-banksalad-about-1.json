@@ -1,0 +1,12 @@
+{
+  "instruction": "check the docker-scala repo and tell me what it is",
+  "start_url": "https://github.com/banksalad",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_answer": [
+    "Minimal Scala Docker images",
+    "https://github.com/banksalad/docker-scala"
+  ]
+}

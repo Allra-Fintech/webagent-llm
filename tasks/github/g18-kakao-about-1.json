@@ -1,0 +1,12 @@
+{
+  "instruction": "what's hbase-tools about in this organization?",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "Collection of command-line tools for HBase",
+    "https://github.com/kakao/hbase-tools"
+  ]
+}

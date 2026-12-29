@@ -1,0 +1,10 @@
+{
+  "purpose": "g18 later",
+  "instruction": "open the commit \"install package versions younger\"",
+  "start_url": "https://github.com/excalidraw/excalidraw/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/excalidraw/excalidraw/commit/c2fe379867cca5c275efa78a443b20fdcf02af0d"
+}

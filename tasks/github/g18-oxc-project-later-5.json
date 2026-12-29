@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the dependency vite-plus to v1.12.0 commit",
+  "start_url": "https://github.com/oxc-project/oxc-node/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/oxc\\-project/oxc\\-node/commit/34aeec0f8d14d3ad966d7d51be33d403710b385b"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"document streamed queries and mutations as JSON lines\"",
+  "start_url": "https://github.com/trpc/trpc/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_url": "https://github\\.com/trpc/trpc/pull/8396"
+}

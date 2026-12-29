@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"Typer min version\".",
+  "start_url": "https://github.com/fastapi/asyncer/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_url": "https://github\\.com/fastapi/asyncer/commit/2257c1abb165f5dc047dc03dc5274ab8234b8467"
+}

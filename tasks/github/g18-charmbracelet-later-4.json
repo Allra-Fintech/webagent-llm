@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"ignore extra cells when rendering\".",
+  "start_url": "https://github.com/charmbracelet/bubbles/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/charmbracelet/bubbles/commit/4c0b283992ab12ad2358043cd3ff5cd345314fda"
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "what's current issue?",
+  "start_url": "https://github.com/mui/mui-public/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_open_list": {
+    "repo": "mui/mui-public",
+    "kind": "issue",
+    "max": 3
+  }
+}

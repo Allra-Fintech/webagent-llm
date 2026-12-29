@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the rule and absolute path import commit",
+  "start_url": "https://github.com/banksalad/styleguide/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_url": "https://github\\.com/banksalad/styleguide/commit/a013cc4b3819c309c0499c671366ad7e535f8d5c"
+}

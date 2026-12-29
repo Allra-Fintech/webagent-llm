@@ -1,0 +1,12 @@
+{
+  "instruction": "what does sv-addon-railway do?",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "Community Svelte CLI add-on that writes Railway Infrastructure as Code (.railway/railway.ts) based on the other add-ons you selected.",
+    "https://github.com/sveltejs/sv-addon-railway"
+  ]
+}

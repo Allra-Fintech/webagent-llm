@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about preserve important centering.",
+  "start_url": "https://github.com/nuxt/ui/commits/v4/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/nuxt/ui/commit/7da2e1aa683dfd3648ab876f210b77810a548586"
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "what does LADE do (it is in this org)?",
+  "start_url": "https://github.com/hyperconnect",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_answer": [
+    "This repository contains code for the paper \"Disentangling Label Distribution for Long-tailed Visual Recognition\", published at CVPR' 2021",
+    "https://github.com/hyperconnect/LADE"
+  ]
+}

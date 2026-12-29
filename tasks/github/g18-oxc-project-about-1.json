@@ -1,0 +1,12 @@
+{
+  "instruction": "check the oxc-index-vec repo and tell me what it is",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_answer": [
+    "Forked version of index_vec",
+    "https://github.com/oxc-project/oxc-index-vec"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about 🔥 Remove the old Latest Changes workflow.",
+  "start_url": "https://github.com/fastapi/sqlmodel/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_url": "https://github\\.com/fastapi/sqlmodel/pull/2064"
+}

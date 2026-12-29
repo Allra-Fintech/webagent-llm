@@ -1,0 +1,13 @@
+{
+  "purpose": "g18 about",
+  "instruction": "What is website for?",
+  "start_url": "https://github.com/pallets",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_answer": [
+    "Code and content for the Pallets website",
+    "https://github.com/pallets/website"
+  ]
+}

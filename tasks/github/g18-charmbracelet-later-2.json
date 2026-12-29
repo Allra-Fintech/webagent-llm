@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the update x/net, x/sys, x/term commit",
+  "start_url": "https://github.com/charmbracelet/gum/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/charmbracelet/gum/commit/3bc854e26851ab7249dd0a09c655f8eaf8c9cc56"
+}

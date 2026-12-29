@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"choice for using trailing\".",
+  "start_url": "https://github.com/banksalad/styleguide/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_url": "https://github\\.com/banksalad/styleguide/commit/e4f3502a47c1eb9615bf7a72320e8a4b465d3293"
+}

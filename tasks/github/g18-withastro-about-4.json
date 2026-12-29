@@ -1,0 +1,12 @@
+{
+  "instruction": "what's astro about?",
+  "start_url": "https://github.com/withastro",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_answer": [
+    "The web framework for content-driven websites.",
+    "https://github.com/withastro/astro"
+  ]
+}

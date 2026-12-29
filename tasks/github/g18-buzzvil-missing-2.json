@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"BuzzvilSDK iOS 5.31.x\"",
+  "start_url": "https://github.com/Buzzvil/buzz-sdk-samples/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_url": "https://github\\.com/Buzzvil/buzz\\-sdk\\-samples/pull/248"
+}

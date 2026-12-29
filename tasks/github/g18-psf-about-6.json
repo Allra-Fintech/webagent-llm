@@ -1,0 +1,12 @@
+{
+  "instruction": "what's fides-deploy about?",
+  "start_url": "https://github.com/orgs/psf/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_answer": [
+    "PSFs Deployment of Fides",
+    "https://github.com/psf/fides-deploy"
+  ]
+}

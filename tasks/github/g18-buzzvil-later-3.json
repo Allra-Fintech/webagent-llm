@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"Some minor document corrections\".",
+  "start_url": "https://github.com/Buzzvil/RxSwift/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_url": "https://github\\.com/Buzzvil/RxSwift/commit/f544ca528c40e7a6d6fce3f85acf9625a3cc8ee9"
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "what's RxSwift about in this organization?",
+  "start_url": "https://github.com/Buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_answer": [
+    "Reactive Programming in Swift (Buzzvil fork)",
+    "https://github.com/Buzzvil/RxSwift"
+  ]
+}

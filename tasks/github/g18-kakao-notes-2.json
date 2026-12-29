@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the release notes of kakao/singlestore_exporter v1.3.3.",
+  "start_url": "https://github.com/kakao/singlestore_exporter",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "v1.3.3",
+    "https://github.com/kakao/singlestore_exporter/releases/tag/v1.3.3",
+    "Full Changelog"
+  ]
+}

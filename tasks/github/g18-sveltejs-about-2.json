@@ -1,0 +1,12 @@
+{
+  "instruction": "what does message-box do in this organization?",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "Utilities for creating error/warning message functions",
+    "https://github.com/sveltejs/message-box"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "What is docker-nginx for (it is in this org)?",
+  "start_url": "https://github.com/orgs/banksalad/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_answer": [
+    "Banksalad official Nginx wrapper Docker image repository",
+    "https://github.com/banksalad/docker-nginx"
+  ]
+}

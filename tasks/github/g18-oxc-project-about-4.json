@@ -1,0 +1,12 @@
+{
+  "instruction": "what's bench-transformer about?",
+  "start_url": "https://github.com/orgs/oxc-project/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_answer": [
+    "Bench transformer and isolated declarations",
+    "https://github.com/oxc-project/bench-transformer"
+  ]
+}

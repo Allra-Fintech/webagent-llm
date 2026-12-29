@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"Explain how to run the Pydantic Graph README example\"",
+  "start_url": "https://github.com/pydantic/pydantic-ai/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_url": "https://github\\.com/pydantic/pydantic\\-ai/pull/20648"
+}

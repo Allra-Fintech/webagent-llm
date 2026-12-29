@@ -1,0 +1,12 @@
+{
+  "instruction": "What is runway for (it is in this org)?",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_answer": [
+    "Open source 3D models from Charm 🧸",
+    "https://github.com/charmbracelet/runway"
+  ]
+}

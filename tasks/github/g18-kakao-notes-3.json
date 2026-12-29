@@ -1,0 +1,13 @@
+{
+  "instruction": "what's in v0.3 of kakao/network-node-manager",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "v0.3",
+    "https://github.com/kakao/network-node-manager/releases/tag/v0.3",
+    "Add iptables cleanup logic for"
+  ]
+}

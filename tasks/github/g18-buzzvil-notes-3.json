@@ -1,0 +1,13 @@
+{
+  "instruction": "What changed in the latest release of Buzzvil/RxSwift?",
+  "start_url": "https://github.com/Buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_answer": [
+    "v6.5.1",
+    "https://github.com/Buzzvil/RxSwift/releases/tag/v6.5.1",
+    "Restored release. Original binary asset"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "What changed in release 2.6.1 of jazzband/django-tinymce?",
+  "start_url": "https://github.com/jazzband/django-tinymce",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer": [
+    "2.6.1",
+    "https://github.com/jazzband/django-tinymce/releases/tag/2.6.1",
+    "Fix AppRegistryNotReady exception."
+  ]
+}

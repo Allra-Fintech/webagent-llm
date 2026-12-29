@@ -1,0 +1,14 @@
+{
+  "purpose": "g18 notes",
+  "instruction": "What changed in release v0.1.0 of excalidraw/excalidraw-mcp?",
+  "start_url": "https://github.com/excalidraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_answer": [
+    "v0.1.0",
+    "https://github.com/excalidraw/excalidraw-mcp/releases/tag/v0.1.0",
+    "Initial release of Excalidraw MCP"
+  ]
+}

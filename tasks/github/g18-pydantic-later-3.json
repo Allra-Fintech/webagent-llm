@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about Document how to keep prompts.",
+  "start_url": "https://github.com/pydantic/logfire/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_url": "https://github\\.com/pydantic/logfire/commit/2af925853a677a6c3aabd9442d3866faec54dd37"
+}

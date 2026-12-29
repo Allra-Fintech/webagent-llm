@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about Docs first draft done.",
+  "start_url": "https://github.com/tldraw/signia/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/tldraw/signia/commit/e372474e843ee44e61b397b82a0fabeffae2d4ef"
+}

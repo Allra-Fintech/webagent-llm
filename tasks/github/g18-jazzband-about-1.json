@@ -1,0 +1,12 @@
+{
+  "instruction": "What is django-analytical for (it is in this org)?",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer": [
+    "Analytics services for Django projects",
+    "https://github.com/jazzband/django-analytical"
+  ]
+}

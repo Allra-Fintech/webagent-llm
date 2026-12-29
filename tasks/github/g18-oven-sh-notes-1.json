@@ -1,0 +1,13 @@
+{
+  "instruction": "what's in v0.1.8 of oven-sh/setup-bun",
+  "start_url": "https://github.com/oven-sh/setup-bun",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_answer": [
+    "v0.1.8",
+    "https://github.com/oven-sh/setup-bun/releases/tag/v0.1.8",
+    "Update dependencies, node"
+  ]
+}

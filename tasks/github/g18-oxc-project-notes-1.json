@@ -1,0 +1,13 @@
+{
+  "instruction": "what's new in the latest oxc-project/seabed release",
+  "start_url": "https://github.com/oxc-project/seabed",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_answer": [
+    "valgrind-v0.3.0",
+    "https://github.com/oxc-project/seabed/releases/tag/valgrind-v0.3.0",
+    "Seabed's callgrind and DHAT, built"
+  ]
+}

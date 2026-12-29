@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"Sync @ 2019-11-12\".",
+  "start_url": "https://github.com/hyperconnect/hyperconnect.github.io/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_url": "https://github\\.com/hyperconnect/hyperconnect\\.github\\.io/pull/18"
+}

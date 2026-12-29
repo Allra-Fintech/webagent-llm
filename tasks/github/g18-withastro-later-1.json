@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"correct documentation file extension\"",
+  "start_url": "https://github.com/withastro/docs/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/withastro/docs/commit/10a0b68203828820be0f7bdbc751f9d0d37cc8d2"
+}

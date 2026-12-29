@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the Fix flake8 configuration to ignore FI18 on test files PR",
+  "start_url": "https://github.com/Buzzvil/buzzvil-python-styleguide/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_url": "https://github\\.com/Buzzvil/buzzvil\\-python\\-styleguide/pull/13"
+}

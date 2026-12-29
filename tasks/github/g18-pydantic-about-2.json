@@ -1,0 +1,12 @@
+{
+  "instruction": "check the pulumi-logfire repo and tell me what it is",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_answer": [
+    "Logfire Pulumi provider",
+    "https://github.com/pydantic/pulumi-logfire"
+  ]
+}

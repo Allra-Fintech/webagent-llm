@@ -1,0 +1,13 @@
+{
+  "instruction": "any open issues?",
+  "start_url": "https://github.com/sveltejs/eslint-plugin-svelte/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_open_list": {
+    "repo": "sveltejs/eslint-plugin-svelte",
+    "kind": "issue",
+    "max": 3
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about Fix spelling and grammar issues in documentation.",
+  "start_url": "https://github.com/fastapi/fastapi/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_url": "https://github\\.com/fastapi/fastapi/pull/17045"
+}

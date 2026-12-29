@@ -1,0 +1,12 @@
+{
+  "instruction": "what does mui-design-kits do in this organization?",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_answer": [
+    "The public feature and bug tracker for the MUI Design kits and Connect Figma plugin.",
+    "https://github.com/mui/mui-design-kits"
+  ]
+}

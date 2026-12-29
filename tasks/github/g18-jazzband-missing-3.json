@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about Remove extra newlines.",
+  "start_url": "https://github.com/jazzband/django-two-factor-auth/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/jazzband/django\\-two\\-factor\\-auth/pull/671"
+}

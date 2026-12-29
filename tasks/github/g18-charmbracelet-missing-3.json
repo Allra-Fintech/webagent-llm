@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"preserve context for rendering and report encoder errors\".",
+  "start_url": "https://github.com/charmbracelet/vhs/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/charmbracelet/vhs/pull/788"
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "what's branching-chat-template about in this organization?",
+  "start_url": "https://github.com/tldraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_answer": [
+    "Create interactive chat trees using visual branching conversation interface with AI integration.",
+    "https://github.com/tldraw/branching-chat-template"
+  ]
+}

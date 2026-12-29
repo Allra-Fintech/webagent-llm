@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"initialValue as a real\".",
+  "start_url": "https://github.com/toss/es-toolkit/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_url": "https://github\\.com/toss/es\\-toolkit/commit/cb812b2a7ec15c213f6f318b3370029a0024683e"
+}

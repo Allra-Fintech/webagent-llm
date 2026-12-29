@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"update package versions in README.md\".",
+  "start_url": "https://github.com/biomejs/setup-biome/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/biomejs/setup\\-biome/pull/524"
+}

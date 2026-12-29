@@ -1,0 +1,12 @@
+{
+  "instruction": "what does examples-kitchen-sink do?",
+  "start_url": "https://github.com/orgs/trpc/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_answer": [
+    "🎛️ tRPC Kitchen Sink",
+    "https://github.com/trpc/examples-kitchen-sink"
+  ]
+}

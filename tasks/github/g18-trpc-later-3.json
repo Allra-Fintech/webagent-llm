@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"tanstack react query and fix\".",
+  "start_url": "https://github.com/trpc/examples-next-formdata/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_url": "https://github\\.com/trpc/examples\\-next\\-formdata/commit/f4d0dd69243c1ae48bc67936847b46076e50b736"
+}

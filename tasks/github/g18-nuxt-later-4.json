@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the send credentials when reading commit",
+  "start_url": "https://github.com/nuxt/content/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/nuxt/content/commit/0b4b2f8833c4adfc5bf6cdaeeec7e6fae7a48421"
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "What changed in release codec-java/v0.1.0 of kakao/actionbase?",
+  "start_url": "https://github.com/kakao/actionbase",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "codec-java/v0.1.0",
+    "https://github.com/kakao/actionbase/releases/tag/codec-java%2Fv0.1.0",
+    "Compatible with Actionbase server"
+  ]
+}

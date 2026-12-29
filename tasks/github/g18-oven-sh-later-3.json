@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the action to auto-update the v1 commit",
+  "start_url": "https://github.com/oven-sh/setup-bun/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_url": "https://github\\.com/oven\\-sh/setup\\-bun/commit/40646b180834096bb03756c8b26e0393b1e54d49"
+}

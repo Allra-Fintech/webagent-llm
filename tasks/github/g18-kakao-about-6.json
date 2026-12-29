@@ -1,0 +1,12 @@
+{
+  "instruction": "What is cmux for (it is in this org)?",
+  "start_url": "https://github.com/orgs/kakao/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_answer": [
+    "A set of commands for managing CDH clusters using Cloudera Manager REST API.",
+    "https://github.com/kakao/cmux"
+  ]
+}

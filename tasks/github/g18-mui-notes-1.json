@@ -1,0 +1,13 @@
+{
+  "instruction": "What changed in release material-ui-sync-v0.1 of mui/mui-design-kits?",
+  "start_url": "https://github.com/mui/mui-design-kits",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_answer": [
+    "material-ui-sync-v0.1",
+    "https://github.com/mui/mui-design-kits/releases/tag/material-ui-sync-v0.1",
+    "Initial release"
+  ]
+}

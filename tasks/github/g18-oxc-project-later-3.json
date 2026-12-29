@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"rust to v1.96.1\"",
+  "start_url": "https://github.com/oxc-project/oxc-zed/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/oxc\\-project/oxc\\-zed/commit/c1db9535ca22d34e2104b298b7dff5749df0fdde"
+}

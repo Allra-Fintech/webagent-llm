@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the tsconfig lists the nearest tsconfig PR",
+  "start_url": "https://github.com/oxc-project/oxc-resolver/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/oxc\\-project/oxc\\-resolver/pull/1495"
+}

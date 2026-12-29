@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"Lock file maintenance\".",
+  "start_url": "https://github.com/withastro/astro/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/withastro/astro/commit/8cfd20b1e29830a0756e8bd2cbdf24f932a1c128"
+}

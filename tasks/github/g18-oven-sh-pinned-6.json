@@ -1,0 +1,13 @@
+{
+  "instruction": "What are the current issues?",
+  "start_url": "https://github.com/oven-sh/homebrew-bun/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_open_list": {
+    "repo": "oven-sh/homebrew-bun",
+    "kind": "issue",
+    "max": 3
+  }
+}

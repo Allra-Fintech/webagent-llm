@@ -1,0 +1,13 @@
+{
+  "instruction": "What changed in release v1.11.2 of biomejs/biome-intellij?",
+  "start_url": "https://github.com/biomejs/biome-intellij",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_answer": [
+    "v1.11.2",
+    "https://github.com/biomejs/biome-intellij/releases/tag/v1.11.2",
+    "Resubmission of 1.11.1 with a"
+  ]
+}

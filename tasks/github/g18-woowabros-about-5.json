@@ -1,0 +1,12 @@
+{
+  "instruction": "check the ramo-harness repo and tell me what it is",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_answer": [
+    "데이터 사이언스 작업을 위한 Claude Code 하네스",
+    "https://github.com/woowabros/ramo-harness"
+  ]
+}

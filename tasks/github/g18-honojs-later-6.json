@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"preserve state on OAuth authorization\".",
+  "start_url": "https://github.com/honojs/middleware/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/honojs/middleware/commit/742df679b926f35cf2e5a8cc458563fb140c013c"
+}

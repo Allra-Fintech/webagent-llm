@@ -1,0 +1,12 @@
+{
+  "instruction": "what does actions do?",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_answer": [
+    "Various GitHub actions for Jazzband projects",
+    "https://github.com/jazzband/actions"
+  ]
+}

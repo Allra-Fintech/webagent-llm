@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"used in cursor\"",
+  "start_url": "https://github.com/woowabros/nestjs-library-crud/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_url": "https://github\\.com/woowabros/nestjs\\-library\\-crud/commit/085a2675a53ed5b06335db2b3b79169eca191bf9"
+}

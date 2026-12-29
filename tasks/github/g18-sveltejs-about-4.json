@@ -1,0 +1,12 @@
+{
+  "instruction": "What is svelte for in this organization?",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_answer": [
+    "web development for the rest of us",
+    "https://github.com/sveltejs/svelte"
+  ]
+}

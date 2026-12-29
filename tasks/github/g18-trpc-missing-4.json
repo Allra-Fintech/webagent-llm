@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"mv to pnpm\".",
+  "start_url": "https://github.com/trpc/examples-kitchen-sink/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_url": "https://github\\.com/trpc/examples\\-kitchen\\-sink/pull/71"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"escape strings with JSON.stringify instead of a per-character loop\"",
+  "start_url": "https://github.com/sveltejs/devalue/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/devalue/pull/217"
+}

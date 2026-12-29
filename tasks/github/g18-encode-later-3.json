@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"Update trio requirement\".",
+  "start_url": "https://github.com/encode/httpcore/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/encode/httpcore/commit/f60e99bf0e21e4390949fd96899d4029e331b550"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about page from the render.",
+  "start_url": "https://github.com/tldraw/tldraw/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/tldraw/tldraw/commit/83a790fb7356ea28e996794b4d5e91bfcf36ae54"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"Cache recent URL\"",
+  "start_url": "https://github.com/pydantic/httpx2/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_url": "https://github\\.com/pydantic/httpx2/commit/269ada1fb5c8de12179df1aa7ac009cd357e3efa"
+}

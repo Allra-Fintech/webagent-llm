@@ -1,0 +1,12 @@
+{
+  "instruction": "check the mono-web-reproduce-issue repo and tell me what it is",
+  "start_url": "https://github.com/orgs/banksalad/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_answer": [
+    "Public web monorepo for reproducing and documenting issues to support open-source project troubleshooting and collaboration.",
+    "https://github.com/banksalad/mono-web-reproduce-issue"
+  ]
+}

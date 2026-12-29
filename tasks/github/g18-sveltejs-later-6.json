@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"refactor/reduce code in content mapper\"",
+  "start_url": "https://github.com/sveltejs/language-tools/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/language\\-tools/commit/5b7e471207ec88b87f7fc416a1b40d49a7d204d5"
+}

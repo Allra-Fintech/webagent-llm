@@ -1,0 +1,12 @@
+{
+  "instruction": "What is Specs for?",
+  "start_url": "https://github.com/Buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_answer": [
+    "Buzzvil CocoaPods specs repository",
+    "https://github.com/Buzzvil/Specs"
+  ]
+}

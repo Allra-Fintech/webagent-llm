@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about comments that contains.",
+  "start_url": "https://github.com/banksalad/K-Format/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "expected_url": "https://github\\.com/banksalad/K\\-Format/commit/5d71b1d2401dbdca0f8c17807111991404184104"
+}

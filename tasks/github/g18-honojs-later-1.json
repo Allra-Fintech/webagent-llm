@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"failed HTTP mutations in React\"",
+  "start_url": "https://github.com/honojs/website/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/honojs/website/commit/63e3dcb07a96cac1dc24c90231d9eae57bae6498"
+}

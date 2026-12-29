@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"Fix escaped quotes being stripped from cookie values\".",
+  "start_url": "https://github.com/psf/requests/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_url": "https://github\\.com/psf/requests/pull/7484"
+}

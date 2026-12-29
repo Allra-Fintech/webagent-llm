@@ -1,0 +1,12 @@
+{
+  "instruction": "What is connect4 for?",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_answer": [
+    "Demo of what PydanticAI and Logfire can do!",
+    "https://github.com/pydantic/connect4"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "What changed in release 2025-02-25 of psf/policies?",
+  "start_url": "https://github.com/psf/policies",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_answer": [
+    "2025-02-25",
+    "https://github.com/psf/policies/releases/tag/2025-02-25",
+    "Implements PyPI Terms of Service,"
+  ]
+}

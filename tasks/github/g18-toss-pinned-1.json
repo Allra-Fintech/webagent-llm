@@ -1,0 +1,13 @@
+{
+  "instruction": "Are there open issues here?",
+  "start_url": "https://github.com/toss/granite/releases",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_open_list": {
+    "repo": "toss/granite",
+    "kind": "issue",
+    "max": 3
+  }
+}

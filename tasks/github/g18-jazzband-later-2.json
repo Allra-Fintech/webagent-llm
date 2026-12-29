@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about fixed deprecation warning in admin2tags tests.",
+  "start_url": "https://github.com/jazzband/django-admin2/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/jazzband/django\\-admin2/commit/ffb7f2d595916f4e099dad72d4062dedcba3cc34"
+}

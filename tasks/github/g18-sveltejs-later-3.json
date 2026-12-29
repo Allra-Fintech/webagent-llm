@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about [fix] $page.routeId -> $page.route.id.",
+  "start_url": "https://github.com/sveltejs/realworld/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/realworld/commit/637e30f9adc858881c71c1283ef6077d3da0dcfe"
+}

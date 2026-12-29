@@ -1,0 +1,12 @@
+{
+  "instruction": "What is vscode for?",
+  "start_url": "https://github.com/orgs/honojs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_answer": [
+    "VSCode extension for Hono development",
+    "https://github.com/honojs/vscode"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "What is github-webhook-filter-bot for?",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_answer": [
+    "🤖 Filters `[bot]`s out of webhooks",
+    "https://github.com/trpc/github-webhook-filter-bot"
+  ]
+}

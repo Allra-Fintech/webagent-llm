@@ -1,0 +1,12 @@
+{
+  "instruction": "check the django-rest-framework repo and tell me what it is",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_answer": [
+    "Web APIs for Django. 🎸",
+    "https://github.com/encode/django-rest-framework"
+  ]
+}

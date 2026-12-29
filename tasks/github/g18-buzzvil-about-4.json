@@ -1,0 +1,12 @@
+{
+  "instruction": "what does bibirab-campaign-report-260511 do?",
+  "start_url": "https://github.com/orgs/Buzzvil/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_answer": [
+    "비비랍 캠페인 효과분석 리포트 (260504-260510)",
+    "https://github.com/Buzzvil/bibirab-campaign-report-260511"
+  ]
+}

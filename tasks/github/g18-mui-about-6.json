@@ -1,0 +1,12 @@
+{
+  "instruction": "check the tech-challenge-design-engineer repo and tell me what it is",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_answer": [
+    "This challenge is part of the hiring process for some positions at MUI.",
+    "https://github.com/mui/tech-challenge-design-engineer"
+  ]
+}

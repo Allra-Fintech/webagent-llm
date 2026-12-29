@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"Fix xcframeworks script\".",
+  "start_url": "https://github.com/Buzzvil/RxSwift/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_url": "https://github\\.com/Buzzvil/RxSwift/commit/3d3ed05bed71f19999db2207c714dab0028d37be"
+}

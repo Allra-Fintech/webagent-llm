@@ -1,0 +1,13 @@
+{
+  "instruction": "show me the current issues",
+  "start_url": "https://github.com/biomejs/biome-vscode/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_open_list": {
+    "repo": "biomejs/biome-vscode",
+    "kind": "issue",
+    "max": 3
+  }
+}

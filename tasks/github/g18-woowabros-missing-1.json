@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"move sbom output to _artifacts/sbom\".",
+  "start_url": "https://github.com/woowabros/critical-script/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_url": "https://github\\.com/woowabros/critical\\-script/pull/6"
+}

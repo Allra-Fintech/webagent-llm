@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"make mimalloc optional\"",
+  "start_url": "https://github.com/oxc-project/tsrs/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/oxc\\-project/tsrs/commit/d5c7b9d40828328c7bf3a6d3d27f9739945a6cf6"
+}

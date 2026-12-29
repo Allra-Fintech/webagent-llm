@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the bump vitest from 0.23.4 to 0.24.3 PR",
+  "start_url": "https://github.com/trpc/examples-next-prisma-starter/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_url": "https://github\\.com/trpc/examples\\-next\\-prisma\\-starter/pull/77"
+}

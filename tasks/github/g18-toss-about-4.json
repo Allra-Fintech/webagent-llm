@@ -1,0 +1,12 @@
+{
+  "instruction": "check the nestjs-aop repo and tell me what it is",
+  "start_url": "https://github.com/orgs/toss/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_answer": [
+    "A way to gracefully apply AOP to nestjs",
+    "https://github.com/toss/nestjs-aop"
+  ]
+}

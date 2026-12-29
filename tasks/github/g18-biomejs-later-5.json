@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about update dependency lefthook to v2.2.1.",
+  "start_url": "https://github.com/biomejs/biome-vscode/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/biomejs/biome\\-vscode/commit/d29583f8ca3b3b35e091f9ede00e4afba54b422d"
+}

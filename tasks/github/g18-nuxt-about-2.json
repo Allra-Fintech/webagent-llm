@@ -1,0 +1,12 @@
+{
+  "instruction": "check the image repo and tell me what it is",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_answer": [
+    "Plug-and-play image optimization for Nuxt applications.",
+    "https://github.com/nuxt/image"
+  ]
+}

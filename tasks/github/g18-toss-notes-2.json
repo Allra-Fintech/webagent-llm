@@ -1,0 +1,13 @@
+{
+  "instruction": "what's in v1.4 of toss/tossface",
+  "start_url": "https://github.com/toss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_answer": [
+    "v1.4",
+    "https://github.com/toss/tossface/releases/tag/v1.4",
+    "Tossface v1.3의 서브셋을 추가했어요."
+  ]
+}

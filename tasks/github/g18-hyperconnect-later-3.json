@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"subview searching function\"",
+  "start_url": "https://github.com/hyperconnect/HypeUI/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_url": "https://github\\.com/hyperconnect/HypeUI/commit/ea9d812a7582aee617a8e73efb622367fe984d2a"
+}

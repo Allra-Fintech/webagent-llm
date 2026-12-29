@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about style tags from README.md.",
+  "start_url": "https://github.com/encode/mkdocs/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/encode/mkdocs/commit/98920c117a4cda64f073779f07f2bebab0e5958a"
+}

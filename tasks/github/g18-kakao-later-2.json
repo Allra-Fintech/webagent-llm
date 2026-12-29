@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about Android CLI와 Prevue의.",
+  "start_url": "https://github.com/kakao/prevue/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github\\.com/kakao/prevue/commit/cf7c9f40ed14843297be597c2fee0ec26641c174"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the header when its value commit",
+  "start_url": "https://github.com/pydantic/httpx2/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_url": "https://github\\.com/pydantic/httpx2/commit/904bfc99d8f5683cf8bd70ba22a4d1ebe3ecf56e"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about grids and diagonals.",
+  "start_url": "https://github.com/tldraw/tldraw/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/tldraw/tldraw/commit/f12ed106280b2b98cad38566bf9b493414bde84c"
+}

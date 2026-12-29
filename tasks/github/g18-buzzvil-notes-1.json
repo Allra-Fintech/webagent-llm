@@ -1,0 +1,13 @@
+{
+  "instruction": "What changed in release v0.4.0 of Buzzvil/recovergoroutine?",
+  "start_url": "https://github.com/Buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_answer": [
+    "v0.4.0",
+    "https://github.com/Buzzvil/recovergoroutine/releases/tag/v0.4.0",
+    "Update go, tools version"
+  ]
+}

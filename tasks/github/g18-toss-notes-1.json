@@ -1,0 +1,13 @@
+{
+  "instruction": "What changed in release v0.2.8 of toss/create-ait-app?",
+  "start_url": "https://github.com/toss/create-ait-app",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_answer": [
+    "v0.2.8",
+    "https://github.com/toss/create-ait-app/releases/tag/v0.2.8",
+    "Changes since"
+  ]
+}

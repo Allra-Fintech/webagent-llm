@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about terminate child process on timeout context cancellation.",
+  "start_url": "https://github.com/charmbracelet/gum/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/charmbracelet/gum/pull/1185"
+}

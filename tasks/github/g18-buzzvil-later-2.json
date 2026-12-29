@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about Fix typo of flake8.toml.",
+  "start_url": "https://github.com/Buzzvil/buzzvil-python-styleguide/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_url": "https://github\\.com/Buzzvil/buzzvil\\-python\\-styleguide/commit/5fa6261a08b7e4f5cb0ded51521198bab9041480"
+}

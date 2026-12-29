@@ -1,0 +1,12 @@
+{
+  "instruction": "check the x repo and tell me what it is",
+  "start_url": "https://github.com/orgs/charmbracelet/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_answer": [
+    "Charm experimental packages",
+    "https://github.com/charmbracelet/x"
+  ]
+}

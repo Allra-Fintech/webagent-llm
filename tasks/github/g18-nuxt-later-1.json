@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"embedded.js through Nuxt's Vite dev\"",
+  "start_url": "https://github.com/nuxt/devtools/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/nuxt/devtools/commit/745fa41c94eac93d24474edb786b311dcafccfa0"
+}

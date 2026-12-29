@@ -1,0 +1,12 @@
+{
+  "instruction": "what does Hanna do?",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_answer": [
+    "Baemin Font - Hanna (Public Repo.)",
+    "https://github.com/woowabros/Hanna"
+  ]
+}

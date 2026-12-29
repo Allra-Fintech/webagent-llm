@@ -1,0 +1,12 @@
+{
+  "instruction": "What is httpcore for (it is in this org)?",
+  "start_url": "https://github.com/encode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_answer": [
+    "A minimal HTTP client. ⚙️",
+    "https://github.com/encode/httpcore"
+  ]
+}

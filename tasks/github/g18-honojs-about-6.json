@@ -1,0 +1,12 @@
+{
+  "instruction": "check the middleware repo and tell me what it is",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_answer": [
+    "monorepo for Hono third-party middleware/helpers/wrappers",
+    "https://github.com/honojs/middleware"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"update the benchmark\"",
+  "start_url": "https://github.com/honojs/node-server/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/honojs/node\\-server/commit/64dc09e0c37eab30b51d33d61a3a2bae3fdee263"
+}

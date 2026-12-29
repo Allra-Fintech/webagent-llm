@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"[docs] fix discord links\"",
+  "start_url": "https://github.com/tldraw/signia/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/tldraw/signia/pull/68"
+}

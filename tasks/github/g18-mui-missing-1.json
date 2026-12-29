@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about clicks while the menu is closing.",
+  "start_url": "https://github.com/mui/material-ui/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_url": "https://github\\.com/mui/material\\-ui/pull/50221"
+}

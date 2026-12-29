@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the Bump up version to 0.2.5 commit",
+  "start_url": "https://github.com/Buzzvil/buzzvil-python-styleguide/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_url": "https://github\\.com/Buzzvil/buzzvil\\-python\\-styleguide/commit/ae8b341d0f99e3db9234510470302b828da1d314"
+}

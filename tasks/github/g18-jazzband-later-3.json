@@ -1,0 +1,9 @@
+{
+  "instruction": "Show me the commit \"Rewrite Sagepay tests in pytest-style\".",
+  "start_url": "https://github.com/jazzband/django-payments/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/jazzband/django\\-payments/commit/cf285afadbface6f2056a19dbfbc4d53f3ee3ec7"
+}

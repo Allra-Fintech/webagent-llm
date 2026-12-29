@@ -1,0 +1,12 @@
+{
+  "instruction": "what's gh-migration about in this organization?",
+  "start_url": "https://github.com/orgs/psf/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_answer": [
+    "This repo is used to manage the migration from bugs.python.org to GitHub.",
+    "https://github.com/psf/gh-migration"
+  ]
+}

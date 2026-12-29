@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"React native NativeModules\"",
+  "start_url": "https://github.com/Buzzvil/buzz-sdk-samples/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_url": "https://github\\.com/Buzzvil/buzz\\-sdk\\-samples/commit/4a02a10ffb0ad71de3f2027a995f539bc682a6b4"
+}

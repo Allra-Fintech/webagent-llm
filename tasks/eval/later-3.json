@@ -1,0 +1,10 @@
+{
+  "purpose": "g18 later",
+  "instruction": "open the commit \"Migrate to unstable_useRouterState\"",
+  "start_url": "https://github.com/remix-run/react-router-website/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/remix\\-run/react\\-router\\-website/commit/e2a84123dc5040afa91c8e1de2567d515492d988"
+}

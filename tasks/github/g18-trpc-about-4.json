@@ -1,0 +1,12 @@
+{
+  "instruction": "check the examples-next-prisma-websockets-starter repo and tell me what it is",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_answer": [
+    "🏓 tRPC Next.js WebSocket Starter",
+    "https://github.com/trpc/examples-next-prisma-websockets-starter"
+  ]
+}

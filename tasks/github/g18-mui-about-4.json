@@ -1,0 +1,12 @@
+{
+  "instruction": "what does base-ui do?",
+  "start_url": "https://github.com/mui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_answer": [
+    "Unstyled UI components for building accessible web apps and design systems. From the creators of Radix, Floating UI, and Material UI.",
+    "https://github.com/mui/base-ui"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "What is buzz-max-n-adapter-ios-sdk for in this organization?",
+  "start_url": "https://github.com/Buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_answer": [
+    "Buzz Max N Adapter SDK Swift Package distribution",
+    "https://github.com/Buzzvil/buzz-max-n-adapter-ios-sdk"
+  ]
+}

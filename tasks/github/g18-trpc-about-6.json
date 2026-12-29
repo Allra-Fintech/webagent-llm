@@ -1,0 +1,12 @@
+{
+  "instruction": "What is examples-tanstack-start-sse-chat for?",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_answer": [
+    "⚡️ tRPC with Server-Sent Events",
+    "https://github.com/trpc/examples-tanstack-start-sse-chat"
+  ]
+}

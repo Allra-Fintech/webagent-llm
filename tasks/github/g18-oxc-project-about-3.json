@@ -1,0 +1,12 @@
+{
+  "instruction": "what's oxc-zed about?",
+  "start_url": "https://github.com/orgs/oxc-project/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_answer": [
+    "Oxc extension for Zed",
+    "https://github.com/oxc-project/oxc-zed"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"responses in redirect\".",
+  "start_url": "https://github.com/psf/cachecontrol/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_url": "https://github\\.com/psf/cachecontrol/pull/478"
+}

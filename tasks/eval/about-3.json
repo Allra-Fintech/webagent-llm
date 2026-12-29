@@ -1,0 +1,13 @@
+{
+  "purpose": "g18 about",
+  "instruction": "What is v1-compat-utils for in this organization?",
+  "start_url": "https://github.com/remix-run",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_answer": [
+    "Packages that enable v1 APIs in Remix v2 to enable easier upgrades.",
+    "https://github.com/remix-run/v1-compat-utils"
+  ]
+}

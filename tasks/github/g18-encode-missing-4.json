@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"missing Russian translations\"",
+  "start_url": "https://github.com/encode/django-rest-framework/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/encode/django\\-rest\\-framework/pull/10121"
+}

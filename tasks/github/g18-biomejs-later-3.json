@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about initialize cypress to playwright.",
+  "start_url": "https://github.com/biomejs/gritql-stdlib/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/biomejs/gritql\\-stdlib/commit/19332d5af127ca731ce1978e2dce564ac134df04"
+}

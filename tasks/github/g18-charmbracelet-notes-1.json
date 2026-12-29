@@ -1,0 +1,13 @@
+{
+  "instruction": "Give me the release notes of charmbracelet/glamour v0.1.0.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_answer": [
+    "v0.1.0",
+    "https://github.com/charmbracelet/glamour/releases/tag/v0.1.0",
+    "Write handsome command-line tools with"
+  ]
+}

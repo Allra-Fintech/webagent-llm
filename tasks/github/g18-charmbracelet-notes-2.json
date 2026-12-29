@@ -1,0 +1,13 @@
+{
+  "instruction": "what's in v1.2.1 of charmbracelet/glow",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_answer": [
+    "v1.2.1",
+    "https://github.com/charmbracelet/glow/releases/tag/v1.2.1",
+    "56a9edd Filter markdowns asynchronously so"
+  ]
+}

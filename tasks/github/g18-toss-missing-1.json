@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"show copy button on ai prompt code blocks\"",
+  "start_url": "https://github.com/toss/technical-writing/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_url": "https://github\\.com/toss/technical\\-writing/pull/15"
+}

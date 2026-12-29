@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"unversioned documentation snippets\"",
+  "start_url": "https://github.com/fastapi/sqlmodel/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_url": "https://github\\.com/fastapi/sqlmodel/commit/c392a113ef555f626301f56e01a3a0312ef20ee8"
+}

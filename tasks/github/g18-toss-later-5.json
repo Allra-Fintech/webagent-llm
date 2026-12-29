@@ -1,0 +1,9 @@
+{
+  "instruction": "open the commit \"language codes in URL\"",
+  "start_url": "https://github.com/toss/frontend-fundamentals/commits/main/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_url": "https://github\\.com/toss/frontend\\-fundamentals/commit/793fde0807fa8c262bd2aef69d0c41a346ff7016"
+}

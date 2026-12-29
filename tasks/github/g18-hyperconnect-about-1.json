@@ -1,0 +1,12 @@
+{
+  "instruction": "What is g2r for?",
+  "start_url": "https://github.com/orgs/hyperconnect/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_answer": [
+    "Codebase for the EMNLP 2021 Paper \"Distilling the Knowledge of Large-scale Generative Models into Retrieval Models for Efficient Open-domain Conversation\".",
+    "https://github.com/hyperconnect/g2r"
+  ]
+}

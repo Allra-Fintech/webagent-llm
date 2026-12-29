@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the commit about Buzzvil SDK Android 5.11, 5.13 release notes.",
+  "start_url": "https://github.com/Buzzvil/buzz-sdk-samples/commits/master/",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_url": "https://github\\.com/Buzzvil/buzz\\-sdk\\-samples/commit/6ee06951aaff38029e9597eff755b4ee46893086"
+}
