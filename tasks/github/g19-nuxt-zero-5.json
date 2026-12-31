@@ -1,0 +1,19 @@
+{
+  "instruction": "Compare nuxt/nuxt-redirects, nuxt/cli and nuxt/examples: open issue count and open pull request count.",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_compare": {
+    "repos": [
+      "nuxt/nuxt-redirects",
+      "nuxt/cli",
+      "nuxt/examples"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

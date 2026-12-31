@@ -1,0 +1,13 @@
+{
+  "instruction": "Which repositories of actions have \"runner\" somewhere in their name? List them. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/actions/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "filter": [
+    "contains",
+    "runner"
+  ],
+  "matches": 7
+}

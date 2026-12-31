@@ -1,0 +1,17 @@
+{
+  "instruction": "Show open pull request count for biomejs/resources and biomejs/setup-biome side by side.",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_compare": {
+    "repos": [
+      "biomejs/resources",
+      "biomejs/setup-biome"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

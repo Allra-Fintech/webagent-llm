@@ -1,0 +1,36 @@
+{
+  "purpose": "g19 prefix: many matches",
+  "instruction": "List only the public repositories of python-poetry whose name starts with \"poetry-\". Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/python-poetry",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected": [
+    {
+      "name": "poetry-core",
+      "url": "https://github.com/python-poetry/poetry-core",
+      "description": "Poetry PEP 517 Build Backend & Core Utilities"
+    },
+    {
+      "name": "poetry-plugin-export",
+      "url": "https://github.com/python-poetry/poetry-plugin-export",
+      "description": "Poetry plugin to export the dependencies to various formats"
+    },
+    {
+      "name": "poetry-plugin-bundle",
+      "url": "https://github.com/python-poetry/poetry-plugin-bundle",
+      "description": "Poetry plugin to bundle projects into various formats"
+    },
+    {
+      "name": "poetry-backports",
+      "url": "https://github.com/python-poetry/poetry-backports",
+      "description": null
+    },
+    {
+      "name": "poetry-plugin-shell",
+      "url": "https://github.com/python-poetry/poetry-plugin-shell",
+      "description": null
+    }
+  ]
+}

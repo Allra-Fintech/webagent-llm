@@ -1,0 +1,17 @@
+{
+  "instruction": "How do biomejs/website and biomejs/cookie-review compare on open pull request count?",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_compare": {
+    "repos": [
+      "biomejs/website",
+      "biomejs/cookie-review"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

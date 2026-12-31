@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"OpenAPI YAML schema\".",
+  "start_url": "https://github.com/encode/django-rest-framework/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/encode/django\\-rest\\-framework/pull/10112"
+}

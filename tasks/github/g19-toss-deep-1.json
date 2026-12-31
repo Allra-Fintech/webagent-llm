@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"key in compat\".",
+  "start_url": "https://github.com/toss/es-toolkit/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_url": "https://github\\.com/toss/es\\-toolkit/pull/2208"
+}

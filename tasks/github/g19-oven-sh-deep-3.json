@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"build and CI scripts\"",
+  "start_url": "https://github.com/oven-sh/bun/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_url": "https://github\\.com/oven\\-sh/bun/pull/51705"
+}

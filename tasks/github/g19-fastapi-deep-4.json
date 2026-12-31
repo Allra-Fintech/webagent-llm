@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the default in docs PR",
+  "start_url": "https://github.com/fastapi/asyncer/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_url": "https://github\\.com/fastapi/asyncer/pull/643"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"invalid Host header errors\"",
+  "start_url": "https://github.com/trpc/trpc/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_url": "https://github\\.com/trpc/trpc/pull/8410"
+}

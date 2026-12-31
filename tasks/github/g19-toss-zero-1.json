@@ -1,0 +1,17 @@
+{
+  "instruction": "Compare toss/securities-a11y-skill and toss/es-toolkit: open pull request count.",
+  "start_url": "https://github.com/toss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_compare": {
+    "repos": [
+      "toss/securities-a11y-skill",
+      "toss/es-toolkit"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

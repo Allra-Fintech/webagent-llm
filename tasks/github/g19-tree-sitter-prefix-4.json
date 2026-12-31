@@ -1,0 +1,13 @@
+{
+  "instruction": "List tree-sitter repositories whose names include \"sitter\". Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/tree-sitter",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "filter": [
+    "contains",
+    "sitter"
+  ],
+  "matches": 47
+}

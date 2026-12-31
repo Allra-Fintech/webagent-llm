@@ -1,0 +1,13 @@
+{
+  "instruction": "List only the public repositories of reduxjs whose name starts with \"redux-de\". Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/reduxjs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "filter": [
+    "prefix",
+    "redux-de"
+  ],
+  "matches": 4
+}

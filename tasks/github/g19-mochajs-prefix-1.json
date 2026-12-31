@@ -1,0 +1,13 @@
+{
+  "instruction": "List mochajs repositories whose names start with \"mocha-\", and nothing else. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/mochajs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "filter": [
+    "prefix",
+    "mocha-"
+  ],
+  "matches": 5
+}

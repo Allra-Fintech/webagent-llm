@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the serde_json as the baseline PR",
+  "start_url": "https://github.com/pydantic/jiter/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_url": "https://github\\.com/pydantic/jiter/pull/341"
+}

@@ -1,0 +1,18 @@
+{
+  "instruction": "Show open pull request count for hyperconnect/TC-ResNet, hyperconnect/hyperconnect.github.io and hyperconnect/zero-width-space.github.io side by side.",
+  "start_url": "https://github.com/hyperconnect",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_compare": {
+    "repos": [
+      "hyperconnect/TC-ResNet",
+      "hyperconnect/hyperconnect.github.io",
+      "hyperconnect/zero-width-space.github.io"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

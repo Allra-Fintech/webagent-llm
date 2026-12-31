@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"Vite dev handler\"",
+  "start_url": "https://github.com/nuxt/devtools/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/nuxt/devtools/pull/1130"
+}

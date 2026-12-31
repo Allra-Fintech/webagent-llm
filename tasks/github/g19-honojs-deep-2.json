@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the already read it PR",
+  "start_url": "https://github.com/honojs/middleware/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/honojs/middleware/pull/2418"
+}

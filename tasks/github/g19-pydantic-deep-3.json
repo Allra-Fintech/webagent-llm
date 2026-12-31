@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"copy on each request\"",
+  "start_url": "https://github.com/pydantic/httpx2/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_url": "https://github\\.com/pydantic/httpx2/pull/1375"
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "List babel repositories whose names start with \"babel-\", and nothing else. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/babel/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "filter": [
+    "prefix",
+    "babel-"
+  ],
+  "matches": 20
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Which testing-library repositories have a name that starts with \"react-\"? List them. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/testing-library/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "filter": [
+    "prefix",
+    "react-"
+  ],
+  "matches": 4
+}

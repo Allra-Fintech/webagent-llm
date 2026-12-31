@@ -1,0 +1,13 @@
+{
+  "instruction": "List pytest-dev repositories whose names start with \"pytest-\", and nothing else. For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/orgs/pytest-dev/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "filter": [
+    "prefix",
+    "pytest-"
+  ],
+  "matches": 60
+}

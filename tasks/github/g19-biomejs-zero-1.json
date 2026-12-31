@@ -1,0 +1,18 @@
+{
+  "instruction": "How do biomejs/biome and biomejs/resources compare on open issue count and open pull request count?",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_compare": {
+    "repos": [
+      "biomejs/biome",
+      "biomejs/resources"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

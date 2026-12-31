@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the return type for empty strings PR",
+  "start_url": "https://github.com/toss/es-hangul/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_url": "https://github\\.com/toss/es\\-hangul/pull/403"
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "List only the public repositories of tree-sitter whose name starts with \"tree\". Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/tree-sitter",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "filter": [
+    "prefix",
+    "tree"
+  ],
+  "matches": 35
+}

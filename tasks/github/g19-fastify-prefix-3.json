@@ -1,0 +1,13 @@
+{
+  "instruction": "Which fastify repositories have a name that starts with \"fastify-r\"? List them. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/fastify",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "filter": [
+    "prefix",
+    "fastify-r"
+  ],
+  "matches": 8
+}

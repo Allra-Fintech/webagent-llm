@@ -1,0 +1,8 @@
+{
+  "instruction": "Get the complete list of tree-sitter's public repositories, going through every page. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/tree-sitter/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt"
+}

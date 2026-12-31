@@ -1,0 +1,18 @@
+{
+  "instruction": "How do biomejs/create-biome-reproduction and biomejs/website compare on open issue count and open pull request count?",
+  "start_url": "https://github.com/biomejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_compare": {
+    "repos": [
+      "biomejs/create-biome-reproduction",
+      "biomejs/website"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

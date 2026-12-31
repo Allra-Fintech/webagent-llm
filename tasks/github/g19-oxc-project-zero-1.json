@@ -1,0 +1,18 @@
+{
+  "instruction": "How do oxc-project/sponsors and oxc-project/oxc-walker compare on open issue count and open pull request count?",
+  "start_url": "https://github.com/oxc-project",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_compare": {
+    "repos": [
+      "oxc-project/sponsors",
+      "oxc-project/oxc-walker"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "instruction": "Compare drizzle-team/drizzle-graphql, drizzle-team/drizzle-orm-docs and drizzle-team/onedollarstats-script: open pull request count.",
+  "start_url": "https://github.com/drizzle-team",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_compare": {
+    "repos": [
+      "drizzle-team/drizzle-graphql",
+      "drizzle-team/drizzle-orm-docs",
+      "drizzle-team/onedollarstats-script"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

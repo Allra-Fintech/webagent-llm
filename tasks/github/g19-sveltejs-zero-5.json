@@ -1,0 +1,18 @@
+{
+  "instruction": "For sveltejs/ai, sveltejs/kit-sandbox and sveltejs/acorn-typescript, give open pull request count.",
+  "start_url": "https://github.com/sveltejs/ai",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_compare": {
+    "repos": [
+      "sveltejs/ai",
+      "sveltejs/kit-sandbox",
+      "sveltejs/acorn-typescript"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "instruction": "For nuxt/content and nuxt/nuxt-redirects, give open issue count.",
+  "start_url": "https://github.com/nuxt/content",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_compare": {
+    "repos": [
+      "nuxt/content",
+      "nuxt/nuxt-redirects"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

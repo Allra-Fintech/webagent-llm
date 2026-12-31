@@ -1,0 +1,8 @@
+{
+  "instruction": "Find all of koajs's public GitHub repositories. For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/orgs/koajs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team"
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the Expanding startup config issue",
+  "start_url": "https://github.com/tldraw/obsidian-plugin/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/tldraw/obsidian\\-plugin/issues/126"
+}

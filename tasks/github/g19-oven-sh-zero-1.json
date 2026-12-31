@@ -1,0 +1,18 @@
+{
+  "instruction": "How do oven-sh/bun, oven-sh/setup-bun and oven-sh/isolated-install-benchmark compare on open pull request count?",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_compare": {
+    "repos": [
+      "oven-sh/bun",
+      "oven-sh/setup-bun",
+      "oven-sh/isolated-install-benchmark"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

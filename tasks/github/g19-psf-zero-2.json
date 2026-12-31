@@ -1,0 +1,18 @@
+{
+  "instruction": "How do psf/infra, psf/pyperf and psf/requests compare on open pull request count?",
+  "start_url": "https://github.com/psf/infra",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_compare": {
+    "repos": [
+      "psf/infra",
+      "psf/pyperf",
+      "psf/requests"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

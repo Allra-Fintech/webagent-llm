@@ -1,0 +1,13 @@
+{
+  "instruction": "List webpack-contrib repositories whose names start with \"circleci-\", and nothing else. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/webpack-contrib",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "filter": [
+    "prefix",
+    "circleci-"
+  ],
+  "matches": 10
+}

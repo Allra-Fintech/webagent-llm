@@ -1,0 +1,13 @@
+{
+  "instruction": "Collect all mochajs repositories that mention \"mocha\" anywhere in the name. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/mochajs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "filter": [
+    "contains",
+    "mocha"
+  ],
+  "matches": 9
+}

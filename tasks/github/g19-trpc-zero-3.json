@@ -1,0 +1,18 @@
+{
+  "instruction": "How do trpc/examples-npm-monorepo and trpc/trpc compare on open issue count and open pull request count?",
+  "start_url": "https://github.com/trpc/examples-npm-monorepo",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_compare": {
+    "repos": [
+      "trpc/examples-npm-monorepo",
+      "trpc/trpc"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

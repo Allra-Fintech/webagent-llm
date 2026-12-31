@@ -1,0 +1,18 @@
+{
+  "instruction": "For honojs/node-server, honojs/middleware and honojs/honoconf, give open issue count.",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_compare": {
+    "repos": [
+      "honojs/node-server",
+      "honojs/middleware",
+      "honojs/honoconf"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

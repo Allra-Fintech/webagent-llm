@@ -1,0 +1,9 @@
+{
+  "instruction": "open the issue \"type of optional argument\"",
+  "start_url": "https://github.com/fastapi/typer/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_url": "https://github\\.com/fastapi/typer/issues/438"
+}

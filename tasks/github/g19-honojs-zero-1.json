@@ -1,0 +1,18 @@
+{
+  "instruction": "Compare honojs/agent-dx and honojs/middleware: open issue count and open pull request count.",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_compare": {
+    "repos": [
+      "honojs/agent-dx",
+      "honojs/middleware"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

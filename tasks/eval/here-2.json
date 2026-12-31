@@ -1,0 +1,10 @@
+{
+  "purpose": "g19 here",
+  "instruction": "Take me to the issue \"built-in with typing_extensions backport\".",
+  "start_url": "https://github.com/pallets/click/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/pallets/click/issues/3406"
+}

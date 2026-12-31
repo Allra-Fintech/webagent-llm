@@ -1,0 +1,9 @@
+{
+  "instruction": "open the issue \"seem to work\"",
+  "start_url": "https://github.com/oven-sh/setup-bun/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_url": "https://github\\.com/oven\\-sh/setup\\-bun/issues/23"
+}

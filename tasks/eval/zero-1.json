@@ -1,0 +1,19 @@
+{
+  "purpose": "g19 zero",
+  "instruction": "Compare python-poetry/website, python-poetry/roadmap and python-poetry/tomlkit: open pull request count.",
+  "start_url": "https://github.com/python-poetry",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_compare": {
+    "repos": [
+      "python-poetry/website",
+      "python-poetry/roadmap",
+      "python-poetry/tomlkit"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

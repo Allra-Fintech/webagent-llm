@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the error raised ahead of authentication PR",
+  "start_url": "https://github.com/encode/django-rest-framework/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/encode/django\\-rest\\-framework/pull/10135"
+}

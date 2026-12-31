@@ -1,0 +1,13 @@
+{
+  "instruction": "Collect every tree-sitter repository whose name begins with \"tree-si\". Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/tree-sitter",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "filter": [
+    "prefix",
+    "tree-si"
+  ],
+  "matches": 35
+}

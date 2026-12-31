@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the issue about buttons have no labels.",
+  "start_url": "https://github.com/nuxt/ui/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/nuxt/ui/issues/7471"
+}

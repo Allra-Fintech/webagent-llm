@@ -1,0 +1,13 @@
+{
+  "instruction": "List actions repositories whose names start with \"setup\", and nothing else. For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "filter": [
+    "prefix",
+    "setup"
+  ],
+  "matches": 11
+}

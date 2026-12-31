@@ -1,0 +1,9 @@
+{
+  "instruction": "open the issue \"versions of each package\"",
+  "start_url": "https://github.com/psf/pypistats.org/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_url": "https://github\\.com/psf/pypistats\\.org/issues/70"
+}

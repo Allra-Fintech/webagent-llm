@@ -1,0 +1,10 @@
+{
+  "purpose": "g19 deep",
+  "instruction": "open the issue \"context in quart\"",
+  "start_url": "https://github.com/pallets/quart/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/pallets/quart/issues/296"
+}

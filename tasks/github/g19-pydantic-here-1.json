@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about requests at the Spot rate.",
+  "start_url": "https://github.com/pydantic/genai-prices/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_url": "https://github\\.com/pydantic/genai\\-prices/pull/1071"
+}

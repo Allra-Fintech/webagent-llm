@@ -1,0 +1,17 @@
+{
+  "instruction": "How do psf/gh-migration and psf/organizer-toolkit compare on open pull request count?",
+  "start_url": "https://github.com/psf/gh-migration",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_compare": {
+    "repos": [
+      "psf/gh-migration",
+      "psf/organizer-toolkit"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

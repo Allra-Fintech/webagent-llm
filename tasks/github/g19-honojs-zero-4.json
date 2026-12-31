@@ -1,0 +1,18 @@
+{
+  "instruction": "Compare honojs/create-hono, honojs/honoconf and honojs/middleware: open issue count.",
+  "start_url": "https://github.com/honojs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_compare": {
+    "repos": [
+      "honojs/create-hono",
+      "honojs/honoconf",
+      "honojs/middleware"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

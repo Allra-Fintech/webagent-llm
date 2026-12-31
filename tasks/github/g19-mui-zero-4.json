@@ -1,0 +1,18 @@
+{
+  "instruction": "Compare mui/mui-x, mui/base-ui and mui/tech-challenge-design-engineer: open pull request count.",
+  "start_url": "https://github.com/mui/mui-x",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_compare": {
+    "repos": [
+      "mui/mui-x",
+      "mui/base-ui",
+      "mui/tech-challenge-design-engineer"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "purpose": "g19 prefix: many matches",
+  "instruction": "List only the public repositories of vitejs whose name starts with \"vite-\". Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/vitejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected": [
+    {
+      "name": "vite-plugin-react-refresh",
+      "url": "https://github.com/vitejs/vite-plugin-react-refresh",
+      "description": "React Fast Refresh plugin for Vite"
+    },
+    {
+      "name": "vite-plugin-react-pages",
+      "url": "https://github.com/vitejs/vite-plugin-react-pages",
+      "description": "A vite framework for building react app. Especially suitable for document site and demos/playgrounds of react components."
+    },
+    {
+      "name": "vite-ecosystem-ci",
+      "url": "https://github.com/vitejs/vite-ecosystem-ci",
+      "description": "Vite Ecosystem CI"
+    },
+    {
+      "name": "vite-plugin-react-swc",
+      "url": "https://github.com/vitejs/vite-plugin-react-swc",
+      "description": "Speed up your Vite dev server with SWC"
+    },
+    {
+      "name": "vite-plugin-vue2",
+      "url": "https://github.com/vitejs/vite-plugin-vue2",
+      "description": "Vite plugin for Vue 2.7"
+    },
+    {
+      "name": "vite-plugin-basic-ssl",
+      "url": "https://github.com/vitejs/vite-plugin-basic-ssl",
+      "description": "Basic https setup using an automatically generated self-signed certificate"
+    },
+    {
+      "name": "vite-plugin-vue2-jsx",
+      "url": "https://github.com/vitejs/vite-plugin-vue2-jsx",
+      "description": "Vite plugin for Vue 2.7 JSX support"
+    },
+    {
+      "name": "vite-plugin-react",
+      "url": "https://github.com/vitejs/vite-plugin-react",
+      "description": "The all-in-one Vite plugin for React projects."
+    },
+    {
+      "name": "vite-plugin-vue",
+      "url": "https://github.com/vitejs/vite-plugin-vue",
+      "description": "Vite Vue Plugins"
+    },
+    {
+      "name": "vite-benchmark",
+      "url": "https://github.com/vitejs/vite-benchmark",
+      "description": "Benchmark tool for vitejs/vite"
+    },
+    {
+      "name": "vite-ts-monorepo-rfc",
+      "url": "https://github.com/vitejs/vite-ts-monorepo-rfc",
+      "description": "An RFC for better support for TS monorepos in Vite"
+    },
+    {
+      "name": "vite-plugin-registry",
+      "url": "https://github.com/vitejs/vite-plugin-registry",
+      "description": "Discover plugins for your build tools"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"description of Microsoft Entra ID\"",
+  "start_url": "https://github.com/honojs/middleware/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/honojs/middleware/pull/2454"
+}

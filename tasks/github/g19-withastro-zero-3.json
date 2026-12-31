@@ -1,0 +1,17 @@
+{
+  "instruction": "For withastro/skew-protection-test and withastro/factory, give open pull request count.",
+  "start_url": "https://github.com/withastro/skew-protection-test",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_compare": {
+    "repos": [
+      "withastro/skew-protection-test",
+      "withastro/factory"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

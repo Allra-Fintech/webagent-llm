@@ -1,0 +1,10 @@
+{
+  "purpose": "g19 here",
+  "instruction": "go to the non-string cells when rendering PR",
+  "start_url": "https://github.com/python-poetry/cleo/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/python\\-poetry/cleo/pull/548"
+}

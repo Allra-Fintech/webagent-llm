@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"change of file\".",
+  "start_url": "https://github.com/kakao/buffalo/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_url": "https://github\\.com/kakao/buffalo/pull/21"
+}

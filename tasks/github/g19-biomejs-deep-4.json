@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the settings for the default project PR",
+  "start_url": "https://github.com/biomejs/biome-intellij/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/biomejs/biome\\-intellij/pull/240"
+}

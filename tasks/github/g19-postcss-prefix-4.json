@@ -1,0 +1,13 @@
+{
+  "instruction": "List the public repositories of postcss whose name contains \"plugin\". Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/postcss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "filter": [
+    "contains",
+    "plugin"
+  ],
+  "matches": 4
+}

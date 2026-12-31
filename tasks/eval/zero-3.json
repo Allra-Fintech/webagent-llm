@@ -1,0 +1,18 @@
+{
+  "purpose": "g19 zero",
+  "instruction": "Compare excalidraw/rfcs and excalidraw/mermaid-to-excalidraw: open issue count.",
+  "start_url": "https://github.com/excalidraw",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_compare": {
+    "repos": [
+      "excalidraw/rfcs",
+      "excalidraw/mermaid-to-excalidraw"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

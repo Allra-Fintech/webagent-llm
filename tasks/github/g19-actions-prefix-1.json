@@ -1,0 +1,13 @@
+{
+  "instruction": "Collect every actions repository whose name begins with \"setup-\". Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/actions/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "filter": [
+    "prefix",
+    "setup-"
+  ],
+  "matches": 11
+}

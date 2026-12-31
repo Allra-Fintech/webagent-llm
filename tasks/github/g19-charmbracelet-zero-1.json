@@ -1,0 +1,19 @@
+{
+  "instruction": "For charmbracelet/runway, charmbracelet/freeze and charmbracelet/catwalk, give open issue count and open pull request count.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_compare": {
+    "repos": [
+      "charmbracelet/runway",
+      "charmbracelet/freeze",
+      "charmbracelet/catwalk"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

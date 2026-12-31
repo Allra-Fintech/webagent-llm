@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"package.json and pnpm-lock.yaml\".",
+  "start_url": "https://github.com/toss/suspensive/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_url": "https://github\\.com/toss/suspensive/pull/1912"
+}

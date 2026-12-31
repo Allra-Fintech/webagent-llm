@@ -1,0 +1,18 @@
+{
+  "instruction": "How do kakao/n2 and kakao/kakao-recoteam-recsys-2022-challenge compare on open issue count and open pull request count?",
+  "start_url": "https://github.com/kakao/n2",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_compare": {
+    "repos": [
+      "kakao/n2",
+      "kakao/kakao-recoteam-recsys-2022-challenge"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

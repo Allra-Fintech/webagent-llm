@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about one of them changes.",
+  "start_url": "https://github.com/sveltejs/svelte/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/svelte/pull/20111"
+}

@@ -1,0 +1,18 @@
+{
+  "instruction": "How do nuxt/governance, nuxt/cli and nuxt/nuxt compare on open pull request count?",
+  "start_url": "https://github.com/nuxt/governance",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_compare": {
+    "repos": [
+      "nuxt/governance",
+      "nuxt/cli",
+      "nuxt/nuxt"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

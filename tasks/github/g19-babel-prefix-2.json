@@ -1,0 +1,13 @@
+{
+  "instruction": "Find the babel repositories with names starting with \"babel-p\". Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/babel/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "filter": [
+    "prefix",
+    "babel-p"
+  ],
+  "matches": 4
+}

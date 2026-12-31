@@ -1,0 +1,9 @@
+{
+  "instruction": "open the issue \"local jsPlugins via file paths\"",
+  "start_url": "https://github.com/oxc-project/oxlint-migrate/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/oxc\\-project/oxlint\\-migrate/issues/315"
+}

@@ -1,0 +1,18 @@
+{
+  "instruction": "Compare woowabros/nestjs-library-crud and woowabros/Dohyeon: open issue count and open pull request count.",
+  "start_url": "https://github.com/woowabros/nestjs-library-crud",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_compare": {
+    "repos": [
+      "woowabros/nestjs-library-crud",
+      "woowabros/Dohyeon"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

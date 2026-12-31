@@ -1,0 +1,18 @@
+{
+  "instruction": "Compare trpc/examples-minimal, trpc/trpc and trpc/examples-npm-monorepo: open pull request count.",
+  "start_url": "https://github.com/trpc/examples-minimal",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_compare": {
+    "repos": [
+      "trpc/examples-minimal",
+      "trpc/trpc",
+      "trpc/examples-npm-monorepo"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

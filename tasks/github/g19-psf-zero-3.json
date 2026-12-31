@@ -1,0 +1,17 @@
+{
+  "instruction": "Show open pull request count for psf/python-in-edu and psf/bpo-tracker-jython side by side.",
+  "start_url": "https://github.com/psf/python-in-edu",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_compare": {
+    "repos": [
+      "psf/python-in-edu",
+      "psf/bpo-tracker-jython"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

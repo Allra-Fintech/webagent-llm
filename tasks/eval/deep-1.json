@@ -1,0 +1,10 @@
+{
+  "purpose": "g19 deep",
+  "instruction": "open the PR \"adding the extra\"",
+  "start_url": "https://github.com/python-poetry/poetry-core/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/python\\-poetry/poetry\\-core/pull/992"
+}

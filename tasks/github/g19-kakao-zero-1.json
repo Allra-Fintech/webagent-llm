@@ -1,0 +1,19 @@
+{
+  "instruction": "Show open issue count and open pull request count for kakao/n2, kakao/web2app and kakao/diatool-dpo side by side.",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_compare": {
+    "repos": [
+      "kakao/n2",
+      "kakao/web2app",
+      "kakao/diatool-dpo"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

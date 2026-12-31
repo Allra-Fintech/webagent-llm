@@ -1,0 +1,18 @@
+{
+  "instruction": "Compare oven-sh/bun-dependencies, oven-sh/docker and oven-sh/homebrew-bun: open issue count.",
+  "start_url": "https://github.com/oven-sh/bun-dependencies",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_compare": {
+    "repos": [
+      "oven-sh/bun-dependencies",
+      "oven-sh/docker",
+      "oven-sh/homebrew-bun"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

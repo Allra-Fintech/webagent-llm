@@ -1,0 +1,19 @@
+{
+  "instruction": "How do withastro/action-studio, withastro/docs and withastro/roadmap compare on open issue count and open pull request count?",
+  "start_url": "https://github.com/withastro/action-studio",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_compare": {
+    "repos": [
+      "withastro/action-studio",
+      "withastro/docs",
+      "withastro/roadmap"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

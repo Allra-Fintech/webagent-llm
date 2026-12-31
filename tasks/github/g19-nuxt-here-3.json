@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about quoted fields in single-file sources.",
+  "start_url": "https://github.com/nuxt/content/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/nuxt/content/pull/4005"
+}

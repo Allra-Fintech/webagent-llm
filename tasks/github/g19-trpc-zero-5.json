@@ -1,0 +1,17 @@
+{
+  "instruction": "How do trpc/examples-minimal and trpc/trpc compare on open issue count?",
+  "start_url": "https://github.com/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_compare": {
+    "repos": [
+      "trpc/examples-minimal",
+      "trpc/trpc"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

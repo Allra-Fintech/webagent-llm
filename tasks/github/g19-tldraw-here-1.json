@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the issue \"receiving key events\".",
+  "start_url": "https://github.com/tldraw/obsidian-plugin/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_url": "https://github\\.com/tldraw/obsidian\\-plugin/issues/142"
+}

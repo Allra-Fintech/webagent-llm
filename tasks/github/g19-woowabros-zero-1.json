@@ -1,0 +1,17 @@
+{
+  "instruction": "How do woowabros/nestjs-library-crud and woowabros/Jua compare on open issue count?",
+  "start_url": "https://github.com/woowabros/nestjs-library-crud",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_compare": {
+    "repos": [
+      "woowabros/nestjs-library-crud",
+      "woowabros/Jua"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the count the column borders issue",
+  "start_url": "https://github.com/charmbracelet/lipgloss/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/charmbracelet/lipgloss/issues/574"
+}

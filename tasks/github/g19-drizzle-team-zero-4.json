@@ -1,0 +1,17 @@
+{
+  "instruction": "For drizzle-team/drizzle-examples and drizzle-team/drizzle-prisma-generator, give open pull request count.",
+  "start_url": "https://github.com/drizzle-team",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_compare": {
+    "repos": [
+      "drizzle-team/drizzle-examples",
+      "drizzle-team/drizzle-prisma-generator"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

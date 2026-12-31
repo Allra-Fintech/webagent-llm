@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the issue \"closure only reads\".",
+  "start_url": "https://github.com/oxc-project/oxc/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/oxc\\-project/oxc/issues/32251"
+}

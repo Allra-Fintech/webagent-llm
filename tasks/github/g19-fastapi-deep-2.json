@@ -1,0 +1,9 @@
+{
+  "instruction": "open the issue \"also on the generated DB\"",
+  "start_url": "https://github.com/fastapi/sqlmodel/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_url": "https://github\\.com/fastapi/sqlmodel/issues/492"
+}

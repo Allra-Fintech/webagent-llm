@@ -1,0 +1,18 @@
+{
+  "instruction": "For pydantic/hackathons, pydantic/claude-code-logfire-plugin and pydantic/hooky, give open pull request count.",
+  "start_url": "https://github.com/pydantic",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_compare": {
+    "repos": [
+      "pydantic/hackathons",
+      "pydantic/claude-code-logfire-plugin",
+      "pydantic/hooky"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

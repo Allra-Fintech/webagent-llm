@@ -1,0 +1,8 @@
+{
+  "instruction": "Collect all public repositories owned by postcss. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/postcss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi"
+}

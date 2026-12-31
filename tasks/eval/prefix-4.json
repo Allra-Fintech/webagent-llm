@@ -1,0 +1,31 @@
+{
+  "purpose": "g19 prefix: many matches",
+  "instruction": "List only the public repositories of pallets whose name starts with \"flask-\". Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/pallets",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected": [
+    {
+      "name": "flask-sphinx-themes",
+      "url": "https://github.com/pallets/flask-sphinx-themes",
+      "description": "Sphinx themes for Pallets projects"
+    },
+    {
+      "name": "flask-website",
+      "url": "https://github.com/pallets/flask-website",
+      "description": "The Flask website, built with Flask!"
+    },
+    {
+      "name": "flask-docs",
+      "url": "https://github.com/pallets/flask-docs",
+      "description": "A tool to build the Flask documentation in different versions."
+    },
+    {
+      "name": "flask-ext-migrate",
+      "url": "https://github.com/pallets/flask-ext-migrate",
+      "description": "A script for migrating extension import syntax."
+    }
+  ]
+}

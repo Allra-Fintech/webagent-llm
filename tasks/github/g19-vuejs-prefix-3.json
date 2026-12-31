@@ -1,0 +1,13 @@
+{
+  "instruction": "Collect every vuejs repository whose name begins with \"vue-cl\". Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/vuejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "filter": [
+    "prefix",
+    "vue-cl"
+  ],
+  "matches": 4
+}

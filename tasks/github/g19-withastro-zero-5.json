@@ -1,0 +1,19 @@
+{
+  "instruction": "Show open issue count and open pull request count for withastro/factory, withastro/roadmap and withastro/recall side by side.",
+  "start_url": "https://github.com/withastro/factory",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_compare": {
+    "repos": [
+      "withastro/factory",
+      "withastro/roadmap",
+      "withastro/recall"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

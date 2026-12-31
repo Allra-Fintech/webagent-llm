@@ -1,0 +1,19 @@
+{
+  "instruction": "Compare oven-sh/bun, oven-sh/awesome-bun and oven-sh/bun-pypi: open issue count and open pull request count.",
+  "start_url": "https://github.com/oven-sh",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_compare": {
+    "repos": [
+      "oven-sh/bun",
+      "oven-sh/awesome-bun",
+      "oven-sh/bun-pypi"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

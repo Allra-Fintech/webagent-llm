@@ -1,0 +1,18 @@
+{
+  "instruction": "How do Buzzvil/RxSwift, Buzzvil/Specs and Buzzvil/buzzvil-python-styleguide compare on open pull request count?",
+  "start_url": "https://github.com/buzzvil",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_compare": {
+    "repos": [
+      "Buzzvil/RxSwift",
+      "Buzzvil/Specs",
+      "Buzzvil/buzzvil-python-styleguide"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

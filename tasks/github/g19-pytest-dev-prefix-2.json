@@ -1,0 +1,13 @@
+{
+  "instruction": "Which pytest-dev repositories have a name that starts with \"pytest-t\"? List them. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/pytest-dev",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "filter": [
+    "prefix",
+    "pytest-t"
+  ],
+  "matches": 5
+}

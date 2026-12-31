@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"avoid mutating input slice\"",
+  "start_url": "https://github.com/charmbracelet/lipgloss/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/charmbracelet/lipgloss/pull/818"
+}

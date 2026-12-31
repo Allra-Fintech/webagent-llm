@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the issue \"value is set\".",
+  "start_url": "https://github.com/charmbracelet/lipgloss/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/charmbracelet/lipgloss/issues/366"
+}

@@ -1,0 +1,19 @@
+{
+  "instruction": "How do kakao/varlog, kakao/network-node-manager and kakao/web2app compare on open issue count and open pull request count?",
+  "start_url": "https://github.com/kakao/varlog",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_compare": {
+    "repos": [
+      "kakao/varlog",
+      "kakao/network-node-manager",
+      "kakao/web2app"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

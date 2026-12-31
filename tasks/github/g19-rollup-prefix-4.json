@@ -1,0 +1,13 @@
+{
+  "instruction": "Which repositories of rollup have \"rollup\" somewhere in their name? List them. For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/rollup",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "filter": [
+    "contains",
+    "rollup"
+  ],
+  "matches": 38
+}

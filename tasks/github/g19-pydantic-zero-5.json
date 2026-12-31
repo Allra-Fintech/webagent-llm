@@ -1,0 +1,19 @@
+{
+  "instruction": "Compare pydantic/logfire-vscode, pydantic/pytest-examples and pydantic/pydantic-settings: open issue count and open pull request count.",
+  "start_url": "https://github.com/pydantic/logfire-vscode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_compare": {
+    "repos": [
+      "pydantic/logfire-vscode",
+      "pydantic/pytest-examples",
+      "pydantic/pydantic-settings"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

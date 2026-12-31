@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the issue \"error response in drf\".",
+  "start_url": "https://github.com/encode/django-rest-framework/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "encode",
+  "expected_url": "https://github\\.com/encode/django\\-rest\\-framework/issues/9350"
+}

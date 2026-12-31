@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"new lines for readability\".",
+  "start_url": "https://github.com/toss/frontend-fundamentals/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_url": "https://github\\.com/toss/frontend\\-fundamentals/pull/840"
+}

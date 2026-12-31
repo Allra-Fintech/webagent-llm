@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the fixes in the adapter reference PR",
+  "start_url": "https://github.com/withastro/docs/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/withastro/docs/pull/15354"
+}

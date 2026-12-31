@@ -1,0 +1,13 @@
+{
+  "instruction": "List prettier repositories whose names start with \"prettier-\", and nothing else. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/prettier/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "filter": [
+    "prefix",
+    "prettier-"
+  ],
+  "matches": 14
+}

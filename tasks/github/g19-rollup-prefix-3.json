@@ -1,0 +1,13 @@
+{
+  "instruction": "List rollup repositories whose names start with \"rollup-p\", and nothing else. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/rollup/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "filter": [
+    "prefix",
+    "rollup-p"
+  ],
+  "matches": 23
+}

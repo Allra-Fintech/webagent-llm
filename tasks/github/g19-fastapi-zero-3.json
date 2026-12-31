@@ -1,0 +1,17 @@
+{
+  "instruction": "How do fastapi/annotated-doc and fastapi/typer compare on open pull request count?",
+  "start_url": "https://github.com/fastapi/annotated-doc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_compare": {
+    "repos": [
+      "fastapi/annotated-doc",
+      "fastapi/typer"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

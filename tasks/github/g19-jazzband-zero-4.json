@@ -1,0 +1,17 @@
+{
+  "instruction": "Show open issue count for jazzband/actions and jazzband/django-queued-storage side by side.",
+  "start_url": "https://github.com/jazzband/actions",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_compare": {
+    "repos": [
+      "jazzband/actions",
+      "jazzband/django-queued-storage"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

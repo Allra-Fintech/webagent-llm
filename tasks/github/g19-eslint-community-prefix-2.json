@@ -1,0 +1,13 @@
+{
+  "instruction": "Collect every eslint-community repository whose name begins with \"eslint\". Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/eslint-community",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "filter": [
+    "prefix",
+    "eslint"
+  ],
+  "matches": 15
+}

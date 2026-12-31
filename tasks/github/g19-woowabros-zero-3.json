@@ -1,0 +1,18 @@
+{
+  "instruction": "For woowabros/Euljiro10YearsLater and woowabros/nestjs-library-crud, give open issue count and open pull request count.",
+  "start_url": "https://github.com/woowabros/Euljiro10YearsLater",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_compare": {
+    "repos": [
+      "woowabros/Euljiro10YearsLater",
+      "woowabros/nestjs-library-crud"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"docs infra package group\".",
+  "start_url": "https://github.com/mui/mui-public/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_url": "https://github\\.com/mui/mui\\-public/pull/2160"
+}

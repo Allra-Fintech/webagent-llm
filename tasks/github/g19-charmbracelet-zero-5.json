@@ -1,0 +1,19 @@
+{
+  "instruction": "Compare charmbracelet/crush, charmbracelet/runway and charmbracelet/fang: open issue count and open pull request count.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_compare": {
+    "repos": [
+      "charmbracelet/crush",
+      "charmbracelet/runway",
+      "charmbracelet/fang"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

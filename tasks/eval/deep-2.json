@@ -1,0 +1,10 @@
+{
+  "purpose": "g19 deep",
+  "instruction": "go to the text on the canvas issue",
+  "start_url": "https://github.com/excalidraw/excalidraw/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/excalidraw/excalidraw/issues/12990"
+}

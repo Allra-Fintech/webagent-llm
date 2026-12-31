@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"Biome is disabled\".",
+  "start_url": "https://github.com/biomejs/biome-intellij/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/biomejs/biome\\-intellij/pull/266"
+}

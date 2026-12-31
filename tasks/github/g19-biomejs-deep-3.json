@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"diagnostics and fixes\".",
+  "start_url": "https://github.com/biomejs/biome/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/biomejs/biome/pull/13884"
+}

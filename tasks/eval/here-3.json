@@ -1,0 +1,10 @@
+{
+  "purpose": "g19 here",
+  "instruction": "Open the issue about special queries to import attributes.",
+  "start_url": "https://github.com/vitejs/vite/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/vitejs/vite/issues/24475"
+}

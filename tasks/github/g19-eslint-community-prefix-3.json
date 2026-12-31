@@ -1,0 +1,13 @@
+{
+  "instruction": "List eslint-community repositories whose names start with \"eslint-p\", and nothing else. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/eslint-community/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "filter": [
+    "prefix",
+    "eslint-p"
+  ],
+  "matches": 9
+}

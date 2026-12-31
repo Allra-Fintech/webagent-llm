@@ -46,10 +46,10 @@ def final_url(episode):
     return episode["steps"][-1]["snapshot"]["url"] if episode["steps"] else None
 
 
-def gh_api(path, tries=6, paginate=False):
+def gh_api(path, tries=6, paginate=False, fields=()):
     """GitHub API JSON through ``gh`` (authenticated); the search API allows 30 requests a minute."""
     for attempt in range(tries):
-        out = subprocess.run(["gh", "api", path] + (["--paginate", "--slurp"] if paginate else []),
+        out = subprocess.run(["gh", "api", path, *fields] + (["--paginate", "--slurp"] if paginate else []),
                              capture_output=True, text=True)
         if out.returncode == 0:
             data = json.loads(out.stdout)
@@ -132,14 +132,19 @@ def page_counts(n):
     return out
 
 
+def open_count(repo, connection):
+    """Open issues or pullRequests of ``repo``. GraphQL, not the search API: the same number without its 30 requests a minute."""
+    owner, name = repo.split("/")
+    query = f'query={{repository(owner:"{owner}",name:"{name}"){{{connection}(states:OPEN){{totalCount}}}}}}'
+    return gh_api("graphql", fields=["-f", query])["data"]["repository"][connection]["totalCount"]
+
+
 def compare_facts(repo, facts):
     """UC4 values per fact: issues/pulls (open counts as tabs show them), stars, release (latest tag)."""
     want = {}
     for fact in facts:
         if fact in ("issues", "pulls"):
-            kind = "issue" if fact == "issues" else "pr"
-            total = gh_api(f"search/issues?q={quote(f'repo:{repo} is:{kind} is:open')}&per_page=1")["total_count"]
-            want[fact] = page_counts(total)
+            want[fact] = page_counts(open_count(repo, "issues" if fact == "issues" else "pullRequests"))
         elif fact == "stars":
             want[fact] = page_counts(gh_api(f"repos/{repo}")["stargazers_count"])
         elif fact == "release":

@@ -1,0 +1,19 @@
+{
+  "instruction": "Compare honojs/agent-dx, honojs/starter and honojs/cli: open issue count and open pull request count.",
+  "start_url": "https://github.com/honojs/agent-dx",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_compare": {
+    "repos": [
+      "honojs/agent-dx",
+      "honojs/starter",
+      "honojs/cli"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

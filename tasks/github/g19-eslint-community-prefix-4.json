@@ -1,0 +1,13 @@
+{
+  "instruction": "Find every eslint-community repository with \"plugin\" in its name. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/eslint-community",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "filter": [
+    "contains",
+    "plugin"
+  ],
+  "matches": 9
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "Collect every prettier repository whose name begins with \"html-\". Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/prettier",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "filter": [
+    "prefix",
+    "html-"
+  ],
+  "matches": 4
+}

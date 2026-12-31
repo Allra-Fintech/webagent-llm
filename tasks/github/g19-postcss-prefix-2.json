@@ -1,0 +1,13 @@
+{
+  "instruction": "Collect every postcss repository whose name begins with \"postcss-c\". Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/postcss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "filter": [
+    "prefix",
+    "postcss-c"
+  ],
+  "matches": 10
+}

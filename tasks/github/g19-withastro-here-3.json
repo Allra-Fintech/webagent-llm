@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the issue about v15 does not respect outDir.",
+  "start_url": "https://github.com/withastro/astro/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/withastro/astro/issues/19037"
+}

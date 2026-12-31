@@ -1,0 +1,19 @@
+{
+  "instruction": "For sveltejs/discord-bot, sveltejs/svelte-hmr and sveltejs/community, give open issue count and open pull request count.",
+  "start_url": "https://github.com/sveltejs/discord-bot",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_compare": {
+    "repos": [
+      "sveltejs/discord-bot",
+      "sveltejs/svelte-hmr",
+      "sveltejs/community"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

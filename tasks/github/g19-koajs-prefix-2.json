@@ -1,0 +1,13 @@
+{
+  "instruction": "List only the public repositories of koajs whose name starts with \"json\". Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/koajs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "filter": [
+    "prefix",
+    "json"
+  ],
+  "matches": 4
+}

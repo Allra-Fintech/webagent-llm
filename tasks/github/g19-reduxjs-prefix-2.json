@@ -1,0 +1,13 @@
+{
+  "instruction": "Find the reduxjs repositories with names starting with \"redux\". For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/reduxjs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "filter": [
+    "prefix",
+    "redux"
+  ],
+  "matches": 13
+}

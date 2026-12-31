@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the issue about error aborted the transaction.",
+  "start_url": "https://github.com/oven-sh/bun/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oven-sh",
+  "expected_url": "https://github\\.com/oven\\-sh/bun/issues/51899"
+}

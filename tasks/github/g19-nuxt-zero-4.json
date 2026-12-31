@@ -1,0 +1,17 @@
+{
+  "instruction": "How do nuxt/awesome and nuxt/hints compare on open issue count?",
+  "start_url": "https://github.com/nuxt",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_compare": {
+    "repos": [
+      "nuxt/awesome",
+      "nuxt/hints"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"code in svelte-check\"",
+  "start_url": "https://github.com/sveltejs/language-tools/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/language\\-tools/pull/3278"
+}

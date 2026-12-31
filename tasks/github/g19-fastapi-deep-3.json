@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the issue \"any default value\".",
+  "start_url": "https://github.com/fastapi/typer/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_url": "https://github\\.com/fastapi/typer/issues/442"
+}

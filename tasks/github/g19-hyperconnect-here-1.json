@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the some keywords in a sentence issue",
+  "start_url": "https://github.com/hyperconnect/TC-ResNet/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_url": "https://github\\.com/hyperconnect/TC\\-ResNet/issues/2"
+}

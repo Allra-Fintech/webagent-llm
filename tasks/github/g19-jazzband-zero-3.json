@@ -1,0 +1,18 @@
+{
+  "instruction": "Compare jazzband/django-flatblocks, jazzband/django-superform and jazzband/imaplib2: open pull request count.",
+  "start_url": "https://github.com/jazzband",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_compare": {
+    "repos": [
+      "jazzband/django-flatblocks",
+      "jazzband/django-superform",
+      "jazzband/imaplib2"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

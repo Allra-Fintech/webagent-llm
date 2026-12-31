@@ -1,0 +1,19 @@
+{
+  "instruction": "How do mui/material-ui, mui/mui-x and mui/tech-challenge-design-engineer compare on open issue count and open pull request count?",
+  "start_url": "https://github.com/mui/material-ui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_compare": {
+    "repos": [
+      "mui/material-ui",
+      "mui/mui-x",
+      "mui/tech-challenge-design-engineer"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

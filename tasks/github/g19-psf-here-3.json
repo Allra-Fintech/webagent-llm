@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the issue \"function that mounts an adapter\".",
+  "start_url": "https://github.com/psf/cachecontrol/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_url": "https://github\\.com/psf/cachecontrol/issues/199"
+}

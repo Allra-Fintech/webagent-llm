@@ -1,0 +1,17 @@
+{
+  "instruction": "How do mui/tech-challenges and mui/material-ui compare on open issue count?",
+  "start_url": "https://github.com/mui/tech-challenges",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_compare": {
+    "repos": [
+      "mui/tech-challenges",
+      "mui/material-ui"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

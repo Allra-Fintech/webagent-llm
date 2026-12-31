@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about React Native does.",
+  "start_url": "https://github.com/toss/granite/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_url": "https://github\\.com/toss/granite/pull/393"
+}

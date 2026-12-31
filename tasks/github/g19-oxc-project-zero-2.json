@@ -1,0 +1,17 @@
+{
+  "instruction": "Show open issue count for oxc-project/security-action and oxc-project/eslint-plugin-oxlint side by side.",
+  "start_url": "https://github.com/oxc-project/security-action",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_compare": {
+    "repos": [
+      "oxc-project/security-action",
+      "oxc-project/eslint-plugin-oxlint"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

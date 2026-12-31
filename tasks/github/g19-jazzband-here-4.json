@@ -1,0 +1,9 @@
+{
+  "instruction": "open the issue \"payments not working\"",
+  "start_url": "https://github.com/jazzband/django-payments/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/jazzband/django\\-payments/issues/343"
+}

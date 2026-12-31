@@ -1,0 +1,13 @@
+{
+  "instruction": "Which tree-sitter repositories have a name that starts with \"tree-\"? List them. Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/tree-sitter/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "filter": [
+    "prefix",
+    "tree-"
+  ],
+  "matches": 35
+}

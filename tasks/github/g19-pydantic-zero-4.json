@@ -1,0 +1,18 @@
+{
+  "instruction": "For pydantic/logfire, pydantic/typing-inspection and pydantic/sandbox-benchmarks, give open issue count.",
+  "start_url": "https://github.com/pydantic/logfire",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_compare": {
+    "repos": [
+      "pydantic/logfire",
+      "pydantic/typing-inspection",
+      "pydantic/sandbox-benchmarks"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

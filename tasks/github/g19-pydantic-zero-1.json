@@ -1,0 +1,18 @@
+{
+  "instruction": "Compare pydantic/strict-no-cover, pydantic/sandbox-benchmarks and pydantic/rustdoc-markdown: open pull request count.",
+  "start_url": "https://github.com/pydantic/strict-no-cover",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_compare": {
+    "repos": [
+      "pydantic/strict-no-cover",
+      "pydantic/sandbox-benchmarks",
+      "pydantic/rustdoc-markdown"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

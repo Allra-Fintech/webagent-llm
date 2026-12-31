@@ -1,0 +1,18 @@
+{
+  "instruction": "How do nuxt/governance, nuxt/bridge and nuxt/nuxt-evals compare on open pull request count?",
+  "start_url": "https://github.com/nuxt/governance",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_compare": {
+    "repos": [
+      "nuxt/governance",
+      "nuxt/bridge",
+      "nuxt/nuxt-evals"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

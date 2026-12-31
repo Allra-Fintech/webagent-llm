@@ -1,0 +1,8 @@
+{
+  "instruction": "List every public repository of rollup. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/rollup",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao"
+}

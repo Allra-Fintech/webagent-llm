@@ -1,0 +1,13 @@
+{
+  "instruction": "List fastify repositories whose names include \"json\". Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/fastify/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "filter": [
+    "contains",
+    "json"
+  ],
+  "matches": 8
+}

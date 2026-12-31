@@ -1,0 +1,17 @@
+{
+  "instruction": "Show open pull request count for drizzle-team/drizzle-orm-backup2 and drizzle-team/waddler side by side.",
+  "start_url": "https://github.com/drizzle-team",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_compare": {
+    "repos": [
+      "drizzle-team/drizzle-orm-backup2",
+      "drizzle-team/waddler"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

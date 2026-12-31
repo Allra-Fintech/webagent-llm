@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the data using the token issue",
+  "start_url": "https://github.com/jazzband/djangorestframework-simplejwt/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/jazzband/djangorestframework\\-simplejwt/issues/785"
+}

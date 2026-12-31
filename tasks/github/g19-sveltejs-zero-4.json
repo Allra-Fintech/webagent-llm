@@ -1,0 +1,19 @@
+{
+  "instruction": "For sveltejs/svelte-virtual-list, sveltejs/generate-ssr and sveltejs/language-tools, give open issue count and open pull request count.",
+  "start_url": "https://github.com/sveltejs/svelte-virtual-list",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_compare": {
+    "repos": [
+      "sveltejs/svelte-virtual-list",
+      "sveltejs/generate-ssr",
+      "sveltejs/language-tools"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

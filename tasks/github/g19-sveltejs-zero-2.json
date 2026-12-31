@@ -1,0 +1,17 @@
+{
+  "instruction": "How do sveltejs/svelte-loader and sveltejs/svelte-atom compare on open pull request count?",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_compare": {
+    "repos": [
+      "sveltejs/svelte-loader",
+      "sveltejs/svelte-atom"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

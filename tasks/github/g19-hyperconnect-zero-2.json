@@ -1,0 +1,17 @@
+{
+  "instruction": "For hyperconnect/FasTEN and hyperconnect/TC-ResNet, give open pull request count.",
+  "start_url": "https://github.com/hyperconnect/FasTEN",
+  "domains": [
+    "github.com"
+  ],
+  "group": "hyperconnect",
+  "expected_compare": {
+    "repos": [
+      "hyperconnect/FasTEN",
+      "hyperconnect/TC-ResNet"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

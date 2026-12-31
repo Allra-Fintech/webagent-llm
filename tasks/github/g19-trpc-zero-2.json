@@ -1,0 +1,18 @@
+{
+  "instruction": "For trpc/trpc and trpc/examples-minimal-react, give open issue count and open pull request count.",
+  "start_url": "https://github.com/trpc/trpc",
+  "domains": [
+    "github.com"
+  ],
+  "group": "trpc",
+  "expected_compare": {
+    "repos": [
+      "trpc/trpc",
+      "trpc/examples-minimal-react"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

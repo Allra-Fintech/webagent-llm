@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the Google Analytics GTag PR",
+  "start_url": "https://github.com/jazzband/django-analytical/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_url": "https://github\\.com/jazzband/django\\-analytical/pull/160"
+}

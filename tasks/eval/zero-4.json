@@ -1,0 +1,18 @@
+{
+  "purpose": "g19 zero",
+  "instruction": "For vitejs/docs-ja and vitejs/awesome-vite, give open pull request count.",
+  "start_url": "https://github.com/vitejs/docs-ja",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_compare": {
+    "repos": [
+      "vitejs/docs-ja",
+      "vitejs/awesome-vite"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the issue about PostCSS Load Config.",
+  "start_url": "https://github.com/sveltejs/svelte-preprocess/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/svelte\\-preprocess/issues/534"
+}

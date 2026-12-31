@@ -1,0 +1,13 @@
+{
+  "instruction": "Collect every koajs repository whose name begins with \"koa-\". Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/orgs/koajs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "filter": [
+    "prefix",
+    "koa-"
+  ],
+  "matches": 12
+}

@@ -1,0 +1,17 @@
+{
+  "instruction": "Show open issue count for tldraw/tldraw-office and tldraw/tldraw-mcp-directory side by side.",
+  "start_url": "https://github.com/tldraw/tldraw-office",
+  "domains": [
+    "github.com"
+  ],
+  "group": "tldraw",
+  "expected_compare": {
+    "repos": [
+      "tldraw/tldraw-office",
+      "tldraw/tldraw-mcp-directory"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

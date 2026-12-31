@@ -1,0 +1,13 @@
+{
+  "instruction": "List the public repositories of webpack-contrib whose name contains \"jdk9\". For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/orgs/webpack-contrib/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "filter": [
+    "contains",
+    "jdk9"
+  ],
+  "matches": 4
+}

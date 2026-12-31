@@ -1,0 +1,18 @@
+{
+  "purpose": "g19 zero",
+  "instruction": "Show open pull request count for 42dot/42dot_LLM and 42dot/Asta-Sans side by side.",
+  "start_url": "https://github.com/42dot",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_compare": {
+    "repos": [
+      "42dot/42dot_LLM",
+      "42dot/Asta-Sans"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

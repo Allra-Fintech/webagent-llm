@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about components in layout component.",
+  "start_url": "https://github.com/withastro/roadmap/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/withastro/roadmap/pull/285"
+}

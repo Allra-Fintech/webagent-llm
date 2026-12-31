@@ -1,0 +1,9 @@
+{
+  "instruction": "open the issue \"lsp for the same file\"",
+  "start_url": "https://github.com/biomejs/biome-intellij/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/biomejs/biome\\-intellij/issues/162"
+}

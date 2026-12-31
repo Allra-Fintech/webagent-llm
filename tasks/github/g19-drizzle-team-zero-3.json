@@ -1,0 +1,18 @@
+{
+  "instruction": "How do drizzle-team/waddler, drizzle-team/3310snake and drizzle-team/drizzle-benchmarks compare on open pull request count?",
+  "start_url": "https://github.com/drizzle-team",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_compare": {
+    "repos": [
+      "drizzle-team/waddler",
+      "drizzle-team/3310snake",
+      "drizzle-team/drizzle-benchmarks"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

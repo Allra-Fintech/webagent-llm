@@ -1,0 +1,18 @@
+{
+  "instruction": "Show open issue count for toss/docflow, toss/frontend-fundamentals and toss/yarn-standard-workspace side by side.",
+  "start_url": "https://github.com/toss",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_compare": {
+    "repos": [
+      "toss/docflow",
+      "toss/frontend-fundamentals",
+      "toss/yarn-standard-workspace"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

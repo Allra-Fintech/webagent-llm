@@ -1,0 +1,13 @@
+{
+  "instruction": "Which webpack-contrib repositories have a name that starts with \"circleci-no\"? List them. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/webpack-contrib/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "filter": [
+    "prefix",
+    "circleci-no"
+  ],
+  "matches": 6
+}

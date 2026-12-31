@@ -1,0 +1,13 @@
+{
+  "instruction": "Which repositories of testing-library have \"library\" somewhere in their name? List them. Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/testing-library/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "filter": [
+    "contains",
+    "library"
+  ],
+  "matches": 23
+}

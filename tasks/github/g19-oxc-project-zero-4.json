@@ -1,0 +1,19 @@
+{
+  "instruction": "For oxc-project/oxc-vscode, oxc-project/setup-node and oxc-project/oxc, give open issue count and open pull request count.",
+  "start_url": "https://github.com/oxc-project/oxc-vscode",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_compare": {
+    "repos": [
+      "oxc-project/oxc-vscode",
+      "oxc-project/setup-node",
+      "oxc-project/oxc"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

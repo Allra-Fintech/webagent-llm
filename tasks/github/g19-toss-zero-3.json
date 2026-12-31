@@ -1,0 +1,19 @@
+{
+  "instruction": "How do toss/es-toolkit-codemod, toss/granite and toss/toss-cert-examples compare on open issue count and open pull request count?",
+  "start_url": "https://github.com/toss/es-toolkit-codemod",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_compare": {
+    "repos": [
+      "toss/es-toolkit-codemod",
+      "toss/granite",
+      "toss/toss-cert-examples"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

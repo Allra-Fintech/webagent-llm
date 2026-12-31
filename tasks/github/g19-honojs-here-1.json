@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the IncomingMessage stream crashes the server issue",
+  "start_url": "https://github.com/honojs/node-server/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "honojs",
+  "expected_url": "https://github\\.com/honojs/node\\-server/issues/185"
+}

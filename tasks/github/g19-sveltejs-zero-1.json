@@ -1,0 +1,18 @@
+{
+  "instruction": "Show open issue count for sveltejs/esrap, sveltejs/generate-ssr and sveltejs/discord-bot side by side.",
+  "start_url": "https://github.com/sveltejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_compare": {
+    "repos": [
+      "sveltejs/esrap",
+      "sveltejs/generate-ssr",
+      "sveltejs/discord-bot"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the browser-dependent state before first paint issue",
+  "start_url": "https://github.com/sveltejs/kit/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/kit/issues/18080"
+}

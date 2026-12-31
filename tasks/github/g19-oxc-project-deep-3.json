@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the issue \"run as CommonJS\".",
+  "start_url": "https://github.com/oxc-project/oxc-node/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/oxc\\-project/oxc\\-node/issues/797"
+}

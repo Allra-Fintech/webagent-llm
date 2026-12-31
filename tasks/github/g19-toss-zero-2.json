@@ -1,0 +1,18 @@
+{
+  "instruction": "For toss/granite and toss/scoop-bucket, give open issue count and open pull request count.",
+  "start_url": "https://github.com/toss/granite",
+  "domains": [
+    "github.com"
+  ],
+  "group": "toss",
+  "expected_compare": {
+    "repos": [
+      "toss/granite",
+      "toss/scoop-bucket"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

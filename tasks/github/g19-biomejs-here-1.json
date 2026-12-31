@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about actions in unusable editor contexts.",
+  "start_url": "https://github.com/biomejs/biome-intellij/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "biomejs",
+  "expected_url": "https://github\\.com/biomejs/biome\\-intellij/pull/268"
+}

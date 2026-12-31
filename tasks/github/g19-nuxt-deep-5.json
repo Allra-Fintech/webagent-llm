@@ -1,0 +1,9 @@
+{
+  "instruction": "open the issue \"Vite Environment API\"",
+  "start_url": "https://github.com/nuxt/nuxt/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/nuxt/nuxt/issues/37206"
+}

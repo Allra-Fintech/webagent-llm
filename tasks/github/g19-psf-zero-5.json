@@ -1,0 +1,18 @@
+{
+  "instruction": "Compare psf/sboms-for-python-packages, psf/gh-migration and psf/the-invisibles: open issue count.",
+  "start_url": "https://github.com/psf/sboms-for-python-packages",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_compare": {
+    "repos": [
+      "psf/sboms-for-python-packages",
+      "psf/gh-migration",
+      "psf/the-invisibles"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

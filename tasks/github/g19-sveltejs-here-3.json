@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the issue \"modification of internal api/config\".",
+  "start_url": "https://github.com/sveltejs/vite-plugin-svelte/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/vite\\-plugin\\-svelte/issues/1173"
+}

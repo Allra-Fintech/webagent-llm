@@ -1,0 +1,19 @@
+{
+  "instruction": "How do withastro/astro-repl, withastro/cli-kit and withastro/astro-issues compare on open issue count and open pull request count?",
+  "start_url": "https://github.com/withastro/astro-repl",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_compare": {
+    "repos": [
+      "withastro/astro-repl",
+      "withastro/cli-kit",
+      "withastro/astro-issues"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

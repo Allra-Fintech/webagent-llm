@@ -1,0 +1,9 @@
+{
+  "instruction": "open the issue \"tuning in WSL\"",
+  "start_url": "https://github.com/psf/pyperf/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "expected_url": "https://github\\.com/psf/pyperf/issues/109"
+}

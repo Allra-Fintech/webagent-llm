@@ -1,0 +1,18 @@
+{
+  "instruction": "Compare charmbracelet/huh and charmbracelet/confettysh: open issue count and open pull request count.",
+  "start_url": "https://github.com/charmbracelet",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_compare": {
+    "repos": [
+      "charmbracelet/huh",
+      "charmbracelet/confettysh"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

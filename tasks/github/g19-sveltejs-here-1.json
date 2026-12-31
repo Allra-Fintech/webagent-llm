@@ -1,0 +1,9 @@
+{
+  "instruction": "open the issue \"max-age is present\"",
+  "start_url": "https://github.com/sveltejs/kit/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/kit/issues/18143"
+}

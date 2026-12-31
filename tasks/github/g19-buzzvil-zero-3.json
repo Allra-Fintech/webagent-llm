@@ -1,0 +1,18 @@
+{
+  "instruction": "For Buzzvil/buzzvil-python-styleguide, Buzzvil/Specs and Buzzvil/RxSwift, give open pull request count.",
+  "start_url": "https://github.com/Buzzvil/buzzvil-python-styleguide",
+  "domains": [
+    "github.com"
+  ],
+  "group": "buzzvil",
+  "expected_compare": {
+    "repos": [
+      "Buzzvil/buzzvil-python-styleguide",
+      "Buzzvil/Specs",
+      "Buzzvil/RxSwift"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "purpose": "g19 here",
+  "instruction": "Open the pull request about dedicated contributing guide and license.",
+  "start_url": "https://github.com/excalidraw/excalidraw-mcp/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "eval",
+  "expected_url": "https://github\\.com/excalidraw/excalidraw\\-mcp/pull/92"
+}

@@ -1,0 +1,18 @@
+{
+  "instruction": "Compare jazzband/django-queued-storage, jazzband/django-categories and jazzband/django-flatblocks: open pull request count.",
+  "start_url": "https://github.com/jazzband/django-queued-storage",
+  "domains": [
+    "github.com"
+  ],
+  "group": "jazzband",
+  "expected_compare": {
+    "repos": [
+      "jazzband/django-queued-storage",
+      "jazzband/django-categories",
+      "jazzband/django-flatblocks"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "Take me to the pull request \"under a path prefix\".",
+  "start_url": "https://github.com/nuxt/content/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "nuxt",
+  "expected_url": "https://github\\.com/nuxt/content/pull/3967"
+}

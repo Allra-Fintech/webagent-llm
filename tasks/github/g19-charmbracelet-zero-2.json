@@ -1,0 +1,17 @@
+{
+  "instruction": "How do charmbracelet/wishlist and charmbracelet/tone compare on open issue count?",
+  "start_url": "https://github.com/charmbracelet/wishlist",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_compare": {
+    "repos": [
+      "charmbracelet/wishlist",
+      "charmbracelet/tone"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

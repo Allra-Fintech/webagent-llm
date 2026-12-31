@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about outer style after nested resets.",
+  "start_url": "https://github.com/charmbracelet/lipgloss/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_url": "https://github\\.com/charmbracelet/lipgloss/pull/815"
+}

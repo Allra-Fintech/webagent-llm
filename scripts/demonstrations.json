@@ -115360,5 +115360,5872 @@
     "op": "finish"
    }
   ]
+ },
+ "g19-biomejs-here-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/biome\\-intellij/pull/268",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-biomejs-here-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/biome\\-intellij/pull/266",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-biomejs-here-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/gritql/issues/613",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-biomejs-here-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/biome/pull/13909",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-biomejs-deep-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/biome-intellij/issues?q=is%3Aissue%20lsp%20for%20the%20same%20file"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/biome\\-intellij/issues/162",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-biomejs-zero-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/biome"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "biomejs/biome: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/resources"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "biomejs/resources: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-biomejs-deep-2": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/biome-zed/issues?q=is%3Aissue%20server%20start%20on%20windows"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/biome\\-zed/issues/54",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-biomejs-zero-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/create-biome-reproduction"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "biomejs/create-biome-reproduction: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/website"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "biomejs/website: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-biomejs-zero-3": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "biomejs/biome-zed: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/resources"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "biomejs/resources: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-biomejs-zero-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/website"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "biomejs/website: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/cookie-review"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "biomejs/cookie-review: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-biomejs-deep-3": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/biome/pulls?q=is%3Apr%20diagnostics%20and%20fixes"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/biome/pull/13884",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-biomejs-zero-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/resources"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "biomejs/resources: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/setup-biome"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "biomejs/setup-biome: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-biomejs-deep-4": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/biomejs/biome-intellij/pulls?q=is%3Apr%20settings%20for%20the%20default%20project"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/biomejs/biome\\-intellij/pull/240",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-buzzvil-zero-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/Specs"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "Buzzvil/Specs: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/buzzvil-python-styleguide"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "Buzzvil/buzzvil-python-styleguide: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-buzzvil-zero-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/RxSwift"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "Buzzvil/RxSwift: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/Specs"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "Buzzvil/Specs: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/buzzvil-python-styleguide"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "Buzzvil/buzzvil-python-styleguide: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-buzzvil-zero-3": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "Buzzvil/buzzvil-python-styleguide: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/Specs"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "Buzzvil/Specs: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/RxSwift"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "Buzzvil/RxSwift: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-buzzvil-zero-4": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "Buzzvil/buzzvil-python-styleguide: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/RxSwift"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "Buzzvil/RxSwift: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/Buzzvil/Specs"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "Buzzvil/Specs: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-charmbracelet-here-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/lipgloss/pull/815",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-charmbracelet-here-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/lipgloss/issues/574",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-charmbracelet-here-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/bubbletea/pull/1955",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-charmbracelet-here-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/lipgloss/pull/818",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-charmbracelet-zero-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/runway"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "charmbracelet/runway: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/freeze"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "charmbracelet/freeze: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/catwalk"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "charmbracelet/catwalk: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-charmbracelet-zero-2": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "charmbracelet/wishlist: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/tone"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "charmbracelet/tone: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-charmbracelet-zero-3": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "charmbracelet/freeze: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/a2tea"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "charmbracelet/a2tea: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/turtle"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "charmbracelet/turtle: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-charmbracelet-zero-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/huh"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "charmbracelet/huh: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/confettysh"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "charmbracelet/confettysh: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-charmbracelet-zero-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/crush"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "charmbracelet/crush: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/runway"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "charmbracelet/runway: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/fang"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "charmbracelet/fang: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-charmbracelet-deep-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/charmbracelet/lipgloss/issues?q=is%3Aissue%20value%20is%20set"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/charmbracelet/lipgloss/issues/366",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-drizzle-team-here-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/drizzle\\-orm/issues/6853",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-drizzle-team-zero-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/drizzle-graphql"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "drizzle-team/drizzle-graphql: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/drizzle-orm-docs"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "drizzle-team/drizzle-orm-docs: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/onedollarstats-script"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "drizzle-team/onedollarstats-script: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-drizzle-team-here-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/drizzle\\-orm/issues/6855",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-drizzle-team-here-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/drizzle\\-orm/issues/6854",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-drizzle-team-here-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/drizzle\\-orm/issues/6868",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-drizzle-team-zero-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/difff"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "drizzle-team/difff: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/drizzle-prisma-generator"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "drizzle-team/drizzle-prisma-generator: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/brocli"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "drizzle-team/brocli: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-drizzle-team-zero-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/waddler"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "drizzle-team/waddler: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/3310snake"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "drizzle-team/3310snake: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/drizzle-benchmarks"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "drizzle-team/drizzle-benchmarks: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-drizzle-team-deep-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/drizzle-orm/issues?q=is%3Aissue%20run%20before%20COMMIT"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/drizzle\\-orm/issues/6731",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-drizzle-team-zero-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/drizzle-examples"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "drizzle-team/drizzle-examples: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/drizzle-prisma-generator"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "drizzle-team/drizzle-prisma-generator: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-drizzle-team-zero-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/drizzle-orm-backup2"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "drizzle-team/drizzle-orm-backup2: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/waddler"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "drizzle-team/waddler: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-drizzle-team-deep-2": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/drizzle-team/drizzle-orm/pulls?q=is%3Apr%20format%20to%20cockroach"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/drizzle\\-team/drizzle\\-orm/pull/6627",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-encode-here-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/django\\-rest\\-framework/pull/10135",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-encode-here-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/django\\-rest\\-framework/pull/10139",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-encode-here-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/django\\-rest\\-framework/pull/10124",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-encode-here-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/django\\-rest\\-framework/pull/10112",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-encode-deep-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/django-rest-framework/issues?q=is%3Aissue%20objects%20as%20queryset"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/django\\-rest\\-framework/issues/9319",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-encode-deep-2": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/encode/django-rest-framework/issues?q=is%3Aissue%20error%20response%20in%20drf"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/encode/django\\-rest\\-framework/issues/9350",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-fastapi-deep-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/fastapi-cli/pulls?q=is%3Apr%20request%20workflow%20triggers"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/fastapi\\-cli/pull/443",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-fastapi-zero-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/annotated-doc"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "fastapi/annotated-doc: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/fastapi-vscode"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "fastapi/fastapi-vscode: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/asyncer"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "fastapi/asyncer: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-fastapi-deep-2": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/sqlmodel/issues?q=is%3Aissue%20also%20on%20the%20generated%20DB"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/sqlmodel/issues/492",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-fastapi-deep-3": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/typer/issues?q=is%3Aissue%20any%20default%20value"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/typer/issues/442",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-fastapi-deep-4": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/asyncer/pulls?q=is%3Apr%20default%20in%20docs"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/asyncer/pull/643",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-fastapi-here-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/typer/pull/1977",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-fastapi-deep-5": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/typer/issues?q=is%3Aissue%20type%20of%20optional%20argument"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/fastapi/typer/issues/438",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-fastapi-zero-2": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "fastapi/fastapi-cli: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/annotated-doc"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "fastapi/annotated-doc: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/fastapi-vscode"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "fastapi/fastapi-vscode: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-fastapi-zero-3": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "fastapi/annotated-doc: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/typer"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "fastapi/typer: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-fastapi-zero-4": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "fastapi/fastapi-cli: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/fastapi/annotated-doc"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "fastapi/annotated-doc: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-honojs-here-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/node\\-server/issues/185",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-honojs-here-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/middleware/pull/2406",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-honojs-here-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/middleware/pull/2454",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-honojs-zero-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/agent-dx"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "honojs/agent-dx: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/middleware"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "honojs/middleware: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-honojs-zero-2": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "honojs/agent-dx: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/starter"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "honojs/starter: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/cli"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "honojs/cli: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-honojs-here-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/middleware/issues/2170",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-honojs-zero-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/node-server"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "honojs/node-server: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/middleware"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "honojs/middleware: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/honoconf"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "honojs/honoconf: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-honojs-zero-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/create-hono"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "honojs/create-hono: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/honoconf"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "honojs/honoconf: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/middleware"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "honojs/middleware: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-honojs-zero-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/examples"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "honojs/examples: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/website"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "honojs/website: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-honojs-deep-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/hono/issues?q=is%3Aissue%20false%20on%20Node"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/hono/issues/5627",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-honojs-deep-2": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/honojs/middleware/pulls?q=is%3Apr%20already%20read%20it"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/honojs/middleware/pull/2418",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-hyperconnect-zero-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/TC-ResNet"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "hyperconnect/TC-ResNet: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/hyperconnect.github.io"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "hyperconnect/hyperconnect.github.io: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/zero-width-space.github.io"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "hyperconnect/zero-width-space.github.io: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-hyperconnect-here-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/hyperconnect/TC\\-ResNet/issues/2",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-hyperconnect-zero-2": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "hyperconnect/FasTEN: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/TC-ResNet"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "hyperconnect/TC-ResNet: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-hyperconnect-zero-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/MMNet"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "hyperconnect/MMNet: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/MarioNETte"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "hyperconnect/MarioNETte: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/sem-ent"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "hyperconnect/sem-ent: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-hyperconnect-zero-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/g2r"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "hyperconnect/g2r: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/TC-ResNet"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "hyperconnect/TC-ResNet: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-hyperconnect-zero-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/pypipeline-tutorial"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "hyperconnect/pypipeline-tutorial: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/hyperconnect/TC-ResNet"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "hyperconnect/TC-ResNet: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-jazzband-here-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/django\\-two\\-factor\\-auth/issues/709",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-jazzband-here-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/django\\-analytical/issues/107",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-jazzband-deep-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/djangorestframework-simplejwt/issues?q=is%3Aissue%20data%20using%20the%20token"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/djangorestframework\\-simplejwt/issues/785",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-jazzband-zero-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/actions"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "jazzband/actions: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/imaplib2"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "jazzband/imaplib2: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-floppyforms"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "jazzband/django-floppyforms: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-jazzband-here-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/django\\-payments/issues/414",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-jazzband-zero-2": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "jazzband/django-queued-storage: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-categories"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "jazzband/django-categories: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-flatblocks"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "jazzband/django-flatblocks: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-jazzband-here-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/django\\-payments/issues/343",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-jazzband-zero-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-flatblocks"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "jazzband/django-flatblocks: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-superform"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "jazzband/django-superform: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/imaplib2"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "jazzband/imaplib2: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-jazzband-zero-4": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "jazzband/actions: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-queued-storage"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "jazzband/django-queued-storage: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-jazzband-zero-5": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "jazzband/django-tinymce: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/actions"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "jazzband/actions: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-payments"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "jazzband/django-payments: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-jazzband-deep-2": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/jazzband/django-analytical/pulls?q=is%3Apr%20Google%20Analytics%20GTag"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/jazzband/django\\-analytical/pull/160",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-kakao-zero-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/n2"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "kakao/n2: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/web2app"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "kakao/web2app: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/diatool-dpo"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "kakao/diatool-dpo: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-kakao-here-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/kakao/n2/issues/4",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-kakao-zero-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/web2app"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "kakao/web2app: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/mobserver"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "kakao/mobserver: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/n2"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "kakao/n2: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-kakao-deep-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/buffalo/pulls?q=is%3Apr%20change%20of%20file"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/kakao/buffalo/pull/21",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-kakao-zero-3": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "kakao/duct-lacinia: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/kanana"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "kakao/kanana: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-kakao-zero-4": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "kakao/n2: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/kakao-recoteam-recsys-2022-challenge"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "kakao/kakao-recoteam-recsys-2022-challenge: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-kakao-zero-5": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "kakao/varlog: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/network-node-manager"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "kakao/network-node-manager: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/kakao/web2app"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "kakao/web2app: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-mui-here-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/mui\\-x/pull/24715",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-mui-here-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/mui\\-x/pull/24708",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-mui-here-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/mui\\-x/pull/24714",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-mui-zero-1": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "mui/material-ui: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/mui-x"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "mui/mui-x: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/tech-challenge-design-engineer"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "mui/tech-challenge-design-engineer: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-mui-here-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/material\\-ui/pull/50334",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-mui-zero-2": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "mui/mui-public: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/mui-x"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "mui/mui-x: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/tech-challenge-design-engineer-base-ui"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "mui/tech-challenge-design-engineer-base-ui: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-mui-zero-3": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "mui/tech-challenges: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/material-ui"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "mui/material-ui: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-mui-zero-4": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "mui/mui-x: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/base-ui"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "mui/base-ui: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/tech-challenge-design-engineer"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "mui/tech-challenge-design-engineer: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-mui-deep-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/mui-x/issues?q=is%3Aissue%20details%20from%20the%20docs"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/mui\\-x/issues/24322",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-mui-deep-2": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/mui-x/issues?q=is%3Aissue%20found%20in%20the%20construction%20app"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/mui\\-x/issues/24390",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-mui-zero-5": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "mui/tech-challenge-design-engineer-base-ui: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/mui-public"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "mui/mui-public: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-mui-deep-3": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/material-ui/issues?q=is%3Aissue%20update%20on%20that"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/material\\-ui/issues/49724",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-mui-deep-4": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/mui-public/pulls?q=is%3Apr%20docs%20infra%20package%20group"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/mui\\-public/pull/2160",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-mui-deep-5": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/mui/mui-x/issues?q=is%3Aissue%20model%20for%20the%20Event%20Timeline"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/mui/mui\\-x/issues/24321",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-nuxt-deep-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/ui/pulls?q=is%3Apr%20attributes%20on%20the%20root%20only"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/ui/pull/7610",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-nuxt-here-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/ui/issues/7471",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-nuxt-here-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/ui/pull/7704",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-nuxt-zero-1": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "nuxt/content: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/nuxt-redirects"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "nuxt/nuxt-redirects: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-nuxt-here-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/content/pull/4005",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-nuxt-zero-2": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "nuxt/governance: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/cli"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "nuxt/cli: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/nuxt"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "nuxt/nuxt: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-nuxt-here-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/awesome/pull/584",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-nuxt-deep-2": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/devtools/issues?q=is%3Aissue%20upgrade%20nuxt%20devtools"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/devtools/issues/801",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-nuxt-deep-3": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/content/pulls?q=is%3Apr%20under%20a%20path%20prefix"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/content/pull/3967",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-nuxt-zero-3": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "nuxt/governance: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/bridge"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "nuxt/bridge: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/nuxt-evals"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "nuxt/nuxt-evals: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-nuxt-zero-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/awesome"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "nuxt/awesome: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/hints"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "nuxt/hints: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-nuxt-deep-4": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/devtools/pulls?q=is%3Apr%20Vite%20dev%20handler"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/devtools/pull/1130",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-nuxt-zero-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/nuxt-redirects"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "nuxt/nuxt-redirects: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/cli"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "nuxt/cli: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/examples"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "nuxt/examples: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-nuxt-deep-5": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/nuxt/nuxt/issues?q=is%3Aissue%20Vite%20Environment%20API"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/nuxt/nuxt/issues/37206",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-oven-sh-here-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/bun/issues/51899",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-oven-sh-here-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/setup\\-bun/issues/98",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-oven-sh-deep-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/setup-bun/issues?q=is%3Aissue%20new%20version%20of%20Bun"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/setup\\-bun/issues/70",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-oven-sh-deep-2": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/setup-bun/issues?q=is%3Aissue%20actions%20and%20project%20actions"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/setup\\-bun/issues/30",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-oven-sh-zero-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/bun"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oven-sh/bun: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/setup-bun"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oven-sh/setup-bun: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/isolated-install-benchmark"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oven-sh/isolated-install-benchmark: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-oven-sh-here-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/bun/issues/51896",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-oven-sh-deep-3": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/bun/pulls?q=is%3Apr%20build%20and%20CI%20scripts"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/bun/pull/51705",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-oven-sh-here-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/bun/pull/51880",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-oven-sh-deep-4": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/bun/pulls?q=is%3Apr%20lint%20and%20bun%20fmt"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/bun/pull/51702",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-oven-sh-deep-5": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/setup-bun/issues?q=is%3Aissue%20seem%20to%20work"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oven\\-sh/setup\\-bun/issues/23",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-oven-sh-zero-2": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oven-sh/bun-dependencies: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/docker"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oven-sh/docker: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/homebrew-bun"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oven-sh/homebrew-bun: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-oven-sh-zero-3": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oven-sh/setup-bun: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/bun-dependencies"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oven-sh/bun-dependencies: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-oven-sh-zero-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/bun"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oven-sh/bun: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/awesome-bun"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oven-sh/awesome-bun: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/bun-pypi"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oven-sh/bun-pypi: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-oven-sh-zero-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/bun"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oven-sh/bun: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/bun-ecosystem-ci"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oven-sh/bun-ecosystem-ci: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oven-sh/docker"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oven-sh/docker: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-oxc-project-here-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/oxc/issues/32251",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-oxc-project-here-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/oxlint\\-migrate/issues/315",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-oxc-project-deep-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/tsrs/pulls?q=is%3Apr%20after%20the%20build%20info"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/tsrs/pull/1589",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-oxc-project-here-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/tsrs/issues/1348",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-oxc-project-zero-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/sponsors"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oxc-project/sponsors: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc-walker"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oxc-project/oxc-walker: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-oxc-project-here-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/tsgolint/pull/1572",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-oxc-project-zero-2": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oxc-project/security-action: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/eslint-plugin-oxlint"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oxc-project/eslint-plugin-oxlint: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-oxc-project-deep-2": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/tsrs/issues?q=is%3Aissue%20binary%20uses%20it"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/tsrs/issues/1116",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-oxc-project-zero-3": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oxc-project/oxc-sourcemap: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc-webpack-plugin"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oxc-project/oxc-webpack-plugin: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc-markdown-parser"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oxc-project/oxc-markdown-parser: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-oxc-project-deep-3": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc-node/issues?q=is%3Aissue%20run%20as%20CommonJS"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/oxc\\-node/issues/797",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-oxc-project-zero-4": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oxc-project/oxc-vscode: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/setup-node"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oxc-project/setup-node: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oxc-project/oxc: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-oxc-project-deep-4": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc-node/pulls?q=is%3Apr%20transform%20from%20its%20own%20source"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/oxc\\-node/pull/1023",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-oxc-project-zero-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc-webpack-loader"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oxc-project/oxc-webpack-loader: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc-ecosystem-ci"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oxc-project/oxc-ecosystem-ci: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/playground"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "oxc-project/playground: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-oxc-project-deep-5": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/oxc-project/oxc/issues?q=is%3Aissue%20ESLint%20does%20not"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/oxc\\-project/oxc/issues/32145",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-psf-zero-1": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "psf/gh-migration: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/organizer-toolkit"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "psf/organizer-toolkit: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-psf-here-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/pypistats\\.org/issues/70",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-psf-here-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/pyperf/issues/109",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-psf-zero-2": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "psf/infra: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/pyperf"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "psf/pyperf: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/requests"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "psf/requests: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-psf-here-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/cachecontrol/issues/199",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-psf-here-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/requests\\-html/pull/531",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-psf-zero-3": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "psf/python-in-edu: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/bpo-tracker-jython"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "psf/bpo-tracker-jython: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-psf-zero-4": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "psf/psf-tuf-runbook: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/bpo-rietveld"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "psf/bpo-rietveld: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-psf-zero-5": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "psf/sboms-for-python-packages: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/gh-migration"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "psf/gh-migration: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/the-invisibles"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "psf/the-invisibles: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-psf-deep-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/psf/cachecontrol/issues?q=is%3Aissue%20response%20is%20from%20cache"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/psf/cachecontrol/issues/165",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-pydantic-here-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/genai\\-prices/pull/1071",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-pydantic-here-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/pydantic\\-settings/pull/1264",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-pydantic-here-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/pydantic\\-ai/pull/20855",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-pydantic-here-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/logfire/issues/2779",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-pydantic-zero-1": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "pydantic/strict-no-cover: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/sandbox-benchmarks"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "pydantic/sandbox-benchmarks: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/rustdoc-markdown"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "pydantic/rustdoc-markdown: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-pydantic-zero-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/hackathons"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "pydantic/hackathons: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/claude-code-logfire-plugin"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "pydantic/claude-code-logfire-plugin: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/hooky"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "pydantic/hooky: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-pydantic-deep-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/jiter/pulls?q=is%3Apr%20serde_json%20as%20the%20baseline"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/jiter/pull/341",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-pydantic-zero-3": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "pydantic/demo-endpoints: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/pydantic-extra-types"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "pydantic/pydantic-extra-types: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/strict-no-cover"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "pydantic/strict-no-cover: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-pydantic-deep-2": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/httpx2/issues?q=is%3Aissue%20connection%20in%20AsyncClient"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/httpx2/issues/910",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-pydantic-deep-3": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/httpx2/pulls?q=is%3Apr%20copy%20on%20each%20request"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/httpx2/pull/1375",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-pydantic-zero-4": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "pydantic/logfire: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/typing-inspection"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "pydantic/typing-inspection: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/sandbox-benchmarks"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "pydantic/sandbox-benchmarks: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-pydantic-zero-5": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "pydantic/logfire-vscode: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/pytest-examples"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "pydantic/pytest-examples: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/pydantic-settings"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "pydantic/pydantic-settings: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-pydantic-deep-4": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/pydantic-ai/pulls?q=is%3Apr%20workspace%20move%20and%20copy"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/pydantic\\-ai/pull/20759",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-pydantic-deep-5": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/pydantic/logfire/issues?q=is%3Aissue%20internal%20Logfire%20error"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/pydantic/logfire/issues/2674",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-sveltejs-here-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/kit/issues/18143",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-sveltejs-here-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/language\\-tools/pull/3341",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-sveltejs-here-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/vite\\-plugin\\-svelte/issues/1173",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-sveltejs-here-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/kit/issues/18080",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-sveltejs-zero-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/esrap"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "sveltejs/esrap: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/generate-ssr"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "sveltejs/generate-ssr: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/discord-bot"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "sveltejs/discord-bot: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-sveltejs-zero-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/svelte-loader"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "sveltejs/svelte-loader: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/svelte-atom"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "sveltejs/svelte-atom: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-sveltejs-deep-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/language-tools/pulls?q=is%3Apr%20code%20in%20svelte-check"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/language\\-tools/pull/3278",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-sveltejs-deep-2": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/language-tools/issues?q=is%3Aissue%20file%20is%20not%20reported"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/language\\-tools/issues/3187",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-sveltejs-zero-3": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "sveltejs/discord-bot: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/svelte-hmr"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "sveltejs/svelte-hmr: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/community"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "sveltejs/community: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-sveltejs-deep-3": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/svelte/pulls?q=is%3Apr%20start%20of%20a%20component"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/svelte/pull/20117",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-sveltejs-zero-4": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "sveltejs/svelte-virtual-list: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/generate-ssr"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "sveltejs/generate-ssr: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/language-tools"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "sveltejs/language-tools: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-sveltejs-zero-5": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "sveltejs/ai: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/kit-sandbox"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "sveltejs/kit-sandbox: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/acorn-typescript"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "sveltejs/acorn-typescript: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-sveltejs-deep-4": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/svelte/pulls?q=is%3Apr%20one%20of%20them%20changes"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/svelte/pull/20111",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-sveltejs-deep-5": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/sveltejs/svelte-preprocess/issues?q=is%3Aissue%20PostCSS%20Load%20Config"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/sveltejs/svelte\\-preprocess/issues/534",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-tldraw-zero-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/make-real-starter"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "tldraw/make-real-starter: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/obsidian-plugin"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "tldraw/obsidian-plugin: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/tldraw-react-conference"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "tldraw/tldraw-react-conference: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-tldraw-here-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/obsidian\\-plugin/issues/142",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-tldraw-here-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/obsidian\\-plugin/issues/126",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-tldraw-here-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/tldraw\\-office/issues/100",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-tldraw-here-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/tldraw/tldraw/issues/11818",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-tldraw-zero-2": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "tldraw/obsidian-plugin: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/vue-template"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "tldraw/vue-template: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/make-real-starter"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "tldraw/make-real-starter: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-tldraw-zero-3": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/tldraw-react-conference"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "tldraw/tldraw-react-conference: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/obsidian-plugin"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "tldraw/obsidian-plugin: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/signia"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "tldraw/signia: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-tldraw-zero-4": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "tldraw/tldraw-office: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/tldraw-mcp-directory"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "tldraw/tldraw-mcp-directory: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-tldraw-zero-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/obsidian-plugin"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "tldraw/obsidian-plugin: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/tldraw-conference-backend"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "tldraw/tldraw-conference-backend: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/tldraw/tldraw"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "tldraw/tldraw: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-toss-zero-1": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/securities-a11y-skill"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "toss/securities-a11y-skill: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/es-toolkit"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "toss/es-toolkit: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-toss-zero-2": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "toss/granite: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/scoop-bucket"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "toss/scoop-bucket: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-toss-here-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/frontend\\-fundamentals/pull/840",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-toss-here-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/suspensive/pull/1991",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-toss-zero-3": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "toss/es-toolkit-codemod: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/granite"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "toss/granite: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/toss-cert-examples"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "toss/toss-cert-examples: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-toss-here-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/frontend\\-fundamentals/pull/844",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-toss-here-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/es\\-hangul/pull/403",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-toss-deep-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/es-toolkit/pulls?q=is%3Apr%20key%20in%20compat"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/es\\-toolkit/pull/2208",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-toss-zero-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/docflow"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "toss/docflow: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/frontend-fundamentals"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "toss/frontend-fundamentals: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/yarn-standard-workspace"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "toss/yarn-standard-workspace: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-toss-zero-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/tossface"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "toss/tossface: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/apps-in-toss-examples"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "toss/apps-in-toss-examples: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/granite"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "toss/granite: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-toss-deep-2": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/granite/pulls?q=is%3Apr%20React%20Native%20does"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/granite/pull/393",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-toss-deep-3": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/es-toolkit/pulls?q=is%3Apr%20compat%20for%20Lodash%20behavior"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/es\\-toolkit/pull/2278",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-toss-deep-4": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/overlay-kit/pulls?q=is%3Apr%20up%20TS%20comments"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/overlay\\-kit/pull/106",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-toss-deep-5": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/toss/suspensive/pulls?q=is%3Apr%20package.json%20and%20pnpm-lock.yaml"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/toss/suspensive/pull/1912",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-trpc-here-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/trpc/trpc/pull/8410",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-trpc-here-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/trpc/trpc/issues/7183",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-trpc-here-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/trpc/trpc/pull/8404",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-trpc-here-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/trpc/trpc/issues/7022",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-trpc-zero-1": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "trpc/examples-minimal: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/trpc/trpc"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "trpc/trpc: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/trpc/examples-npm-monorepo"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "trpc/examples-npm-monorepo: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-trpc-zero-2": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "trpc/trpc: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/trpc/examples-minimal-react"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "trpc/examples-minimal-react: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-trpc-zero-3": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "trpc/examples-npm-monorepo: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/trpc/trpc"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "trpc/trpc: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-trpc-zero-4": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/trpc/trpc"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "trpc/trpc: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/trpc/examples-minimal"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "trpc/examples-minimal: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-trpc-zero-5": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/trpc/examples-minimal"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "trpc/examples-minimal: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/trpc/trpc"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "trpc/trpc: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-withastro-here-1": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/docs/pull/15354",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-withastro-deep-1": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/roadmap/pulls?q=is%3Apr%20Update%20RFC%20Process"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/roadmap/pull/435",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-withastro-here-2": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/astro/pull/19170",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-withastro-here-3": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/astro/issues/19037",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-withastro-here-4": {
+  "steps": [
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/astro/pull/19172",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-withastro-zero-1": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "withastro/astro-repl: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/cli-kit"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "withastro/cli-kit: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/astro-issues"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "withastro/astro-issues: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-withastro-zero-2": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "withastro/action-studio: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/docs"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "withastro/docs: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/roadmap"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "withastro/roadmap: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-withastro-deep-2": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/astro/issues?q=is%3Aissue%20pages%20with%20islands"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/astro/issues/19028",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-withastro-deep-3": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/roadmap/pulls?q=is%3Apr%20components%20in%20layout%20component"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/roadmap/pull/285",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-withastro-deep-4": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/roadmap/pulls?q=is%3Apr%20section%20to%20the%20RFC%20template"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/roadmap/pull/347",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-withastro-zero-3": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "withastro/skew-protection-test: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/factory"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "withastro/factory: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-withastro-deep-5": {
+  "steps": [
+   {
+    "op": "scan"
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/roadmap/issues?q=is%3Aissue%20data%20from%20content%20collections"
+   },
+   {
+    "op": "click",
+    "target": {
+     "url": "https://github\\.com/withastro/roadmap/issues/530",
+     "role": "link"
+    }
+   },
+   {
+    "op": "finish"
+   }
+  ]
+ },
+ "g19-withastro-zero-4": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "withastro/astro-issues: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/cli-kit"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "withastro/cli-kit: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/houston-discord"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "withastro/houston-discord: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-withastro-zero-5": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "withastro/factory: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/roadmap"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "withastro/roadmap: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/withastro/recall"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "withastro/recall: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-woowabros-zero-1": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "woowabros/nestjs-library-crud: {} open issues."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/woowabros/Jua"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "woowabros/Jua: {} open issues."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-woowabros-zero-2": {
+  "steps": [
+   {
+    "op": "navigate",
+    "url": "https://github.com/woowabros/nestjs-library-crud"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "woowabros/nestjs-library-crud: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/woowabros/nestjs-library-config"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "woowabros/nestjs-library-config: {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/woowabros/Yeonsung"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "woowabros/Yeonsung: {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-woowabros-zero-3": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "woowabros/Euljiro10YearsLater: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/woowabros/nestjs-library-crud"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "woowabros/nestjs-library-crud: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-woowabros-zero-4": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "woowabros/nestjs-library-crud: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/woowabros/Dohyeon"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "woowabros/Dohyeon: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-woowabros-zero-5": {
+  "steps": [
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "woowabros/ramo-harness: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "navigate",
+    "url": "https://github.com/woowabros/nestjs-library-crud"
+   },
+   {
+    "op": "note",
+    "answer_from": "(?s)link \"Issues(?: \\(([0-9][0-9.,]*k?)\\))?\".*?link \"Pull requests(?: \\(([0-9][0-9.,]*k?)\\))?\"",
+    "template": "woowabros/nestjs-library-crud: {} open issues, {} open pull requests."
+   },
+   {
+    "op": "finish",
+    "from_notes": true,
+    "answer_template": "{notes}"
+   }
+  ]
+ },
+ "g19-actions-prefix-1": {
+  "org": "actions",
+  "filter": [
+   "prefix",
+   "setup-"
+  ]
+ },
+ "g19-actions-prefix-2": {
+  "org": "actions",
+  "filter": [
+   "prefix",
+   "runner-"
+  ]
+ },
+ "g19-actions-prefix-3": {
+  "org": "actions",
+  "filter": [
+   "prefix",
+   "runner"
+  ],
+  "nav": true
+ },
+ "g19-actions-prefix-4": {
+  "org": "actions",
+  "filter": [
+   "prefix",
+   "setup"
+  ],
+  "nav": true
+ },
+ "g19-actions-prefix-5": {
+  "org": "actions",
+  "filter": [
+   "contains",
+   "runner"
+  ]
+ },
+ "g19-actions-all-1": {
+  "org": "actions"
+ },
+ "g19-babel-prefix-1": {
+  "org": "babel",
+  "filter": [
+   "prefix",
+   "babel-"
+  ]
+ },
+ "g19-babel-prefix-2": {
+  "org": "babel",
+  "filter": [
+   "prefix",
+   "babel-p"
+  ]
+ },
+ "g19-babel-prefix-3": {
+  "org": "babel",
+  "filter": [
+   "prefix",
+   "babel-s"
+  ]
+ },
+ "g19-babel-prefix-4": {
+  "org": "babel",
+  "filter": [
+   "contains",
+   "eslint"
+  ],
+  "nav": true
+ },
+ "g19-babel-all-1": {
+  "org": "babel"
+ },
+ "g19-eslint-community-prefix-1": {
+  "org": "eslint-community",
+  "filter": [
+   "prefix",
+   "eslint-"
+  ]
+ },
+ "g19-eslint-community-prefix-2": {
+  "org": "eslint-community",
+  "filter": [
+   "prefix",
+   "eslint"
+  ],
+  "nav": true
+ },
+ "g19-eslint-community-prefix-3": {
+  "org": "eslint-community",
+  "filter": [
+   "prefix",
+   "eslint-p"
+  ]
+ },
+ "g19-eslint-community-prefix-4": {
+  "org": "eslint-community",
+  "filter": [
+   "contains",
+   "plugin"
+  ],
+  "nav": true
+ },
+ "g19-eslint-community-all-1": {
+  "org": "eslint-community"
+ },
+ "g19-fastify-prefix-1": {
+  "org": "fastify",
+  "filter": [
+   "prefix",
+   "fast-"
+  ],
+  "nav": true
+ },
+ "g19-fastify-prefix-2": {
+  "org": "fastify",
+  "filter": [
+   "prefix",
+   "fastify-c"
+  ]
+ },
+ "g19-fastify-prefix-3": {
+  "org": "fastify",
+  "filter": [
+   "prefix",
+   "fastify-r"
+  ],
+  "nav": true
+ },
+ "g19-fastify-prefix-4": {
+  "org": "fastify",
+  "filter": [
+   "contains",
+   "json"
+  ]
+ },
+ "g19-fastify-all-1": {
+  "org": "fastify",
+  "nav": true
+ },
+ "g19-koajs-prefix-1": {
+  "org": "koajs",
+  "filter": [
+   "prefix",
+   "koa-"
+  ]
+ },
+ "g19-koajs-prefix-2": {
+  "org": "koajs",
+  "filter": [
+   "prefix",
+   "json"
+  ],
+  "nav": true
+ },
+ "g19-koajs-prefix-3": {
+  "org": "koajs",
+  "filter": [
+   "prefix",
+   "koa"
+  ]
+ },
+ "g19-koajs-prefix-4": {
+  "org": "koajs",
+  "filter": [
+   "contains",
+   "json"
+  ]
+ },
+ "g19-koajs-all-1": {
+  "org": "koajs"
+ },
+ "g19-mochajs-prefix-1": {
+  "org": "mochajs",
+  "filter": [
+   "prefix",
+   "mocha-"
+  ],
+  "nav": true
+ },
+ "g19-mochajs-prefix-2": {
+  "org": "mochajs",
+  "filter": [
+   "prefix",
+   "mocha"
+  ]
+ },
+ "g19-mochajs-prefix-3": {
+  "org": "mochajs",
+  "filter": [
+   "contains",
+   "mocha"
+  ],
+  "nav": true
+ },
+ "g19-mochajs-all-1": {
+  "org": "mochajs"
+ },
+ "g19-postcss-prefix-1": {
+  "org": "postcss",
+  "filter": [
+   "prefix",
+   "postcss-"
+  ]
+ },
+ "g19-postcss-prefix-2": {
+  "org": "postcss",
+  "filter": [
+   "prefix",
+   "postcss-c"
+  ],
+  "nav": true
+ },
+ "g19-postcss-prefix-3": {
+  "org": "postcss",
+  "filter": [
+   "prefix",
+   "postcss-f"
+  ],
+  "nav": true
+ },
+ "g19-postcss-prefix-4": {
+  "org": "postcss",
+  "filter": [
+   "contains",
+   "plugin"
+  ],
+  "nav": true
+ },
+ "g19-postcss-all-1": {
+  "org": "postcss",
+  "nav": true
+ },
+ "g19-prettier-prefix-1": {
+  "org": "prettier",
+  "filter": [
+   "prefix",
+   "prettier-"
+  ]
+ },
+ "g19-prettier-prefix-2": {
+  "org": "prettier",
+  "filter": [
+   "prefix",
+   "plugin-"
+  ],
+  "nav": true
+ },
+ "g19-prettier-prefix-3": {
+  "org": "prettier",
+  "filter": [
+   "prefix",
+   "pre"
+  ],
+  "nav": true
+ },
+ "g19-prettier-prefix-4": {
+  "org": "prettier",
+  "filter": [
+   "prefix",
+   "html-"
+  ],
+  "nav": true
+ },
+ "g19-prettier-prefix-5": {
+  "org": "prettier",
+  "filter": [
+   "contains",
+   "config"
+  ]
+ },
+ "g19-prettier-all-1": {
+  "org": "prettier"
+ },
+ "g19-pytest-dev-prefix-1": {
+  "org": "pytest-dev",
+  "filter": [
+   "prefix",
+   "pytest-"
+  ]
+ },
+ "g19-pytest-dev-prefix-2": {
+  "org": "pytest-dev",
+  "filter": [
+   "prefix",
+   "pytest-t"
+  ],
+  "nav": true
+ },
+ "g19-pytest-dev-prefix-3": {
+  "org": "pytest-dev",
+  "filter": [
+   "prefix",
+   "pytest-f"
+  ],
+  "nav": true
+ },
+ "g19-pytest-dev-all-1": {
+  "org": "pytest-dev"
+ },
+ "g19-reduxjs-prefix-1": {
+  "org": "reduxjs",
+  "filter": [
+   "prefix",
+   "redux-"
+  ],
+  "nav": true
+ },
+ "g19-reduxjs-prefix-2": {
+  "org": "reduxjs",
+  "filter": [
+   "prefix",
+   "redux"
+  ],
+  "nav": true
+ },
+ "g19-reduxjs-prefix-3": {
+  "org": "reduxjs",
+  "filter": [
+   "prefix",
+   "redux-de"
+  ]
+ },
+ "g19-reduxjs-prefix-4": {
+  "org": "reduxjs",
+  "filter": [
+   "contains",
+   "devtools"
+  ],
+  "nav": true
+ },
+ "g19-reduxjs-all-1": {
+  "org": "reduxjs",
+  "nav": true
+ },
+ "g19-rollup-prefix-1": {
+  "org": "rollup",
+  "filter": [
+   "prefix",
+   "rollup-"
+  ],
+  "nav": true
+ },
+ "g19-rollup-prefix-2": {
+  "org": "rollup",
+  "filter": [
+   "prefix",
+   "rollup"
+  ]
+ },
+ "g19-rollup-prefix-3": {
+  "org": "rollup",
+  "filter": [
+   "prefix",
+   "rollup-p"
+  ]
+ },
+ "g19-rollup-prefix-4": {
+  "org": "rollup",
+  "filter": [
+   "contains",
+   "rollup"
+  ],
+  "nav": true
+ },
+ "g19-rollup-all-1": {
+  "org": "rollup",
+  "nav": true
+ },
+ "g19-testing-library-prefix-1": {
+  "org": "testing-library",
+  "filter": [
+   "prefix",
+   "react-"
+  ]
+ },
+ "g19-testing-library-prefix-2": {
+  "org": "testing-library",
+  "filter": [
+   "prefix",
+   "react"
+  ]
+ },
+ "g19-testing-library-prefix-3": {
+  "org": "testing-library",
+  "filter": [
+   "contains",
+   "library"
+  ]
+ },
+ "g19-testing-library-prefix-4": {
+  "org": "testing-library",
+  "filter": [
+   "contains",
+   "testing"
+  ],
+  "nav": true
+ },
+ "g19-testing-library-all-1": {
+  "org": "testing-library"
+ },
+ "g19-tree-sitter-prefix-1": {
+  "org": "tree-sitter",
+  "filter": [
+   "prefix",
+   "tree-"
+  ]
+ },
+ "g19-tree-sitter-prefix-2": {
+  "org": "tree-sitter",
+  "filter": [
+   "prefix",
+   "tree"
+  ],
+  "nav": true
+ },
+ "g19-tree-sitter-prefix-3": {
+  "org": "tree-sitter",
+  "filter": [
+   "prefix",
+   "tree-si"
+  ],
+  "nav": true
+ },
+ "g19-tree-sitter-prefix-4": {
+  "org": "tree-sitter",
+  "filter": [
+   "contains",
+   "sitter"
+  ],
+  "nav": true
+ },
+ "g19-tree-sitter-all-1": {
+  "org": "tree-sitter"
+ },
+ "g19-tree-sitter-grammars-all-1": {
+  "org": "tree-sitter-grammars"
+ },
+ "g19-vuejs-prefix-1": {
+  "org": "vuejs",
+  "filter": [
+   "prefix",
+   "vue-"
+  ],
+  "nav": true
+ },
+ "g19-vuejs-prefix-2": {
+  "org": "vuejs",
+  "filter": [
+   "prefix",
+   "eslint-"
+  ]
+ },
+ "g19-vuejs-prefix-3": {
+  "org": "vuejs",
+  "filter": [
+   "prefix",
+   "vue-cl"
+  ],
+  "nav": true
+ },
+ "g19-vuejs-prefix-4": {
+  "org": "vuejs",
+  "filter": [
+   "prefix",
+   "babel-"
+  ],
+  "nav": true
+ },
+ "g19-vuejs-prefix-5": {
+  "org": "vuejs",
+  "filter": [
+   "contains",
+   "example"
+  ],
+  "nav": true
+ },
+ "g19-vuejs-all-1": {
+  "org": "vuejs"
+ },
+ "g19-webpack-contrib-prefix-1": {
+  "org": "webpack-contrib",
+  "filter": [
+   "prefix",
+   "circleci-"
+  ],
+  "nav": true
+ },
+ "g19-webpack-contrib-prefix-2": {
+  "org": "webpack-contrib",
+  "filter": [
+   "prefix",
+   "webpack-"
+  ],
+  "nav": true
+ },
+ "g19-webpack-contrib-prefix-3": {
+  "org": "webpack-contrib",
+  "filter": [
+   "prefix",
+   "circleci-n"
+  ],
+  "nav": true
+ },
+ "g19-webpack-contrib-prefix-4": {
+  "org": "webpack-contrib",
+  "filter": [
+   "prefix",
+   "circleci-no"
+  ]
+ },
+ "g19-webpack-contrib-prefix-5": {
+  "org": "webpack-contrib",
+  "filter": [
+   "contains",
+   "jdk9"
+  ]
+ },
+ "g19-webpack-contrib-all-1": {
+  "org": "webpack-contrib"
  }
 }

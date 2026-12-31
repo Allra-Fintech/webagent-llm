@@ -1,0 +1,19 @@
+{
+  "instruction": "Show open issue count and open pull request count for drizzle-team/difff, drizzle-team/drizzle-prisma-generator and drizzle-team/brocli side by side.",
+  "start_url": "https://github.com/drizzle-team",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "expected_compare": {
+    "repos": [
+      "drizzle-team/difff",
+      "drizzle-team/drizzle-prisma-generator",
+      "drizzle-team/brocli"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

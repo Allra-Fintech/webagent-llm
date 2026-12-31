@@ -1,0 +1,17 @@
+{
+  "instruction": "Show open issue count for mui/tech-challenge-design-engineer-base-ui and mui/mui-public side by side.",
+  "start_url": "https://github.com/mui/tech-challenge-design-engineer-base-ui",
+  "domains": [
+    "github.com"
+  ],
+  "group": "mui",
+  "expected_compare": {
+    "repos": [
+      "mui/tech-challenge-design-engineer-base-ui",
+      "mui/mui-public"
+    ],
+    "facts": [
+      "issues"
+    ]
+  }
+}

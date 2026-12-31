@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"diagnostics by code and message\"",
+  "start_url": "https://github.com/sveltejs/language-tools/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/language\\-tools/pull/3341"
+}

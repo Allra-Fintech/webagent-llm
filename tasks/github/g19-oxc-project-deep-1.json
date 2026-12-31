@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"after the build info\"",
+  "start_url": "https://github.com/oxc-project/tsrs/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "expected_url": "https://github\\.com/oxc\\-project/tsrs/pull/1589"
+}

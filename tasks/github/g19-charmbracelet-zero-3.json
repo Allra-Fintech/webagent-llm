@@ -1,0 +1,18 @@
+{
+  "instruction": "Compare charmbracelet/freeze, charmbracelet/a2tea and charmbracelet/turtle: open pull request count.",
+  "start_url": "https://github.com/charmbracelet/freeze",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "expected_compare": {
+    "repos": [
+      "charmbracelet/freeze",
+      "charmbracelet/a2tea",
+      "charmbracelet/turtle"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "instruction": "open the PR \"shares the stylesheet\"",
+  "start_url": "https://github.com/withastro/astro/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/withastro/astro/pull/19172"
+}

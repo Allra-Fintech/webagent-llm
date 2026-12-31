@@ -1,0 +1,19 @@
+{
+  "instruction": "Compare kakao/web2app, kakao/mobserver and kakao/n2: open issue count and open pull request count.",
+  "start_url": "https://github.com/kakao",
+  "domains": [
+    "github.com"
+  ],
+  "group": "kakao",
+  "expected_compare": {
+    "repos": [
+      "kakao/web2app",
+      "kakao/mobserver",
+      "kakao/n2"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

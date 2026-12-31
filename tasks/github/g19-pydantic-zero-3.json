@@ -1,0 +1,19 @@
+{
+  "instruction": "For pydantic/demo-endpoints, pydantic/pydantic-extra-types and pydantic/strict-no-cover, give open issue count and open pull request count.",
+  "start_url": "https://github.com/pydantic/demo-endpoints",
+  "domains": [
+    "github.com"
+  ],
+  "group": "pydantic",
+  "expected_compare": {
+    "repos": [
+      "pydantic/demo-endpoints",
+      "pydantic/pydantic-extra-types",
+      "pydantic/strict-no-cover"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}

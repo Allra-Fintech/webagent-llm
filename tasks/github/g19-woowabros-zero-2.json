@@ -1,0 +1,18 @@
+{
+  "instruction": "How do woowabros/nestjs-library-crud, woowabros/nestjs-library-config and woowabros/Yeonsung compare on open pull request count?",
+  "start_url": "https://github.com/woowabros",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_compare": {
+    "repos": [
+      "woowabros/nestjs-library-crud",
+      "woowabros/nestjs-library-config",
+      "woowabros/Yeonsung"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

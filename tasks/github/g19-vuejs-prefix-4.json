@@ -1,0 +1,13 @@
+{
+  "instruction": "Find the vuejs repositories with names starting with \"babel-\". For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/vuejs",
+  "domains": [
+    "github.com"
+  ],
+  "group": "oxc-project",
+  "filter": [
+    "prefix",
+    "babel-"
+  ],
+  "matches": 5
+}

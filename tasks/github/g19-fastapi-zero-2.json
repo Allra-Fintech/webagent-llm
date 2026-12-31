@@ -1,0 +1,18 @@
+{
+  "instruction": "How do fastapi/fastapi-cli, fastapi/annotated-doc and fastapi/fastapi-vscode compare on open pull request count?",
+  "start_url": "https://github.com/fastapi/fastapi-cli",
+  "domains": [
+    "github.com"
+  ],
+  "group": "fastapi",
+  "expected_compare": {
+    "repos": [
+      "fastapi/fastapi-cli",
+      "fastapi/annotated-doc",
+      "fastapi/fastapi-vscode"
+    ],
+    "facts": [
+      "pulls"
+    ]
+  }
+}

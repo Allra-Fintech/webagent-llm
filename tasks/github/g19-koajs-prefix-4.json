@@ -1,0 +1,13 @@
+{
+  "instruction": "List koajs repositories whose names include \"json\". For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/orgs/koajs/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "drizzle-team",
+  "filter": [
+    "contains",
+    "json"
+  ],
+  "matches": 6
+}

@@ -1,0 +1,13 @@
+{
+  "instruction": "List only the public repositories of fastify whose name starts with \"fast-\". For each one give the name, URL, and description (null if none is shown).",
+  "start_url": "https://github.com/fastify",
+  "domains": [
+    "github.com"
+  ],
+  "group": "charmbracelet",
+  "filter": [
+    "prefix",
+    "fast-"
+  ],
+  "matches": 6
+}

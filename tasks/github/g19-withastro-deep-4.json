@@ -1,0 +1,9 @@
+{
+  "instruction": "Open the pull request about section to the RFC template.",
+  "start_url": "https://github.com/withastro/roadmap/pulls",
+  "domains": [
+    "github.com"
+  ],
+  "group": "withastro",
+  "expected_url": "https://github\\.com/withastro/roadmap/pull/347"
+}

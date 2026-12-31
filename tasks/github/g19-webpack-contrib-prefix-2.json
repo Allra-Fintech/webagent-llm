@@ -1,0 +1,13 @@
+{
+  "instruction": "Find the webpack-contrib repositories with names starting with \"webpack-\". Extract name, URL, and description; use null if the description is not displayed.",
+  "start_url": "https://github.com/webpack-contrib",
+  "domains": [
+    "github.com"
+  ],
+  "group": "psf",
+  "filter": [
+    "prefix",
+    "webpack-"
+  ],
+  "matches": 7
+}

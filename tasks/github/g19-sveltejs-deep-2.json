@@ -1,0 +1,9 @@
+{
+  "instruction": "go to the file is not reported issue",
+  "start_url": "https://github.com/sveltejs/language-tools/issues",
+  "domains": [
+    "github.com"
+  ],
+  "group": "sveltejs",
+  "expected_url": "https://github\\.com/sveltejs/language\\-tools/issues/3187"
+}

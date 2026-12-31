@@ -1,0 +1,13 @@
+{
+  "instruction": "Collect every actions repository whose name begins with \"runner-\". Record each one's name, URL, and description (null when no description is shown).",
+  "start_url": "https://github.com/orgs/actions/repositories",
+  "domains": [
+    "github.com"
+  ],
+  "group": "banksalad",
+  "filter": [
+    "prefix",
+    "runner-"
+  ],
+  "matches": 4
+}

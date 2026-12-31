@@ -1,0 +1,18 @@
+{
+  "instruction": "For woowabros/ramo-harness and woowabros/nestjs-library-crud, give open issue count and open pull request count.",
+  "start_url": "https://github.com/woowabros/ramo-harness",
+  "domains": [
+    "github.com"
+  ],
+  "group": "woowabros",
+  "expected_compare": {
+    "repos": [
+      "woowabros/ramo-harness",
+      "woowabros/nestjs-library-crud"
+    ],
+    "facts": [
+      "issues",
+      "pulls"
+    ]
+  }
+}
