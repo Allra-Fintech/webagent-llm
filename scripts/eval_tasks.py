@@ -440,7 +440,8 @@ def judge(task, episode):
         return ok, f"final page {url}"
     if "expected_answer" in task:
         answer = episode.get("answer") or ""
-        missing = [s for s in task["expected_answer"] if s.lower() not in answer.lower()]
+        said = answer.lower().replace("%40", "@")  # GitHub links tags both ways: …/tag/plugin-vue%406.1.1
+        missing = [s for s in task["expected_answer"] if s.lower().replace("%40", "@") not in said]
         return status == "complete" and not missing, f"answer {answer!r}" + (f"  missing {missing}" if missing else "")
     if task.get("expected_first") and episode["steps"]:
         live = first_on_page(episode, task)

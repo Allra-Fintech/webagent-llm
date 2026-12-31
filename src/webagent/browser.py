@@ -79,6 +79,16 @@ class Browser:
 
     def observe(self):
         """Raw snapshot; ``outline.render`` turns it into the model observation."""
+        # A click can start its navigation late (GitHub's client-side router), while the page is being read.
+        for _ in range(2):
+            try:
+                return self._observe()
+            except Exception as error:
+                if "Execution context was destroyed" not in str(error):
+                    raise
+        return self._observe()
+
+    def _observe(self):
         # Client-rendered lists (GitHub's repository pages) keep loading after
         # domcontentloaded; observing too early shows an empty list and the model
         # rightly finishes. Demonstrations were recorded with the same settle.
